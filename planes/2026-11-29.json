@@ -1295,6 +1295,217 @@
    "hora_foto": "20:00",
    "titulo_youtube": "Desde una sola torre vigilaban a miles de presos",
    "texto_foto": "Desde UNA sola torre vigilaban a miles de presos 😱\n\nEs el Palacio de Lecumberri, en la Ciudad de México. Lo inauguró Porfirio Díaz el 29 de septiembre de 1900. Lo diseñaron como un panóptico, la idea del filósofo Jeremy Bentham: en el centro, una torre de vigilancia de 35 metros, y alrededor, galerías en forma de estrella. Desde el centro se podía vigilar todo el penal.\n\nTenía 804 celdas, cada una para un solo preso. Pero en 1971 ya había unos 3.800 internos. Por las historias que contaban los presos, la gente lo empezó a llamar «el Palacio Negro».\n\nEn 76 años como cárcel, solo hubo dos escapes: uno por un túnel que cruzaba por debajo de la avenida, y otro de un preso que salió disfrazado de mujer.\n\nLo cerraron en 1977 y hoy es la sede histórica del Archivo General de la Nación: la memoria de México.\n\n¿Te atreverías a visitarlo?\n#HistoriasReales #México #DatosCuriosos"
+  },
+  {
+   "eid": "urg5",
+   "tipo": "fb",
+   "urgente": true,
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "articulo": "Muerte de Mike Love, cofundador de The Beach Boys (28-nov-2026)",
+   "fuente": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
+   "nota": "Confirmado por CBS/AP, NBC, NPR, NYT, CNBC, Variety, Rolling Stone, Billboard, Univision, Infobae (AR), Heraldo de México, ¡Hola! (ES), Radiónica (CO). Murió el sábado 28 por la noche en Malibú; causa no informada.",
+   "titulo_video": " ",
+   "titulo_youtube": "Murió Mike Love, cofundador y voz de los Beach Boys, a los 85 años",
+   "titulos_opciones": [
+    "Murió Mike Love, cofundador y voz de los Beach Boys, a los 85 años",
+    "ÚLTIMA HORA: muere Mike Love, de The Beach Boys",
+    "Adiós a la voz de Surfin' USA y Kokomo 🕊️",
+    "Los Beach Boys pierden a su fundador: Mike Love tenía 85 años",
+    "Murió rodeado de su familia en Malibú: adiós a Mike Love",
+    "Vendió más de 100 MILLONES de discos… hoy el mundo despide a Mike Love"
+   ],
+   "descripcion_youtube": "Mike Love, cofundador y cantante de The Beach Boys, murió este sábado 28 de noviembre de 2026 en Malibú, California, a los 85 años, rodeado de su familia, según confirmó su publicista.\n#BeachBoys #MikeLove #noticias #ridmer",
+   "etiquetas": [
+    "Mike Love",
+    "The Beach Boys",
+    "muere",
+    "noticias",
+    "Kokomo",
+    "ridmer"
+   ],
+   "texto_facebook": "Muere Mike Love, cofundador y voz de The Beach Boys, a los 85 años 🕊️ Falleció este sábado en Malibú, rodeado de su familia. #BeachBoys #MikeLove #Noticias",
+   "texto_tiktok": "Muere Mike Love, cofundador de The Beach Boys, a los 85 años 🕊️ #beachboys #mikelove #noticias #ridmer",
+   "miniatura": {
+    "img": 7,
+    "texto": "ADIÓS, MIKE LOVE"
+   },
+   "gancho": 1,
+   "musica": "epico",
+   "segmentos": [
+    {
+     "texto": "Murió Mike Love, la voz de los Beach Boys.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Cbe9P0TEXlU",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Beach Boys concert",
+       "Beach Boys live"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Tenía ochenta y cinco años.",
+     "escena": {
+      "tipo": "contador",
+      "n": 85,
+      "texto": "AÑOS",
+      "sub": "Mike Love"
+     },
+     "short": true
+    },
+    {
+     "texto": "Falleció este sábado por la noche, en Malibú, California, rodeado de su familia.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 34.026,
+      "lon": -118.78,
+      "lugar": "Malibú · California",
+      "km": 8
+     },
+     "short": true
+    },
+    {
+     "texto": "Así lo confirmó su publicista, Katie Altman, en un comunicado.",
+     "escena": {
+      "tipo": "foto",
+      "img": 7
+     }
+    },
+    {
+     "texto": "Hasta ahora no se ha informado la causa de su muerte.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "28 DE NOVIEMBRE",
+      "sub": "Malibú, California"
+     }
+    },
+    {
+     "texto": "En mil novecientos sesenta y uno fundó los Beach Boys con sus primos Brian, Carl y Dennis Wilson, y su amigo Al Jardine.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Mike Love",
+      "sub": "Cofundador · The Beach Boys",
+      "img": 6
+     },
+     "short": true
+    },
+    {
+     "texto": "Su voz sonó en éxitos como Surfin' USA.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=xyJGPJQNY24",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "Beach Boys concert",
+       "Beach Boys live"
+      ]
+     }
+    },
+    {
+     "texto": "Y llegaron al número uno con I Get Around, Help Me, Rhonda y Good Vibrations.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     },
+     "short": true
+    },
+    {
+     "texto": "En mil novecientos ochenta y ocho volvieron a la cima con Kokomo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=WXB4LspLQE0",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Beach Boys concert",
+       "Beach Boys live"
+      ]
+     }
+    },
+    {
+     "texto": "Ese mismo año, la banda entró al Salón de la Fama del Rock and Roll.",
+     "escena": {
+      "tipo": "linea_tiempo",
+      "hitos": [
+       [
+        "1961",
+        "Nacen los Beach Boys"
+       ],
+       [
+        "1988",
+        "Salón de la Fama del Rock"
+       ],
+       [
+        "2026",
+        "Muere a los 85 años"
+       ]
+      ]
+     }
+    },
+    {
+     "texto": "Vendieron más de cien millones de discos en todo el mundo.",
+     "escena": {
+      "tipo": "contador",
+      "n": 100,
+      "texto": "MILLONES DE DISCOS",
+      "sub": "The Beach Boys"
+     },
+     "short": true
+    },
+    {
+     "texto": "Su primo Brian Wilson había muerto el año pasado, a los ochenta y dos años.",
+     "escena": {
+      "tipo": "foto",
+      "img": 5
+     }
+    },
+    {
+     "texto": "Su publicista lo despidió como un ícono cultural de Estados Unidos.",
+     "escena": {
+      "tipo": "foto",
+      "img": 6
+     },
+     "short": true,
+     "rotulo": "ÍCONO CULTURAL"
+    },
+    {
+     "texto": "Descanse en paz, Mike Love. Comparte esta noticia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "img": 7
+     },
+     "short": true
+    }
+   ]
+  },
+  {
+   "eid": "urg1",
+   "tipo": "fb",
+   "omitir": true,
+   "nota": "sismo M5.0 en Los Ángeles: daños menores, no es catástrofe mundial"
+  },
+  {
+   "eid": "urg3",
+   "tipo": "fb",
+   "omitir": true,
+   "nota": "mismo sismo M5.0 de Los Ángeles"
+  },
+  {
+   "eid": "urg4",
+   "tipo": "fb",
+   "omitir": true,
+   "nota": "mismo sismo M5.0 de Los Ángeles"
+  },
+  {
+   "eid": "urg2",
+   "tipo": "fb",
+   "omitir": true,
+   "nota": "duplicado de urg5 (Mike Love)"
   }
  ]
 }
