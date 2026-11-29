@@ -639,12 +639,12 @@
      "texto": "Media hora después, el mar se levanta como una pared. Esta es la historia del gran terremoto y tsunami de Japón, contada paso a paso.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=oWzdgBNfhQU",
-      "desde": 20,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Tsunami_20110311_Kita-Ibaraki_Japan.ogv",
+      "desde": 5,
       "dur": 7,
       "buscar_video": [
-       "2011 Tohoku tsunami",
-       "tsunami flooding town"
+       "Tsunami 20110311 Kita-Ibaraki Japan",
+       "20110311Houshu"
       ]
      }
     },
@@ -729,7 +729,8 @@
       "desde": 15,
       "dur": 6,
       "buscar_video": [
-       "earthquake shaking office"
+       "Tsunami 20110311 Kita-Ibaraki Japan",
+       "20110311Houshu"
       ]
      }
     },
@@ -784,12 +785,12 @@
      "texto": "En el puerto de Kesennuma, la gente sube a los techos y mira cómo el agua empieza a entrar por las calles.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=zHCQkbkW7N0",
-      "desde": 120,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/20110311Houshu.ogv",
+      "desde": 5,
       "dur": 7,
       "buscar_video": [
-       "2011 Tohoku tsunami",
-       "tsunami flooding town"
+       "20110311Houshu",
+       "Tsunami 20110311 Kita-Ibaraki Japan"
       ]
      }
     },
@@ -801,8 +802,8 @@
       "desde": 300,
       "dur": 7,
       "buscar_video": [
-       "2011 Tohoku tsunami",
-       "tsunami flooding town"
+       "Tsunami 20110311 Kita-Ibaraki Japan",
+       "20110311Houshu"
       ]
      }
     },
@@ -814,7 +815,8 @@
       "desde": 60,
       "dur": 7,
       "buscar_video": [
-       "Sendai airport tsunami"
+       "Tsunami 20110311 Kita-Ibaraki Japan",
+       "20110311Houshu"
       ]
      }
     },
@@ -877,12 +879,11 @@
      "texto": "Minutos después, el tsunami llega justo hasta el lugar donde habían estado parados.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=jsplIYgfVXI",
-      "desde": 60,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Tsunami_20110311_Kita-Ibaraki_Japan.ogv",
+      "desde": 30,
       "dur": 6,
       "buscar_video": [
-       "2011 Tohoku tsunami",
-       "tsunami flooding town"
+       "Tsunami 20110311 Kita-Ibaraki Japan"
       ]
      }
     },
@@ -996,7 +997,8 @@
       "desde": 10,
       "dur": 6,
       "buscar_video": [
-       "Fukushima Daiichi"
+       "Tsunami 20110311 Kita-Ibaraki Japan",
+       "20110311Houshu"
       ]
      }
     },
@@ -1008,7 +1010,8 @@
       "desde": 5,
       "dur": 6,
       "buscar_video": [
-       "Fukushima Daiichi"
+       "Tsunami 20110311 Kita-Ibaraki Japan",
+       "20110311Houshu"
       ]
      }
     },
