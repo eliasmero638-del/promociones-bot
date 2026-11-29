@@ -2498,3 +2498,90 @@ export function cerroArido(sc, { semilla = 7 } = {}) {
   for (let i = 0; i < 16; i++) (i % 2 ? nopal : mag)((az() - 0.5) * 26, 9 + az() * 14);
   return { sol, nopal, maguey: mag };
 }
+
+// ======================= 29-nov: calle de pueblo latinoamericano (Guatemala), =======================
+// Calle de pueblo de Guatemala (de día): calle de tierra a lo largo de Z (x≈0, de z=-60 a 15), casas de un piso de adobe
+// pintadas de colores con techo de lámina, banqueta, postes de luz con cables y cerros verdes al fondo.
+export function callePueblo(sc, { semilla = 3, nublado = true } = {}) {
+  let s = semilla; const az = () => { s = (s * 9301 + 49297) % 233280; return s / 233280; };
+  M.cielo(sc, nublado ? '#9fb0bf' : '#5d86c0', '#e3e8ea'); sc.fog = new THREE.Fog(0xd5dde2, 35, 140);
+  M.luces(sc, { sol: nublado ? 1.6 : 2.3, cielo_: 1.3, dir: [10, 22, 8] });
+  M.caja(sc, 200, 0.2, 200, 0, -0.1, 0, M.matTex(M.TEX.arena(), [50, 50], 0x8a7a62));
+  M.caja(sc, 7, 0.04, 90, 0, 0.0, -20, M.matTex(M.TEX.arena(), [3, 30], 0x9a8a70));
+  const colores = [0x2f6fb5, 0xe2c34a, 0xd77a8f, 0x5aa06a, 0xe8e2d4, 0xc8643a, 0x7fb8c9, 0xf0a040];
+  const lamina = M.mat(0x8a8f94, { roughness: 0.5, metalness: 0.6 }), oxido = M.mat(0x7a5a44, { roughness: 0.8, metalness: 0.3 });
+  const casas = [];
+  for (const lado of [-1, 1]) for (let z = 12; z > -60; z -= 0) {
+    const w = 5 + az() * 3, h = 3 + az() * 0.8, d = 6, x = lado * (4.6 + d / 2);
+    const g = new THREE.Group(); g.position.set(x, 0, z - w / 2); sc.add(g);
+    const pared = M.matTex(M.TEX.concreto(), [1, 1], colores[Math.floor(az() * colores.length)]);
+    const add = (W_, H_, D_, x_, y_, z_, m) => { const b = new THREE.Mesh(new THREE.BoxGeometry(W_, H_, D_), m); b.position.set(x_, y_, z_); b.castShadow = true; b.receiveShadow = true; g.add(b); return b; };
+    add(d, h, w - 0.1, 0, h / 2, 0, pared);
+    add(d + 0.3, 0.25, w + 0.1, 0, h + 0.1, 0, M.mat(0xddd8cc));
+    const t = add(d + 1.6, 0.06, w + 0.3, -lado * 0.5, h + 0.45, 0, az() < 0.4 ? oxido : lamina); t.rotation.z = lado * 0.12;
+    const fx = -lado * (d / 2 + 0.03);
+    add(0.08, 2.1, 1.1, fx, 1.05, (az() - 0.5) * (w - 2.5), M.mat([0x3a2a1e, 0x2a4a6a, 0x5a2a22][Math.floor(az() * 3)]));
+    if (w > 6) add(0.08, 1.1, 1.3, fx, 1.8, w / 2 - 1.2, M.mat(0x1c2430, { roughness: 0.2, metalness: 0.4 }));
+    add(1.0, 0.18, w, -lado * (d / 2 + 0.5), 0.09, 0, M.mat(0xa8a49a));          // banqueta
+    casas.push(g); z -= w;
+  }
+  for (let z = 10; z > -60; z -= 16) { M.caja(sc, 0.22, 7.5, 0.22, 3.9, 3.75, z, M.mat(0x6a6a66)); M.caja(sc, 1.2, 0.1, 0.1, 3.5, 7.1, z, M.mat(0x6a6a66)); }
+  for (const y of [7.0, 6.7, 6.4]) { const c = M.caja(sc, 0.025, 0.025, 72, 3.9, y, -24, M.mat(0x111111), false); }
+  for (let i = 0; i < 6; i++) { const c = new THREE.Mesh(new THREE.SphereGeometry(40 + az() * 30, 16, 10), M.mat(0x4a7a48, { flatShading: true })); c.scale.y = 0.45; c.position.set(-80 + i * 32, -8, -150 - az() * 30); sc.add(c); }
+  return { casas };
+}
+/** Cárcel panóptico (tipo Lecumberri, 1900): rotonda central poligonal con torre de vigilancia de 35 m en (0,0), galerías largas
+ *  en forma de estrella (n brazos) con ventanitas, patios entre brazos y muro perimetral. De día nublado. p.reflector(t) mueve el haz de la torre. */
+export function carcelPanoptico(sc, { n = 7, largo = 46, semilla = 4 } = {}) {
+  M.cielo(sc, '#8f9aa6', '#d9dde0'); sc.fog = new THREE.Fog(0xcdd3d8, 80, 320);
+  M.luces(sc, { sol: 1.8, cielo_: 1.2, dir: [30, 60, 20] });
+  const piedra = M.matTex(M.TEX.concreto(), [4, 2], 0x7a746c), piedra2 = M.matTex(M.TEX.ladrillo(), [6, 2], 0x8a7666), techo = M.mat(0x4a4a4c, { roughness: 0.8 });
+  M.caja(sc, 400, 0.2, 400, 0, -0.1, 0, M.matTex(M.TEX.arena(), [80, 80], 0x8a8270));
+  const rot = new THREE.Mesh(new THREE.CylinderGeometry(11, 11, 10, 8), piedra); rot.position.y = 5; rot.castShadow = true; rot.receiveShadow = true; sc.add(rot);
+  const rt = new THREE.Mesh(new THREE.ConeGeometry(12, 3, 8), techo); rt.position.y = 11.5; sc.add(rt);
+  const torre = new THREE.Mesh(new THREE.CylinderGeometry(1.8, 2.4, 35, 12), piedra); torre.position.y = 17.5; torre.castShadow = true; sc.add(torre);
+  const garita = new THREE.Mesh(new THREE.CylinderGeometry(3.0, 3.0, 2.6, 12), M.mat(0x5a5650)); garita.position.y = 36.3; sc.add(garita);
+  for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; M.caja(sc, 1.0, 1.0, 0.1, Math.cos(a) * 3.02, 36.5, Math.sin(a) * 3.02, emis(0xffe8b0, 0.8), false).rotation.y = -a + Math.PI / 2; }
+  const gt = new THREE.Mesh(new THREE.ConeGeometry(3.6, 2.2, 12), techo); gt.position.y = 38.7; sc.add(gt);
+  const brazos = [];
+  for (let i = 0; i < n; i++) {
+    const a = i / n * Math.PI * 2, g = new THREE.Group(); g.rotation.y = -a; sc.add(g);
+    const b = new THREE.Mesh(new THREE.BoxGeometry(largo, 9, 8), piedra2); b.position.set(10 + largo / 2, 4.5, 0); b.castShadow = true; b.receiveShadow = true; g.add(b);
+    const tt = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 5.2, 2.4, 4, 1), techo); tt.rotation.set(0, Math.PI / 4, 0); tt.scale.set(1, 1, 1); 
+    const tch = new THREE.Mesh(new THREE.BoxGeometry(largo, 0.5, 8.6), techo); tch.position.set(10 + largo / 2, 9.25, 0); g.add(tch);
+    for (let k = 0; k < largo / 2.2 - 1; k++) for (const z of [4.02, -4.02]) for (const y of [3, 6.5]) {
+      const v = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.8, 0.06), M.mat(0x14161a)); v.position.set(12 + k * 2.2, y, z); g.add(v); }
+    brazos.push(g);
+  }
+  const R = 10 + largo + 8;
+  for (let i = 0; i < 16; i++) { const a = i / 16 * Math.PI * 2, a2 = (i + 1) / 16 * Math.PI * 2;
+    const x = (Math.cos(a) + Math.cos(a2)) / 2 * R, z = (Math.sin(a) + Math.sin(a2)) / 2 * R, L = 2 * R * Math.sin(Math.PI / 16) + 0.5;
+    const m = M.caja(sc, L, 7, 1.2, x, 3.5, z, piedra); m.rotation.y = -(a + a2) / 2 + Math.PI / 2; }
+  const haz = cono(sc, 0, 36.5, 0, 46, 6, 0xfff1cf, 0.06);
+  return { brazos, torre, reflector(t) { haz.rotation.set(1.15, t * 0.9, 0, 'YXZ'); } };
+}
+/** Ola de tsunami: pared de agua oscura con cresta de espuma blanca, ancha a lo largo de X, que avanza hacia +Z.
+ *  o.poner(z, alto, t): frente de la ola en z, altura en metros; detrás queda agua alta (inundación). */
+export function olaTsunami(sc, { ancho = 260 } = {}) {
+  const g = new THREE.Group(); sc.add(g);
+  const agua = new THREE.MeshStandardMaterial({ color: 0x23404a, roughness: 0.35, metalness: 0.2 }), sucia = new THREE.MeshStandardMaterial({ color: 0x4a4a3a, roughness: 0.6 });
+  const cuerpo = new THREE.Mesh(new THREE.BoxGeometry(ancho, 1, 1), agua); g.add(cuerpo);
+  const cresta = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.5, ancho, 24, 1, false, 0, Math.PI * 1.2), agua); cresta.rotation.z = Math.PI / 2; g.add(cresta);
+  const frente = new THREE.Mesh(new THREE.BoxGeometry(ancho, 1, 0.4), sucia); g.add(frente);
+  const atras = new THREE.Mesh(new THREE.PlaneGeometry(ancho, 400), new THREE.MeshStandardMaterial({ color: 0x2c4650, roughness: 0.3, metalness: 0.3 })); atras.rotation.x = -Math.PI / 2; g.add(atras);
+  const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d'); const gr = x.createRadialGradient(32, 32, 0, 32, 32, 32);
+  gr.addColorStop(0, 'rgba(255,255,255,0.95)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = gr; x.fillRect(0, 0, 64, 64); const tx = new THREE.CanvasTexture(c);
+  const esp = []; for (let i = 0; i < 160; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tx, transparent: true, depthWrite: false, opacity: 0.8 })); sp.userData = { x: (Math.random() - 0.5) * ancho, f: Math.random() * 6, r: Math.random() }; g.add(sp); esp.push(sp); }
+  return { g, poner(z, h, t = 0) {
+    cuerpo.scale.set(1, h, 14); cuerpo.position.set(0, h / 2, z - 7);
+    cresta.scale.set(h * 0.9, 1, h * 0.9); cresta.position.set(0, h * 0.95, z - 0.2); cresta.rotation.x = -0.6;
+    frente.scale.set(1, h * 0.35, 1); frente.position.set(0, h * 0.17, z + 0.1);
+    atras.position.set(0, h * 0.7, z - 214);
+    esp.forEach(sp => { const u = sp.userData; sp.position.set(u.x, h * (0.85 + 0.35 * u.r) + Math.sin(t * 4 + u.f) * 0.3, z + 0.3 * u.r); sp.scale.setScalar(2 + h * 0.25 * (0.5 + u.r)); });
+  } };
+}
+/** Mar con nivel (y) para pegar a cualquier escena costera: plano azul que se puede subir (inundación). m.nivel(y). */
+export function marCosta(sc, { z0 = -60, ancho = 400, fondo = 300, color = 0x2a5a6e } = {}) {
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(ancho, fondo), new THREE.MeshStandardMaterial({ color, roughness: 0.3, metalness: 0.3 }));
+  m.rotation.x = -Math.PI / 2; m.position.set(0, 0.05, z0 - fondo / 2); sc.add(m); return { m, nivel(y) { m.position.y = y; } };
+}
