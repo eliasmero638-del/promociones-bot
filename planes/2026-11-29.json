@@ -1,0 +1,1297 @@
+{
+ "fecha": "2026-11-29",
+ "modo": "claude",
+ "notas": "Sin noticias (ningún encargo es noticia reciente). Encargos usados: fb1 terremoto de Guatemala 2012, fb2 ufólogo Jaime Rodríguez, fb3 Palacio de Lecumberri, largo1 terremoto y tsunami de Japón 2011 (+ avance largo1t). res1 sin usar.",
+ "videos": [
+  {
+   "eid": "fb1",
+   "tipo": "fb",
+   "hora_fb": "14:00",
+   "articulo": "Terremoto de Guatemala de 2012",
+   "fuente": "https://es.wikipedia.org/wiki/Terremoto_de_Guatemala_de_2012",
+   "titulo_video": " ",
+   "titulo_youtube": "Un terremoto de 7,4 SACUDIÓ Guatemala… y se sintió hasta en México",
+   "titulos_opciones": [
+    "Un terremoto de 7,4 SACUDIÓ Guatemala… y se sintió hasta en México",
+    "El sismo más FUERTE de Guatemala en 36 años 😱",
+    "Alerta de tsunami de México a Colombia: lo que pasó el 7 de noviembre de 2012",
+    "San Marcos se vino ABAJO en segundos",
+    "180 réplicas: la tierra NO dejaba de temblar en Guatemala",
+    "¿Lo recuerdas? El terremoto que dejó 25.000 evacuados en Guatemala",
+    "Así fue el terremoto de Guatemala de 2012, paso a paso"
+   ],
+   "descripcion_youtube": "7 de noviembre de 2012: un sismo de 7,4 en el mar frente a Champerico sacude Guatemala y se siente hasta en México.\n#terremoto #guatemala #historiasreales #ridmer",
+   "etiquetas": [
+    "terremoto Guatemala 2012",
+    "San Marcos",
+    "sismo",
+    "historias reales",
+    "Ridmer"
+   ],
+   "texto_facebook": "Un terremoto de 7,4 SACUDIÓ Guatemala… y se sintió hasta en México 😱 #HistoriasReales #Terremoto #DatosCuriosos",
+   "texto_tiktok": "Un terremoto de 7,4 SACUDIÓ Guatemala 😱 Hubo alerta de tsunami de México a Colombia y San Marcos se vino abajo en segundos. #terremoto #guatemala #historiasreales #datoscuriosos #ridmer",
+   "musica": "tension",
+   "miniatura": {
+    "texto": "7,4 EN GUATEMALA"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Un terremoto de siete punto cuatro sacudió Guatemala.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "7 DE NOVIEMBRE DE 2012",
+      "sub": "Guatemala"
+     }
+    },
+    {
+     "texto": "Siete de noviembre de dos mil doce, diez y treinta y cinco de la mañana.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Bptv2b437XE",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Guatemala earthquake 2012",
+       "earthquake damage street"
+      ]
+     }
+    },
+    {
+     "texto": "El epicentro está en el mar, a treinta y cinco kilómetros de Champerico.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 13.99,
+      "lon": -91.9,
+      "lugar": "Champerico",
+      "km": 60
+     }
+    },
+    {
+     "texto": "Se siente en casi toda Centroamérica y hasta en el centro de México.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=KT5APb3gGvE",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Guatemala earthquake 2012 San Marcos"
+      ]
+     }
+    },
+    {
+     "texto": "Se activa una alerta de tsunami desde México hasta Colombia. Horas después, la cancelan.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ALERTA DE TSUNAMI",
+      "sub": "De México a Colombia"
+     }
+    },
+    {
+     "texto": "En San Marcos, casas y edificios se vienen abajo.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Los vecinos escarban entre los escombros, con palas y con las manos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SAN MARCOS",
+      "sub": "Rescate entre escombros"
+     }
+    },
+    {
+     "texto": "Más de ciento ochenta réplicas ponen en riesgo los rescates.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=xAcvP4PrcMA",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "earthquake rescue rubble"
+      ]
+     }
+    },
+    {
+     "texto": "Al final, doce mil viviendas dañadas, al menos cuarenta y cuatro muertos y más de veinticinco mil evacuados.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "Miles de familias pasan las noches en sesenta y un albergues.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "61 ALBERGUES",
+      "sub": "San Marcos · Quiché · Quetzaltenango"
+     }
+    },
+    {
+     "texto": "Fue el sismo más fuerte en Guatemala en treinta y seis años.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    },
+    {
+     "texto": "¿Tú lo sentiste? Comparte esta historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "img": 6
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1s",
+   "tipo": "short",
+   "encargo": "fb1",
+   "hora_youtube": "14:00",
+   "articulo": "Terremoto de Guatemala de 2012",
+   "fuente": "https://es.wikipedia.org/wiki/Terremoto_de_Guatemala_de_2012",
+   "titulo_video": " ",
+   "titulo_youtube": "Un terremoto de 7,4 SACUDIÓ Guatemala… y se sintió hasta en México #shorts",
+   "titulos_opciones": [
+    "Un terremoto de 7,4 SACUDIÓ Guatemala… y se sintió hasta en México",
+    "El sismo más FUERTE de Guatemala en 36 años 😱",
+    "Alerta de tsunami de México a Colombia: lo que pasó el 7 de noviembre de 2012",
+    "San Marcos se vino ABAJO en segundos",
+    "180 réplicas: la tierra NO dejaba de temblar en Guatemala",
+    "¿Lo recuerdas? El terremoto que dejó 25.000 evacuados en Guatemala",
+    "Así fue el terremoto de Guatemala de 2012, paso a paso"
+   ],
+   "descripcion_youtube": "El sismo más fuerte de Guatemala en 36 años.\n#terremoto #guatemala #shorts #ridmer",
+   "etiquetas": [
+    "terremoto Guatemala",
+    "sismo",
+    "shorts",
+    "Ridmer"
+   ],
+   "musica": "tension",
+   "miniatura": {
+    "texto": "7,4 EN GUATEMALA"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Un terremoto de siete punto cuatro sacudió Guatemala.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "7 DE NOVIEMBRE DE 2012",
+      "sub": "Guatemala"
+     }
+    },
+    {
+     "texto": "Siete de noviembre de dos mil doce. El epicentro, en el mar, frente a Champerico.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Bptv2b437XE",
+      "desde": 30,
+      "dur": 5,
+      "buscar_video": [
+       "Guatemala earthquake 2012"
+      ]
+     }
+    },
+    {
+     "texto": "Se sintió hasta en México, y hubo alerta de tsunami desde México hasta Colombia.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ALERTA DE TSUNAMI",
+      "sub": "De México a Colombia"
+     }
+    },
+    {
+     "texto": "En San Marcos las casas se vinieron abajo, y los vecinos escarbaron con las manos.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Doce mil viviendas dañadas y más de veinticinco mil evacuados.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "Fue el sismo más fuerte del país en treinta y seis años. Sígueme en Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2",
+   "tipo": "fb",
+   "hora_fb": "18:30",
+   "articulo": "Jaime Rodríguez (ufólogo)",
+   "fuente": "https://es.wikipedia.org/wiki/Jaime_Rodr%C3%ADguez_(uf%C3%B3logo)",
+   "titulo_video": " ",
+   "titulo_youtube": "40 MILITARES dicen que vieron bajar una nave en la selva de Ecuador",
+   "titulos_opciones": [
+    "40 MILITARES dicen que vieron bajar una nave en la selva de Ecuador",
+    "Le dispararon a un OVNI… y desapareció en el aire 😱",
+    "El ufólogo que le pidió al presidente abrir los archivos SECRETOS",
+    "Correa ordenó desclasificar los archivos OVNI… y los militares se negaron",
+    "¿Quién es el comandante Vanjhú? El misterio de la embajada en Lima",
+    "Jaime Rodríguez: 40 años buscando la VERDAD de los ovnis en Ecuador",
+    "Lo que vieron los soldados en el destacamento El Tigre"
+   ],
+   "descripcion_youtube": "Según el ufólogo ecuatoriano Jaime Rodríguez, 40 militares vieron bajar una nave en el destacamento El Tigre. Esta es su historia.\n#ovni #ecuador #misterio #ridmer",
+   "etiquetas": [
+    "Jaime Rodríguez",
+    "ufólogo",
+    "OVNI Ecuador",
+    "misterio",
+    "Cueva de los Tayos",
+    "Ridmer"
+   ],
+   "texto_facebook": "40 MILITARES dicen que vieron bajar una nave en la selva de Ecuador 🛸 #Misterio #Ovnis #HistoriasReales",
+   "texto_tiktok": "40 MILITARES dicen que vieron bajar una nave en la selva de Ecuador 🛸 Según el ufólogo Jaime Rodríguez, le dispararon… y desapareció en el aire. #ovni #ecuador #misterio #historiasreales #ridmer",
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "VIERON UNA NAVE"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Cuarenta militares dicen que vieron bajar una nave.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ORIENTE ECUATORIANO",
+      "sub": "Destacamento El Tigre"
+     }
+    },
+    {
+     "texto": "Eso asegura Jaime Rodríguez, el ufólogo más conocido de Ecuador.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Según él, bajó en el helipuerto del destacamento El Tigre, en la selva del oriente.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DESTACAMENTO EL TIGRE",
+      "sub": "Oriente ecuatoriano"
+     }
+    },
+    {
+     "texto": "Los soldados le dispararon… y el objeto desapareció en el aire.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DESAPARECIÓ",
+      "sub": "Según los testigos"
+     }
+    },
+    {
+     "texto": "Desde mil novecientos ochenta y dos escribe cartas al Ministerio de Defensa.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=y2Oauxct1vI",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "UFO night sky lights"
+      ]
+     }
+    },
+    {
+     "texto": "Pide que abran los archivos de las Fuerzas Armadas sobre ovnis.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ARCHIVOS OVNI",
+      "sub": "Fuerzas Armadas del Ecuador"
+     }
+    },
+    {
+     "texto": "En dos mil cinco nace una comisión que él preside. Investigan cuarenta y cuatro casos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "44 CASOS",
+      "sub": "Comisión Ecuatoriana CEIFO"
+     }
+    },
+    {
+     "texto": "En dos mil siete, el presidente Rafael Correa ordena desclasificar esos documentos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rafael Correa 2007",
+       "Rafael Correa"
+      ]
+     }
+    },
+    {
+     "texto": "Pero, según Jaime, los militares se negaron: dicen que solo obedecen a sus superiores.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=EQlMGpNFxzo",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Ecuador military"
+      ]
+     }
+    },
+    {
+     "texto": "Entre esos papeles estaría la visita de un comandante Vanjhú a la embajada en Lima.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "COMANDANTE VANJHÚ",
+      "sub": "Embajada de Ecuador · Lima"
+     }
+    },
+    {
+     "texto": "Él investiga la misteriosa Cueva de los Tayos, en la Amazonía.",
+     "escena": {
+      "tipo": "foto",
+      "img": 5
+     }
+    },
+    {
+     "texto": "Su frase: esto no es cuestión de creer, sino de entender. ¿Tú qué crees? Comparte y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2s",
+   "tipo": "short",
+   "encargo": "fb2",
+   "hora_youtube": "19:00",
+   "articulo": "Jaime Rodríguez (ufólogo)",
+   "fuente": "https://es.wikipedia.org/wiki/Jaime_Rodr%C3%ADguez_(uf%C3%B3logo)",
+   "titulo_video": " ",
+   "titulo_youtube": "40 MILITARES dicen que vieron bajar una nave en la selva de Ecuador #shorts",
+   "titulos_opciones": [
+    "40 MILITARES dicen que vieron bajar una nave en la selva de Ecuador",
+    "Le dispararon a un OVNI… y desapareció en el aire 😱",
+    "El ufólogo que le pidió al presidente abrir los archivos SECRETOS",
+    "Correa ordenó desclasificar los archivos OVNI… y los militares se negaron",
+    "¿Quién es el comandante Vanjhú? El misterio de la embajada en Lima",
+    "Jaime Rodríguez: 40 años buscando la VERDAD de los ovnis en Ecuador",
+    "Lo que vieron los soldados en el destacamento El Tigre"
+   ],
+   "descripcion_youtube": "El caso OVNI del destacamento El Tigre, según Jaime Rodríguez.\n#ovni #ecuador #shorts #ridmer",
+   "etiquetas": [
+    "OVNI Ecuador",
+    "Jaime Rodríguez",
+    "shorts",
+    "Ridmer"
+   ],
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "VIERON UNA NAVE"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Cuarenta militares dicen que vieron bajar una nave.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ORIENTE ECUATORIANO",
+      "sub": "Destacamento El Tigre"
+     }
+    },
+    {
+     "texto": "Lo asegura Jaime Rodríguez, el ufólogo más famoso de Ecuador.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Según él, bajó en el helipuerto de El Tigre, en la selva. Los soldados dispararon… y desapareció.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DESAPARECIÓ",
+      "sub": "Según los testigos"
+     }
+    },
+    {
+     "texto": "Desde mil novecientos ochenta y dos pide abrir los archivos ovni de los militares.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=y2Oauxct1vI",
+      "desde": 40,
+      "dur": 5,
+      "buscar_video": [
+       "UFO night sky lights"
+      ]
+     }
+    },
+    {
+     "texto": "En dos mil siete, el presidente Correa ordenó desclasificarlos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rafael Correa 2007",
+       "Rafael Correa"
+      ]
+     }
+    },
+    {
+     "texto": "Pero, según Jaime, los militares se negaron. ¿Qué esconden? Sígueme en Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb3",
+   "tipo": "fb",
+   "hora_fb": "21:00",
+   "articulo": "Palacio de Lecumberri",
+   "fuente": "https://es.wikipedia.org/wiki/Palacio_de_Lecumberri",
+   "titulo_video": " ",
+   "titulo_youtube": "Desde UNA sola torre vigilaban a miles de presos",
+   "titulos_opciones": [
+    "Desde UNA sola torre vigilaban a miles de presos",
+    "El Palacio NEGRO: la cárcel en forma de estrella de México",
+    "En 76 años solo DOS lograron escapar… uno disfrazado de mujer",
+    "Era la cárcel más temida de México… hoy guarda su historia",
+    "804 celdas y 3.800 presos: así era Lecumberri 😱",
+    "¿Por qué le dicen el Palacio Negro de Lecumberri?",
+    "La cárcel donde un guardia podía verlo TODO"
+   ],
+   "descripcion_youtube": "El Palacio Negro de Lecumberri: un panóptico en forma de estrella en la Ciudad de México.\n#mexico #historia #misterio #ridmer",
+   "etiquetas": [
+    "Lecumberri",
+    "Palacio Negro",
+    "Ciudad de México",
+    "historia",
+    "Ridmer"
+   ],
+   "texto_facebook": "Desde UNA sola torre vigilaban a miles de presos… era el Palacio Negro 🏛️ #HistoriasReales #México #DatosCuriosos",
+   "texto_tiktok": "Desde UNA sola torre vigilaban a miles de presos 😱 El Palacio Negro de Lecumberri: 804 celdas, galerías en estrella y solo 2 escapes en 76 años. #mexico #historia #datoscuriosos #historiasreales #ridmer",
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "EL PALACIO NEGRO"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Desde una sola torre vigilaban a miles de presos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "CIUDAD DE MÉXICO",
+      "sub": "Palacio de Lecumberri"
+     }
+    },
+    {
+     "texto": "Es el Palacio de Lecumberri, en la Ciudad de México. Porfirio Díaz lo inauguró en mil novecientos.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Lo diseñaron como un panóptico: en el centro, una torre de vigilancia de treinta y cinco metros.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "Alrededor, galerías en forma de estrella. Desde el centro se vigilaba todo el penal.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "PANÓPTICO",
+      "sub": "Galerías en estrella"
+     }
+    },
+    {
+     "texto": "Tenía ochocientas cuatro celdas, cada una para un solo preso.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=cxk_rXhuGT4",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "old prison corridor cells"
+      ]
+     }
+    },
+    {
+     "texto": "Pero en mil novecientos setenta y uno ya había unos tres mil ochocientos internos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "3.800 PRESOS",
+      "sub": "Donde cabían 996"
+     }
+    },
+    {
+     "texto": "Los presos contaban historias tan oscuras que la gente lo bautizó: el Palacio Negro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=qspBqyQ16LY",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Lecumberri prison"
+      ]
+     }
+    },
+    {
+     "texto": "En setenta y seis años, solo dos presos lograron escapar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SOLO 2 ESCAPES",
+      "sub": "En 76 años"
+     }
+    },
+    {
+     "texto": "Uno huyó por un túnel que pasaba por debajo de la avenida.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL TÚNEL",
+      "sub": "Bajo la avenida Héroe de Nacozari"
+     }
+    },
+    {
+     "texto": "El otro salió caminando… disfrazado de mujer.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=XJUMAQa_L8s",
+      "desde": 60,
+      "dur": 5,
+      "buscar_video": [
+       "prison gate"
+      ]
+     }
+    },
+    {
+     "texto": "Lo cerraron en mil novecientos setenta y siete. Hoy guarda el Archivo General de la Nación.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Archivo General de la Nación México Lecumberri",
+       "Palacio de Lecumberri interior"
+      ]
+     }
+    },
+    {
+     "texto": "¿Te atreverías a visitarlo? Comparte esta historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    }
+   ]
+  },
+  {
+   "eid": "largo1",
+   "tipo": "largo",
+   "hora_youtube": "18:00",
+   "articulo": "Terremoto y tsunami de Japón de 2011",
+   "fuente": "https://es.wikipedia.org/wiki/Terremoto_y_tsunami_de_Jap%C3%B3n_de_2011",
+   "titulo_video": " ",
+   "titulo_youtube": "El MAR se levantó casi 40 metros… y borró pueblos enteros",
+   "titulos_opciones": [
+    "El MAR se levantó casi 40 metros… y borró pueblos enteros",
+    "6 minutos de terremoto y una ola GIGANTE: Japón 2011 paso a paso",
+    "Flotó 2 días en el TECHO de su casa en medio del océano… y sobrevivió",
+    "Los niños que se salvaron del tsunami porque NO esperaron a nadie",
+    "El terremoto que MOVIÓ Japón 2,4 metros y acortó los días",
+    "Así empezó Fukushima: lo que pasó minuto a minuto",
+    "El milagro de Kamaishi: casi 3.000 alumnos corrieron a lo alto 🌊",
+    "Magnitud 9,1: el día que el mar entró en Japón"
+   ],
+   "descripcion_youtube": "11 de marzo de 2011, 14:46. Un terremoto de 9,1 sacude Japón durante seis minutos y media hora después llega el tsunami. El milagro de Kamaishi, el hombre que flotó dos días sobre su techo y lo que pasó en Fukushima, paso a paso.\n#japon #tsunami #historiasreales #ridmer",
+   "etiquetas": [
+    "tsunami Japón 2011",
+    "terremoto Japón",
+    "Fukushima",
+    "Kamaishi",
+    "historias reales",
+    "supervivencia",
+    "Ridmer"
+   ],
+   "musica": "tension",
+   "miniatura": {
+    "texto": "EL MAR SE LEVANTÓ"
+   },
+   "gancho": 2,
+   "segmentos": [
+    {
+     "texto": "Viernes once de marzo de dos mil once, a las dos y cuarenta y seis de la tarde. El suelo de Japón empieza a moverse… y no se detiene durante seis minutos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "11 DE MARZO DE 2011",
+      "sub": "14:46 · Japón"
+     }
+    },
+    {
+     "texto": "Media hora después, el mar se levanta como una pared. Esta es la historia del gran terremoto y tsunami de Japón, contada paso a paso.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=oWzdgBNfhQU",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "2011 Tohoku tsunami",
+       "tsunami flooding town"
+      ]
+     }
+    },
+    {
+     "texto": "Para entender lo que pasó, hay que bajar al fondo del océano Pacífico, frente a la costa de Japón.",
+     "escena": {
+      "tipo": "foto",
+      "img": 6
+     }
+    },
+    {
+     "texto": "Ahí, dos placas gigantes de la Tierra chocan. La placa del Pacífico se mete por debajo de Japón, unos ocho centímetros cada año.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "8 CM POR AÑO",
+      "sub": "Placa del Pacífico"
+     }
+    },
+    {
+     "texto": "Durante siglos, esa presión se fue acumulando, como un resorte que nadie veía.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA FOSA DE JAPÓN",
+      "sub": "Océano Pacífico"
+     }
+    },
+    {
+     "texto": "Dos días antes hubo un aviso: un temblor de siete punto dos, a cuarenta kilómetros de ahí. Nadie imaginó lo que venía.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "9 DE MARZO",
+      "sub": "Sismo de 7,2"
+     }
+    },
+    {
+     "texto": "Y el once de marzo, el resorte se suelta. La falla se rompe a lo largo de cuatrocientos kilómetros.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "400 KILÓMETROS",
+      "sub": "De Iwate a Ibaraki"
+     }
+    },
+    {
+     "texto": "El epicentro está en el mar, a ciento treinta kilómetros de la ciudad de Sendai, y a treinta kilómetros de profundidad.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 38.3,
+      "lon": 142.37,
+      "lugar": "Epicentro",
+      "km": 250
+     }
+    },
+    {
+     "texto": "Los científicos no esperaban algo tan grande en esa zona: calculaban que lo máximo sería ocho punto cinco.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "NADIE LO ESPERABA",
+      "sub": "Se esperaba 8 a 8,5"
+     }
+    },
+    {
+     "texto": "Pero Japón tenía algo a su favor. Un minuto antes del gran golpe, un sistema conectado a casi mil sismógrafos manda la alerta a la televisión y a los celulares.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1 MINUTO ANTES",
+      "sub": "Alerta de terremoto"
+     }
+    },
+    {
+     "texto": "En oficinas, escuelas y casas, la gente se mete debajo de las mesas. Los edificios se balancean, las lámparas se mecen, todo cae de los estantes.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL TERREMOTO",
+      "sub": "Oficinas de Sendai"
+     }
+    },
+    {
+     "texto": "El temblor dura unos seis minutos. Se siente hasta en Tokio, a casi cuatrocientos kilómetros.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=CpMoucMHAwI",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "earthquake shaking office"
+      ]
+     }
+    },
+    {
+     "texto": "Al principio dicen que fue de siete punto nueve. Luego lo suben a ocho punto ocho, a ocho punto nueve… y al final, a nueve punto uno.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MAGNITUD 9,1",
+      "sub": "El más fuerte en la historia de Japón"
+     }
+    },
+    {
+     "texto": "Es el terremoto más fuerte que ha sufrido Japón, y uno de los cuatro más fuertes del mundo en quinientos años.",
+     "escena": {
+      "tipo": "foto",
+      "img": 18
+     }
+    },
+    {
+     "texto": "En la ciudad de Kurihara, la escala japonesa marca siete: el máximo posible.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ESCALA 7",
+      "sub": "Kurihara · Miyagi"
+     }
+    },
+    {
+     "texto": "Y la tierra sigue: a las tres y seis, otro de siete punto cuatro. A las tres y quince, uno de siete punto nueve.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "15:15",
+      "sub": "Réplica de 7,9"
+     }
+    },
+    {
+     "texto": "Pero lo peor no es el temblor. Al romperse la falla, el fondo del mar se levanta de golpe… y empuja toda el agua que tiene encima.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL TSUNAMI",
+      "sub": "Nace en el fondo del mar"
+     }
+    },
+    {
+     "texto": "En la costa suenan las sirenas. Los altavoces repiten una sola orden: suban a lo alto.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ALERTA DE TSUNAMI",
+      "sub": "Costa de Tohoku"
+     }
+    },
+    {
+     "texto": "En el puerto de Kesennuma, la gente sube a los techos y mira cómo el agua empieza a entrar por las calles.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=zHCQkbkW7N0",
+      "desde": 120,
+      "dur": 7,
+      "buscar_video": [
+       "2011 Tohoku tsunami",
+       "tsunami flooding town"
+      ]
+     }
+    },
+    {
+     "texto": "Primero parece una marea que crece. Luego arrastra barcos, carros y casas enteras.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=zHCQkbkW7N0",
+      "desde": 300,
+      "dur": 7,
+      "buscar_video": [
+       "2011 Tohoku tsunami",
+       "tsunami flooding town"
+      ]
+     }
+    },
+    {
+     "texto": "En el aeropuerto de Sendai, una ola de diez metros cubre la pista. Los aviones, los carros y los hangares quedan bajo el agua.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=bJE9AS46BoE",
+      "desde": 60,
+      "dur": 7,
+      "buscar_video": [
+       "Sendai airport tsunami"
+      ]
+     }
+    },
+    {
+     "texto": "Y en Miyako, el agua llega a subir casi treinta y ocho metros por la ladera. Más alto que un edificio de doce pisos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "37,9 METROS",
+      "sub": "Miyako · Iwate"
+     }
+    },
+    {
+     "texto": "En pocos minutos, pueblos enteros desaparecen.",
+     "escena": {
+      "tipo": "foto",
+      "img": 19
+     }
+    },
+    {
+     "texto": "Pero en medio del desastre hubo historias que parecen imposibles. La primera pasó en Kamaishi.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "KAMAISHI",
+      "sub": "Prefectura de Iwate"
+     }
+    },
+    {
+     "texto": "Ahí, los niños de las escuelas llevaban años practicando qué hacer si venía un tsunami. Su regla era simple: no esperes a nadie, corre a lo alto.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA REGLA",
+      "sub": "Corre a lo alto"
+     }
+    },
+    {
+     "texto": "Cuando para el temblor, los alumnos de secundaria salen corriendo sin que nadie se lo ordene.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SECUNDARIA DE KAMAISHI",
+      "sub": "Apenas paró el temblor"
+     }
+    },
+    {
+     "texto": "Al verlos, los niños de la primaria de al lado corren detrás. Los grandes toman de la mano a los pequeños.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DE LA MANO",
+      "sub": "Grandes y pequeños"
+     }
+    },
+    {
+     "texto": "Llegan al punto de evacuación. Pero un muchacho ve que la ladera se está derrumbando… y deciden subir todavía más.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MÁS ARRIBA",
+      "sub": "No era suficiente"
+     }
+    },
+    {
+     "texto": "Minutos después, el tsunami llega justo hasta el lugar donde habían estado parados.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=jsplIYgfVXI",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "2011 Tohoku tsunami",
+       "tsunami flooding town"
+      ]
+     }
+    },
+    {
+     "texto": "De casi tres mil alumnos de Kamaishi, casi todos los que estaban en clase se salvaron. En Japón lo llaman el milagro de Kamaishi.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL MILAGRO DE KAMAISHI",
+      "sub": "Casi todos se salvaron"
+     }
+    },
+    {
+     "texto": "La segunda historia es la de Hiromitsu Shinkawa, un hombre de sesenta años de Minamisoma.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "HIROMITSU SHINKAWA",
+      "sub": "60 años · Minamisoma"
+     }
+    },
+    {
+     "texto": "Después del terremoto, volvió a su casa con su esposa para recoger algunas cosas. Y el tsunami los alcanzó.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MINAMISOMA",
+      "sub": "Prefectura de Fukushima"
+     }
+    },
+    {
+     "texto": "La ola se llevó la casa entera. Él logró agarrarse del techo… y el agua lo arrastró mar adentro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MAR ADENTRO",
+      "sub": "Sobre el techo de su casa"
+     }
+    },
+    {
+     "texto": "Pasó dos días flotando sobre ese pedazo de techo, solo, en medio del océano.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2 DÍAS",
+      "sub": "Flotando en el océano"
+     }
+    },
+    {
+     "texto": "El domingo, un barco de la marina japonesa vio a un hombre agitando un trapo rojo. Estaba a quince kilómetros de la costa.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "15 KM",
+      "sub": "De la costa"
+     }
+    },
+    {
+     "texto": "Lo rescataron con vida. Dijo que pensó que ese iba a ser el último día de su vida.",
+     "escena": {
+      "tipo": "foto",
+      "img": 24
+     }
+    },
+    {
+     "texto": "A su esposa, el agua se la llevó. Él sobrevivió porque nunca se soltó de ese techo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "NUNCA SE SOLTÓ",
+      "sub": "Dos días en el mar"
+     }
+    },
+    {
+     "texto": "Pero mientras el país buscaba sobrevivientes, en la costa de Fukushima empezaba otra pesadilla.",
+     "escena": {
+      "tipo": "foto",
+      "img": 12
+     }
+    },
+    {
+     "texto": "La central nuclear Fukushima uno resistió el terremoto. Pero el tsunami pasó por encima de sus defensas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "FUKUSHIMA I",
+      "sub": "Central nuclear"
+     }
+    },
+    {
+     "texto": "El agua dejó la planta sin electricidad, y los generadores de emergencia también fallaron.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SIN ENERGÍA",
+      "sub": "Fukushima I"
+     }
+    },
+    {
+     "texto": "Sin energía, se detienen las bombas que enfrían los reactores. Adentro, el calor empieza a subir sin control.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SIN REFRIGERACIÓN",
+      "sub": "Los reactores se calientan"
+     }
+    },
+    {
+     "texto": "Los trabajadores se quedan a oscuras, con linternas, tratando de saber qué pasa dentro de cada reactor.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "A OSCURAS",
+      "sub": "Sala de control"
+     }
+    },
+    {
+     "texto": "El calor produce gas hidrógeno. El gas se acumula en la parte de arriba del edificio… hasta que explota.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=psAuFr8Xeqs",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "Fukushima Daiichi"
+      ]
+     }
+    },
+    {
+     "texto": "Tres reactores sufren fusiones. Todo el mundo mira hacia Fukushima.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=haUawwm7l4k",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "Fukushima Daiichi"
+      ]
+     }
+    },
+    {
+     "texto": "El gobierno ordena evacuar a todos en veinte kilómetros alrededor de la central. Cientos de miles de personas dejan sus casas.",
+     "escena": {
+      "tipo": "foto",
+      "img": 21
+     }
+    },
+    {
+     "texto": "También evacuan a los vecinos en diez kilómetros alrededor de la otra central, Fukushima dos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "10 KM",
+      "sub": "Fukushima II"
+     }
+    },
+    {
+     "texto": "Muchos pueblos de esa zona quedaron vacíos durante años.",
+     "escena": {
+      "tipo": "foto",
+      "img": 22
+     }
+    },
+    {
+     "texto": "Mientras tanto, rescatistas de todo el mundo llegan para buscar entre los escombros.",
+     "escena": {
+      "tipo": "foto",
+      "img": 10
+     }
+    },
+    {
+     "texto": "Entre ellos, equipos de Estados Unidos y del Reino Unido, que revisan casa por casa.",
+     "escena": {
+      "tipo": "foto",
+      "img": 9
+     }
+    },
+    {
+     "texto": "Las cifras son terribles: quince mil ochocientos noventa y nueve muertos, más de dos mil quinientos desaparecidos y seis mil heridos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "15.899 MUERTOS",
+      "sub": "2.556 desaparecidos"
+     }
+    },
+    {
+     "texto": "Más del noventa por ciento de las víctimas murió ahogada por el agua, no por el temblor.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "92,5 %",
+      "sub": "Murió ahogado"
+     }
+    },
+    {
+     "texto": "Los mayores de sesenta años fueron los más afectados.",
+     "escena": {
+      "tipo": "foto",
+      "img": 11
+     }
+    },
+    {
+     "texto": "Y el terremoto cambió el planeta. La isla principal de Japón se movió unos dos metros y medio hacia el este.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2,4 METROS",
+      "sub": "Japón se movió"
+     }
+    },
+    {
+     "texto": "El eje de la Tierra se desplazó unos diez centímetros… y los días se hicieron un poquito más cortos: casi dos milésimas de segundo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1,8 MILISEGUNDOS",
+      "sub": "Días más cortos"
+     }
+    },
+    {
+     "texto": "En partes de la costa, el suelo se hundió para siempre, hasta más de un metro.",
+     "escena": {
+      "tipo": "foto",
+      "img": 16
+     }
+    },
+    {
+     "texto": "Liberó una energía equivalente a seiscientos millones de bombas como la de Hiroshima.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "600 MILLONES",
+      "sub": "Bombas de Hiroshima"
+     }
+    },
+    {
+     "texto": "Fue el desastre natural más caro de la historia: más de trescientos mil millones de dólares.",
+     "escena": {
+      "tipo": "foto",
+      "img": 20
+     }
+    },
+    {
+     "texto": "Solo para calmar a los bancos, el Banco de Japón tuvo que ofrecer quince billones de yenes.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "15 BILLONES DE YENES",
+      "sub": "Banco de Japón"
+     }
+    },
+    {
+     "texto": "Hoy, Japón recuerda el once de marzo cada año. Y en sus escuelas se repite la lección de Kamaishi: cuando tiembla cerca del mar, no esperes a nadie. Corre a lo alto.",
+     "escena": {
+      "tipo": "foto",
+      "img": 15
+     }
+    },
+    {
+     "texto": "¿Tú sabrías qué hacer si viene un tsunami? Déjalo en los comentarios. Y suscríbete a Ridmer para más historias como esta.",
+     "escena": {
+      "tipo": "foto",
+      "img": 5
+     }
+    }
+   ]
+  },
+  {
+   "eid": "largo1t",
+   "tipo": "tiktok",
+   "encargo": "largo1",
+   "hora_youtube": "18:00",
+   "articulo": "Terremoto y tsunami de Japón de 2011",
+   "fuente": "https://es.wikipedia.org/wiki/Terremoto_y_tsunami_de_Jap%C3%B3n_de_2011",
+   "titulo_video": " ",
+   "titulo_youtube": "El MAR se levantó casi 40 metros… y borró pueblos enteros",
+   "titulos_opciones": [
+    "El MAR se levantó casi 40 metros… y borró pueblos enteros",
+    "6 minutos de terremoto y una ola GIGANTE: Japón 2011 paso a paso",
+    "Flotó 2 días en el TECHO de su casa en medio del océano… y sobrevivió",
+    "Los niños que se salvaron del tsunami porque NO esperaron a nadie",
+    "El terremoto que MOVIÓ Japón 2,4 metros y acortó los días",
+    "Así empezó Fukushima: lo que pasó minuto a minuto",
+    "El milagro de Kamaishi: casi 3.000 alumnos corrieron a lo alto 🌊",
+    "Magnitud 9,1: el día que el mar entró en Japón"
+   ],
+   "descripcion_youtube": "El terremoto y tsunami de Japón de 2011, paso a paso. Video completo en YouTube: Ridmer.\n#japon #tsunami #historiasreales #ridmer",
+   "etiquetas": [
+    "tsunami Japón 2011",
+    "Ridmer"
+   ],
+   "musica": "tension",
+   "miniatura": {
+    "texto": "EL MAR SE LEVANTÓ"
+   },
+   "gancho": 2,
+   "segmentos": [
+    {
+     "texto": "Viernes once de marzo de dos mil once, a las dos y cuarenta y seis de la tarde. El suelo de Japón empieza a moverse… y no se detiene durante seis minutos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "11 DE MARZO DE 2011",
+      "sub": "14:46 · Japón"
+     }
+    },
+    {
+     "texto": "Media hora después, el mar se levanta como una pared.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=oWzdgBNfhQU",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "2011 Tohoku tsunami",
+       "tsunami flooding town"
+      ]
+     }
+    },
+    {
+     "texto": "El epicentro está en el mar, a ciento treinta kilómetros de Sendai. La falla se rompe a lo largo de cuatrocientos kilómetros.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "400 KILÓMETROS",
+      "sub": "De Iwate a Ibaraki"
+     }
+    },
+    {
+     "texto": "Un minuto antes, una alerta llega a la televisión y a los celulares. La gente se mete debajo de las mesas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1 MINUTO ANTES",
+      "sub": "Alerta de terremoto"
+     }
+    },
+    {
+     "texto": "Es un terremoto de nueve punto uno, el más fuerte en la historia de Japón.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MAGNITUD 9,1",
+      "sub": "El más fuerte en la historia de Japón"
+     }
+    },
+    {
+     "texto": "En la costa suenan las sirenas: suban a lo alto.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ALERTA DE TSUNAMI",
+      "sub": "Costa de Tohoku"
+     }
+    },
+    {
+     "texto": "En Kesennuma, el agua arrastra barcos, carros y casas enteras.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=zHCQkbkW7N0",
+      "desde": 300,
+      "dur": 7,
+      "buscar_video": [
+       "2011 Tohoku tsunami",
+       "tsunami flooding town"
+      ]
+     }
+    },
+    {
+     "texto": "En Miyako sube casi treinta y ocho metros por la ladera.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "37,9 METROS",
+      "sub": "Miyako · Iwate"
+     }
+    },
+    {
+     "texto": "En Kamaishi, los niños salen corriendo sin que nadie se lo ordene. Los grandes toman de la mano a los pequeños.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "KAMAISHI",
+      "sub": "Prefectura de Iwate"
+     }
+    },
+    {
+     "texto": "Y a Hiromitsu Shinkawa, de sesenta años, la ola se le lleva la casa entera. Se agarra del techo… y el agua lo arrastra mar adentro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "HIROMITSU SHINKAWA",
+      "sub": "60 años · Minamisoma"
+     }
+    },
+    {
+     "texto": "Mientras tanto, en la central nuclear de Fukushima, el agua deja todo sin electricidad.",
+     "escena": {
+      "tipo": "foto",
+      "img": 12
+     }
+    },
+    {
+     "texto": "Sin energía, se detienen las bombas que enfrían los reactores. Y el calor empieza a subir.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SIN REFRIGERACIÓN",
+      "sub": "Los reactores se calientan"
+     }
+    },
+    {
+     "texto": "¿Qué pasó después? Lo que viene te va a dejar sin palabras. Mira el video completo en YouTube, en el canal Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "img": 19
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "15:30",
+   "titulo_youtube": "Un terremoto de 7,4 sacudió Guatemala… y se sintió hasta en México",
+   "texto_foto": "Un terremoto de 7,4 sacudió Guatemala… y se sintió hasta en México 😱\n\nEra el miércoles 7 de noviembre de 2012, a las 10:35 de la mañana. El epicentro estaba en el océano Pacífico, a 35 kilómetros de Champerico. El movimiento se sintió en casi toda Centroamérica y hasta en el centro y suroeste de México.\n\nSe activó una alerta de tsunami desde México hasta Colombia, que horas después fue cancelada. En San Marcos, casas y edificios se vinieron abajo y los vecinos escarbaron entre los escombros. Hubo más de 180 réplicas que pusieron en riesgo los rescates.\n\nAl final: más de 12.000 viviendas afectadas, al menos 44 muertos y más de 25.000 personas evacuadas, muchas en 61 albergues. Fue el sismo más fuerte en Guatemala desde el gran terremoto de 1976.\n\n¿Tú lo sentiste? ¿Dónde estabas ese día?\n#HistoriasReales #Terremoto #Guatemala"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "20:00",
+   "titulo_youtube": "Desde una sola torre vigilaban a miles de presos",
+   "texto_foto": "Desde UNA sola torre vigilaban a miles de presos 😱\n\nEs el Palacio de Lecumberri, en la Ciudad de México. Lo inauguró Porfirio Díaz el 29 de septiembre de 1900. Lo diseñaron como un panóptico, la idea del filósofo Jeremy Bentham: en el centro, una torre de vigilancia de 35 metros, y alrededor, galerías en forma de estrella. Desde el centro se podía vigilar todo el penal.\n\nTenía 804 celdas, cada una para un solo preso. Pero en 1971 ya había unos 3.800 internos. Por las historias que contaban los presos, la gente lo empezó a llamar «el Palacio Negro».\n\nEn 76 años como cárcel, solo hubo dos escapes: uno por un túnel que cruzaba por debajo de la avenida, y otro de un preso que salió disfrazado de mujer.\n\nLo cerraron en 1977 y hoy es la sede histórica del Archivo General de la Nación: la memoria de México.\n\n¿Te atreverías a visitarlo?\n#HistoriasReales #México #DatosCuriosos"
+  }
+ ]
+}
