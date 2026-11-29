@@ -1188,7 +1188,7 @@
      }
     },
     {
-     "texto": "El epicentro está en el mar, a ciento treinta kilómetros de Sendai. La falla se rompe a lo largo de cuatrocientos kilómetros.",
+     "texto": "El epicentro está en el mar, frente a la ciudad de Sendai. Y la falla se rompe a lo largo de cuatrocientos kilómetros.",
      "escena": {
       "tipo": "fecha",
       "texto": "400 KILÓMETROS",
@@ -1196,7 +1196,7 @@
      }
     },
     {
-     "texto": "Un minuto antes, una alerta llega a la televisión y a los celulares. La gente se mete debajo de las mesas.",
+     "texto": "Un minuto antes llega una alerta a la televisión y a los celulares. La gente se mete debajo de las mesas.",
      "escena": {
       "tipo": "fecha",
       "texto": "1 MINUTO ANTES",
