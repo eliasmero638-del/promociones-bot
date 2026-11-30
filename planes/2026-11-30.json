@@ -764,7 +764,8 @@
      }
     }
    ],
-   "encargo": "fb1"
+   "encargo": "fb1",
+   "omitir": true
   },
   {
    "eid": "fb3b",
@@ -912,7 +913,8 @@
       "img": 15
      }
     }
-   ]
+   ],
+   "omitir": true
   }
  ]
 }
