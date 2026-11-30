@@ -1,0 +1,625 @@
+{
+ "fecha": "2026-11-30",
+ "modo": "claude",
+ "notas": "Sin noticias mundiales en las últimas 24 h (ningún encargo es noticia). fb3 Llorona descartada (leyenda de una madre que ahoga a sus hijos: muerte de niños). fb1 terremoto de Guatemala 1976; fb2 mecanismo de Anticitera (reserva res1); fb3 la niña del gong del tsunami de Chile 2010 (encargo fb2). Sin largo hoy.",
+ "videos": [
+  {
+   "eid": "fb1",
+   "tipo": "fb",
+   "hora_fb": "14:00",
+   "articulo": "Terremoto de Guatemala de 1976",
+   "fuente": "https://es.wikipedia.org/wiki/Terremoto_de_Guatemala_de_1976",
+   "titulo_video": " ",
+   "titulo_youtube": "En 39 SEGUNDOS todo se vino abajo: el terremoto de Guatemala de 1976",
+   "titulos_opciones": [
+    "En 39 SEGUNDOS todo se vino abajo: el terremoto de Guatemala de 1976",
+    "Eran las 3 de la madrugada y Guatemala DORMÍA 😱",
+    "La tierra se partió 230 KILÓMETROS en una sola noche",
+    "Las vías del tren se doblaron como ALAMBRE",
+    "¿Por qué los guatemaltecos terminaron durmiendo en MEDIO de la calle?",
+    "El terremoto que dejó a más de UN MILLÓN sin hogar",
+    "4 de febrero de 1976: la madrugada que partió a Guatemala"
+   ],
+   "descripcion_youtube": "4 de febrero de 1976, 3:01 de la madrugada: en 39 segundos un tercio de Ciudad de Guatemala quedó en escombros.\n#terremoto #guatemala #historiasreales #ridmer",
+   "etiquetas": [
+    "terremoto Guatemala 1976",
+    "falla de Motagua",
+    "sismo",
+    "historias reales",
+    "Ridmer"
+   ],
+   "texto_facebook": "En 39 SEGUNDOS todo se vino abajo 😱 Eran las 3 de la madrugada y Guatemala dormía. #HistoriasReales #Terremoto #DatosCuriosos",
+   "texto_tiktok": "En 39 SEGUNDOS todo se vino abajo 😱 Guatemala dormía cuando la tierra se partió 230 kilómetros… y la gente terminó durmiendo en medio de la calle. #terremoto #guatemala #historiasreales #datoscuriosos #ridmer",
+   "musica": "tension",
+   "miniatura": {
+    "img": 3,
+    "texto": "39 SEGUNDOS"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "En treinta y nueve segundos, todo se vino abajo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "4 DE FEBRERO DE 1976",
+      "sub": "Guatemala"
+     }
+    },
+    {
+     "texto": "Guatemala, cuatro de febrero de mil novecientos setenta y seis, tres de la madrugada.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=WiPAzM20UXM",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Guatemala earthquake 1976",
+       "earthquake rubble city"
+      ]
+     }
+    },
+    {
+     "texto": "Casi todos duermen. De pronto, la tierra se sacude con una fuerza de siete punto cinco.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MAGNITUD 7,5",
+      "sub": "3:01 a. m."
+     }
+    },
+    {
+     "texto": "La falla de Motagua se rompe a lo largo de doscientos treinta kilómetros.",
+     "escena": {
+      "tipo": "ruta",
+      "a": [
+       15.73,
+       -88.59
+      ],
+      "b": [
+       14.66,
+       -90.82
+      ],
+      "na": "PUERTO BARRIOS",
+      "nb": "CHIMALTENANGO"
+     }
+    },
+    {
+     "texto": "En algunos lugares, el suelo se mueve más de tres metros.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Las vías del tren se doblan como si fueran de alambre.",
+     "escena": {
+      "tipo": "foto",
+      "img": 6
+     }
+    },
+    {
+     "texto": "En la capital, un tercio de la ciudad queda en escombros.",
+     "escena": {
+      "tipo": "foto",
+      "img": 3
+     }
+    },
+    {
+     "texto": "Al amanecer, los sobrevivientes escarban entre las ruinas con sus propias manos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=DoPT3OIvaUs",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "earthquake rubble rescue",
+       "Guatemala 1976"
+      ]
+     }
+    },
+    {
+     "texto": "Dos días después, una réplica derrumba paredes sobre los refugios de las aceras.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=bkl5k_e7gWs",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "earthquake damage street"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces la gente mueve sus refugios al centro de la calle, lejos de los muros.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EN MEDIO DE LA CALLE",
+      "sub": "Lejos de las paredes"
+     }
+    },
+    {
+     "texto": "Murieron cerca de veintitrés mil personas y más de un millón quedaron sin hogar.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    },
+    {
+     "texto": "Comparte esta historia y sigue a Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "img": 8
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1s",
+   "tipo": "short",
+   "encargo": "fb1",
+   "hora_youtube": "14:00",
+   "articulo": "Terremoto de Guatemala de 1976",
+   "fuente": "https://es.wikipedia.org/wiki/Terremoto_de_Guatemala_de_1976",
+   "titulo_video": " ",
+   "titulo_youtube": "En 39 SEGUNDOS todo se vino abajo en Guatemala #shorts",
+   "titulos_opciones": [
+    "En 39 SEGUNDOS todo se vino abajo: el terremoto de Guatemala de 1976",
+    "Eran las 3 de la madrugada y Guatemala DORMÍA 😱",
+    "La tierra se partió 230 KILÓMETROS en una sola noche",
+    "Las vías del tren se doblaron como ALAMBRE",
+    "¿Por qué los guatemaltecos terminaron durmiendo en MEDIO de la calle?",
+    "El terremoto que dejó a más de UN MILLÓN sin hogar",
+    "4 de febrero de 1976: la madrugada que partió a Guatemala"
+   ],
+   "descripcion_youtube": "La madrugada del 4 de febrero de 1976.\n#terremoto #guatemala #shorts #ridmer",
+   "etiquetas": [
+    "terremoto Guatemala 1976",
+    "sismo",
+    "shorts",
+    "Ridmer"
+   ],
+   "musica": "tension",
+   "miniatura": {
+    "img": 3,
+    "texto": "39 SEGUNDOS"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "En treinta y nueve segundos, todo se vino abajo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "4 DE FEBRERO DE 1976",
+      "sub": "Guatemala"
+     }
+    },
+    {
+     "texto": "Guatemala, cuatro de febrero de mil novecientos setenta y seis, tres de la madrugada.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=WiPAzM20UXM",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "Guatemala earthquake 1976"
+      ]
+     }
+    },
+    {
+     "texto": "Casi todos duermen cuando la tierra se sacude con fuerza de siete punto cinco.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MAGNITUD 7,5",
+      "sub": "3:01 a. m."
+     }
+    },
+    {
+     "texto": "Las vías del tren se doblan y un tercio de la capital queda en escombros.",
+     "escena": {
+      "tipo": "foto",
+      "img": 6
+     }
+    },
+    {
+     "texto": "Las réplicas tumban paredes, y la gente termina durmiendo en medio de la calle.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EN MEDIO DE LA CALLE",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Murieron cerca de veintitrés mil personas. Sígueme en Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2",
+   "tipo": "fb",
+   "encargo": "res1",
+   "hora_fb": "18:30",
+   "articulo": "Mecanismo de Anticitera",
+   "fuente": "https://es.wikipedia.org/wiki/Mecanismo_de_Anticitera",
+   "titulo_video": " ",
+   "titulo_youtube": "Encontraron una COMPUTADORA de hace 2.000 años en el fondo del mar",
+   "titulos_opciones": [
+    "Encontraron una COMPUTADORA de hace 2.000 años en el fondo del mar",
+    "Unos buzos sacaron un bulto verde… y era una MÁQUINA imposible 😱",
+    "Predecía ECLIPSES 2.000 años antes de las computadoras",
+    "El objeto que NO debería existir: el mecanismo de Anticitera",
+    "¿Quién construyó esta máquina hace 2.000 años?",
+    "Tenía engranajes con dientes de UN MILÍMETRO… en la antigua Grecia",
+    "Nada tan complejo volvió a aparecer en más de MIL años"
+   ],
+   "descripcion_youtube": "En 1900 unos buzos de esponjas hallaron un barco hundido junto a la isla de Anticitera. Dentro había una máquina que nadie podía explicar.\n#misterio #datoscuriosos #historiasreales #ridmer",
+   "etiquetas": [
+    "mecanismo de Anticitera",
+    "oopart",
+    "misterio",
+    "computadora antigua",
+    "Grecia",
+    "Ridmer"
+   ],
+   "texto_facebook": "Encontraron una COMPUTADORA de hace 2.000 años en el fondo del mar 😱 #Misterio #DatosCuriosos #HistoriasReales",
+   "texto_tiktok": "Encontraron una COMPUTADORA de hace 2.000 años en el fondo del mar 😱 Predecía eclipses y la posición de los planetas… y nada tan complejo apareció en más de mil años. #misterio #datoscuriosos #historia #grecia #ridmer",
+   "musica": "misterio",
+   "miniatura": {
+    "img": 9,
+    "texto": "2.000 AÑOS"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Encontraron una computadora de hace dos mil años.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ISLA DE ANTICITERA",
+      "sub": "Grecia"
+     }
+    },
+    {
+     "texto": "En mil novecientos, unos buzos de esponjas se refugian de una tormenta junto a la isla griega de Anticitera.",
+     "escena": {
+      "tipo": "foto",
+      "img": 12
+     }
+    },
+    {
+     "texto": "A cuarenta y cinco metros de profundidad encuentran un barco hundido de hace dos mil años.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "45 METROS",
+      "sub": "Bajo el mar"
+     }
+    },
+    {
+     "texto": "Sacan estatuas de bronce, monedas… y un bulto verde que nadie mira dos veces.",
+     "escena": {
+      "tipo": "foto",
+      "img": 10
+     }
+    },
+    {
+     "texto": "En mil novecientos dos, el arqueólogo Valerios Stais lo observa en el museo de Atenas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1902",
+      "sub": "Museo Arqueológico de Atenas"
+     }
+    },
+    {
+     "texto": "Y ve algo imposible: una rueda dentada de bronce.",
+     "escena": {
+      "tipo": "foto",
+      "img": 9
+     }
+    },
+    {
+     "texto": "Hoy se sabe que tenía decenas de engranajes, con dientes de apenas un milímetro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=4eUibFQKJqI",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "Antikythera mechanism",
+       "clockwork gears"
+      ]
+     }
+    },
+    {
+     "texto": "Con una manivela, predecía eclipses, las fases de la luna y la posición de los planetas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=UpLcnAIpVRA",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Antikythera mechanism model",
+       "solar eclipse"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta marcaba cuándo tocaban los Juegos Olímpicos.",
+     "escena": {
+      "tipo": "foto",
+      "img": 5
+     }
+    },
+    {
+     "texto": "En dos mil cinco, una tomografía reveló letras escondidas: era su manual de instrucciones.",
+     "escena": {
+      "tipo": "foto",
+      "img": 11
+     }
+    },
+    {
+     "texto": "Nada tan complejo aparece en más de mil años.",
+     "escena": {
+      "tipo": "foto",
+      "img": 19
+     }
+    },
+    {
+     "texto": "Comparte esta historia y sigue a Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "img": 5
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2s",
+   "tipo": "short",
+   "encargo": "res1",
+   "hora_youtube": "19:00",
+   "articulo": "Mecanismo de Anticitera",
+   "fuente": "https://es.wikipedia.org/wiki/Mecanismo_de_Anticitera",
+   "titulo_video": " ",
+   "titulo_youtube": "Encontraron una COMPUTADORA de hace 2.000 años #shorts",
+   "titulos_opciones": [
+    "Encontraron una COMPUTADORA de hace 2.000 años en el fondo del mar",
+    "Unos buzos sacaron un bulto verde… y era una MÁQUINA imposible 😱",
+    "Predecía ECLIPSES 2.000 años antes de las computadoras",
+    "El objeto que NO debería existir: el mecanismo de Anticitera",
+    "¿Quién construyó esta máquina hace 2.000 años?",
+    "Tenía engranajes con dientes de UN MILÍMETRO… en la antigua Grecia",
+    "Nada tan complejo volvió a aparecer en más de MIL años"
+   ],
+   "descripcion_youtube": "El mecanismo de Anticitera.\n#misterio #datoscuriosos #shorts #ridmer",
+   "etiquetas": [
+    "mecanismo de Anticitera",
+    "misterio",
+    "shorts",
+    "Ridmer"
+   ],
+   "musica": "misterio",
+   "miniatura": {
+    "img": 9,
+    "texto": "2.000 AÑOS"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Encontraron una computadora de hace dos mil años.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ISLA DE ANTICITERA",
+      "sub": "Grecia"
+     }
+    },
+    {
+     "texto": "En mil novecientos, unos buzos de esponjas hallan un barco hundido junto a la isla griega de Anticitera.",
+     "escena": {
+      "tipo": "foto",
+      "img": 12
+     }
+    },
+    {
+     "texto": "Entre estatuas y monedas, sacan un bulto verde de bronce.",
+     "escena": {
+      "tipo": "foto",
+      "img": 10
+     }
+    },
+    {
+     "texto": "Dos años después, un arqueólogo ve dentro una rueda dentada.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1902",
+      "sub": "Atenas"
+     }
+    },
+    {
+     "texto": "Era una máquina con decenas de engranajes que predecía eclipses y la posición de los planetas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=4eUibFQKJqI",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "Antikythera mechanism"
+      ]
+     }
+    },
+    {
+     "texto": "Nada tan complejo aparece en más de mil años. Sígueme en Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "img": 5
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb3",
+   "tipo": "fb",
+   "encargo": "fb2",
+   "hora_fb": "21:00",
+   "articulo": "Terremoto de Chile de 2010: la niña del gong de Juan Fernández",
+   "fuente": "https://www.meganoticias.cl/nacional/358153-nina-gong-martinna-maturana-alerto-tsunami-juan-fernandez-terremoto-27f-12-11-2021.html",
+   "titulo_video": " ",
+   "titulo_youtube": "Una niña de 12 años SALVÓ a todo su pueblo de un tsunami",
+   "titulos_opciones": [
+    "Una niña de 12 años SALVÓ a todo su pueblo de un tsunami",
+    "No hubo alerta… pero ELLA vio los botes saltar en la bahía 😱",
+    "Corrió 400 metros en la oscuridad y tocó el GONG",
+    "La niña del gong: la heroína del tsunami de Chile",
+    "¿Qué vio Martina por la ventana aquella madrugada?",
+    "Las olas entraron 300 METROS en el pueblo… y cientos ya estaban a salvo",
+    "27F: la isla que se salvó gracias a una niña"
+   ],
+   "descripcion_youtube": "27 de febrero de 2010: tras el terremoto de 8,8 en Chile, una niña de 12 años de la isla Robinson Crusoe vio algo raro en la bahía… y corrió a tocar el gong.\n#tsunami #chile #historiasreales #ridmer",
+   "etiquetas": [
+    "niña del gong",
+    "tsunami Chile 2010",
+    "27F",
+    "Juan Fernández",
+    "Robinson Crusoe",
+    "Ridmer"
+   ],
+   "texto_facebook": "Una niña de 12 años SALVÓ a todo su pueblo de un tsunami 🌊 No había ninguna alerta… #HistoriasReales #Tsunami #Chile",
+   "texto_tiktok": "Una niña de 12 años SALVÓ a todo su pueblo de un tsunami 🌊 No había alerta, pero vio los botes saltar en la bahía y corrió a tocar el gong. #tsunami #chile #historiasreales #heroes #ridmer",
+   "musica": "epico",
+   "miniatura": {
+    "img": 3,
+    "texto": "LA NIÑA DEL GONG"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Una niña de doce años salvó a su pueblo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "27 DE FEBRERO DE 2010",
+      "sub": "Isla Robinson Crusoe"
+     }
+    },
+    {
+     "texto": "Veintisiete de febrero de dos mil diez. Un terremoto de ocho punto ocho sacude Chile a las tres y media de la madrugada.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=wlfHjzYuJF4",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Chile earthquake 2010",
+       "earthquake night"
+      ]
+     }
+    },
+    {
+     "texto": "A seiscientos setenta kilómetros, en la isla Robinson Crusoe, casi nadie lo siente.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -33.64,
+      "lon": -78.83,
+      "lugar": "Isla Robinson Crusoe",
+      "km": 30
+     }
+    },
+    {
+     "texto": "Martina Maturana, de doce años, se entera por una llamada de su abuelo desde Valparaíso.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Robinson Crusoe Island San Juan Bautista",
+       "Juan Fernández Islands village"
+      ]
+     }
+    },
+    {
+     "texto": "Mira por la ventana y ve algo extraño: los botes de la bahía saltan y chocan entre sí.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA BAHÍA",
+      "sub": "Madrugada"
+     }
+    },
+    {
+     "texto": "No hay ninguna alerta oficial.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SIN ALERTA",
+      "sub": "Nadie avisó"
+     }
+    },
+    {
+     "texto": "Martina corre cuatrocientos metros hasta la plaza y golpea el gong del pueblo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "400 METROS",
+      "sub": "Hasta la plaza"
+     }
+    },
+    {
+     "texto": "Los vecinos despiertan, tocan más campanas y suben corriendo a los cerros.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=GwkJ_szWwIk",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Juan Fernandez tsunami 2010",
+       "people evacuating hill"
+      ]
+     }
+    },
+    {
+     "texto": "Minutos después, las olas entran trescientos metros en el pueblo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=iuZazzm4lZ4",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "tsunami 2010 Chile"
+      ]
+     }
+    },
+    {
+     "texto": "El mar arrasa con casas, la escuela y el centro del pueblo.",
+     "escena": {
+      "tipo": "foto",
+      "img": 3
+     }
+    },
+    {
+     "texto": "Hubo víctimas, pero cientos de personas se salvaron gracias a ella.",
+     "escena": {
+      "tipo": "foto",
+      "img": 16
+     }
+    },
+    {
+     "texto": "Comparte esta historia y sigue a Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "img": 15
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "15:30",
+   "titulo_youtube": "En 39 segundos todo se vino abajo: Guatemala, 1976",
+   "texto_foto": "En 39 segundos todo se vino abajo 😱\n\nEra el miércoles 4 de febrero de 1976, a las 3:01 de la madrugada. Casi toda Guatemala dormía cuando un terremoto de magnitud 7,5 sacudió el país. La falla de Motagua se rompió a lo largo de 230 kilómetros, desde Puerto Barrios hasta Chimaltenango, y en algunos puntos el suelo se desplazó más de 3 metros. Las vías del tren se doblaron como alambre.\n\nEn la capital, un tercio de la ciudad quedó en escombros. Cerros enteros se desmoronaron sobre pueblos y carreteras. Dos días después, una réplica fuerte derribó paredes sobre los refugios que la gente había puesto en las aceras… y desde entonces los sobrevivientes durmieron en el centro de las calles, lejos de los muros.\n\nMurieron cerca de 23.000 personas, 76.000 resultaron heridas y más de un millón quedaron damnificadas.\n\n¿Tus padres o abuelos te contaron de esa madrugada?\n#HistoriasReales #Terremoto #Guatemala"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "20:00",
+   "titulo_youtube": "Una niña de 12 años salvó a su pueblo de un tsunami",
+   "texto_foto": "Una niña de 12 años salvó a su pueblo de un tsunami 🌊\n\nMadrugada del 27 de febrero de 2010. Un terremoto de 8,8 sacude Chile. A unos 670 kilómetros de la costa, en la isla Robinson Crusoe (archipiélago de Juan Fernández), casi nadie lo siente.\n\nMartina Maturana, de 12 años, hija del carabinero de la isla, se entera por una llamada de su abuelo desde Valparaíso. Mira por la ventana y ve algo extraño: los botes de la bahía saltan y chocan entre sí. No había ninguna alerta oficial.\n\nMartina corre unos 400 metros hasta la plaza y golpea el gong del pueblo. Los vecinos despiertan, tocan más campanas y suben a los cerros. Minutos después, las olas entran unos 300 metros en el pueblo y arrasan casas, la escuela y el centro. Hubo víctimas, pero cientos de personas se salvaron gracias a ella.\n\n¿Tú habrías tenido el valor de correr hacia el gong?\n#HistoriasReales #Tsunami #Chile"
+  }
+ ]
+}
