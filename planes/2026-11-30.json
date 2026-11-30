@@ -1,7 +1,7 @@
 {
  "fecha": "2026-11-30",
  "modo": "claude",
- "notas": "Sin noticias mundiales en las últimas 24 h (ningún encargo es noticia). fb3 Llorona descartada (leyenda de una madre que ahoga a sus hijos: muerte de niños). fb1 terremoto de Guatemala 1976; fb2 mecanismo de Anticitera (reserva res1); fb3 la niña del gong del tsunami de Chile 2010 (encargo fb2). Sin largo hoy.",
+ "notas": "Sin noticias mundiales en las últimas 24 h (ningún encargo es noticia). fb3 Llorona descartada (leyenda de una madre que ahoga a sus hijos: muerte de niños). fb1 terremoto de Guatemala 1976; fb2 mecanismo de Anticitera (reserva res1); fb3 la niña del gong del tsunami de Chile 2010 (encargo fb2). Sin largo hoy. fb1b/fb3b: copias de fb1/fb3 SOLO para volver a bajar videos reales (el primer material trajo videos que no correspondían); se entregan como fb1/fb3.",
  "videos": [
   {
    "eid": "fb1",
@@ -764,9 +764,7 @@
      }
     }
    ],
-   "encargo": "fb1",
-   "solo_material": true,
-   "omitir": true
+   "encargo": "fb1"
   },
   {
    "eid": "fb3b",
@@ -914,9 +912,7 @@
       "img": 15
      }
     }
-   ],
-   "solo_material": true,
-   "omitir": true
+   ]
   }
  ]
 }
