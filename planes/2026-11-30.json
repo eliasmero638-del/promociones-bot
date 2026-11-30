@@ -49,12 +49,11 @@
      "texto": "Guatemala, cuatro de febrero de mil novecientos setenta y seis, tres de la madrugada.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=WiPAzM20UXM",
-      "desde": 20,
+      "url": "https://www.youtube.com/watch?v=ZkzIwrDmetc",
+      "desde": 15,
       "dur": 6,
       "buscar_video": [
-       "Guatemala earthquake 1976",
-       "earthquake rubble city"
+       "Guatemala earthquake 1976"
       ]
      }
     },
@@ -107,12 +106,11 @@
      "texto": "Al amanecer, los sobrevivientes escarban entre las ruinas con sus propias manos.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=DoPT3OIvaUs",
-      "desde": 30,
+      "url": "https://www.youtube.com/watch?v=YY0_FS_yY-s",
+      "desde": 60,
       "dur": 6,
       "buscar_video": [
-       "earthquake rubble rescue",
-       "Guatemala 1976"
+       "Guatemala earthquake 1976 relief"
       ]
      }
     },
@@ -120,11 +118,11 @@
      "texto": "Dos días después, una réplica derrumba paredes sobre los refugios de las aceras.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=bkl5k_e7gWs",
-      "desde": 40,
+      "url": "https://www.youtube.com/watch?v=_SmqvVHeNGM",
+      "desde": 120,
       "dur": 6,
       "buscar_video": [
-       "earthquake damage street"
+       "Guatemala 1976 earthquake ruins"
       ]
      }
     },
@@ -505,11 +503,10 @@
      "escena": {
       "tipo": "video",
       "url": "https://www.youtube.com/watch?v=wlfHjzYuJF4",
-      "desde": 30,
+      "desde": 60,
       "dur": 6,
       "buscar_video": [
-       "Chile earthquake 2010",
-       "earthquake night"
+       "Chile earthquake 2010"
       ]
      }
     },
@@ -526,10 +523,12 @@
     {
      "texto": "Martina Maturana, de doce años, se entera por una llamada de su abuelo desde Valparaíso.",
      "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Robinson Crusoe Island San Juan Bautista",
-       "Juan Fernández Islands village"
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=eZ2F8rYOLeQ",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Robinson Crusoe Island village"
       ]
      }
     },
@@ -562,11 +561,10 @@
      "escena": {
       "tipo": "video",
       "url": "https://www.youtube.com/watch?v=GwkJ_szWwIk",
-      "desde": 20,
+      "desde": 60,
       "dur": 6,
       "buscar_video": [
-       "Juan Fernandez tsunami 2010",
-       "people evacuating hill"
+       "Juan Fernandez tsunami 2010"
       ]
      }
     },
@@ -574,8 +572,8 @@
      "texto": "Minutos después, las olas entran trescientos metros en el pueblo.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=iuZazzm4lZ4",
-      "desde": 20,
+      "url": "https://www.youtube.com/watch?v=ooeG5Ocxz-U",
+      "desde": 30,
       "dur": 6,
       "buscar_video": [
        "tsunami 2010 Chile"
