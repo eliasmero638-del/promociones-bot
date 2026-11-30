@@ -618,6 +618,305 @@
    "hora_foto": "20:00",
    "titulo_youtube": "Una niña de 12 años salvó a su pueblo de un tsunami",
    "texto_foto": "Una niña de 12 años salvó a su pueblo de un tsunami 🌊\n\nMadrugada del 27 de febrero de 2010. Un terremoto de 8,8 sacude Chile. A unos 670 kilómetros de la costa, en la isla Robinson Crusoe (archipiélago de Juan Fernández), casi nadie lo siente.\n\nMartina Maturana, de 12 años, hija del carabinero de la isla, se entera por una llamada de su abuelo desde Valparaíso. Mira por la ventana y ve algo extraño: los botes de la bahía saltan y chocan entre sí. No había ninguna alerta oficial.\n\nMartina corre unos 400 metros hasta la plaza y golpea el gong del pueblo. Los vecinos despiertan, tocan más campanas y suben a los cerros. Minutos después, las olas entran unos 300 metros en el pueblo y arrasan casas, la escuela y el centro. Hubo víctimas, pero cientos de personas se salvaron gracias a ella.\n\n¿Tú habrías tenido el valor de correr hacia el gong?\n#HistoriasReales #Tsunami #Chile"
+  },
+  {
+   "eid": "fb1b",
+   "tipo": "fb",
+   "articulo": "Terremoto de Guatemala de 1976",
+   "fuente": "https://es.wikipedia.org/wiki/Terremoto_de_Guatemala_de_1976",
+   "titulo_video": " ",
+   "titulo_youtube": "En 39 SEGUNDOS todo se vino abajo: el terremoto de Guatemala de 1976",
+   "titulos_opciones": [
+    "En 39 SEGUNDOS todo se vino abajo: el terremoto de Guatemala de 1976",
+    "Eran las 3 de la madrugada y Guatemala DORMÍA 😱",
+    "La tierra se partió 230 KILÓMETROS en una sola noche",
+    "Las vías del tren se doblaron como ALAMBRE",
+    "¿Por qué los guatemaltecos terminaron durmiendo en MEDIO de la calle?",
+    "El terremoto que dejó a más de UN MILLÓN sin hogar",
+    "4 de febrero de 1976: la madrugada que partió a Guatemala"
+   ],
+   "descripcion_youtube": "4 de febrero de 1976, 3:01 de la madrugada: en 39 segundos un tercio de Ciudad de Guatemala quedó en escombros.\n#terremoto #guatemala #historiasreales #ridmer",
+   "etiquetas": [
+    "terremoto Guatemala 1976",
+    "falla de Motagua",
+    "sismo",
+    "historias reales",
+    "Ridmer"
+   ],
+   "texto_facebook": "En 39 SEGUNDOS todo se vino abajo 😱 Eran las 3 de la madrugada y Guatemala dormía. #HistoriasReales #Terremoto #DatosCuriosos",
+   "texto_tiktok": "En 39 SEGUNDOS todo se vino abajo 😱 Guatemala dormía cuando la tierra se partió 230 kilómetros… y la gente terminó durmiendo en medio de la calle. #terremoto #guatemala #historiasreales #datoscuriosos #ridmer",
+   "musica": "tension",
+   "miniatura": {
+    "img": 3,
+    "texto": "39 SEGUNDOS"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "En treinta y nueve segundos, todo se vino abajo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "4 DE FEBRERO DE 1976",
+      "sub": "Guatemala"
+     }
+    },
+    {
+     "texto": "Guatemala, cuatro de febrero de mil novecientos setenta y seis, tres de la madrugada.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ZkzIwrDmetc",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "Guatemala earthquake 1976"
+      ]
+     }
+    },
+    {
+     "texto": "Casi todos duermen. De pronto, la tierra se sacude con una fuerza de siete punto cinco.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MAGNITUD 7,5",
+      "sub": "3:01 a. m."
+     }
+    },
+    {
+     "texto": "La falla de Motagua se rompe a lo largo de doscientos treinta kilómetros.",
+     "escena": {
+      "tipo": "ruta",
+      "a": [
+       15.73,
+       -88.59
+      ],
+      "b": [
+       14.66,
+       -90.82
+      ],
+      "na": "PUERTO BARRIOS",
+      "nb": "CHIMALTENANGO"
+     }
+    },
+    {
+     "texto": "En algunos lugares, el suelo se mueve más de tres metros.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Las vías del tren se doblan como si fueran de alambre.",
+     "escena": {
+      "tipo": "foto",
+      "img": 6
+     }
+    },
+    {
+     "texto": "En la capital, un tercio de la ciudad queda en escombros.",
+     "escena": {
+      "tipo": "foto",
+      "img": 3
+     }
+    },
+    {
+     "texto": "Al amanecer, los sobrevivientes escarban entre las ruinas con sus propias manos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=YY0_FS_yY-s",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Guatemala earthquake 1976 relief"
+      ]
+     }
+    },
+    {
+     "texto": "Dos días después, una réplica derrumba paredes sobre los refugios de las aceras.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=_SmqvVHeNGM",
+      "desde": 120,
+      "dur": 6,
+      "buscar_video": [
+       "Guatemala 1976 earthquake ruins"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces la gente mueve sus refugios al centro de la calle, lejos de los muros.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EN MEDIO DE LA CALLE",
+      "sub": "Lejos de las paredes"
+     }
+    },
+    {
+     "texto": "Murieron cerca de veintitrés mil personas y más de un millón quedaron sin hogar.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    },
+    {
+     "texto": "Comparte esta historia y sigue a Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "img": 8
+     }
+    }
+   ],
+   "encargo": "fb1",
+   "solo_material": true,
+   "omitir": true
+  },
+  {
+   "eid": "fb3b",
+   "tipo": "fb",
+   "encargo": "fb2",
+   "articulo": "Terremoto de Chile de 2010: la niña del gong de Juan Fernández",
+   "fuente": "https://www.meganoticias.cl/nacional/358153-nina-gong-martinna-maturana-alerto-tsunami-juan-fernandez-terremoto-27f-12-11-2021.html",
+   "titulo_video": " ",
+   "titulo_youtube": "Una niña de 12 años SALVÓ a todo su pueblo de un tsunami",
+   "titulos_opciones": [
+    "Una niña de 12 años SALVÓ a todo su pueblo de un tsunami",
+    "No hubo alerta… pero ELLA vio los botes saltar en la bahía 😱",
+    "Corrió 400 metros en la oscuridad y tocó el GONG",
+    "La niña del gong: la heroína del tsunami de Chile",
+    "¿Qué vio Martina por la ventana aquella madrugada?",
+    "Las olas entraron 300 METROS en el pueblo… y cientos ya estaban a salvo",
+    "27F: la isla que se salvó gracias a una niña"
+   ],
+   "descripcion_youtube": "27 de febrero de 2010: tras el terremoto de 8,8 en Chile, una niña de 12 años de la isla Robinson Crusoe vio algo raro en la bahía… y corrió a tocar el gong.\n#tsunami #chile #historiasreales #ridmer",
+   "etiquetas": [
+    "niña del gong",
+    "tsunami Chile 2010",
+    "27F",
+    "Juan Fernández",
+    "Robinson Crusoe",
+    "Ridmer"
+   ],
+   "texto_facebook": "Una niña de 12 años SALVÓ a todo su pueblo de un tsunami 🌊 No había ninguna alerta… #HistoriasReales #Tsunami #Chile",
+   "texto_tiktok": "Una niña de 12 años SALVÓ a todo su pueblo de un tsunami 🌊 No había alerta, pero vio los botes saltar en la bahía y corrió a tocar el gong. #tsunami #chile #historiasreales #heroes #ridmer",
+   "musica": "epico",
+   "miniatura": {
+    "img": 3,
+    "texto": "LA NIÑA DEL GONG"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Una niña de doce años salvó a su pueblo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "27 DE FEBRERO DE 2010",
+      "sub": "Isla Robinson Crusoe"
+     }
+    },
+    {
+     "texto": "Veintisiete de febrero de dos mil diez. Un terremoto de ocho punto ocho sacude Chile a las tres y media de la madrugada.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=wlfHjzYuJF4",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Chile earthquake 2010"
+      ]
+     }
+    },
+    {
+     "texto": "A seiscientos setenta kilómetros, en la isla Robinson Crusoe, casi nadie lo siente.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -33.64,
+      "lon": -78.83,
+      "lugar": "Isla Robinson Crusoe",
+      "km": 30
+     }
+    },
+    {
+     "texto": "Martina Maturana, de doce años, se entera por una llamada de su abuelo desde Valparaíso.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=eZ2F8rYOLeQ",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Robinson Crusoe Island village"
+      ]
+     }
+    },
+    {
+     "texto": "Mira por la ventana y ve algo extraño: los botes de la bahía saltan y chocan entre sí.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA BAHÍA",
+      "sub": "Madrugada"
+     }
+    },
+    {
+     "texto": "No hay ninguna alerta oficial.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SIN ALERTA",
+      "sub": "Nadie avisó"
+     }
+    },
+    {
+     "texto": "Martina corre cuatrocientos metros hasta la plaza y golpea el gong del pueblo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "400 METROS",
+      "sub": "Hasta la plaza"
+     }
+    },
+    {
+     "texto": "Los vecinos despiertan, tocan más campanas y suben corriendo a los cerros.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=GwkJ_szWwIk",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Juan Fernandez tsunami 2010"
+      ]
+     }
+    },
+    {
+     "texto": "Minutos después, las olas entran trescientos metros en el pueblo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ooeG5Ocxz-U",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "tsunami 2010 Chile"
+      ]
+     }
+    },
+    {
+     "texto": "El mar arrasa con casas, la escuela y el centro del pueblo.",
+     "escena": {
+      "tipo": "foto",
+      "img": 3
+     }
+    },
+    {
+     "texto": "Hubo víctimas, pero cientos de personas se salvaron gracias a ella.",
+     "escena": {
+      "tipo": "foto",
+      "img": 16
+     }
+    },
+    {
+     "texto": "Comparte esta historia y sigue a Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "img": 15
+     }
+    }
+   ],
+   "solo_material": true,
+   "omitir": true
   }
  ]
 }
