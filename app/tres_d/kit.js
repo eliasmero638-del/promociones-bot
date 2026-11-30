@@ -2585,3 +2585,51 @@ export function marCosta(sc, { z0 = -60, ancho = 400, fondo = 300, color = 0x2a5
   const m = new THREE.Mesh(new THREE.PlaneGeometry(ancho, fondo), new THREE.MeshStandardMaterial({ color, roughness: 0.3, metalness: 0.3 }));
   m.rotation.x = -Math.PI / 2; m.position.set(0, 0.05, z0 - fondo / 2); sc.add(m); return { m, nivel(y) { m.position.y = y; } };
 }
+
+// ======================= 30-nov: niños que SÍ se mueven, gong de plaza, engranajes de bronce =======================
+/** Las animaciones de Rocketbox son del esqueleto adulto (Bip01); Male_Child_01/Female_Child_01 usan Bip02 y son más bajos.
+ *  Esto renombra las pistas y acorta la cadera (k) para que el niño camine/corra sin quedar en pose de T. */
+export function clipNino(clip, k = 0.72) {
+  const c = clip.clone();
+  c.tracks = c.tracks.map(t => { const t2 = t.clone(); t2.name = t.name.replace(/^Bip01/, 'Bip02');
+    if (t.name === 'Bip01.position') for (let i = 0; i < t2.values.length; i++) t2.values[i] *= k; return t2; });
+  return c;
+}
+/** Igual que persona() pero para niños (Female_Child_01 / Male_Child_01). Para cambiar de movimiento: cambiarClip(p, clipNino(await clip(...))). */
+export async function personaNino(sc, quien, anim, x = 0, z = 0, giro = 0) {
+  const p = await G.cargar(quien); p.position.set(x, 0, z); p.rotation.y = giro * Math.PI / 180; sc.add(p);
+  const c = clipNino(await clip(anim)); G.enPose(p, c, 0); p.userData.clip = c; return p;
+}
+/** Gong de bronce colgado de un marco de madera (alarma de pueblo). g.sonar(k): k = segundos desde el golpe (vibra y salen ondas). */
+export function gong(sc, x = 0, z = 0, giro = 0) {
+  const g = new THREE.Group(); g.position.set(x, 0, z); g.rotation.y = giro; sc.add(g);
+  const mad = M.mat(0x4a3220, { roughness: 0.9 });
+  for (const xx of [-0.9, 0.9]) { const p = new THREE.Mesh(new THREE.BoxGeometry(0.14, 2.6, 0.14), mad); p.position.set(xx, 1.3, 0); p.castShadow = true; g.add(p); }
+  const v = new THREE.Mesh(new THREE.BoxGeometry(2.1, 0.16, 0.16), mad); v.position.set(0, 2.6, 0); g.add(v);
+  const col = new THREE.Group(); col.position.set(0, 1.75, 0); g.add(col);
+  const disco = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.62, 0.05, 40), new THREE.MeshStandardMaterial({ color: 0xc09040, metalness: 0.9, roughness: 0.3 })); disco.rotation.x = Math.PI / 2; col.add(disco);
+  const centro = new THREE.Mesh(new THREE.SphereGeometry(0.14, 16, 10), new THREE.MeshStandardMaterial({ color: 0xa07030, metalness: 0.9, roughness: 0.3 })); centro.scale.z = 0.4; centro.position.z = 0.03; col.add(centro);
+  for (const xx of [-0.35, 0.35]) { const c = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 0.01, 0.6, 4), M.mat(0x222222)); c.position.set(xx, 2.25, 0); g.add(c); }
+  const ondas = []; for (let i = 0; i < 3; i++) { const o = new THREE.Mesh(new THREE.RingGeometry(0.6, 0.66, 48), new THREE.MeshBasicMaterial({ color: 0xffd27a, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide })); o.position.set(0, 1.75, 0.05); g.add(o); ondas.push(o); }
+  return { g, sonar(k) { col.rotation.x = k > 0 ? Math.sin(k * 30) * 0.12 * Math.exp(-k * 1.5) : 0;
+    ondas.forEach((o, i) => { const q = k - i * 0.25; if (q <= 0) { o.material.opacity = 0; return; } const f = (q % 0.9) / 0.9; o.scale.setScalar(1 + f * 5); o.material.opacity = 0.7 * (1 - f); }); } };
+}
+/** Rueda dentada (radio r, n dientes) extruida, con agujeros. */
+export function engranaje(r, n, grosor, mat) {
+  const sh = new THREE.Shape(), d = r * 0.09, P = (a, rr) => [Math.cos(a) * rr, Math.sin(a) * rr];
+  for (let i = 0; i < n; i++) { const a0 = i / n * Math.PI * 2, a1 = (i + 0.25) / n * Math.PI * 2, a2 = (i + 0.5) / n * Math.PI * 2, a3 = (i + 0.75) / n * Math.PI * 2;
+    if (i === 0) sh.moveTo(...P(a0, r)); else sh.lineTo(...P(a0, r));
+    sh.lineTo(...P(a1, r)); sh.lineTo(...P(a1 + 0.02, r + d)); sh.lineTo(...P(a2, r + d)); sh.lineTo(...P(a3 - 0.02, r)); sh.lineTo(...P(a3, r)); }
+  const h0 = new THREE.Path(); h0.absarc(0, 0, r * 0.12, 0, Math.PI * 2, true); sh.holes.push(h0);
+  for (let k = 0; k < 4; k++) { const h = new THREE.Path(), a = k / 4 * Math.PI * 2 + 0.4; h.absarc(Math.cos(a) * r * 0.55, Math.sin(a) * r * 0.55, r * 0.22, 0, Math.PI * 2, true); sh.holes.push(h); }
+  const m = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: grosor, bevelEnabled: false, curveSegments: 6 }), mat); m.castShadow = true; m.receiveShadow = true; return m;
+}
+/** Bronce brillante (patina 0) o verde de mar (patina 1). */
+export const bronce = (patina = 0) => new THREE.MeshStandardMaterial({ color: new THREE.Color(0xc0904a).lerp(new THREE.Color(0x3f6a52), patina), metalness: 0.85 - patina * 0.6, roughness: 0.35 + patina * 0.5 });
+/** Tren de 5 engranajes que engranan (radio mayor 1 m; escálalo con t.g.scale). t.girar(seg). Sirve para máquinas antiguas, relojes, mecanismos. */
+export function trenEngranajes(sc, patina = 0) {
+  const g = new THREE.Group(); sc.add(g); const mat = bronce(patina);
+  const defs = [[1.0, 48, 0, 0, 1], [0.45, 22, 1.47, 0.1, -48 / 22], [0.6, 30, -0.4, -1.62, -48 / 30], [0.32, 16, 1.6, -0.88, -48 / 16], [0.28, 14, -1.25, 0.82, -48 / 14]];
+  const gs = defs.map(([r, n, x, y, v], i) => { const e = engranaje(r, n, 0.06, mat); e.position.set(x, y, i % 2 ? 0.07 : 0); e.userData.v = v; g.add(e); return e; });
+  return { g, girar(t) { gs.forEach(e => e.rotation.z = t * 0.6 * e.userData.v); } };
+}
