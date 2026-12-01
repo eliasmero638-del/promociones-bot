@@ -200,9 +200,26 @@ def bucle_remoto():
                 err = 'el teléfono no se comunica desde las ' + (time.strftime('%H:%M', time.localtime(d['hora'])) if d.get('hora') else '?')
             estado.update(video=d.get('video'), titulo=d.get('titulo'), grabando=bool(vivo), telefono_ok=time.time() - d.get('hora', 0) < 180,
                           error=err)
+            # 1-dic: el teléfono estuvo 4 días caído sin que nadie se enterara → aviso por Telegram
+            sin_tel = time.time() - d.get('hora', 0)
+            if d.get('hora') and sin_tel > 20 * 60 and time.time() - _aviso_tel[0] > 3 * 3600:
+                _aviso_tel[0] = time.time()
+                try:
+                    import tg
+                    tg.texto('📵 <b>El teléfono del Clipero no se comunica</b> desde ' +
+                             time.strftime('%d/%m %H:%M', time.localtime(d['hora'])) +
+                             '. No se está grabando La Mansión.\nRevisa que tenga WiFi y en Termux escribe:\n'
+                             '<code>bash ~/.termux/boot/clipero</code>')
+                except Exception as e:
+                    log('aviso teléfono', e)
+            elif sin_tel < 180:
+                _aviso_tel[0] = 0
         except Exception as e:
             estado['error'] = f'remoto: {e}'
         time.sleep(15)
+
+
+_aviso_tel = [0]
 
 
 def iniciar():
