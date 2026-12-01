@@ -213,7 +213,7 @@ def armar(carpeta, wav, palabras, segs, g, hook, v, foto_mini):
     """Render de un video ya decidido: segs con t0/img/rotulo/short. Devuelve ([(tipo, mp4)], miniatura)."""
     D = montaje.dur(wav)
     rend = montaje.render_pro if v.get('pro') else montaje.render
-    sin_intro = {'intro': False} if v.get('pro') else {}      # intro de Ridmer solo en los videos largos
+    sin_intro = {'intro': False}      # 1-dic: la intro de Ridmer SOLO en los largos (horizontal); nunca en Facebook, Shorts ni TikTok
     if v.get('pro'):
         sin_intro['musica'] = v.get('musica')
         sin_intro['subtitulos'] = v.get('subtitulos', True)
