@@ -2633,3 +2633,82 @@ export function trenEngranajes(sc, patina = 0) {
   const gs = defs.map(([r, n, x, y, v], i) => { const e = engranaje(r, n, 0.06, mat); e.position.set(x, y, i % 2 ? 0.07 : 0); e.userData.v = v; g.add(e); return e; });
   return { g, girar(t) { gs.forEach(e => e.rotation.z = t * 0.6 * e.userData.v); } };
 }
+
+// ===================== 1-dic: laboratorio antiguo (Haffkine, Bombay 1896) =====================
+/** Laboratorio de fines del siglo XIX de noche: cuarto largo (pasillo) de paredes de cal, mesas de madera con frascos de vidrio,
+ *  tubos de ensayo, microscopio de bronce y lámparas de queroseno. Mesa principal en (0,0) a lo largo de X, el que trabaja va en z≈-0.75.
+ *  largo = largo del cuarto en X (pasillo largo si es > 10). lab.mover(t) hace titilar las lámparas. lab.jeringa(p) pone una jeringa en la mano derecha. */
+export function laboratorio(sc, { largo = 9, mesas = 1, noche = true } = {}) {
+  sc.background = new THREE.Color(noche ? 0x0b0907 : 0x8a8070); sc.add(new THREE.HemisphereLight(0xe8d8b8, 0x1a140e, noche ? 0.35 : 0.9));
+  const pared = M.matTex(M.TEX.concreto(), [largo / 3, 1], 0xd8ccb0), mad = M.mat(0x5a3a22, { roughness: 0.8 });
+  M.caja(sc, largo, 0.1, 6, 0, -0.05, 0, M.matTex(M.TEX.arena(), [largo / 2, 2], 0x8a7a62));
+  M.caja(sc, largo, 3.4, 0.2, 0, 1.7, -2.4, pared); M.caja(sc, largo, 0.25, 0.25, 0, 3.3, -2.3, mad);
+  for (let i = 0; i < Math.floor(largo / 3); i++) { const x = -largo / 2 + 1.5 + i * 3;      // ventanas de arco oscuras
+    M.caja(sc, 1.1, 1.6, 0.05, x, 1.9, -2.28, M.mat(noche ? 0x10161f : 0xbfd0e0)); M.caja(sc, 1.2, 0.08, 0.1, x, 1.1, -2.25, mad); }
+  const vid = new THREE.MeshPhysicalMaterial({ color: 0xcfe8e0, roughness: 0.05, transmission: 0.6, transparent: true, opacity: 0.45, thickness: 0.1 });
+  const liq = [0xc8a040, 0x9ac0a0, 0xd8d0b0, 0xa05030];
+  const luces = [];
+  for (let m = 0; m < mesas; m++) {
+    const x0 = (m - (mesas - 1) / 2) * 3.2;
+    M.caja(sc, 2.4, 0.08, 0.9, x0, 0.92, 0, mad); for (const [dx, dz] of [[-1.1, -0.38], [1.1, -0.38], [-1.1, 0.38], [1.1, 0.38]]) M.caja(sc, 0.07, 0.9, 0.07, x0 + dx, 0.45, dz, mad);
+    for (let i = 0; i < 7; i++) {                                  // frascos y matraces
+      const x = x0 - 0.9 + i * 0.28 + Math.sin(i * 7.1) * 0.05, z = 0.18 + Math.cos(i * 3.3) * 0.12, h = 0.14 + (i % 3) * 0.07;
+      const f = new THREE.Mesh(new THREE.CylinderGeometry(0.04 + (i % 2) * 0.02, 0.06 + (i % 2) * 0.03, h, 14), vid); f.position.set(x, 0.96 + h / 2, z); sc.add(f);
+      const l = new THREE.Mesh(new THREE.CylinderGeometry(0.035 + (i % 2) * 0.02, 0.055 + (i % 2) * 0.028, h * 0.5, 14), M.mat(liq[i % 4], { roughness: 0.3 })); l.position.set(x, 0.96 + h * 0.25, z); sc.add(l); }
+    const rack = M.caja(sc, 0.45, 0.04, 0.12, x0 + 0.55, 1.0, -0.25, mad);           // gradilla con tubos de ensayo
+    for (let i = 0; i < 6; i++) { const tb = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.16, 8), vid); tb.position.set(x0 + 0.36 + i * 0.075, 1.08, -0.25); sc.add(tb); }
+    const br = M.mat(0xb08a3a, { roughness: 0.35, metalness: 0.8 });             // microscopio de bronce
+    M.caja(sc, 0.16, 0.03, 0.12, x0 - 0.55, 0.975, -0.2, M.mat(0x222222)); const col = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.025, 0.28, 10), br); col.position.set(x0 - 0.58, 1.12, -0.22); col.rotation.z = 0.25; sc.add(col);
+    const tubo = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.028, 0.18, 12), br); tubo.position.set(x0 - 0.52, 1.24, -0.2); tubo.rotation.z = 0.25; sc.add(tubo);
+    const lamp = new THREE.Group(); lamp.position.set(x0 - 0.15, 0.96, 0.25); sc.add(lamp);   // lámpara de queroseno
+    const base = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.09, 0.1, 14), br); base.position.y = 0.05; lamp.add(base);
+    const chim = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.05, 0.2, 14), vid); chim.position.y = 0.2; lamp.add(chim);
+    const llama = brilloSprite('#ffb050', 0.35, 0.9); llama.position.y = 0.18; lamp.add(llama);
+    const luz = new THREE.PointLight(0xffb060, noche ? 3.2 : 1.2, 7, 1.4); luz.position.set(x0 - 0.15, 1.3, 0.25); luz.castShadow = true; sc.add(luz); luces.push(luz);
+  }
+  const jeringa = () => { const g = new THREE.Group();
+    const cuerpo = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.11, 10), vid); g.add(cuerpo);
+    const liq2 = new THREE.Mesh(new THREE.CylinderGeometry(0.009, 0.009, 0.06, 10), M.mat(0xd8c880)); liq2.position.y = -0.015; g.add(liq2);
+    const emb = new THREE.Mesh(new THREE.CylinderGeometry(0.004, 0.004, 0.06, 6), M.mat(0x888888, { metalness: 0.9 })); emb.position.y = 0.08; g.add(emb);
+    const ag = new THREE.Mesh(new THREE.CylinderGeometry(0.0015, 0.0015, 0.04, 4), M.mat(0xdddddd, { metalness: 1 })); ag.position.y = -0.075; g.add(ag); return g; };
+  return { luces,
+    mover(t) { luces.forEach((l, i) => { l.intensity = (noche ? 3.2 : 1.2) * (0.88 + 0.08 * Math.sin(t * 11 + i) + 0.04 * Math.sin(t * 29 + i)); }); },
+    jeringa(p, enMesa = null) { const j = jeringa();
+      if (enMesa) { j.position.set(...enMesa); j.rotation.z = Math.PI / 2; sc.add(j); return j; }
+      let mano = null; p.traverse(o => { if (!mano && /R_Hand$/.test(o.name)) mano = o; });
+      if (mano) { p.updateMatrixWorld(true); const ws = new THREE.Vector3(); mano.getWorldScale(ws); const u = 1 / (ws.x || 1); j.scale.setScalar(u); mano.add(j); j.position.set(0.09 * u, 0.0, 0.02 * u); j.rotation.z = Math.PI / 2; } else sc.add(j); return j; } };
+}
+
+// ===================== 1-dic: Antártida (Shackleton y el Endurance) =====================
+/** Mar congelado de la Antártida (mar de Weddell): placas de hielo blancas con grietas de agua negra, bloques sueltos y
+ *  témpanos al fondo; cielo polar pálido. hora: 'dia' | 'atardecer'. Devuelve {placas, bloques}: bloques[i] son cubos de hielo
+ *  que se pueden levantar (por ejemplo, contra el casco de un barco). */
+export function campoHielo(sc, { semilla = 4, hora = 'atardecer', n = 70 } = {}) {
+  const atar = hora === 'atardecer';
+  M.cielo(sc, atar ? '#55688a' : '#8fa8c8', atar ? '#f0c8a8' : '#e8eef4'); sc.fog = new THREE.Fog(atar ? 0xd8c0b0 : 0xdde6ee, 60, 420);
+  sc.add(new THREE.HemisphereLight(0xeaf2ff, 0x5a6878, 0.9));
+  const sol = new THREE.DirectionalLight(atar ? 0xffd0a8 : 0xfff6ea, atar ? 1.8 : 2.2); sol.position.set(-60, atar ? 18 : 50, -40); sol.castShadow = true; sol.shadow.mapSize.set(2048, 2048);
+  Object.assign(sol.shadow.camera, { left: -60, right: 60, top: 60, bottom: -60, near: 1, far: 300 }); sc.add(sol);
+  const agua = new THREE.Mesh(new THREE.PlaneGeometry(2000, 2000), M.mat(0x0b1a24, { roughness: 0.2, metalness: 0.4 })); agua.rotation.x = -Math.PI / 2; agua.position.y = -0.15; sc.add(agua);
+  const az = _azar(semilla), hielo = M.mat(0xeef3f8, { roughness: 0.75, flatShading: true }), hielo2 = M.mat(0xd8e4ee, { roughness: 0.8, flatShading: true });
+  const placas = [];
+  for (let i = 0; i < n; i++) { const r = 6 + az() * 16, lados = 5 + Math.floor(az() * 4);
+    const g = new THREE.CylinderGeometry(r, r * 1.05, 0.5 + az() * 0.4, lados); const m = new THREE.Mesh(g, i % 3 ? hielo : hielo2);
+    const a = az() * 6.283, d = i < 8 ? az() * 25 : 15 + az() * 230; m.position.set(Math.cos(a) * d, 0.05, Math.sin(a) * d); m.rotation.y = az() * 3; m.receiveShadow = true; m.castShadow = true; sc.add(m); placas.push(m); }
+  for (let i = 0; i < 14; i++) { const h = 6 + az() * 18, w = 12 + az() * 40;               // témpanos altos al fondo
+    const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, 8 + az() * 20), hielo2); const a = az() * 6.283, d = 200 + az() * 150; m.position.set(Math.cos(a) * d, h / 2 - 1, Math.sin(a) * d); m.rotation.y = az() * 3; sc.add(m); }
+  const bloques = [];
+  for (let i = 0; i < 40; i++) { const s = 0.6 + az() * 1.6; const b = new THREE.Mesh(new THREE.BoxGeometry(s * 1.6, s * 0.6, s), az() > 0.5 ? hielo : hielo2);
+    b.position.set((az() - 0.5) * 40, 0.4, (az() - 0.5) * 40); b.rotation.set(az() * 0.4, az() * 3, az() * 0.4); b.castShadow = true; sc.add(b); bloques.push(b); }
+  return { placas, bloques, agua };
+}
+/** Bote salvavidas de madera de 7 m con un mástil corto y vela (como el James Caird), proa hacia +X. Cubierta improvisada de lona. */
+export function boteVela(sc, { vela = true } = {}) {
+  const g = new THREE.Group(), m = M.mat(0x6a4a2e, { roughness: 0.85 }), lona = M.mat(0xb8ae94, { roughness: 1, side: THREE.DoubleSide });
+  const add = (w, h, d, x, y, z, mm = m) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mm); b.position.set(x, y, z); b.castShadow = true; g.add(b); return b; };
+  add(6.2, 0.15, 1.6, 0, 0.1, 0); add(6.2, 0.8, 0.12, 0, 0.5, 0.8); add(6.2, 0.8, 0.12, 0, 0.5, -0.8); add(0.12, 0.8, 1.6, -3.1, 0.5, 0);
+  const proa = new THREE.Mesh(new THREE.ConeGeometry(0.85, 1.4, 4), m); proa.rotation.z = -Math.PI / 2; proa.rotation.x = Math.PI / 4; proa.position.set(3.7, 0.5, 0); proa.scale.set(1, 1, 0.75); g.add(proa);
+  add(4.0, 0.06, 1.62, 0.8, 0.92, 0, lona);
+  if (vela) { add(0.12, 3.6, 0.12, 0.6, 2.7, 0); const v = new THREE.Mesh(new THREE.PlaneGeometry(1.8, 2.6), lona); v.position.set(-0.3, 2.6, 0.05); g.add(v); }
+  sc.add(g); return g;
+}
