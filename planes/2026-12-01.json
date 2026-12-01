@@ -1775,7 +1775,7 @@
     }
    ],
    "encargo": "fb1",
-   "omitir": false,
+   "omitir": true,
    "notas": "SOLO para bajar los videos reales de fb1 (se entrega como fb1). No publicar."
   },
   {
@@ -1847,7 +1847,7 @@
     }
    ],
    "encargo": "fb2",
-   "omitir": false,
+   "omitir": true,
    "notas": "SOLO para bajar los videos reales de fb2 (se entrega como fb2). No publicar."
   },
   {
@@ -1912,7 +1912,7 @@
     }
    ],
    "encargo": "fb3",
-   "omitir": false,
+   "omitir": true,
    "notas": "SOLO para bajar los videos reales de fb3 (se entrega como fb3). No publicar."
   },
   {
@@ -2123,7 +2123,7 @@
     }
    ],
    "encargo": "largo1",
-   "omitir": false,
+   "omitir": true,
    "notas": "SOLO para bajar los videos reales de largo1 (se entrega como largo1). No publicar."
   },
   {
@@ -2197,7 +2197,7 @@
     }
    ],
    "encargo": "fb1",
-   "omitir": false,
+   "omitir": true,
    "notas": "SOLO para bajar videos reales de fb1 (2.º intento). No publicar."
   },
   {
@@ -2273,7 +2273,7 @@
     }
    ],
    "encargo": "fb2",
-   "omitir": false,
+   "omitir": true,
    "notas": "SOLO para bajar videos reales de fb2 (2.º intento). No publicar."
   },
   {
@@ -2334,7 +2334,7 @@
     }
    ],
    "encargo": "fb3",
-   "omitir": false,
+   "omitir": true,
    "notas": "SOLO para bajar videos reales de fb3 (2.º intento). No publicar."
   },
   {
@@ -2446,7 +2446,7 @@
     }
    ],
    "encargo": "largo1",
-   "omitir": false,
+   "omitir": true,
    "notas": "SOLO para bajar videos reales de largo1 (2.º intento). No publicar."
   }
  ]
