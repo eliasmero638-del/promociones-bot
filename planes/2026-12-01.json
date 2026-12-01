@@ -4,6 +4,184 @@
  "notas": "Sin noticias mundiales (ningún encargo es noticia). fb1 La Joya ya se contó el 16-nov → reemplazado por el planeador de Gimli (tema propio). fb2 peste contada desde Waldemar Haffkine (encargo fb2). fb3 manuscrito Voynich y largo1 Shackleton/Endurance: temas propios (no había encargo de fb3 ni de largo, pero hay_largo=true). fb1b/fb2b/fb3b/largo1b: copias SOLO para volver a bajar los videos reales (el primer material llegó sin ningún video: el teléfono no estaba conectado); se entregan como fb1/fb2/fb3/largo1.",
  "videos": [
   {
+   "eid": "urg1",
+   "tipo": "fb",
+   "urgente": true,
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "articulo": "Muerte de Michael Caine (1-dic-2026)",
+   "fuente": "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/",
+   "nota": "Confirmado por RTÉ (IE), Deadline, Yahoo, LADbible, TV Guide UK, IBTimes UK, PinkNews, Univision, Reforma, NTN24, El Financiero, Primera Hora, ¡Hola!. Murió el martes 1 de diciembre por la mañana en su casa, rodeado de su familia (comunicado familiar). Causa no informada.",
+   "titulo_video": " ",
+   "titulo_youtube": "Murió Michael Caine, el legendario Alfred de Batman, a los 93 años",
+   "titulos_opciones": [
+    "Murió Michael Caine, el legendario Alfred de Batman, a los 93 años",
+    "ÚLTIMA HORA: muere Michael Caine, ganador de dos Óscar",
+    "Adiós a Alfred: el mundo despide a Michael Caine 🕊️",
+    "Murió en paz, en su casa, rodeado de su familia: adiós a Michael Caine",
+    "Más de 100 películas y 2 ÓSCAR: muere Michael Caine a los 93",
+    "Hollywood pierde a una leyenda: muere Sir Michael Caine"
+   ],
+   "descripcion_youtube": "Sir Michael Caine, ganador de dos premios Óscar y recordado como Alfred en la trilogía de Batman, murió este martes 1 de diciembre de 2026 a los 93 años, en su casa y rodeado de su familia, según confirmó su familia en un comunicado.\n#MichaelCaine #Batman #noticias #ridmer",
+   "etiquetas": [
+    "Michael Caine",
+    "Alfred",
+    "Batman",
+    "muere",
+    "noticias",
+    "Óscar",
+    "ridmer"
+   ],
+   "texto_facebook": "Muere Michael Caine, el legendario Alfred de Batman, a los 93 años 🕊️ Su familia confirmó que murió en paz esta mañana, en su casa. #MichaelCaine #Batman #Noticias",
+   "texto_tiktok": "Muere Michael Caine, el Alfred de Batman, a los 93 años 🕊️ #michaelcaine #batman #noticias #ridmer",
+   "miniatura": {
+    "img": 1,
+    "texto": "ADIÓS, MICHAEL CAINE"
+   },
+   "gancho": 1,
+   "musica": "epico",
+   "segmentos": [
+    {
+     "texto": "Murió Michael Caine, el Alfred de Batman.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=EXeTwQWrcwY",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Michael Caine",
+       "London Thames"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Tenía noventa y tres años.",
+     "escena": {
+      "tipo": "contador",
+      "n": 93,
+      "texto": "AÑOS",
+      "sub": "Michael Caine"
+     },
+     "short": true
+    },
+    {
+     "texto": "Su familia confirmó que murió en paz esta mañana, este martes, en su casa.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1 DE DICIEMBRE",
+      "sub": "Martes · 2026"
+     },
+     "short": true
+    },
+    {
+     "texto": "Estaba rodeado de su esposa Shakira, de sus hijos y de sus nietos.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Su familia dijo que se fue como él habría querido.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Murió en paz esta mañana, como él habría querido.",
+      "autor": "Familia de Michael Caine"
+     },
+     "short": true
+    },
+    {
+     "texto": "Nació en Londres en mil novecientos treinta y tres, con el nombre de Maurice Micklewhite.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Michael Caine",
+      "sub": "Maurice Micklewhite · 1933",
+      "img": 6
+     },
+     "short": true
+    },
+    {
+     "texto": "Hasta ahora no se ha informado la causa de su muerte.",
+     "escena": {
+      "tipo": "foto",
+      "img": 7
+     }
+    },
+    {
+     "texto": "Hizo más de cien películas en siete décadas de carrera.",
+     "escena": {
+      "tipo": "foto",
+      "img": 3
+     }
+    },
+    {
+     "texto": "Brilló en Zulú, Alfie y El trabajo en Italia.",
+     "escena": {
+      "tipo": "foto",
+      "img": 8
+     }
+    },
+    {
+     "texto": "Ganó dos premios Óscar, por Hannah y sus hermanas y Las normas de la casa de la sidra.",
+     "escena": {
+      "tipo": "linea_tiempo",
+      "hitos": [
+       [
+        "1986",
+        "Hannah y sus hermanas"
+       ],
+       [
+        "1999",
+        "Las normas de la casa de la sidra"
+       ],
+       [
+        "2026",
+        "Muere a los 93 años"
+       ]
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Y una nueva generación lo conoció como Alfred, el fiel mayordomo de Batman.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=EXeTwQWrcwY",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Michael Caine",
+       "London Thames"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "En dos mil veintitrés se retiró de la actuación, a los noventa años.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    },
+    {
+     "texto": "Su último protagónico fue The Great Escaper.",
+     "escena": {
+      "tipo": "foto",
+      "img": 5
+     }
+    },
+    {
+     "texto": "Descanse en paz, Sir Michael Caine. Comparte esta noticia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     },
+     "short": true,
+     "rotulo": "LEYENDA DEL CINE"
+    }
+   ]
+  },
+  {
    "eid": "fb1",
    "tipo": "fb",
    "hora_fb": "14:00",
