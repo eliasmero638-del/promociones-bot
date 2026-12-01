@@ -742,6 +742,11 @@ def comandos(tipo, chat, dato, raw):
             return tg.texto('Usa así: /cuentanueva TOKEN', chat)
         ok, msg = fb.conectar_nueva(partes[1].strip())
         tg.texto(('✅ Cuenta nueva conectada (borré tu mensaje):\n' if ok else '❌ ') + msg, chat)
+    elif cmd == '/tiktok':                      # 1-dic: enlace privado a los videos del respaldo para resubir a TikTok
+        if not cfg.get('tk_clave'):
+            import secrets as _s
+            C.save(tk_clave=_s.token_urlsafe(18)); cfg = C.get()
+        tg.texto(f"🎵 Videos para TikTok (no lo compartas): {cfg.get('web_url') or 'http://173.249.44.95'}/tk/{cfg['tk_clave']}/", chat)
     elif cmd == '/ytnuevo':                     # 25-nov: conecta el canal NUEVO de YouTube (aparte del viejo)
         import youtube as YT
         try:

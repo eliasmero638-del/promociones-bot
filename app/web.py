@@ -247,6 +247,8 @@ class H(BaseHTTPRequestHandler):
                 return self._send(200, json.dumps(d, ensure_ascii=False, default=str), 'application/json')
             except Exception as e:
                 return self._send(500, json.dumps({'error': str(e)[:200]}), 'application/json')
+        if self.path.startswith('/tk/'):
+            return self._tiktok()
         if self.path.startswith('/encargos/'):
             return self._encargos()
         if self.path.startswith('/material/'):
@@ -269,6 +271,36 @@ class H(BaseHTTPRequestHandler):
         if not os.path.exists(path):
             return self._send(404, 'Video borrado')
         return self._archivo(path, 'video/mp4')
+
+    def _tiktok(self):
+        """1-dic: videos del respaldo (los de Facebook en 3D) para resubirlos a TikTok desde la computadora del dueño.
+        Protegido con una clave que solo está en el servidor (el enlace llega por Telegram con /tiktok)."""
+        import html as _h, json as _j
+        clave = C.get().get('tk_clave')
+        m_ = re.match(r'^/tk/([A-Za-z0-9_-]{16,64})/?(lista\.json|[0-9]{8}_[0-9]{4}_[0-9]+\.mp4)?$', self.path.split('?')[0])
+        if not clave or not m_ or m_.group(1) != clave:
+            return self._send(404, 'No encontrado')
+        d = os.path.join(C.DATA, 'respaldo', 'fb')
+        vids = []
+        for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+            if f.endswith('.mp4'):
+                try:
+                    inf = _j.load(open(os.path.join(d, f[:-4] + '.json')))
+                except Exception:
+                    inf = {}
+                vids.append({'archivo': f, 'titulo': inf.get('title') or '', 'texto': inf.get('description') or '',
+                             'fecha': inf.get('created_time', '')[:10], 'seg': inf.get('length')})
+        if m_.group(2) == 'lista.json':
+            return self._send(200, _j.dumps(vids, ensure_ascii=False), 'application/json; charset=utf-8')
+        if m_.group(2):
+            p_ = os.path.join(d, m_.group(2))
+            if not os.path.exists(p_):
+                return self._send(404, 'No')
+            return self._archivo(p_, 'video/mp4', m_.group(2) if 'd=1' in self.path else None)
+        filas = ''.join(f'<li>{v["fecha"]} · {int(v["seg"] or 0)} s · <a href="{v["archivo"]}?d=1">{v["archivo"]}</a><br>'
+                        f'<b>{_h.escape(v["titulo"])}</b> {_h.escape(v["texto"][:200])}</li>' for v in vids)
+        return self._send(200, f'<html><head><meta charset="utf-8"><title>Videos para TikTok</title></head><body>'
+                               f'<h2>{len(vids)} videos para TikTok</h2><ol>{filas}</ol></body></html>')
 
     def _archivo(self, path, ctype, descarga=None):
         size = os.path.getsize(path)
