@@ -306,6 +306,13 @@ def producir(fecha, v):
     carpeta = os.path.join(F.DIR, jid)
     os.makedirs(carpeta, exist_ok=True)
     segs = [dict(s) for s in v['segmentos'] if str(s.get('texto', '')).strip()]
+    # 1-dic: las "copias" del plan (solo para bajar material) no son videos: no armar nada con un guion incompleto
+    largo_txt = len(' '.join(str(s['texto']) for s in segs))
+    minimo = {'fb': 450, 'short': 250, 'largo': 3000, 'tiktok': 600}.get(v.get('tipo'), 0)
+    if largo_txt < minimo or any('fragmento de video' in str(s['texto']).lower() for s in segs):
+        log('guion incompleto, no armo', eid, largo_txt, 'caracteres')
+        shutil.rmtree(carpeta, ignore_errors=True)
+        return False
     reales, usados = [], set()
     for i, s in enumerate(segs):
         s['img'] = _escena_img(s.get('escena'), carpeta_enc, carpeta, i, usados)
@@ -820,9 +827,9 @@ def modo_claude(fecha, plan):
             _en_curso.add(clave)                 # 13-nov: se marca como hecho solo AL TERMINAR (un reinicio ya no lo pierde)
             with _lock:
                 try:
-                    producir(fecha, v)
+                    hizo = producir(fecha, v)
                     hechos = F._leer(HECHOS, []); hechos.append(clave); F._guardar(HECHOS, hechos)
-                    for c in C.get()['chat_ids']:
+                    for c in (C.get()['chat_ids'] if hizo is not False else []):
                         tg._api('sendMessage', chat_id=c, text=f"ℹ️ Ridmer: Claude no entregó {v.get('eid')} a tiempo; lo armé automático.")
                 except Exception as e:
                     log('error produciendo', clave, e)
@@ -955,6 +962,9 @@ def _subir_youtube(jid, m):
     """11-nov: sube el Short/largo a YouTube con la API y lo deja programado a su hora."""
     import youtube as YT
     carpeta = os.path.join(F.DIR, jid)
+    if _omitido(jid) or 0 < (m.get('duracion') or 0) < {'short': 25, 'largo': 240}.get(m.get('entrega'), 0):
+        m['estado'] = 'omitido'; F._guardar(os.path.join(carpeta, 'meta.json'), m)
+        log('NO se sube a YouTube (omitido o muy corto)', jid, m.get('duracion')); return
     if not (m.get('titulo_youtube') or '').strip():
         m['titulo_youtube'] = _titulo_yt(m)
     try:

@@ -567,6 +567,20 @@ def publicar(jid, motivo='tú'):
     m = leer_meta(jid)
     if not m or m.get('estado') != 'pendiente':
         return False, 'ya estaba ' + (m or {}).get('estado', 'borrado')
+    # 1-dic: nunca publicar algo que el plan omitió, ni un video de historia demasiado corto (salieron de 20 s)
+    if m.get('motivo') == 'claude':
+        try:
+            import produccion as _P
+            omit = _P._omitido(jid)
+        except Exception:
+            omit = False
+        corto = 'video' in (m.get('archivos') or {}) and 0 < (m.get('duracion') or 0) < \
+            {'fb': 40, 'short': 25, 'largo': 240, 'tiktok': 40}.get(m.get('entrega'), 0)
+        if omit or corto:
+            m['estado'] = 'omitido' if omit else 'muy_corto'
+            _guardar(os.path.join(carpeta, 'meta.json'), m)
+            log('NO se publica', jid, m['estado'], m.get('duracion'))
+            return False, m['estado']
     m['estado'] = 'publicando'; _guardar(os.path.join(carpeta, 'meta.json'), m)
     if 'foto' in m['archivos']:
         ok, res = fb.publicar_foto(os.path.join(carpeta, m['archivos']['foto']), m.get('texto_facebook') or m['titulo_youtube'],
