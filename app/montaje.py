@@ -121,11 +121,11 @@ def _ass(palabras, W, H, titulo, path, por_linea=3, rotulos=None):
                 '\n'.join(ev) + '\n')
 
 
-def _mezcla(voz, D, hook_fin, salida):
+def _mezcla(voz, D, hook_fin, salida, intro=True):
     """Voz + música de suspenso bajita + golpe al inicio + subida antes de la intro."""
     ins = ['-i', voz, '-stream_loop', '-1', '-i', MUSICA,
            '-i', os.path.join(SFX, 'golpe_terror.mp3'), '-i', os.path.join(SFX, 'riser2.mp3')]
-    r_ini = max(0.0, hook_fin - 4.0)
+    r_ini = max(0.0, hook_fin - 4.0) if intro else D + 5      # sin intro: sin subida
     fc = (f"[0:a]aresample=48000,aformat=channel_layouts=stereo,apad=whole_dur={D:.2f}[v];"
           f"[1:a]atrim=0:{D:.2f},volume=0.13,afade=t=in:d=2,afade=t=out:st={max(0, D - 3):.2f}:d=3[m];"
           f"[2:a]volume=0.45[s1];"
@@ -134,7 +134,7 @@ def _mezcla(voz, D, hook_fin, salida):
     sh(['ffmpeg', '-y', '-v', 'error'] + ins + ['-filter_complex', fc, '-map', '[a]', '-ar', '48000', '-ac', '2', salida])
 
 
-def render(trabajo, voz, palabras, escenas, formato, titulo, hook_fin, salida, cola=0.6):
+def render(trabajo, voz, palabras, escenas, formato, titulo, hook_fin, salida, cola=0.6, intro=True):
     """escenas: [{'t0','t1','img'}] en segundos de la voz. Intro de Ridmer va después del gancho (hook_fin)."""
     W, H = FORMATOS[formato]
     trabajo, voz, salida = os.path.abspath(trabajo), os.path.abspath(voz), os.path.abspath(salida)
@@ -152,7 +152,7 @@ def render(trabajo, voz, palabras, escenas, formato, titulo, hook_fin, salida, c
     cuerpo = os.path.join(trabajo, f'cuerpo_{formato}.mp4')
     sh(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lista, '-c', 'copy', cuerpo])
     mezcla = os.path.join(trabajo, 'mezcla.wav')
-    _mezcla(voz, D, hook_fin, mezcla)
+    _mezcla(voz, D, hook_fin, mezcla, intro)
     ass = os.path.join(trabajo, f'subs_{formato}.ass')
     rot = []
     for i, e in enumerate(escenas):
@@ -161,6 +161,16 @@ def render(trabajo, voz, palabras, escenas, formato, titulo, hook_fin, salida, c
     _ass(palabras, W, H, titulo if formato == 'vertical' else '', ass, rotulos=rot)
     # cuerpo + audio + subtítulos, partido en gancho | intro | resto
     hf = min(max(hook_fin, 1.0), D - 1)
+    if not intro:                                           # 1-dic: Facebook/Shorts/TikTok sin intro
+        fc = (f"[0:v]subtitles='{ass}':fontsdir='{os.path.dirname(FUENTE)}',fps=30,format=yuv420p,setsar=1[v];"
+              f"[1:a]loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
+        sh(['ffmpeg', '-y', '-v', 'error', '-i', cuerpo, '-i', mezcla, '-filter_complex', fc, '-map', '[v]', '-map', '[a]',
+            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22', '-maxrate', '5M', '-bufsize', '10M', '-pix_fmt', 'yuv420p',
+            '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-t', f'{D:.3f}', salida])
+        for f_ in os.listdir(trabajo):
+            if f_.startswith(f'e_{formato}_'):
+                os.remove(os.path.join(trabajo, f_))
+        return salida
     if formato == 'vertical':
         vi = (f"[2:v]split[i1][i2];[i1]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=28:3,"
               f"eq=brightness=-0.3[ib];[i2]scale={W}:-2[if];[ib][if]overlay=0:(H-h)/2,fps=30,format=yuv420p,setsar=1[vi]")
