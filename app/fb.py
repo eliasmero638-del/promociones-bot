@@ -316,3 +316,29 @@ def publicar_historia(path, clave=None, es_foto=False):
     del HISTORIAS[:-10]
     print('[historia]', nombre, 'ok' if ok else 'FALLÓ', det, flush=True)
     return ok, det
+
+
+def borrar_una_vez(marca, ids, clave='ridmer', aviso=''):
+    """1-dic: borra publicaciones puntuales que pidió el dueño (una sola vez por marca) y avisa por Telegram."""
+    f = os.path.join(C.DATA, 'borrados_' + marca)
+    if os.path.exists(f):
+        return
+    pid, tok, nombre = pagina(clave)
+    if not tok:
+        return
+    res = []
+    for i in ids:
+        try:
+            r = requests.delete(f'{API}/{_v()}/{i}', params={'access_token': tok}, timeout=60).json()
+            res.append((i, bool(r.get('success')), (r.get('error') or {}).get('message', '')))
+        except Exception as e:
+            res.append((i, False, str(e)))
+    open(f, 'w').write(repr(res))
+    print(time.strftime('%H:%M:%S'), '[fb] borrados', res, flush=True)
+    try:
+        import tg
+        ok = sum(1 for _, b, _ in res if b)
+        tg.texto(f'🗑️ {aviso} en {nombre}: borré {ok} de {len(res)}.' +
+                 ''.join(f"\n❌ {i}: {m[:80]}" for i, b, m in res if not b))
+    except Exception:
+        pass
