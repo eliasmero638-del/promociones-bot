@@ -752,6 +752,13 @@
       "urgente": true,
       "omitir": true,
       "nota": "Duplicado: muerte de Warren Buffett ya publicada ayer como urg4 (plan 2026-12-01); igual que urg1/urg2."
+    },
+    {
+      "eid": "urg5",
+      "tipo": "fb",
+      "urgente": true,
+      "omitir": true,
+      "nota": "Duplicado: muerte de Warren Buffett ya publicada ayer como urg4 (plan 2026-12-01); igual que urg1/urg2."
     }
   ]
 }
