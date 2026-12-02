@@ -1,736 +1,743 @@
 {
- "fecha": "2026-12-02",
- "modo": "claude",
- "videos": [
-  {
-   "eid": "fb1",
-   "tipo": "fb",
-   "hora_fb": "14:00",
-   "articulo": "Vuelo 1549 de US Airways (Milagro del Hudson, 2009)",
-   "fuente": "https://es.wikipedia.org/wiki/Vuelo_1549_de_US_Airways",
-   "titulo_video": " ",
-   "titulo_youtube": "Los dos motores se apagaron sobre Nueva York 😱",
-   "titulos_opciones": [
-    "Los dos motores se apagaron sobre Nueva York 😱",
-    "Una bandada de GANSOS apagó los dos motores… y el piloto eligió el río",
-    "Aterrizó un avión en un RÍO helado con 155 personas a bordo",
-    "Tenía 208 SEGUNDOS para salvar a 155 personas",
-    "¿Se puede aterrizar un avión en un río? Este capitán lo hizo",
-    "El milagro del Hudson: nadie creía que sobrevivirían",
-    "Los pasajeros terminaron parados sobre las ALAS en medio del río"
-   ],
-   "descripcion_youtube": "15 de enero de 2009: un Airbus despega de Nueva York y una bandada de gansos apaga sus dos motores. Lo que hizo el capitán Sullenberger parecía imposible.\n#aviones #historiasreales #datoscuriosos #ridmer",
-   "etiquetas": [
-    "milagro del Hudson",
-    "vuelo 1549",
-    "Sully",
-    "aviones",
-    "historias reales",
-    "Ridmer"
-   ],
-   "texto_facebook": "Los dos motores se apagaron sobre Nueva York 😱 155 personas a bordo… y el capitán eligió el río. #HistoriasReales #Aviones #DatosCuriosos",
-   "texto_tiktok": "Una bandada de GANSOS apagó los dos motores 😱 155 personas a bordo y solo 208 segundos para decidir… el capitán eligió el río Hudson. #aviones #historiasreales #datoscuriosos #pilotos #nuevayork #ridmer",
-   "musica": "tension",
-   "miniatura": {
-    "texto": "MOTORES APAGADOS"
-   },
-   "gancho": 1,
-   "segmentos": [
+  "fecha": "2026-12-02",
+  "modo": "claude",
+  "videos": [
     {
-     "texto": "Los dos motores se apagaron sobre Nueva York.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "15 DE ENERO DE 2009",
-      "sub": "Nueva York"
-     }
+      "eid": "fb1",
+      "tipo": "fb",
+      "hora_fb": "14:00",
+      "articulo": "Vuelo 1549 de US Airways (Milagro del Hudson, 2009)",
+      "fuente": "https://es.wikipedia.org/wiki/Vuelo_1549_de_US_Airways",
+      "titulo_video": " ",
+      "titulo_youtube": "Los dos motores se apagaron sobre Nueva York 😱",
+      "titulos_opciones": [
+        "Los dos motores se apagaron sobre Nueva York 😱",
+        "Una bandada de GANSOS apagó los dos motores… y el piloto eligió el río",
+        "Aterrizó un avión en un RÍO helado con 155 personas a bordo",
+        "Tenía 208 SEGUNDOS para salvar a 155 personas",
+        "¿Se puede aterrizar un avión en un río? Este capitán lo hizo",
+        "El milagro del Hudson: nadie creía que sobrevivirían",
+        "Los pasajeros terminaron parados sobre las ALAS en medio del río"
+      ],
+      "descripcion_youtube": "15 de enero de 2009: un Airbus despega de Nueva York y una bandada de gansos apaga sus dos motores. Lo que hizo el capitán Sullenberger parecía imposible.\n#aviones #historiasreales #datoscuriosos #ridmer",
+      "etiquetas": [
+        "milagro del Hudson",
+        "vuelo 1549",
+        "Sully",
+        "aviones",
+        "historias reales",
+        "Ridmer"
+      ],
+      "texto_facebook": "Los dos motores se apagaron sobre Nueva York 😱 155 personas a bordo… y el capitán eligió el río. #HistoriasReales #Aviones #DatosCuriosos",
+      "texto_tiktok": "Una bandada de GANSOS apagó los dos motores 😱 155 personas a bordo y solo 208 segundos para decidir… el capitán eligió el río Hudson. #aviones #historiasreales #datoscuriosos #pilotos #nuevayork #ridmer",
+      "musica": "tension",
+      "miniatura": {
+        "texto": "MOTORES APAGADOS"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "Los dos motores se apagaron sobre Nueva York.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "15 DE ENERO DE 2009",
+            "sub": "Nueva York"
+          }
+        },
+        {
+          "texto": "Era enero de dos mil nueve. El vuelo mil quinientos cuarenta y nueve despegaba con ciento cincuenta y cinco personas.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "US Airways Flight 1549 N106US",
+              "US Airways Airbus A320"
+            ]
+          }
+        },
+        {
+          "texto": "A los tres minutos, una bandada de gansos chocó contra el avión.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "BANDADA DE GANSOS",
+            "sub": "3 minutos tras despegar"
+          }
+        },
+        {
+          "texto": "Las aves entraron a los dos motores… y los dos se apagaron.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Canada goose flock flying",
+              "Canada geese flight"
+            ]
+          }
+        },
+        {
+          "texto": "El capitán Chesley Sullenberger tenía segundos para decidir.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Chesley Sullenberger",
+              "Sully Sullenberger"
+            ]
+          }
+        },
+        {
+          "texto": "No alcanzaba a volver al aeropuerto. Tampoco a llegar a otro.",
+          "escena": {
+            "tipo": "mapa",
+            "lat": 40.78,
+            "lon": -73.96,
+            "lugar": "Río Hudson, Nueva York",
+            "km": 12
+          }
+        },
+        {
+          "texto": "Y dijo por radio: vamos a caer en el Hudson.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "“VAMOS A CAER EN EL HUDSON”",
+            "sub": "Cabina del vuelo 1549"
+          }
+        },
+        {
+          "texto": "Bajó planeando sobre el río helado.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=HpSrMw98R00",
+            "desde": 20,
+            "dur": 6,
+            "buscar_video": [
+              "Hudson River plane landing",
+              "US Airways 1549"
+            ]
+          }
+        },
+        {
+          "texto": "Tocó el agua… y el avión quedó flotando.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=DaPr816z_xI",
+            "desde": 15,
+            "dur": 6,
+            "buscar_video": [
+              "US Airways 1549 Hudson"
+            ]
+          }
+        },
+        {
+          "texto": "Los pasajeros salieron y se pararon sobre las alas, en el agua helada.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "SOBRE LAS ALAS",
+            "sub": "Río Hudson"
+          }
+        },
+        {
+          "texto": "En minutos llegaron los ferris a rescatarlos.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=PS2OabfoA2g",
+            "desde": 30,
+            "dur": 6,
+            "buscar_video": [
+              "Miracle on the Hudson rescue"
+            ]
+          }
+        },
+        {
+          "texto": "Sobrevivieron los ciento cincuenta y cinco. Del choque al agua pasaron solo doscientos ocho segundos.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "US Airways Flight 1549 Hudson River",
+              "Miracle on the Hudson"
+            ]
+          }
+        },
+        {
+          "texto": "Lo llamaron el milagro del Hudson. Comparte esta historia y sigue a Ridmer para más.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "US Airways Flight 1549 wreckage",
+              "Flight 1549 Carolinas Aviation Museum"
+            ]
+          }
+        }
+      ]
     },
     {
-     "texto": "Era enero de dos mil nueve. El vuelo mil quinientos cuarenta y nueve despegaba con ciento cincuenta y cinco personas.",
-     "escena": {
+      "eid": "fb1s",
+      "tipo": "short",
+      "encargo": "fb1",
+      "hora_youtube": "14:00",
+      "articulo": "Vuelo 1549 de US Airways (Milagro del Hudson, 2009)",
+      "fuente": "https://es.wikipedia.org/wiki/Vuelo_1549_de_US_Airways",
+      "titulo_video": " ",
+      "titulo_youtube": "Los dos motores se apagaron sobre Nueva York #shorts",
+      "titulos_opciones": [
+        "Los dos motores se apagaron sobre Nueva York 😱",
+        "Una bandada de GANSOS apagó los dos motores… y el piloto eligió el río",
+        "Aterrizó un avión en un RÍO helado con 155 personas a bordo",
+        "Tenía 208 SEGUNDOS para salvar a 155 personas",
+        "¿Se puede aterrizar un avión en un río? Este capitán lo hizo",
+        "El milagro del Hudson: nadie creía que sobrevivirían",
+        "Los pasajeros terminaron parados sobre las ALAS en medio del río"
+      ],
+      "descripcion_youtube": "El milagro del Hudson, 2009.\n#aviones #shorts #historiasreales #ridmer",
+      "etiquetas": [
+        "milagro del Hudson",
+        "aviones",
+        "shorts",
+        "Ridmer"
+      ],
+      "musica": "tension",
+      "miniatura": {
+        "texto": "MOTORES APAGADOS"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "Los dos motores se apagaron sobre Nueva York.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "15 DE ENERO DE 2009",
+            "sub": "Nueva York"
+          }
+        },
+        {
+          "texto": "Una bandada de gansos entró en los motores del vuelo mil quinientos cuarenta y nueve.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Canada goose flock flying"
+            ]
+          }
+        },
+        {
+          "texto": "Ciento cincuenta y cinco personas a bordo.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "US Airways Flight 1549 N106US"
+            ]
+          }
+        },
+        {
+          "texto": "El capitán Sullenberger no llegaba a ningún aeropuerto.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Chesley Sullenberger"
+            ]
+          }
+        },
+        {
+          "texto": "Así que bajó planeando sobre el río Hudson.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=HpSrMw98R00",
+            "desde": 20,
+            "dur": 6,
+            "buscar_video": [
+              "Hudson River plane landing"
+            ]
+          }
+        },
+        {
+          "texto": "Tocó el agua… y el avión flotó.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=DaPr816z_xI",
+            "desde": 15,
+            "dur": 6,
+            "buscar_video": [
+              "US Airways 1549 Hudson"
+            ]
+          }
+        },
+        {
+          "texto": "Todos salieron a las alas y los ferris los rescataron.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "SOBRE LAS ALAS",
+            "sub": "Río Hudson"
+          }
+        },
+        {
+          "texto": "Sobrevivieron los ciento cincuenta y cinco. Sígueme en Ridmer para más.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "US Airways Flight 1549 Hudson River"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eid": "fb2",
+      "tipo": "fb",
+      "hora_fb": "18:30",
+      "articulo": "Piedras navegantes de Racetrack Playa (Valle de la Muerte)",
+      "fuente": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+      "titulo_video": " ",
+      "titulo_youtube": "Estas rocas se MUEVEN SOLAS en el desierto 😱",
+      "titulos_opciones": [
+        "Estas rocas se MUEVEN SOLAS en el desierto 😱",
+        "Rocas de 320 KILOS que caminan solas: el misterio del Valle de la Muerte",
+        "Nadie las había visto moverse… hasta que les pusieron GPS",
+        "70 años de misterio: ¿quién mueve las piedras del Valle de la Muerte?",
+        "Dejan huellas de cientos de metros… y NADIE las empuja",
+        "Dos primos esperaron 2 AÑOS para verlas moverse",
+        "El misterio de las piedras viajeras por fin tiene respuesta"
+      ],
+      "descripcion_youtube": "En un lago seco del Valle de la Muerte hay rocas de hasta 320 kilos que se mueven solas y dejan huellas larguísimas. Durante décadas nadie supo cómo.\n#misterio #datoscuriosos #ciencia #ridmer",
+      "etiquetas": [
+        "piedras que se mueven",
+        "Valle de la Muerte",
+        "Racetrack Playa",
+        "misterio",
+        "ciencia",
+        "Ridmer"
+      ],
+      "texto_facebook": "Estas rocas se MUEVEN SOLAS en el desierto 😱 Algunas pesan 320 kilos… y nadie las había visto moverse. #Misterio #DatosCuriosos #Ciencia",
+      "texto_tiktok": "Estas rocas se MUEVEN SOLAS en el desierto 😱 Pesan hasta 320 kilos y dejan huellas de cientos de metros. Durante décadas nadie supo por qué… hasta que les pusieron GPS. #misterio #datoscuriosos #ciencia #valledelamuerte #ridmer",
+      "musica": "misterio",
+      "miniatura": {
+        "texto": "SE MUEVEN SOLAS"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "Estas rocas se mueven solas en el desierto.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "VALLE DE LA MUERTE",
+            "sub": "California, EE. UU."
+          }
+        },
+        {
+          "texto": "Valle de la Muerte, California. Un lago seco llamado Racetrack Playa.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=6D_w1I_IHW0",
+            "desde": 30,
+            "dur": 6,
+            "buscar_video": [
+              "Racetrack Playa",
+              "Death Valley"
+            ]
+          }
+        },
+        {
+          "texto": "Ahí hay cientos de piedras… y detrás de cada una, un surco larguísimo.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Racetrack Playa sailing stone",
+              "Racetrack Playa moving rock"
+            ]
+          }
+        },
+        {
+          "texto": "Algunas pesan hasta trescientos veinte kilos.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Racetrack Playa rock trail",
+              "Sailing stones Death Valley"
+            ]
+          }
+        },
+        {
+          "texto": "Pero nadie las había visto moverse jamás.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=u1hoiHvOeGc",
+            "desde": 40,
+            "dur": 6,
+            "buscar_video": [
+              "Racetrack Playa rocks"
+            ]
+          }
+        },
+        {
+          "texto": "Desde los años cuarenta se hablaba de vientos huracanados, remolinos… o algas resbalosas.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Racetrack Playa Death Valley",
+              "Racetrack Playa trails"
+            ]
+          }
+        },
+        {
+          "texto": "En dos mil once, dos primos, Richard y James Norris, pusieron GPS dentro de quince piedras.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "2011",
+            "sub": "15 piedras con GPS"
+          }
+        },
+        {
+          "texto": "Y esperaron. Más de dos años.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Racetrack Playa",
+              "Racetrack Playa panorama"
+            ]
+          }
+        },
+        {
+          "texto": "En diciembre de dos mil trece, por fin, las vieron moverse.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=iu8vnVz5cYQ",
+            "desde": 20,
+            "dur": 6,
+            "buscar_video": [
+              "sailing stones moving"
+            ]
+          }
+        },
+        {
+          "texto": "El secreto era el hielo: una capa de pocos milímetros que se forma de noche sobre el agua.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "HIELO DE 5 MILÍMETROS",
+            "sub": "La explicación"
+          }
+        },
+        {
+          "texto": "Con el sol se rompe en placas, y un viento suave las empuja contra las rocas.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "VIENTO SUAVE",
+            "sub": "Placas de hielo"
+          }
+        },
+        {
+          "texto": "Así avanzan, hasta seis metros por minuto.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=iu8vnVz5cYQ",
+            "desde": 45,
+            "dur": 6,
+            "buscar_video": [
+              "sailing stones ice"
+            ]
+          }
+        },
+        {
+          "texto": "Un misterio de setenta años resuelto con hielo. Comparte esta historia y sigue a Ridmer.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Racetrack Playa sailing stone trail",
+              "Racetrack Playa"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eid": "fb2s",
+      "tipo": "short",
+      "encargo": "fb2",
+      "hora_youtube": "19:00",
+      "articulo": "Piedras navegantes de Racetrack Playa (Valle de la Muerte)",
+      "fuente": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
+      "titulo_video": " ",
+      "titulo_youtube": "Estas rocas se MUEVEN SOLAS en el desierto #shorts",
+      "titulos_opciones": [
+        "Estas rocas se MUEVEN SOLAS en el desierto 😱",
+        "Rocas de 320 KILOS que caminan solas: el misterio del Valle de la Muerte",
+        "Nadie las había visto moverse… hasta que les pusieron GPS",
+        "70 años de misterio: ¿quién mueve las piedras del Valle de la Muerte?",
+        "Dejan huellas de cientos de metros… y NADIE las empuja",
+        "Dos primos esperaron 2 AÑOS para verlas moverse",
+        "El misterio de las piedras viajeras por fin tiene respuesta"
+      ],
+      "descripcion_youtube": "Las piedras viajeras del Valle de la Muerte.\n#misterio #shorts #ciencia #ridmer",
+      "etiquetas": [
+        "piedras que se mueven",
+        "misterio",
+        "shorts",
+        "Ridmer"
+      ],
+      "musica": "misterio",
+      "miniatura": {
+        "texto": "SE MUEVEN SOLAS"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "Estas rocas se mueven solas en el desierto.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "VALLE DE LA MUERTE",
+            "sub": "California"
+          }
+        },
+        {
+          "texto": "Pesan hasta trescientos veinte kilos y dejan surcos larguísimos.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Racetrack Playa sailing stone"
+            ]
+          }
+        },
+        {
+          "texto": "Durante décadas nadie las vio moverse, ni de día ni de noche.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=u1hoiHvOeGc",
+            "desde": 40,
+            "dur": 6,
+            "buscar_video": [
+              "Racetrack Playa rocks"
+            ]
+          }
+        },
+        {
+          "texto": "Hasta que dos primos les pusieron GPS… y esperaron dos años.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "2011",
+            "sub": "15 piedras con GPS"
+          }
+        },
+        {
+          "texto": "El secreto: una capa finísima de hielo que se rompe con el sol.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "HIELO DE 5 MILÍMETROS",
+            "sub": "La explicación"
+          }
+        },
+        {
+          "texto": "Un viento suave empuja las placas… y las placas empujan las rocas.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=iu8vnVz5cYQ",
+            "desde": 20,
+            "dur": 6,
+            "buscar_video": [
+              "sailing stones moving"
+            ]
+          }
+        },
+        {
+          "texto": "Así avanzan hasta seis metros por minuto. Misterio resuelto. Sígueme en Ridmer para más.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Racetrack Playa rock trail"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eid": "fb3",
+      "tipo": "fb",
+      "hora_fb": "21:00",
+      "articulo": "Mauro Prosperi (perdido en el Sahara, 1994)",
+      "fuente": "https://www.24horas.cl/noticiasbbc/bebi-orina-y-sangre-de-murcielago-para-sobrevivir-1512543",
+      "titulo_video": " ",
+      "titulo_youtube": "Se perdió NUEVE DÍAS en el Sahara… y sobrevivió 😱",
+      "titulos_opciones": [
+        "Se perdió NUEVE DÍAS en el Sahara… y sobrevivió 😱",
+        "Una tormenta de arena lo dejó solo en el desierto más grande del mundo",
+        "Corría una maratón en el Sahara… y apareció en OTRO PAÍS",
+        "Comió murciélagos para sobrevivir en el desierto",
+        "Perdió 16 KILOS en nueve días perdido en el Sahara",
+        "Un helicóptero pasó a su lado… y NO LO VIO",
+        "Lo dieron por perdido… y volvió a correr la misma carrera"
+      ],
+      "descripcion_youtube": "1994: el italiano Mauro Prosperi corre la Maratón de las Arenas en el Sahara. Una tormenta de arena lo deja solo en medio de las dunas.\n#supervivencia #historiasreales #datoscuriosos #ridmer",
+      "etiquetas": [
+        "Mauro Prosperi",
+        "Sahara",
+        "supervivencia",
+        "Maratón de las Arenas",
+        "historias reales",
+        "Ridmer"
+      ],
+      "texto_facebook": "Se perdió NUEVE DÍAS en el Sahara… y sobrevivió 😱 Una tormenta de arena lo dejó solo en medio de las dunas. #HistoriasReales #Supervivencia #DatosCuriosos",
+      "texto_tiktok": "Se perdió NUEVE DÍAS en el Sahara 😱 Una tormenta de arena lo separó de la carrera, un helicóptero pasó y no lo vio… y apareció en otro país. #supervivencia #historiasreales #sahara #datoscuriosos #ridmer",
+      "musica": "epico",
+      "miniatura": {
+        "texto": "9 DÍAS PERDIDO"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "Se perdió nueve días en el Sahara.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "ABRIL DE 1994",
+            "sub": "Desierto del Sahara"
+          }
+        },
+        {
+          "texto": "Marruecos, mil novecientos noventa y cuatro. El italiano Mauro Prosperi corre la Maratón de las Arenas.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=95rdqt0tR8E",
+            "desde": 60,
+            "dur": 6,
+            "buscar_video": [
+              "Sahara desert runners",
+              "Marathon des Sables"
+            ]
+          }
+        },
+        {
+          "texto": "Son doscientos cincuenta kilómetros a pie por el desierto.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Marathon des Sables",
+              "Erg Chebbi dunes"
+            ]
+          }
+        },
+        {
+          "texto": "El cuarto día llegó una tormenta de arena. Duró ocho horas.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=APIqi9BSzzY",
+            "desde": 90,
+            "dur": 6,
+            "buscar_video": [
+              "sandstorm desert",
+              "Sahara sandstorm"
+            ]
+          }
+        },
+        {
+          "texto": "Cuando pasó, no había camino ni corredores. Solo dunas.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "SOLO EN LAS DUNAS",
+            "sub": "Día 4"
+          }
+        },
+        {
+          "texto": "Le quedaba media botella de agua.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Sahara desert dunes Morocco",
+              "Erg Chigaga"
+            ]
+          }
+        },
+        {
+          "texto": "Un helicóptero de rescate pasó cerca… y no lo vio.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "NO LO VIERON",
+            "sub": "Helicóptero de búsqueda"
+          }
+        },
+        {
+          "texto": "Se refugió en un pequeño santuario en el desierto, y ahí comió murciélagos crudos.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "UN SANTUARIO EN LA ARENA",
+            "sub": "Para resistir"
+          }
+        },
+        {
+          "texto": "Luego caminó días guiándose por las nubes, comiendo lagartijas y serpientes.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Sahara desert dunes",
+              "Sahara desert walk"
+            ]
+          }
+        },
+        {
+          "texto": "Al octavo día encontró un pequeño oasis.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Sahara oasis",
+              "oasis Algeria"
+            ]
+          }
+        },
+        {
+          "texto": "Al noveno, una pastora lo vio y avisó a su campamento.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Sahara nomads camp",
+              "Sahrawi tents"
+            ]
+          }
+        },
+        {
+          "texto": "Estaba en Argelia, a casi trescientos kilómetros de la carrera. Había perdido dieciséis kilos.",
+          "escena": {
+            "tipo": "mapa",
+            "lat": 27.67,
+            "lon": -8.14,
+            "lugar": "Tinduf, Argelia",
+            "km": 30
+          }
+        },
+        {
+          "texto": "Cuatro años después volvió a correr esa maratón. Comparte esta historia y sigue a Ridmer.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=wtlLkExkX3k",
+            "desde": 30,
+            "dur": 6,
+            "buscar_video": [
+              "Marathon des Sables",
+              "desert running"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eid": "fb1f",
       "tipo": "foto",
-      "buscar": [
-       "US Airways Flight 1549 N106US",
-       "US Airways Airbus A320"
-      ]
-     }
+      "omitir": true,
+      "hora_foto": "15:30",
+      "titulo_youtube": "Una bandada de gansos apagó los dos motores… y el capitán eligió el río",
+      "texto_foto": "Los dos motores se apagaron sobre Nueva York 😱\n\n15 de enero de 2009. El vuelo 1549 de US Airways acababa de despegar del aeropuerto de LaGuardia con 155 personas a bordo. A los tres minutos, una bandada de gansos chocó contra el avión. Las aves entraron en las turbinas… y los dos motores se apagaron.\n\nEl capitán Chesley Sullenberger tenía apenas segundos para decidir. No alcanzaba a volver a LaGuardia ni a llegar a otro aeropuerto. Entonces dijo por radio una frase que nadie olvidaría: “Vamos a caer en el Hudson”.\n\nBajó planeando sobre el río helado, tocó el agua y el avión quedó flotando. Los pasajeros salieron por las puertas y se pararon sobre las alas mientras los ferris llegaban a rescatarlos.\n\nDel choque con las aves al agua pasaron solo 208 segundos. Sobrevivieron los 155.\n\n¿Tú habrías confiado en aterrizar en un río?\n#HistoriasReales #Aviones #DatosCuriosos"
     },
     {
-     "texto": "A los tres minutos, una bandada de gansos chocó contra el avión.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "BANDADA DE GANSOS",
-      "sub": "3 minutos tras despegar"
-     }
-    },
-    {
-     "texto": "Las aves entraron a los dos motores… y los dos se apagaron.",
-     "escena": {
+      "eid": "fb2f",
       "tipo": "foto",
-      "buscar": [
-       "Canada goose flock flying",
-       "Canada geese flight"
-      ]
-     }
+      "omitir": true,
+      "hora_foto": "20:00",
+      "titulo_youtube": "Se perdió nueve días en el Sahara… y apareció en otro país",
+      "texto_foto": "Se perdió nueve días en el Sahara… y sobrevivió 😱\n\nAbril de 1994. El italiano Mauro Prosperi corría la Maratón de las Arenas: 250 kilómetros a pie por el desierto de Marruecos. El cuarto día llegó una tormenta de arena que duró ocho horas. Cuando terminó, no había camino ni corredores. Solo dunas. Y media botella de agua.\n\nUn helicóptero de búsqueda pasó cerca y no lo vio. Se refugió en un pequeño santuario en medio de la arena y ahí comió murciélagos crudos para resistir. Después caminó días guiándose por las nubes, comiendo lagartijas y serpientes.\n\nAl octavo día encontró un pequeño oasis. Al noveno, una pastora lo vio y avisó a su campamento. Estaba en Argelia, a casi 300 kilómetros de la carrera, y había perdido 16 kilos.\n\nCuatro años después volvió a correr esa misma maratón.\n\n¿Tú habrías vuelto al desierto?\n#HistoriasReales #Supervivencia #DatosCuriosos"
     },
     {
-     "texto": "El capitán Chesley Sullenberger tenía segundos para decidir.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Chesley Sullenberger",
-       "Sully Sullenberger"
-      ]
-     }
+      "eid": "urg1",
+      "tipo": "fb",
+      "urgente": true,
+      "omitir": true,
+      "nota": "Duplicado: muerte de Warren Buffett ya publicada ayer como urg4 (plan 2026-12-01)."
     },
     {
-     "texto": "No alcanzaba a volver al aeropuerto. Tampoco a llegar a otro.",
-     "escena": {
-      "tipo": "mapa",
-      "lat": 40.78,
-      "lon": -73.96,
-      "lugar": "Río Hudson, Nueva York",
-      "km": 12
-     }
-    },
-    {
-     "texto": "Y dijo por radio: vamos a caer en el Hudson.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "“VAMOS A CAER EN EL HUDSON”",
-      "sub": "Cabina del vuelo 1549"
-     }
-    },
-    {
-     "texto": "Bajó planeando sobre el río helado.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=HpSrMw98R00",
-      "desde": 20,
-      "dur": 6,
-      "buscar_video": [
-       "Hudson River plane landing",
-       "US Airways 1549"
-      ]
-     }
-    },
-    {
-     "texto": "Tocó el agua… y el avión quedó flotando.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=DaPr816z_xI",
-      "desde": 15,
-      "dur": 6,
-      "buscar_video": [
-       "US Airways 1549 Hudson"
-      ]
-     }
-    },
-    {
-     "texto": "Los pasajeros salieron y se pararon sobre las alas, en el agua helada.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "SOBRE LAS ALAS",
-      "sub": "Río Hudson"
-     }
-    },
-    {
-     "texto": "En minutos llegaron los ferris a rescatarlos.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=PS2OabfoA2g",
-      "desde": 30,
-      "dur": 6,
-      "buscar_video": [
-       "Miracle on the Hudson rescue"
-      ]
-     }
-    },
-    {
-     "texto": "Sobrevivieron los ciento cincuenta y cinco. Del choque al agua pasaron solo doscientos ocho segundos.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "US Airways Flight 1549 Hudson River",
-       "Miracle on the Hudson"
-      ]
-     }
-    },
-    {
-     "texto": "Lo llamaron el milagro del Hudson. Comparte esta historia y sigue a Ridmer para más.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "US Airways Flight 1549 wreckage",
-       "Flight 1549 Carolinas Aviation Museum"
-      ]
-     }
+      "eid": "urg2",
+      "tipo": "fb",
+      "urgente": true,
+      "omitir": true,
+      "nota": "Duplicado: muerte de Warren Buffett ya publicada ayer como urg4 (plan 2026-12-01); igual que urg1."
     }
-   ]
-  },
-  {
-   "eid": "fb1s",
-   "tipo": "short",
-   "encargo": "fb1",
-   "hora_youtube": "14:00",
-   "articulo": "Vuelo 1549 de US Airways (Milagro del Hudson, 2009)",
-   "fuente": "https://es.wikipedia.org/wiki/Vuelo_1549_de_US_Airways",
-   "titulo_video": " ",
-   "titulo_youtube": "Los dos motores se apagaron sobre Nueva York #shorts",
-   "titulos_opciones": [
-    "Los dos motores se apagaron sobre Nueva York 😱",
-    "Una bandada de GANSOS apagó los dos motores… y el piloto eligió el río",
-    "Aterrizó un avión en un RÍO helado con 155 personas a bordo",
-    "Tenía 208 SEGUNDOS para salvar a 155 personas",
-    "¿Se puede aterrizar un avión en un río? Este capitán lo hizo",
-    "El milagro del Hudson: nadie creía que sobrevivirían",
-    "Los pasajeros terminaron parados sobre las ALAS en medio del río"
-   ],
-   "descripcion_youtube": "El milagro del Hudson, 2009.\n#aviones #shorts #historiasreales #ridmer",
-   "etiquetas": [
-    "milagro del Hudson",
-    "aviones",
-    "shorts",
-    "Ridmer"
-   ],
-   "musica": "tension",
-   "miniatura": {
-    "texto": "MOTORES APAGADOS"
-   },
-   "gancho": 1,
-   "segmentos": [
-    {
-     "texto": "Los dos motores se apagaron sobre Nueva York.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "15 DE ENERO DE 2009",
-      "sub": "Nueva York"
-     }
-    },
-    {
-     "texto": "Una bandada de gansos entró en los motores del vuelo mil quinientos cuarenta y nueve.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Canada goose flock flying"
-      ]
-     }
-    },
-    {
-     "texto": "Ciento cincuenta y cinco personas a bordo.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "US Airways Flight 1549 N106US"
-      ]
-     }
-    },
-    {
-     "texto": "El capitán Sullenberger no llegaba a ningún aeropuerto.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Chesley Sullenberger"
-      ]
-     }
-    },
-    {
-     "texto": "Así que bajó planeando sobre el río Hudson.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=HpSrMw98R00",
-      "desde": 20,
-      "dur": 6,
-      "buscar_video": [
-       "Hudson River plane landing"
-      ]
-     }
-    },
-    {
-     "texto": "Tocó el agua… y el avión flotó.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=DaPr816z_xI",
-      "desde": 15,
-      "dur": 6,
-      "buscar_video": [
-       "US Airways 1549 Hudson"
-      ]
-     }
-    },
-    {
-     "texto": "Todos salieron a las alas y los ferris los rescataron.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "SOBRE LAS ALAS",
-      "sub": "Río Hudson"
-     }
-    },
-    {
-     "texto": "Sobrevivieron los ciento cincuenta y cinco. Sígueme en Ridmer para más.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "US Airways Flight 1549 Hudson River"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "eid": "fb2",
-   "tipo": "fb",
-   "hora_fb": "18:30",
-   "articulo": "Piedras navegantes de Racetrack Playa (Valle de la Muerte)",
-   "fuente": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
-   "titulo_video": " ",
-   "titulo_youtube": "Estas rocas se MUEVEN SOLAS en el desierto 😱",
-   "titulos_opciones": [
-    "Estas rocas se MUEVEN SOLAS en el desierto 😱",
-    "Rocas de 320 KILOS que caminan solas: el misterio del Valle de la Muerte",
-    "Nadie las había visto moverse… hasta que les pusieron GPS",
-    "70 años de misterio: ¿quién mueve las piedras del Valle de la Muerte?",
-    "Dejan huellas de cientos de metros… y NADIE las empuja",
-    "Dos primos esperaron 2 AÑOS para verlas moverse",
-    "El misterio de las piedras viajeras por fin tiene respuesta"
-   ],
-   "descripcion_youtube": "En un lago seco del Valle de la Muerte hay rocas de hasta 320 kilos que se mueven solas y dejan huellas larguísimas. Durante décadas nadie supo cómo.\n#misterio #datoscuriosos #ciencia #ridmer",
-   "etiquetas": [
-    "piedras que se mueven",
-    "Valle de la Muerte",
-    "Racetrack Playa",
-    "misterio",
-    "ciencia",
-    "Ridmer"
-   ],
-   "texto_facebook": "Estas rocas se MUEVEN SOLAS en el desierto 😱 Algunas pesan 320 kilos… y nadie las había visto moverse. #Misterio #DatosCuriosos #Ciencia",
-   "texto_tiktok": "Estas rocas se MUEVEN SOLAS en el desierto 😱 Pesan hasta 320 kilos y dejan huellas de cientos de metros. Durante décadas nadie supo por qué… hasta que les pusieron GPS. #misterio #datoscuriosos #ciencia #valledelamuerte #ridmer",
-   "musica": "misterio",
-   "miniatura": {
-    "texto": "SE MUEVEN SOLAS"
-   },
-   "gancho": 1,
-   "segmentos": [
-    {
-     "texto": "Estas rocas se mueven solas en el desierto.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "VALLE DE LA MUERTE",
-      "sub": "California, EE. UU."
-     }
-    },
-    {
-     "texto": "Valle de la Muerte, California. Un lago seco llamado Racetrack Playa.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=6D_w1I_IHW0",
-      "desde": 30,
-      "dur": 6,
-      "buscar_video": [
-       "Racetrack Playa",
-       "Death Valley"
-      ]
-     }
-    },
-    {
-     "texto": "Ahí hay cientos de piedras… y detrás de cada una, un surco larguísimo.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Racetrack Playa sailing stone",
-       "Racetrack Playa moving rock"
-      ]
-     }
-    },
-    {
-     "texto": "Algunas pesan hasta trescientos veinte kilos.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Racetrack Playa rock trail",
-       "Sailing stones Death Valley"
-      ]
-     }
-    },
-    {
-     "texto": "Pero nadie las había visto moverse jamás.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=u1hoiHvOeGc",
-      "desde": 40,
-      "dur": 6,
-      "buscar_video": [
-       "Racetrack Playa rocks"
-      ]
-     }
-    },
-    {
-     "texto": "Desde los años cuarenta se hablaba de vientos huracanados, remolinos… o algas resbalosas.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Racetrack Playa Death Valley",
-       "Racetrack Playa trails"
-      ]
-     }
-    },
-    {
-     "texto": "En dos mil once, dos primos, Richard y James Norris, pusieron GPS dentro de quince piedras.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "2011",
-      "sub": "15 piedras con GPS"
-     }
-    },
-    {
-     "texto": "Y esperaron. Más de dos años.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Racetrack Playa",
-       "Racetrack Playa panorama"
-      ]
-     }
-    },
-    {
-     "texto": "En diciembre de dos mil trece, por fin, las vieron moverse.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=iu8vnVz5cYQ",
-      "desde": 20,
-      "dur": 6,
-      "buscar_video": [
-       "sailing stones moving"
-      ]
-     }
-    },
-    {
-     "texto": "El secreto era el hielo: una capa de pocos milímetros que se forma de noche sobre el agua.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "HIELO DE 5 MILÍMETROS",
-      "sub": "La explicación"
-     }
-    },
-    {
-     "texto": "Con el sol se rompe en placas, y un viento suave las empuja contra las rocas.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "VIENTO SUAVE",
-      "sub": "Placas de hielo"
-     }
-    },
-    {
-     "texto": "Así avanzan, hasta seis metros por minuto.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=iu8vnVz5cYQ",
-      "desde": 45,
-      "dur": 6,
-      "buscar_video": [
-       "sailing stones ice"
-      ]
-     }
-    },
-    {
-     "texto": "Un misterio de setenta años resuelto con hielo. Comparte esta historia y sigue a Ridmer.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Racetrack Playa sailing stone trail",
-       "Racetrack Playa"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "eid": "fb2s",
-   "tipo": "short",
-   "encargo": "fb2",
-   "hora_youtube": "19:00",
-   "articulo": "Piedras navegantes de Racetrack Playa (Valle de la Muerte)",
-   "fuente": "https://scripps.ucsd.edu/news/mystery-solved-sailing-stones-death-valley-seen-action-first-time",
-   "titulo_video": " ",
-   "titulo_youtube": "Estas rocas se MUEVEN SOLAS en el desierto #shorts",
-   "titulos_opciones": [
-    "Estas rocas se MUEVEN SOLAS en el desierto 😱",
-    "Rocas de 320 KILOS que caminan solas: el misterio del Valle de la Muerte",
-    "Nadie las había visto moverse… hasta que les pusieron GPS",
-    "70 años de misterio: ¿quién mueve las piedras del Valle de la Muerte?",
-    "Dejan huellas de cientos de metros… y NADIE las empuja",
-    "Dos primos esperaron 2 AÑOS para verlas moverse",
-    "El misterio de las piedras viajeras por fin tiene respuesta"
-   ],
-   "descripcion_youtube": "Las piedras viajeras del Valle de la Muerte.\n#misterio #shorts #ciencia #ridmer",
-   "etiquetas": [
-    "piedras que se mueven",
-    "misterio",
-    "shorts",
-    "Ridmer"
-   ],
-   "musica": "misterio",
-   "miniatura": {
-    "texto": "SE MUEVEN SOLAS"
-   },
-   "gancho": 1,
-   "segmentos": [
-    {
-     "texto": "Estas rocas se mueven solas en el desierto.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "VALLE DE LA MUERTE",
-      "sub": "California"
-     }
-    },
-    {
-     "texto": "Pesan hasta trescientos veinte kilos y dejan surcos larguísimos.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Racetrack Playa sailing stone"
-      ]
-     }
-    },
-    {
-     "texto": "Durante décadas nadie las vio moverse, ni de día ni de noche.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=u1hoiHvOeGc",
-      "desde": 40,
-      "dur": 6,
-      "buscar_video": [
-       "Racetrack Playa rocks"
-      ]
-     }
-    },
-    {
-     "texto": "Hasta que dos primos les pusieron GPS… y esperaron dos años.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "2011",
-      "sub": "15 piedras con GPS"
-     }
-    },
-    {
-     "texto": "El secreto: una capa finísima de hielo que se rompe con el sol.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "HIELO DE 5 MILÍMETROS",
-      "sub": "La explicación"
-     }
-    },
-    {
-     "texto": "Un viento suave empuja las placas… y las placas empujan las rocas.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=iu8vnVz5cYQ",
-      "desde": 20,
-      "dur": 6,
-      "buscar_video": [
-       "sailing stones moving"
-      ]
-     }
-    },
-    {
-     "texto": "Así avanzan hasta seis metros por minuto. Misterio resuelto. Sígueme en Ridmer para más.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Racetrack Playa rock trail"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "eid": "fb3",
-   "tipo": "fb",
-   "hora_fb": "21:00",
-   "articulo": "Mauro Prosperi (perdido en el Sahara, 1994)",
-   "fuente": "https://www.24horas.cl/noticiasbbc/bebi-orina-y-sangre-de-murcielago-para-sobrevivir-1512543",
-   "titulo_video": " ",
-   "titulo_youtube": "Se perdió NUEVE DÍAS en el Sahara… y sobrevivió 😱",
-   "titulos_opciones": [
-    "Se perdió NUEVE DÍAS en el Sahara… y sobrevivió 😱",
-    "Una tormenta de arena lo dejó solo en el desierto más grande del mundo",
-    "Corría una maratón en el Sahara… y apareció en OTRO PAÍS",
-    "Comió murciélagos para sobrevivir en el desierto",
-    "Perdió 16 KILOS en nueve días perdido en el Sahara",
-    "Un helicóptero pasó a su lado… y NO LO VIO",
-    "Lo dieron por perdido… y volvió a correr la misma carrera"
-   ],
-   "descripcion_youtube": "1994: el italiano Mauro Prosperi corre la Maratón de las Arenas en el Sahara. Una tormenta de arena lo deja solo en medio de las dunas.\n#supervivencia #historiasreales #datoscuriosos #ridmer",
-   "etiquetas": [
-    "Mauro Prosperi",
-    "Sahara",
-    "supervivencia",
-    "Maratón de las Arenas",
-    "historias reales",
-    "Ridmer"
-   ],
-   "texto_facebook": "Se perdió NUEVE DÍAS en el Sahara… y sobrevivió 😱 Una tormenta de arena lo dejó solo en medio de las dunas. #HistoriasReales #Supervivencia #DatosCuriosos",
-   "texto_tiktok": "Se perdió NUEVE DÍAS en el Sahara 😱 Una tormenta de arena lo separó de la carrera, un helicóptero pasó y no lo vio… y apareció en otro país. #supervivencia #historiasreales #sahara #datoscuriosos #ridmer",
-   "musica": "epico",
-   "miniatura": {
-    "texto": "9 DÍAS PERDIDO"
-   },
-   "gancho": 1,
-   "segmentos": [
-    {
-     "texto": "Se perdió nueve días en el Sahara.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "ABRIL DE 1994",
-      "sub": "Desierto del Sahara"
-     }
-    },
-    {
-     "texto": "Marruecos, mil novecientos noventa y cuatro. El italiano Mauro Prosperi corre la Maratón de las Arenas.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=95rdqt0tR8E",
-      "desde": 60,
-      "dur": 6,
-      "buscar_video": [
-       "Sahara desert runners",
-       "Marathon des Sables"
-      ]
-     }
-    },
-    {
-     "texto": "Son doscientos cincuenta kilómetros a pie por el desierto.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Marathon des Sables",
-       "Erg Chebbi dunes"
-      ]
-     }
-    },
-    {
-     "texto": "El cuarto día llegó una tormenta de arena. Duró ocho horas.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=APIqi9BSzzY",
-      "desde": 90,
-      "dur": 6,
-      "buscar_video": [
-       "sandstorm desert",
-       "Sahara sandstorm"
-      ]
-     }
-    },
-    {
-     "texto": "Cuando pasó, no había camino ni corredores. Solo dunas.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "SOLO EN LAS DUNAS",
-      "sub": "Día 4"
-     }
-    },
-    {
-     "texto": "Le quedaba media botella de agua.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Sahara desert dunes Morocco",
-       "Erg Chigaga"
-      ]
-     }
-    },
-    {
-     "texto": "Un helicóptero de rescate pasó cerca… y no lo vio.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "NO LO VIERON",
-      "sub": "Helicóptero de búsqueda"
-     }
-    },
-    {
-     "texto": "Se refugió en un pequeño santuario en el desierto, y ahí comió murciélagos crudos.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "UN SANTUARIO EN LA ARENA",
-      "sub": "Para resistir"
-     }
-    },
-    {
-     "texto": "Luego caminó días guiándose por las nubes, comiendo lagartijas y serpientes.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Sahara desert dunes",
-       "Sahara desert walk"
-      ]
-     }
-    },
-    {
-     "texto": "Al octavo día encontró un pequeño oasis.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Sahara oasis",
-       "oasis Algeria"
-      ]
-     }
-    },
-    {
-     "texto": "Al noveno, una pastora lo vio y avisó a su campamento.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Sahara nomads camp",
-       "Sahrawi tents"
-      ]
-     }
-    },
-    {
-     "texto": "Estaba en Argelia, a casi trescientos kilómetros de la carrera. Había perdido dieciséis kilos.",
-     "escena": {
-      "tipo": "mapa",
-      "lat": 27.67,
-      "lon": -8.14,
-      "lugar": "Tinduf, Argelia",
-      "km": 30
-     }
-    },
-    {
-     "texto": "Cuatro años después volvió a correr esa maratón. Comparte esta historia y sigue a Ridmer.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=wtlLkExkX3k",
-      "desde": 30,
-      "dur": 6,
-      "buscar_video": [
-       "Marathon des Sables",
-       "desert running"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "eid": "fb1f",
-   "tipo": "foto",
-   "omitir": true,
-   "hora_foto": "15:30",
-   "titulo_youtube": "Una bandada de gansos apagó los dos motores… y el capitán eligió el río",
-   "texto_foto": "Los dos motores se apagaron sobre Nueva York 😱\n\n15 de enero de 2009. El vuelo 1549 de US Airways acababa de despegar del aeropuerto de LaGuardia con 155 personas a bordo. A los tres minutos, una bandada de gansos chocó contra el avión. Las aves entraron en las turbinas… y los dos motores se apagaron.\n\nEl capitán Chesley Sullenberger tenía apenas segundos para decidir. No alcanzaba a volver a LaGuardia ni a llegar a otro aeropuerto. Entonces dijo por radio una frase que nadie olvidaría: “Vamos a caer en el Hudson”.\n\nBajó planeando sobre el río helado, tocó el agua y el avión quedó flotando. Los pasajeros salieron por las puertas y se pararon sobre las alas mientras los ferris llegaban a rescatarlos.\n\nDel choque con las aves al agua pasaron solo 208 segundos. Sobrevivieron los 155.\n\n¿Tú habrías confiado en aterrizar en un río?\n#HistoriasReales #Aviones #DatosCuriosos"
-  },
-  {
-   "eid": "fb2f",
-   "tipo": "foto",
-   "omitir": true,
-   "hora_foto": "20:00",
-   "titulo_youtube": "Se perdió nueve días en el Sahara… y apareció en otro país",
-   "texto_foto": "Se perdió nueve días en el Sahara… y sobrevivió 😱\n\nAbril de 1994. El italiano Mauro Prosperi corría la Maratón de las Arenas: 250 kilómetros a pie por el desierto de Marruecos. El cuarto día llegó una tormenta de arena que duró ocho horas. Cuando terminó, no había camino ni corredores. Solo dunas. Y media botella de agua.\n\nUn helicóptero de búsqueda pasó cerca y no lo vio. Se refugió en un pequeño santuario en medio de la arena y ahí comió murciélagos crudos para resistir. Después caminó días guiándose por las nubes, comiendo lagartijas y serpientes.\n\nAl octavo día encontró un pequeño oasis. Al noveno, una pastora lo vio y avisó a su campamento. Estaba en Argelia, a casi 300 kilómetros de la carrera, y había perdido 16 kilos.\n\nCuatro años después volvió a correr esa misma maratón.\n\n¿Tú habrías vuelto al desierto?\n#HistoriasReales #Supervivencia #DatosCuriosos"
-  },
-  {
-   "eid": "urg1",
-   "tipo": "fb",
-   "urgente": true,
-   "omitir": true,
-   "nota": "Duplicado: muerte de Warren Buffett ya publicada ayer como urg4 (plan 2026-12-01)."
-  }
- ]
+  ]
 }
