@@ -2712,3 +2712,57 @@ export function boteVela(sc, { vela = true } = {}) {
   if (vela) { add(0.12, 3.6, 0.12, 0.6, 2.7, 0); const v = new THREE.Mesh(new THREE.PlaneGeometry(1.8, 2.6), lona); v.position.set(-0.3, 2.6, 0.05); g.add(v); }
   sc.add(g); return g;
 }
+
+// ===================== 2-dic: lago seco agrietado (Racetrack Playa) con rocas que dejan surco; dunas del Sahara; santuario de cúpula =====================
+/** Lago seco del desierto (Racetrack Playa, Valle de la Muerte): suelo agrietado en polígonos, cerros alrededor.
+ *  noche=true lo oscurece. Devuelve {roca(x, z, r, ang, largo)}: roca con surco detrás; r.poner(k) la avanza k metros (el surco crece). */
+export function lagoSeco(sc, { noche = false, semilla = 9 } = {}) {
+  let s = semilla; const az = () => { s = (s * 9301 + 49297) % 233280; return s / 233280; };
+  M.cielo(sc, noche ? '#0a1024' : '#6f9ccc', noche ? '#3a4a6a' : '#f3dcc0'); sc.fog = new THREE.Fog(noche ? 0x2a3550 : 0xe6d6c0, 80, 700);
+  sc.add(new THREE.HemisphereLight(noche ? 0x8090c0 : 0xfff4e6, 0x6a5a48, noche ? 0.5 : 1.0));
+  const sol = new THREE.DirectionalLight(noche ? 0x9fb4ff : 0xffe2bc, noche ? 0.8 : 2.4); sol.position.set(-60, noche ? 50 : 22, -30); sol.castShadow = true;
+  sol.shadow.mapSize.set(2048, 2048); Object.assign(sol.shadow.camera, { left: -20, right: 20, top: 20, bottom: -20, near: 1, far: 200 }); sc.add(sol);
+  const cv = document.createElement('canvas'); cv.width = cv.height = 1024; const g = cv.getContext('2d');
+  g.fillStyle = '#cdbf9f'; g.fillRect(0, 0, 1024, 1024); g.strokeStyle = 'rgba(95,80,60,0.75)'; g.lineWidth = 2.2;
+  const P = 64, n = 1024 / P + 1, pts = []; for (let y = 0; y <= 1024; y += P) for (let x = 0; x <= 1024; x += P) pts.push([x + (az() - 0.5) * 40, y + (az() - 0.5) * 40]);
+  for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) { const a = pts[r * n + c];
+    if (c < n - 1) { const b = pts[r * n + c + 1]; g.beginPath(); g.moveTo(a[0], a[1]); g.lineTo(b[0], b[1]); g.stroke(); }
+    if (r < n - 1 && az() > 0.15) { const b = pts[(r + 1) * n + c]; g.beginPath(); g.moveTo(a[0], a[1]); g.lineTo(b[0], b[1]); g.stroke(); } }
+  const tex = new THREE.CanvasTexture(cv); tex.wrapS = tex.wrapT = THREE.RepeatWrapping; tex.repeat.set(110, 110); tex.colorSpace = THREE.SRGBColorSpace;
+  const suelo = new THREE.Mesh(new THREE.PlaneGeometry(800, 800), new THREE.MeshStandardMaterial({ map: tex, roughness: 1 })); suelo.rotation.x = -Math.PI / 2; suelo.receiveShadow = true; sc.add(suelo);
+  const cer = M.mat(noche ? 0x2a2630 : 0x7a5e48, { flatShading: true, roughness: 1 }), cer2 = M.mat(noche ? 0x1d1a22 : 0x5e4a3c, { flatShading: true, roughness: 1 });
+  for (let i = 0; i < 60; i++) { const a = i / 60 * 6.283 + az() * 0.2, d = 330 + az() * 120, h = 25 + az() * 60;
+    const c = new THREE.Mesh(new THREE.ConeGeometry(70 + az() * 90, h, 7), i % 2 ? cer : cer2); c.position.set(Math.cos(a) * d, h / 2 - 2, Math.sin(a) * d); c.rotation.y = az() * 3; sc.add(c); }
+  const roca = (x, z, r, ang, largo) => { const m = new THREE.Mesh(new THREE.IcosahedronGeometry(r, 1), M.mat(0x4a3f36, { flatShading: true, roughness: 0.9 }));
+    m.scale.set(1.2, 0.75, 1); m.castShadow = true; sc.add(m);
+    const surco = new THREE.Mesh(new THREE.BoxGeometry(1, 0.02, r * 1.25), M.mat(0x8f7f62, { roughness: 1 })); surco.receiveShadow = true; sc.add(surco);
+    const b1 = new THREE.Mesh(new THREE.BoxGeometry(1, 0.035, 0.05), M.mat(0xd9cba9)); sc.add(b1); const b2 = b1.clone(); sc.add(b2);
+    const d = new THREE.Vector3(Math.cos(ang), 0, -Math.sin(ang)), o = new THREE.Vector3(x, 0, z).addScaledVector(d, -largo);
+    return { m, poner(k) { const L = largo + k, p = o.clone().addScaledVector(d, L); m.position.set(p.x, r * 0.55, p.z); m.rotation.y = ang;
+      for (const [b, off] of [[surco, 0], [b1, r * 0.65], [b2, -r * 0.65]]) { const c = o.clone().addScaledVector(d, L / 2), pe = new THREE.Vector3(-d.z, 0, d.x).multiplyScalar(off);
+        b.position.set(c.x + pe.x, 0.012, c.z + pe.z); b.scale.x = Math.max(0.01, L); b.rotation.y = ang; } } }; };
+  return { roca, sol, suelo };
+}
+/** Dunas del Sahara (terreno ondulado de arena). hora: 'dia' | 'tarde' | 'tormenta'. Devuelve {alto(x, z)} para pararse sobre la arena. */
+export function dunasSahara(sc, { hora = 'dia' } = {}) {
+  const tarde = hora === 'tarde', tormenta = hora === 'tormenta';
+  M.cielo(sc, tormenta ? '#b07a48' : tarde ? '#3a4a7a' : '#5f93c8', tormenta ? '#e0a868' : tarde ? '#f0a060' : '#f4e2c4');
+  sc.fog = tormenta ? new THREE.FogExp2(0xc89058, 0.045) : new THREE.Fog(tarde ? 0xe0a070 : 0xf0dcc0, 60, 520);
+  sc.add(new THREE.HemisphereLight(tormenta ? 0xffd0a0 : 0xfff2e0, 0x8a6a48, tormenta ? 0.9 : 0.8));
+  const sol = new THREE.DirectionalLight(tarde ? 0xffa060 : 0xfff0d8, tormenta ? 0.8 : tarde ? 1.8 : 2.6); sol.position.set(-40, tarde ? 10 : 45, -20); sol.castShadow = true;
+  sol.shadow.mapSize.set(2048, 2048); Object.assign(sol.shadow.camera, { left: -30, right: 30, top: 30, bottom: -30, near: 1, far: 200 }); sc.add(sol);
+  const h = (x, z) => 3.2 * Math.sin(x * 0.045 + z * 0.02) * Math.sin(z * 0.06) + 1.8 * Math.sin(x * 0.11 - z * 0.035 + 1.3) + 0.4 * Math.sin(x * 0.4 + z * 0.3);
+  const geo = new THREE.PlaneGeometry(700, 700, 260, 260); geo.rotateX(-Math.PI / 2);
+  const a = geo.attributes.position.array; for (let i = 0; i < a.length; i += 3) a[i + 1] = h(a[i], a[i + 2]) - h(0, 0); geo.computeVertexNormals();
+  const arena = new THREE.Mesh(geo, M.matTex(M.TEX.arena(), [90, 90], 0xe0b07a)); arena.receiveShadow = true; sc.add(arena);
+  return { alto: (x, z) => h(x, z) - h(0, 0), sol };
+}
+/** Santuario blanco de cúpula (morabito) en el desierto, puerta hacia +Z. Base en (x, y, z). */
+export function santuarioCupula(sc, x = 0, y = 0, z = 0) {
+  const blanco = M.mat(0xe8dcc4, { roughness: 0.95 }), casa = new THREE.Group(); casa.position.set(x, y, z); sc.add(casa);
+  const muro = (w, d, mx, mz) => { const m = new THREE.Mesh(new THREE.BoxGeometry(w, 2.8, d), blanco); m.position.set(mx, 1.4, mz); m.castShadow = m.receiveShadow = true; casa.add(m); };
+  muro(4, 0.3, 0, -2); muro(0.3, 4, -2, 0); muro(0.3, 4, 2, 0); muro(1.4, 0.3, -1.3, 2); muro(1.4, 0.3, 1.3, 2);
+  const cup = new THREE.Mesh(new THREE.SphereGeometry(2.1, 24, 12, 0, 6.283, 0, Math.PI / 2), blanco); cup.position.y = 2.8; cup.castShadow = true; casa.add(cup);
+  const puerta = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 2.0), M.mat(0x120c08)); puerta.position.set(0, 1.0, 2.16); casa.add(puerta);
+  return casa;
+}
