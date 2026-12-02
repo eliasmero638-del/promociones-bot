@@ -1,2650 +1,2664 @@
 {
- "fecha": "2026-12-01",
- "modo": "claude",
- "notas": "Sin noticias mundiales (ningún encargo es noticia). fb1 La Joya ya se contó el 16-nov → reemplazado por el planeador de Gimli (tema propio). fb2 peste contada desde Waldemar Haffkine (encargo fb2). fb3 manuscrito Voynich y largo1 Shackleton/Endurance: temas propios (no había encargo de fb3 ni de largo, pero hay_largo=true). fb1b/fb2b/fb3b/largo1b: copias SOLO para volver a bajar los videos reales (el primer material llegó sin ningún video: el teléfono no estaba conectado); se entregan como fb1/fb2/fb3/largo1.",
- "videos": [
-  {
-   "eid": "urg4",
-   "tipo": "fb",
-   "urgente": true,
-   "hora_fb": "ya",
-   "hora_short": "ya",
-   "articulo": "Muerte de Warren Buffett (1-dic-2026)",
-   "fuente": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
-   "nota": "Comunicado de Berkshire Hathaway (1-dic): murió en paz hoy a los 96; causa no informada. Confirmado por EFE, El País, La Vanguardia, CNN en Español, Infobae, El Tiempo, El Universo, Expansión, El Financiero, Reuters, NBC, CNBC, WSJ, NPR, France 24, CTV.",
-   "titulo_video": " ",
-   "titulo_youtube": "Murió Warren Buffett, el Oráculo de Omaha, a los 96 años",
-   "titulos_opciones": [
-    "Murió Warren Buffett, el Oráculo de Omaha, a los 96 años",
-    "ÚLTIMA HORA: muere Warren Buffett, el inversor más famoso del mundo",
-    "Fue de los más RICOS del mundo… y decidió regalar su fortuna: adiós a Warren Buffett",
-    "Adiós al Oráculo de Omaha 🕊️",
-    "Muere Warren Buffett a los 96: «El mundo perdió a un hombre que significó tanto»",
-    "El hombre que convirtió Berkshire en un gigante: muere Warren Buffett"
-   ],
-   "descripcion_youtube": "Warren Buffett, el legendario inversor conocido como el Oráculo de Omaha, murió este martes 1 de diciembre de 2026 a los 96 años, según anunció Berkshire Hathaway. La causa no fue informada.\n#WarrenBuffett #noticias #ultimahora #ridmer",
-   "etiquetas": [
-    "Warren Buffett",
-    "Oráculo de Omaha",
-    "Berkshire Hathaway",
-    "muere",
-    "noticias",
-    "última hora",
-    "ridmer"
-   ],
-   "texto_facebook": "Muere Warren Buffett, el Oráculo de Omaha, a los 96 años 🕊️ Berkshire Hathaway confirmó que murió en paz este martes. #WarrenBuffett #ÚltimaHora #Noticias",
-   "texto_tiktok": "Muere Warren Buffett, el Oráculo de Omaha, a los 96 años 🕊️ #warrenbuffett #noticias #ultimahora #ridmer",
-   "miniatura": {
-    "img": 1,
-    "texto": "ADIÓS, WARREN BUFFETT"
-   },
-   "gancho": 1,
-   "musica": "epico",
-   "segmentos": [
-    {
-     "texto": "Murió Warren Buffett, el Oráculo de Omaha.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=sYiv4AMq9Tk",
-      "desde": 900,
-      "dur": 6,
-      "buscar_video": [
-       "Warren Buffett",
-       "Omaha Nebraska"
-      ]
-     },
-     "short": true
-    },
-    {
-     "texto": "Tenía noventa y seis años.",
-     "escena": {
-      "tipo": "contador",
-      "n": 96,
-      "texto": "AÑOS",
-      "sub": "Warren Buffett"
-     },
-     "short": true
-    },
-    {
-     "texto": "Berkshire Hathaway, la empresa que él convirtió en un gigante, lo anunció este martes.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "1 DE DICIEMBRE",
-      "sub": "Martes · 2026"
-     },
-     "short": true
-    },
-    {
-     "texto": "Según el comunicado, murió en paz.",
-     "escena": {
-      "tipo": "foto",
-      "img": 1
-     },
-     "short": true
-    },
-    {
-     "texto": "Hasta ahora no se ha informado la causa de su muerte.",
-     "escena": {
-      "tipo": "foto",
-      "img": 2
-     }
-    },
-    {
-     "texto": "Su hijo Howard, presidente de la junta, dijo que el mundo perdió a un hombre que significó mucho para muchos.",
-     "escena": {
-      "tipo": "cita",
-      "texto": "Berkshire y el mundo perdieron a un hombre que significó tanto para tantos.",
-      "autor": "Howard Buffett"
-     },
-     "short": true
-    },
-    {
-     "texto": "Nació en Omaha, Nebraska, en mil novecientos treinta.",
-     "escena": {
-      "tipo": "ficha",
-      "nombre": "Warren Buffett",
-      "sub": "Omaha · 1930",
-      "img": 3
-     }
-    },
-    {
-     "texto": "Desde allí levantó uno de los mayores imperios financieros de la historia.",
-     "escena": {
-      "tipo": "mapa",
-      "lat": 41.2565,
-      "lon": -95.9345,
-      "lugar": "Omaha, Nebraska",
-      "km": 8
-     },
-     "short": true
-    },
-    {
-     "texto": "Fue uno de los hombres más ricos del mundo.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=sYiv4AMq9Tk",
-      "desde": 1500,
-      "dur": 5,
-      "buscar_video": [
-       "Warren Buffett",
-       "Omaha Nebraska"
-      ]
-     }
-    },
-    {
-     "texto": "Sus cartas anuales a los accionistas se leían en todo el mundo.",
-     "escena": {
-      "tipo": "foto",
-      "img": 2
-     }
-    },
-    {
-     "texto": "Y aun así decidió regalar la mayor parte de su fortuna.",
-     "escena": {
-      "tipo": "foto",
-      "img": 4
-     },
-     "short": true
-    },
-    {
-     "texto": "A finales de dos mil veinticinco dejó la dirección de Berkshire, a los noventa y cinco años.",
-     "escena": {
-      "tipo": "linea_tiempo",
-      "hitos": [
-       [
-        "1930",
-        "Nace en Omaha"
-       ],
-       [
-        "2025",
-        "Deja la dirección"
-       ],
-       [
-        "2026",
-        "Muere a los 96"
-       ]
-      ]
-     },
-     "short": true
-    },
-    {
-     "texto": "Greg Abel, su sucesor, lo despidió así: todos en Berkshire lo extrañaremos.",
-     "escena": {
-      "tipo": "cita",
-      "texto": "Todos en Berkshire lo extrañaremos.",
-      "autor": "Greg Abel, CEO de Berkshire"
-     }
-    },
-    {
-     "texto": "Descanse en paz, Warren Buffett. Comparte esta noticia y sigue a Ridmer.",
-     "escena": {
-      "tipo": "foto",
-      "img": 1
-     },
-     "short": true,
-     "rotulo": "EL ORÁCULO DE OMAHA"
-    }
-   ]
-  },
-  {
-   "eid": "urg1",
-   "tipo": "fb",
-   "urgente": true,
-   "hora_fb": "ya",
-   "hora_short": "ya",
-   "articulo": "Muerte de Michael Caine (1-dic-2026)",
-   "fuente": "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/",
-   "nota": "Confirmado por RTÉ (IE), Deadline, Yahoo, LADbible, TV Guide UK, IBTimes UK, PinkNews, Univision, Reforma, NTN24, El Financiero, Primera Hora, ¡Hola!. Murió el martes 1 de diciembre por la mañana en su casa, rodeado de su familia (comunicado familiar). Causa no informada.",
-   "titulo_video": " ",
-   "titulo_youtube": "Murió Michael Caine, el legendario Alfred de Batman, a los 93 años",
-   "titulos_opciones": [
-    "Murió Michael Caine, el legendario Alfred de Batman, a los 93 años",
-    "ÚLTIMA HORA: muere Michael Caine, ganador de dos Óscar",
-    "Adiós a Alfred: el mundo despide a Michael Caine 🕊️",
-    "Murió en paz, en su casa, rodeado de su familia: adiós a Michael Caine",
-    "Más de 100 películas y 2 ÓSCAR: muere Michael Caine a los 93",
-    "Hollywood pierde a una leyenda: muere Sir Michael Caine"
-   ],
-   "descripcion_youtube": "Sir Michael Caine, ganador de dos premios Óscar y recordado como Alfred en la trilogía de Batman, murió este martes 1 de diciembre de 2026 a los 93 años, en su casa y rodeado de su familia, según confirmó su familia en un comunicado.\n#MichaelCaine #Batman #noticias #ridmer",
-   "etiquetas": [
-    "Michael Caine",
-    "Alfred",
-    "Batman",
-    "muere",
-    "noticias",
-    "Óscar",
-    "ridmer"
-   ],
-   "texto_facebook": "Muere Michael Caine, el legendario Alfred de Batman, a los 93 años 🕊️ Su familia confirmó que murió en paz esta mañana, en su casa. #MichaelCaine #Batman #Noticias",
-   "texto_tiktok": "Muere Michael Caine, el Alfred de Batman, a los 93 años 🕊️ #michaelcaine #batman #noticias #ridmer",
-   "miniatura": {
-    "img": 1,
-    "texto": "ADIÓS, MICHAEL CAINE"
-   },
-   "gancho": 1,
-   "musica": "epico",
-   "segmentos": [
-    {
-     "texto": "Murió Michael Caine, el Alfred de Batman.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=EXeTwQWrcwY",
-      "desde": 20,
-      "dur": 6,
-      "buscar_video": [
-       "Michael Caine",
-       "London Thames"
-      ]
-     },
-     "short": true
-    },
-    {
-     "texto": "Tenía noventa y tres años.",
-     "escena": {
-      "tipo": "contador",
-      "n": 93,
-      "texto": "AÑOS",
-      "sub": "Michael Caine"
-     },
-     "short": true
-    },
-    {
-     "texto": "Su familia confirmó que murió en paz esta mañana, este martes, en su casa.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "1 DE DICIEMBRE",
-      "sub": "Martes · 2026"
-     },
-     "short": true
-    },
-    {
-     "texto": "Estaba rodeado de su esposa Shakira, de sus hijos y de sus nietos.",
-     "escena": {
-      "tipo": "foto",
-      "img": 1
-     }
-    },
-    {
-     "texto": "Su familia dijo que se fue como él habría querido.",
-     "escena": {
-      "tipo": "cita",
-      "texto": "Murió en paz esta mañana, como él habría querido.",
-      "autor": "Familia de Michael Caine"
-     },
-     "short": true
-    },
-    {
-     "texto": "Nació en Londres en mil novecientos treinta y tres, con el nombre de Maurice Micklewhite.",
-     "escena": {
-      "tipo": "ficha",
-      "nombre": "Michael Caine",
-      "sub": "Maurice Micklewhite · 1933",
-      "img": 6
-     },
-     "short": true
-    },
-    {
-     "texto": "Hasta ahora no se ha informado la causa de su muerte.",
-     "escena": {
-      "tipo": "foto",
-      "img": 7
-     }
-    },
-    {
-     "texto": "Hizo más de cien películas en siete décadas de carrera.",
-     "escena": {
-      "tipo": "foto",
-      "img": 3
-     }
-    },
-    {
-     "texto": "Brilló en Zulú, Alfie y El trabajo en Italia.",
-     "escena": {
-      "tipo": "foto",
-      "img": 8
-     }
-    },
-    {
-     "texto": "Ganó dos premios Óscar, por Hannah y sus hermanas y Las normas de la casa de la sidra.",
-     "escena": {
-      "tipo": "linea_tiempo",
-      "hitos": [
-       [
-        "1986",
-        "Hannah y sus hermanas"
-       ],
-       [
-        "1999",
-        "Las normas de la casa de la sidra"
-       ],
-       [
-        "2026",
-        "Muere a los 93 años"
-       ]
-      ]
-     },
-     "short": true
-    },
-    {
-     "texto": "Y una nueva generación lo conoció como Alfred, el fiel mayordomo de Batman.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=EXeTwQWrcwY",
-      "desde": 60,
-      "dur": 6,
-      "buscar_video": [
-       "Michael Caine",
-       "London Thames"
-      ]
-     },
-     "short": true
-    },
-    {
-     "texto": "En dos mil veintitrés se retiró de la actuación, a los noventa años.",
-     "escena": {
-      "tipo": "foto",
-      "img": 4
-     }
-    },
-    {
-     "texto": "Su último protagónico fue The Great Escaper.",
-     "escena": {
-      "tipo": "foto",
-      "img": 5
-     }
-    },
-    {
-     "texto": "Descanse en paz, Sir Michael Caine. Comparte esta noticia y sigue a Ridmer.",
-     "escena": {
-      "tipo": "foto",
-      "img": 1
-     },
-     "short": true,
-     "rotulo": "LEYENDA DEL CINE"
-    }
-   ]
-  },
-  {
-   "eid": "fb1",
-   "tipo": "fb",
-   "hora_fb": "14:00",
-   "articulo": "Planeador de Gimli (vuelo 143 de Air Canada, 1983)",
-   "fuente": "https://es.wikipedia.org/wiki/Vuelo_143_de_Air_Canada",
-   "titulo_video": " ",
-   "titulo_youtube": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱",
-   "titulos_opciones": [
-    "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱",
-    "Calcularon el combustible en LIBRAS en vez de kilos… y los motores se apagaron",
-    "Un Boeing 767 se convirtió en un PLANEADOR gigante",
-    "El piloto que aterrizó un avión SIN MOTORES en una pista de carreras",
-    "¿Cómo aterrizas un avión sin combustible? Este capitán lo hizo",
-    "69 personas a bordo y CERO motores: el planeador de Gimli",
-    "Las pantallas se apagaron en pleno vuelo… y él decidió PLANEAR"
-   ],
-   "descripcion_youtube": "23 de julio de 1983: un Boeing 767 de Air Canada se queda sin combustible en pleno vuelo. Lo que hizo el capitán Bob Pearson parece imposible.\n#aviones #historiasreales #datoscuriosos #ridmer",
-   "etiquetas": [
-    "planeador de Gimli",
-    "Gimli Glider",
-    "Air Canada 143",
-    "aviones",
-    "historias reales",
-    "Ridmer"
-   ],
-   "texto_facebook": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱 69 personas a bordo… y los dos motores apagados. #HistoriasReales #Aviones #DatosCuriosos",
-   "texto_tiktok": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱 Un error de libras y kilos apagó los dos motores… y el capitán decidió planear. #aviones #historiasreales #datoscuriosos #pilotos #ridmer",
-   "musica": "tension",
-   "miniatura": {
-    "texto": "SIN COMBUSTIBLE"
-   },
-   "gancho": 1,
-   "segmentos": [
-    {
-     "texto": "Se quedaron sin combustible a doce mil metros de altura.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "23 DE JULIO DE 1983",
-      "sub": "Canadá"
-     }
-    },
-    {
-     "texto": "Canadá, mil novecientos ochenta y tres. Un Boeing de Air Canada vuela con sesenta y nueve personas.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=bAYJc4zzFlw",
-      "desde": 20,
-      "dur": 6,
-      "buscar_video": [
-       "Boeing 767 takeoff",
-       "Air Canada Boeing 767"
-      ]
-     }
-    },
-    {
-     "texto": "En tierra calcularon el combustible en libras… en vez de kilos.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "LIBRAS ≠ KILOS",
-      "sub": "El error en tierra"
-     }
-    },
-    {
-     "texto": "El avión llevaba menos de la mitad de lo que necesitaba.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Gimli Glider",
-       "C-GAUN Boeing 767"
-      ]
-     }
-    },
-    {
-     "texto": "Sobre Ontario se apaga un motor… y luego el otro.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "MOTORES APAGADOS",
-      "sub": "41.000 pies"
-     }
-    },
-    {
-     "texto": "Las pantallas de la cabina se quedan negras.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=kjYwtBlQr14",
-      "desde": 60,
-      "dur": 6,
-      "buscar_video": [
-       "Boeing 767 cockpit"
-      ]
-     }
-    },
-    {
-     "texto": "El capitán Bob Pearson era piloto de planeadores. Y decide planear.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Gimli Glider C-GAUN",
-       "Air Canada 767 C-GAUN"
-      ]
-     }
-    },
-    {
-     "texto": "El copiloto recuerda una vieja base militar: Gimli.",
-     "escena": {
-      "tipo": "mapa",
-      "lat": 50.628,
-      "lon": -97.043,
-      "lugar": "Gimli, Manitoba",
-      "km": 4
-     }
-    },
-    {
-     "texto": "Pero esa pista ya era de carreras, y ese día había familias sobre ella.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=J32s7DBbkZw",
-      "desde": 120,
-      "dur": 6,
-      "buscar_video": [
-       "drag racing strip"
-      ]
-     }
-    },
-    {
-     "texto": "Para perder altura, Pearson cruza el avión de lado, como un planeador.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "RECREACIÓN",
-      "sub": "Gimli"
-     }
-    },
-    {
-     "texto": "Toca la pista, la rueda delantera se rompe… y el avión frena antes de llegar a la gente.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=TcV5W4PxBLQ",
-      "desde": 40,
-      "dur": 6,
-      "buscar_video": [
-       "Gimli Glider"
-      ]
-     }
-    },
-    {
-     "texto": "Nadie murió. Desde entonces lo llaman el planeador de Gimli.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Gimli Glider Boeing 767",
-       "Gimli Glider Mojave"
-      ]
-     }
-    },
-    {
-     "texto": "Comparte esta historia y sigue a Ridmer para más.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Air Canada Boeing 767-200"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "eid": "fb1s",
-   "tipo": "short",
-   "encargo": "fb1",
-   "hora_youtube": "14:00",
-   "articulo": "Planeador de Gimli (vuelo 143 de Air Canada, 1983)",
-   "fuente": "https://es.wikipedia.org/wiki/Vuelo_143_de_Air_Canada",
-   "titulo_video": " ",
-   "titulo_youtube": "Se quedaron SIN COMBUSTIBLE a 12.000 metros #shorts",
-   "titulos_opciones": [
-    "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱",
-    "Calcularon el combustible en LIBRAS en vez de kilos… y los motores se apagaron",
-    "Un Boeing 767 se convirtió en un PLANEADOR gigante",
-    "El piloto que aterrizó un avión SIN MOTORES en una pista de carreras",
-    "¿Cómo aterrizas un avión sin combustible? Este capitán lo hizo",
-    "69 personas a bordo y CERO motores: el planeador de Gimli",
-    "Las pantallas se apagaron en pleno vuelo… y él decidió PLANEAR"
-   ],
-   "descripcion_youtube": "El planeador de Gimli, 1983.\n#aviones #shorts #historiasreales #ridmer",
-   "etiquetas": [
-    "Gimli Glider",
-    "aviones",
-    "shorts",
-    "Ridmer"
-   ],
-   "musica": "tension",
-   "miniatura": {
-    "texto": "SIN COMBUSTIBLE"
-   },
-   "gancho": 1,
-   "segmentos": [
-    {
-     "texto": "Se quedaron sin combustible a doce mil metros de altura.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "23 DE JULIO DE 1983",
-      "sub": "Canadá"
-     }
-    },
-    {
-     "texto": "Mil novecientos ochenta y tres. Un Boeing de Air Canada con sesenta y nueve personas.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=bAYJc4zzFlw",
-      "desde": 20,
-      "dur": 5,
-      "buscar_video": [
-       "Boeing 767 takeoff"
-      ]
-     }
-    },
-    {
-     "texto": "Calcularon el combustible en libras en vez de kilos: llevaba menos de la mitad.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "LIBRAS ≠ KILOS",
-      "sub": ""
-     }
-    },
-    {
-     "texto": "En pleno vuelo se apagan los dos motores.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "MOTORES APAGADOS",
-      "sub": ""
-     }
-    },
-    {
-     "texto": "Pero el capitán era piloto de planeadores… y planea hasta una vieja base militar.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Gimli Glider",
-       "C-GAUN Boeing 767"
-      ]
-     }
-    },
-    {
-     "texto": "Cruza el avión de lado para frenar y aterriza en una pista de carreras.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "RECREACIÓN",
-      "sub": "Gimli"
-     }
-    },
-    {
-     "texto": "Nadie murió. Sígueme en Ridmer para más.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=TcV5W4PxBLQ",
-      "desde": 40,
-      "dur": 5,
-      "buscar_video": [
-       "Gimli Glider"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "eid": "fb2",
-   "tipo": "fb",
-   "hora_fb": "18:30",
-   "articulo": "Tercera pandemia de peste (Waldemar Haffkine)",
-   "fuente": "https://es.wikipedia.org/wiki/Tercera_pandemia_de_peste",
-   "titulo_video": " ",
-   "titulo_youtube": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱",
-   "titulos_opciones": [
-    "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱",
-    "La peste mató a 10 MILLONES en la India… hasta que llegó este hombre",
-    "Hizo una vacuna en un PASILLO en solo 3 meses",
-    "El científico que se usó a sí mismo como CONEJILLO DE INDIAS",
-    "¿Quién se atreve a probar una vacuna en su propio cuerpo? Él lo hizo",
-    "Waldemar Haffkine: el héroe que el mundo OLVIDÓ",
-    "De Odesa a Bombay: el hombre que frenó la peste"
-   ],
-   "descripcion_youtube": "Bombay, 1896: llega la peste bubónica. Un científico de Odesa hace una vacuna en tres meses… y la prueba primero en su propio cuerpo.\n#historiasreales #ciencia #datoscuriosos #ridmer",
-   "etiquetas": [
-    "Waldemar Haffkine",
-    "peste bubónica",
-    "vacuna",
-    "Bombay 1896",
-    "historia",
-    "ciencia",
-    "Ridmer"
-   ],
-   "texto_facebook": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱 #HistoriasReales #Ciencia #DatosCuriosos",
-   "texto_tiktok": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱 La hizo en un pasillo en solo 3 meses y salvó a millones. #historia #ciencia #datoscuriosos #historiasreales #ridmer",
-   "musica": "misterio",
-   "miniatura": {
-    "img": 3,
-    "texto": "SE LA INYECTÓ"
-   },
-   "gancho": 1,
-   "segmentos": [
-    {
-     "texto": "Se inyectó su propia vacuna contra la peste.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "10 DE ENERO DE 1897",
-      "sub": "Bombay, India"
-     }
-    },
-    {
-     "texto": "Bombay, India, mil ochocientos noventa y seis. Llega la peste bubónica.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=rZE_1TDTdTo",
-      "desde": 15,
-      "dur": 6,
-      "buscar_video": [
-       "Bombay plague 1896",
-       "plague 1900"
-      ]
-     }
-    },
-    {
-     "texto": "Había empezado en China en mil ochocientos cincuenta y cinco, y viajaba en barcos, con ratas y pulgas.",
-     "escena": {
-      "tipo": "foto",
-      "img": 7
-     }
-    },
-    {
-     "texto": "Solo en la India terminaría matando a unos diez millones de personas.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "10 MILLONES",
-      "sub": "Muertos en la India"
-     }
-    },
-    {
-     "texto": "El gobierno llama a un científico de Odesa: Waldemar Haffkine.",
-     "escena": {
-      "tipo": "ficha",
-      "nombre": "Waldemar Haffkine",
-      "sub": "Bacteriólogo",
-      "buscar": [
-       "Waldemar Haffkine"
-      ]
-     }
-    },
-    {
-     "texto": "Le dan un pasillo de una escuela de medicina, un empleado y tres ayudantes.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "UN PASILLO",
-      "sub": "Grant Medical College"
-     }
-    },
-    {
-     "texto": "Trabaja día y noche. En solo tres meses, tiene una vacuna.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=4xj0v8Bd4pM",
-      "desde": 30,
-      "dur": 6,
-      "buscar_video": [
-       "laboratory glassware",
-       "microscope"
-      ]
-     }
-    },
-    {
-     "texto": "Pero falta lo más peligroso: probarla en un ser humano.",
-     "escena": {
-      "tipo": "foto",
-      "img": 1
-     }
-    },
-    {
-     "texto": "El diez de enero de mil ochocientos noventa y siete, se la inyecta él mismo.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "RECREACIÓN",
-      "sub": "Bombay"
-     }
-    },
-    {
-     "texto": "Y sobrevive. Después la prueban cientos de voluntarios, y entre los vacunados mueren muchos menos.",
-     "escena": {
-      "tipo": "foto",
-      "img": 3
-     }
-    },
-    {
-     "texto": "Con los años, millones de personas recibieron su vacuna.",
-     "escena": {
-      "tipo": "foto",
-      "img": 12
-     }
-    },
-    {
-     "texto": "Hoy, su laboratorio en Bombay lleva su nombre: Instituto Haffkine.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Haffkine Institute",
-       "Haffkine Institute Mumbai"
-      ]
-     }
-    },
-    {
-     "texto": "Comparte esta historia y sigue a Ridmer para más.",
-     "escena": {
-      "tipo": "foto",
-      "img": 8
-     }
-    }
-   ]
-  },
-  {
-   "eid": "fb2s",
-   "tipo": "short",
-   "encargo": "fb2",
-   "hora_youtube": "19:00",
-   "articulo": "Tercera pandemia de peste (Waldemar Haffkine)",
-   "fuente": "https://es.wikipedia.org/wiki/Tercera_pandemia_de_peste",
-   "titulo_video": " ",
-   "titulo_youtube": "Se inyectó su propia vacuna contra la PESTE #shorts",
-   "titulos_opciones": [
-    "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱",
-    "La peste mató a 10 MILLONES en la India… hasta que llegó este hombre",
-    "Hizo una vacuna en un PASILLO en solo 3 meses",
-    "El científico que se usó a sí mismo como CONEJILLO DE INDIAS",
-    "¿Quién se atreve a probar una vacuna en su propio cuerpo? Él lo hizo",
-    "Waldemar Haffkine: el héroe que el mundo OLVIDÓ",
-    "De Odesa a Bombay: el hombre que frenó la peste"
-   ],
-   "descripcion_youtube": "Waldemar Haffkine y la peste de Bombay.\n#historia #ciencia #shorts #ridmer",
-   "etiquetas": [
-    "Haffkine",
-    "peste",
-    "shorts",
-    "Ridmer"
-   ],
-   "musica": "misterio",
-   "miniatura": {
-    "img": 3,
-    "texto": "SE LA INYECTÓ"
-   },
-   "gancho": 1,
-   "segmentos": [
-    {
-     "texto": "Se inyectó su propia vacuna contra la peste.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "10 DE ENERO DE 1897",
-      "sub": "Bombay, India"
-     }
-    },
-    {
-     "texto": "India, mil ochocientos noventa y seis. La peste bubónica llega a Bombay.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=rZE_1TDTdTo",
-      "desde": 15,
-      "dur": 5,
-      "buscar_video": [
-       "Bombay plague 1896"
-      ]
-     }
-    },
-    {
-     "texto": "El científico Waldemar Haffkine trabaja en un pasillo, día y noche.",
-     "escena": {
-      "tipo": "ficha",
-      "nombre": "Waldemar Haffkine",
-      "sub": "Bacteriólogo",
-      "buscar": [
-       "Waldemar Haffkine"
-      ]
-     }
-    },
-    {
-     "texto": "En tres meses tiene una vacuna. Pero nadie la ha probado.",
-     "escena": {
-      "tipo": "foto",
-      "img": 1
-     }
-    },
-    {
-     "texto": "Así que se la inyecta él mismo.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "RECREACIÓN",
-      "sub": "Bombay"
-     }
-    },
-    {
-     "texto": "Sobrevive, y millones reciben su vacuna. En la India la peste mató a unos diez millones.",
-     "escena": {
-      "tipo": "foto",
-      "img": 3
-     }
-    },
-    {
-     "texto": "Hoy un instituto lleva su nombre. Sígueme en Ridmer para más.",
-     "escena": {
-      "tipo": "foto",
-      "img": 12
-     }
-    }
-   ]
-  },
-  {
-   "eid": "fb3",
-   "tipo": "fb",
-   "hora_fb": "21:00",
-   "articulo": "Manuscrito Voynich",
-   "fuente": "https://es.wikipedia.org/wiki/Manuscrito_Voynich",
-   "titulo_video": " ",
-   "titulo_youtube": "Nadie ha podido LEER este libro en 600 años 😱",
-   "titulos_opciones": [
-    "Nadie ha podido LEER este libro en 600 años 😱",
-    "El libro escrito en un idioma que NO EXISTE",
-    "Un emperador pagó 600 monedas de ORO por un libro que nadie entiende",
-    "Ni los descifradores de la Segunda Guerra Mundial pudieron leerlo",
-    "Plantas que no existen y un alfabeto IMPOSIBLE: el manuscrito Voynich",
-    "¿Código, idioma perdido o ENGAÑO? El libro más misterioso del mundo",
-    "La ciencia lo fechó en 1404… y sigue siendo un misterio"
-   ],
-   "descripcion_youtube": "Unas 240 páginas en un alfabeto que no existe en ningún otro lugar, con plantas que nadie reconoce. El manuscrito Voynich sigue sin descifrarse.\n#misterio #datoscuriosos #historiasreales #ridmer",
-   "etiquetas": [
-    "manuscrito Voynich",
-    "misterio",
-    "libro misterioso",
-    "códigos",
-    "Ridmer"
-   ],
-   "texto_facebook": "Nadie ha podido LEER este libro en 600 años 😱 Ni los mejores descifradores del mundo. #Misterio #DatosCuriosos #HistoriasReales",
-   "texto_tiktok": "Nadie ha podido LEER este libro en 600 años 😱 Un alfabeto que no existe, plantas que nadie reconoce… y ni los descifradores de la guerra pudieron. #misterio #datoscuriosos #voynich #historiasreales #ridmer",
-   "musica": "misterio",
-   "miniatura": {
-    "texto": "NADIE LO PUEDE LEER"
-   },
-   "gancho": 1,
-   "segmentos": [
-    {
-     "texto": "Nadie ha podido leer este libro en seiscientos años.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "EL MANUSCRITO VOYNICH",
-      "sub": ""
-     }
-    },
-    {
-     "texto": "Es el manuscrito Voynich: unas doscientas cuarenta páginas en un alfabeto que no existe en ningún otro lugar.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Voynich manuscript",
-       "Voynich Manuscript page"
-      ]
-     }
-    },
-    {
-     "texto": "Está lleno de plantas que nadie ha logrado reconocer…",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Voynich manuscript plant",
-       "Voynich manuscript herbal"
-      ]
-     }
-    },
-    {
-     "texto": "…mapas de estrellas, y figuras humanas dentro de extraños estanques.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Voynich manuscript astronomical",
-       "Voynich manuscript zodiac"
-      ]
-     }
-    },
-    {
-     "texto": "En mil novecientos doce, el librero Wilfrid Voynich lo compra en una villa cerca de Roma.",
-     "escena": {
-      "tipo": "ficha",
-      "nombre": "Wilfrid Voynich",
-      "sub": "Librero",
-      "buscar": [
-       "Wilfrid Voynich"
-      ]
-     }
-    },
-    {
-     "texto": "Trae una carta de mil seiscientos sesenta y cinco: el emperador Rodolfo segundo habría pagado seiscientas monedas de oro por él.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Rudolf II Holy Roman Emperor portrait"
-      ]
-     }
-    },
-    {
-     "texto": "En el siglo veinte, los descifradores de códigos de Estados Unidos lo intentan.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "RECREACIÓN",
-      "sub": "Descifradores"
-     }
-    },
-    {
-     "texto": "Y fracasan.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "William F. Friedman"
-      ]
-     }
-    },
-    {
-     "texto": "En dos mil nueve, la Universidad de Arizona analiza el pergamino con carbono catorce.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=SV4hePE4C5o",
-      "desde": 40,
-      "dur": 6,
-      "buscar_video": [
-       "Voynich manuscript"
-      ]
-     }
-    },
-    {
-     "texto": "Resultado: lo hicieron entre mil cuatrocientos cuatro y mil cuatrocientos treinta y ocho.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "1404 – 1438",
-      "sub": "Carbono 14"
-     }
-    },
-    {
-     "texto": "¿Es un idioma perdido, un código secreto… o un engaño? Nadie lo sabe.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=z5Y2ehXaRsg",
-      "desde": 60,
-      "dur": 6,
-      "buscar_video": [
-       "Voynich manuscript"
-      ]
-     }
-    },
-    {
-     "texto": "Hoy lo guarda la Universidad de Yale.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Beinecke Rare Book Library"
-      ]
-     }
-    },
-    {
-     "texto": "Comparte esta historia y sigue a Ridmer para más.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Voynich manuscript folio"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "eid": "largo1",
-   "tipo": "largo",
-   "hora_youtube": "18:00",
-   "articulo": "Expedición Imperial Transantártica (Shackleton y el Endurance)",
-   "fuente": "https://es.wikipedia.org/wiki/Expedici%C3%B3n_Imperial_Trans-Ant%C3%A1rtica",
-   "titulo_video": " ",
-   "titulo_youtube": "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
-   "titulos_opciones": [
-    "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
-    "Su barco se HUNDIÓ en la Antártida… y aun así volvieron TODOS",
-    "1.300 km en un bote de 7 metros por el mar más peligroso del mundo 🌊",
-    "La increíble historia de Shackleton y el Endurance, paso a paso",
-    "Atrapados 497 días sin pisar tierra: así sobrevivieron",
-    "Encontraron su barco 107 años después a 3.000 metros de profundidad",
-    "El barco de Chile que salvó a 22 hombres en la Antártida",
-    "¿Cómo sobrevivieron 28 hombres en el hielo sin barco?"
-   ],
-   "descripcion_youtube": "1915: el Endurance de Ernest Shackleton queda atrapado en el hielo de la Antártida. El barco se hunde y 28 hombres quedan solos sobre el hielo. Paso a paso: los botes, la isla Elefante, 1.300 km en un bote de 7 metros, el cruce de Georgia del Sur y el rescate en el barco chileno Yelcho.\n#antartida #supervivencia #historiasreales #ridmer",
-   "etiquetas": [
-    "Shackleton",
-    "Endurance",
-    "Antártida",
-    "supervivencia",
-    "James Caird",
-    "Yelcho",
-    "Luis Pardo",
-    "historias reales",
-    "Ridmer"
-   ],
-   "musica": "epico",
-   "miniatura": {
-    "texto": "28 HOMBRES"
-   },
-   "gancho": 2,
-   "segmentos": [
-    {
-     "texto": "Veintiocho hombres atrapados en el hielo de la Antártida, a miles de kilómetros de cualquier ser humano.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "1915",
-      "sub": "Mar de Weddell · Antártida"
-     }
-    },
-    {
-     "texto": "Su barco se rompe, se hunde… y nadie en el mundo sabe dónde están. Esta es la increíble historia de Ernest Shackleton y el Endurance, contada paso a paso.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
-      "desde": 30,
-      "dur": 7,
-      "buscar_video": [
-       "Endurance Shackleton",
-       "Antarctic ice ship"
-      ]
-     }
-    },
-    {
-     "texto": "En mil novecientos catorce, el explorador irlandés Ernest Shackleton tiene un plan que nadie ha logrado: cruzar a pie todo el continente antártico, de un mar al otro.",
-     "escena": {
-      "tipo": "ficha",
-      "nombre": "Ernest Shackleton",
-      "sub": "Explorador",
-      "buscar": [
-       "Ernest Shackleton portrait",
-       "Ernest Shackleton"
-      ]
-     }
-    },
-    {
-     "texto": "Serían casi tres mil kilómetros sobre hielo y nieve, con vientos que congelan la piel en minutos.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Antarctica ice sheet",
-       "Antarctic plateau"
-      ]
-     }
-    },
-    {
-     "texto": "Para llegar compra un barco de madera construido en Noruega, muy resistente, y lo bautiza Endurance, que significa resistencia.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Endurance ship Frank Hurley",
-       "Endurance under full sail"
-      ]
-     }
-    },
-    {
-     "texto": "El cinco de diciembre de mil novecientos catorce, el Endurance zarpa de la isla de Georgia del Sur, con veintiocho hombres a bordo.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "5 DE DICIEMBRE DE 1914",
-      "sub": "Georgia del Sur"
-     }
-    },
-    {
-     "texto": "Entre ellos va un fotógrafo australiano, Frank Hurley. Gracias a sus fotos y a su cámara de cine, hoy podemos ver lo que pasó.",
-     "escena": {
-      "tipo": "ficha",
-      "nombre": "Frank Hurley",
-      "sub": "Fotógrafo de la expedición",
-      "buscar": [
-       "Frank Hurley photographer",
-       "Frank Hurley"
-      ]
-     }
-    },
-    {
-     "texto": "Navegan hacia el sur, al mar de Weddell. Y muy pronto el agua se llena de bloques de hielo.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
-      "desde": 90,
-      "dur": 7,
-      "buscar_video": [
-       "Antarctic pack ice ship"
-      ]
-     }
-    },
-    {
-     "texto": "Durante semanas, el barco avanza rompiendo el hielo con la proa, abriéndose paso metro a metro.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=gqJDqjS8RLE",
-      "desde": 10,
-      "dur": 6,
-      "buscar_video": [
-       "icebreaker pack ice"
-      ]
-     }
-    },
-    {
-     "texto": "Pero a mediados de enero de mil novecientos quince, a pocos días de su destino, el hielo se cierra alrededor del barco.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "ENERO DE 1915",
-      "sub": "Mar de Weddell"
-     }
-    },
-    {
-     "texto": "El Endurance queda congelado en medio del mar. No puede avanzar ni retroceder.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Endurance trapped in ice",
-       "Endurance in the ice Hurley"
-      ]
-     }
-    },
-    {
-     "texto": "Los hombres bajan con picos, sierras y palas para abrirle un canal. Trabajan horas. Es inútil.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Endurance crew cutting ice",
-       "Endurance expedition ice"
-      ]
-     }
-    },
-    {
-     "texto": "Llega el invierno antártico. Durante meses el sol casi no sale, y el frío es brutal.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Endurance at night Hurley",
-       "Endurance night ice"
-      ]
-     }
-    },
-    {
-     "texto": "Los hombres convierten el barco en su casa. Juegan fútbol sobre el hielo, cuidan a los perros de trineo… y esperan.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
-      "desde": 200,
-      "dur": 7,
-      "buscar_video": [
-       "Endurance expedition football"
-      ]
-     }
-    },
-    {
-     "texto": "Mientras tanto, el hielo arrastra el barco cientos de kilómetros, lentamente, como un río congelado.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "10 MESES",
-      "sub": "A la deriva en el hielo"
-     }
-    },
-    {
-     "texto": "Y entonces, el hielo empieza a apretar.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "RECREACIÓN",
-      "sub": "El hielo aprieta"
-     }
-    },
-    {
-     "texto": "Los bloques empujan contra el casco. La madera cruje día y noche, y las vigas se doblan como ramas.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=gqJDqjS8RLE",
-      "desde": 40,
-      "dur": 7,
-      "buscar_video": [
-       "Endurance crushed"
-      ]
-     }
-    },
-    {
-     "texto": "El veintisiete de octubre de mil novecientos quince entra agua por todas partes. Shackleton da la orden: abandonar el barco.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Endurance crushed ice",
-       "Endurance wreck ice Hurley"
-      ]
-     }
-    },
-    {
-     "texto": "Los veintiocho bajan al hielo con tres botes salvavidas, comida, trineos y tiendas de campaña.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Endurance expedition lifeboat",
-       "James Caird boat ice"
-      ]
-     }
-    },
-    {
-     "texto": "Ahora viven sobre una enorme placa de hielo que flota en medio del océano.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "RECREACIÓN",
-      "sub": "Campamento sobre el hielo"
-     }
-    },
-    {
-     "texto": "Desde ahí ven cómo su barco se rompe poco a poco.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
-      "desde": 300,
-      "dur": 7,
-      "buscar_video": [
-       "Endurance sinking"
-      ]
-     }
-    },
-    {
-     "texto": "El veintiuno de noviembre, el Endurance se hunde y desaparece bajo el hielo.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "21 DE NOVIEMBRE DE 1915",
-      "sub": "El Endurance se hunde"
-     }
-    },
-    {
-     "texto": "Shackleton reúne a sus hombres. Ya no se trata de cruzar la Antártida. Ahora el único objetivo es volver a casa. Todos.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Ernest Shackleton 1915",
-       "Shackleton Endurance expedition"
-      ]
-     }
-    },
-    {
-     "texto": "Pasan meses acampando sobre el hielo. Comen focas y pingüinos, y duermen en bolsas de piel siempre húmedas.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Patience Camp Endurance",
-       "Ocean Camp Endurance"
-      ]
-     }
-    },
-    {
-     "texto": "La placa se mueve con ellos, empujada por el viento y las corrientes, y cada semana se hace más pequeña.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Antarctic ice floe",
-       "Weddell Sea ice floe"
-      ]
-     }
-    },
-    {
-     "texto": "En abril de mil novecientos dieciséis el hielo empieza a romperse por completo. Es el momento: suben a los tres botes.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "ABRIL DE 1916",
-      "sub": "A los botes"
-     }
-    },
-    {
-     "texto": "Durante siete días reman entre bloques de hielo, empapados, con las manos congeladas y casi sin dormir.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=gqJDqjS8RLE",
-      "desde": 70,
-      "dur": 6,
-      "buscar_video": [
-       "rowing boat icy sea"
-      ]
-     }
-    },
-    {
-     "texto": "Una noche, el hielo donde acampan se parte justo debajo de una tienda, y un hombre cae al agua dentro de su bolsa de dormir. Shackleton lo saca con sus propias manos.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "UNA NOCHE",
-      "sub": "El hielo se parte"
-     }
-    },
-    {
-     "texto": "El quince de abril llegan a la isla Elefante. Por primera vez en cuatrocientos noventa y siete días, pisan tierra firme.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Elephant Island Antarctica",
-       "Elephant Island Point Wild"
-      ]
-     }
-    },
-    {
-     "texto": "Pero la isla es una roca helada, sin nadie, lejos de las rutas de los barcos. Ahí nadie los va a encontrar.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Elephant Island",
-       "Point Wild Elephant Island"
-      ]
-     }
-    },
-    {
-     "texto": "Shackleton toma una decisión desesperada: ir a buscar ayuda en uno de los botes, de solo siete metros de largo.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "James Caird boat",
-       "James Caird"
-      ]
-     }
-    },
-    {
-     "texto": "El destino es la isla de Georgia del Sur, donde hay estaciones balleneras. Está a unos mil trescientos kilómetros, cruzando uno de los mares más peligrosos del planeta.",
-     "escena": {
-      "tipo": "ruta",
-      "a": [
-       -61.1,
-       -55.2
+  "fecha": "2026-12-01",
+  "modo": "claude",
+  "notas": "Sin noticias mundiales (ningún encargo es noticia). fb1 La Joya ya se contó el 16-nov → reemplazado por el planeador de Gimli (tema propio). fb2 peste contada desde Waldemar Haffkine (encargo fb2). fb3 manuscrito Voynich y largo1 Shackleton/Endurance: temas propios (no había encargo de fb3 ni de largo, pero hay_largo=true). fb1b/fb2b/fb3b/largo1b: copias SOLO para volver a bajar los videos reales (el primer material llegó sin ningún video: el teléfono no estaba conectado); se entregan como fb1/fb2/fb3/largo1.",
+  "videos": [
+    {
+      "eid": "urg4",
+      "tipo": "fb",
+      "urgente": true,
+      "hora_fb": "ya",
+      "hora_short": "ya",
+      "articulo": "Muerte de Warren Buffett (1-dic-2026)",
+      "fuente": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
+      "nota": "Comunicado de Berkshire Hathaway (1-dic): murió en paz hoy a los 96; causa no informada. Confirmado por EFE, El País, La Vanguardia, CNN en Español, Infobae, El Tiempo, El Universo, Expansión, El Financiero, Reuters, NBC, CNBC, WSJ, NPR, France 24, CTV.",
+      "titulo_video": " ",
+      "titulo_youtube": "Murió Warren Buffett, el Oráculo de Omaha, a los 96 años",
+      "titulos_opciones": [
+        "Murió Warren Buffett, el Oráculo de Omaha, a los 96 años",
+        "ÚLTIMA HORA: muere Warren Buffett, el inversor más famoso del mundo",
+        "Fue de los más RICOS del mundo… y decidió regalar su fortuna: adiós a Warren Buffett",
+        "Adiós al Oráculo de Omaha 🕊️",
+        "Muere Warren Buffett a los 96: «El mundo perdió a un hombre que significó tanto»",
+        "El hombre que convirtió Berkshire en un gigante: muere Warren Buffett"
       ],
-      "b": [
-       -54.25,
-       -36.5
+      "descripcion_youtube": "Warren Buffett, el legendario inversor conocido como el Oráculo de Omaha, murió este martes 1 de diciembre de 2026 a los 96 años, según anunció Berkshire Hathaway. La causa no fue informada.\n#WarrenBuffett #noticias #ultimahora #ridmer",
+      "etiquetas": [
+        "Warren Buffett",
+        "Oráculo de Omaha",
+        "Berkshire Hathaway",
+        "muere",
+        "noticias",
+        "última hora",
+        "ridmer"
       ],
-      "na": "ISLA ELEFANTE",
-      "nb": "GEORGIA DEL SUR"
-     }
-    },
-    {
-     "texto": "El veinticuatro de abril parte con cinco hombres en el bote James Caird. Los otros veintidós se quedan en la isla, esperando.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Launching the James Caird",
-       "James Caird Elephant Island"
+      "texto_facebook": "Muere Warren Buffett, el Oráculo de Omaha, a los 96 años 🕊️ Berkshire Hathaway confirmó que murió en paz este martes. #WarrenBuffett #ÚltimaHora #Noticias",
+      "texto_tiktok": "Muere Warren Buffett, el Oráculo de Omaha, a los 96 años 🕊️ #warrenbuffett #noticias #ultimahora #ridmer",
+      "miniatura": {
+        "img": 1,
+        "texto": "ADIÓS, WARREN BUFFETT"
+      },
+      "gancho": 1,
+      "musica": "epico",
+      "segmentos": [
+        {
+          "texto": "Murió Warren Buffett, el Oráculo de Omaha.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=sYiv4AMq9Tk",
+            "desde": 900,
+            "dur": 6,
+            "buscar_video": [
+              "Warren Buffett",
+              "Omaha Nebraska"
+            ]
+          },
+          "short": true
+        },
+        {
+          "texto": "Tenía noventa y seis años.",
+          "escena": {
+            "tipo": "contador",
+            "n": 96,
+            "texto": "AÑOS",
+            "sub": "Warren Buffett"
+          },
+          "short": true
+        },
+        {
+          "texto": "Berkshire Hathaway, la empresa que él convirtió en un gigante, lo anunció este martes.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "1 DE DICIEMBRE",
+            "sub": "Martes · 2026"
+          },
+          "short": true
+        },
+        {
+          "texto": "Según el comunicado, murió en paz.",
+          "escena": {
+            "tipo": "foto",
+            "img": 1
+          },
+          "short": true
+        },
+        {
+          "texto": "Hasta ahora no se ha informado la causa de su muerte.",
+          "escena": {
+            "tipo": "foto",
+            "img": 2
+          }
+        },
+        {
+          "texto": "Su hijo Howard, presidente de la junta, dijo que el mundo perdió a un hombre que significó mucho para muchos.",
+          "escena": {
+            "tipo": "cita",
+            "texto": "Berkshire y el mundo perdieron a un hombre que significó tanto para tantos.",
+            "autor": "Howard Buffett"
+          },
+          "short": true
+        },
+        {
+          "texto": "Nació en Omaha, Nebraska, en mil novecientos treinta.",
+          "escena": {
+            "tipo": "ficha",
+            "nombre": "Warren Buffett",
+            "sub": "Omaha · 1930",
+            "img": 3
+          }
+        },
+        {
+          "texto": "Desde allí levantó uno de los mayores imperios financieros de la historia.",
+          "escena": {
+            "tipo": "mapa",
+            "lat": 41.2565,
+            "lon": -95.9345,
+            "lugar": "Omaha, Nebraska",
+            "km": 8
+          },
+          "short": true
+        },
+        {
+          "texto": "Fue uno de los hombres más ricos del mundo.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=sYiv4AMq9Tk",
+            "desde": 1500,
+            "dur": 5,
+            "buscar_video": [
+              "Warren Buffett",
+              "Omaha Nebraska"
+            ]
+          }
+        },
+        {
+          "texto": "Sus cartas anuales a los accionistas se leían en todo el mundo.",
+          "escena": {
+            "tipo": "foto",
+            "img": 2
+          }
+        },
+        {
+          "texto": "Y aun así decidió regalar la mayor parte de su fortuna.",
+          "escena": {
+            "tipo": "foto",
+            "img": 4
+          },
+          "short": true
+        },
+        {
+          "texto": "A finales de dos mil veinticinco dejó la dirección de Berkshire, a los noventa y cinco años.",
+          "escena": {
+            "tipo": "linea_tiempo",
+            "hitos": [
+              [
+                "1930",
+                "Nace en Omaha"
+              ],
+              [
+                "2025",
+                "Deja la dirección"
+              ],
+              [
+                "2026",
+                "Muere a los 96"
+              ]
+            ]
+          },
+          "short": true
+        },
+        {
+          "texto": "Greg Abel, su sucesor, lo despidió así: todos en Berkshire lo extrañaremos.",
+          "escena": {
+            "tipo": "cita",
+            "texto": "Todos en Berkshire lo extrañaremos.",
+            "autor": "Greg Abel, CEO de Berkshire"
+          }
+        },
+        {
+          "texto": "Descanse en paz, Warren Buffett. Comparte esta noticia y sigue a Ridmer.",
+          "escena": {
+            "tipo": "foto",
+            "img": 1
+          },
+          "short": true,
+          "rotulo": "EL ORÁCULO DE OMAHA"
+        }
       ]
-     }
     },
     {
-     "texto": "Los que se quedan dan vuelta los dos botes que les quedan, y viven debajo de ellos, como en una cueva.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Elephant Island hut boats",
-       "Elephant Island men 1916"
-      ]
-     }
-    },
-    {
-     "texto": "En el mar, el James Caird enfrenta olas gigantes y vientos huracanados.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "RECREACIÓN",
-      "sub": "El James Caird"
-     }
-    },
-    {
-     "texto": "El agua que salpica se congela sobre el bote. Tienen que subir a romper el hielo con hachas, porque el peso los puede hundir.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=MqjwACOVgdE",
-      "desde": 120,
-      "dur": 6,
-      "buscar_video": [
-       "stormy sea waves boat"
-      ]
-     }
-    },
-    {
-     "texto": "Para no perderse, el capitán Frank Worsley calcula la posición con un sextante… pero entre las nubes casi nunca puede ver el sol.",
-     "escena": {
-      "tipo": "ficha",
-      "nombre": "Frank Worsley",
-      "sub": "Capitán del Endurance",
-      "buscar": [
-       "Frank Worsley"
-      ]
-     }
-    },
-    {
-     "texto": "Si se equivoca por poco, pasarán de largo la isla y se perderán en el océano.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "1.300 KM",
-      "sub": "En un bote de 7 metros"
-     }
-    },
-    {
-     "texto": "Después de dieciséis días en el mar, el diez de mayo, ven tierra. Es Georgia del Sur. Lo lograron.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "South Georgia island coast",
-       "King Haakon Bay"
-      ]
-     }
-    },
-    {
-     "texto": "Pero llegaron al lado equivocado de la isla. Las estaciones balleneras están del otro lado.",
-     "escena": {
-      "tipo": "mapa",
-      "lat": -54.25,
-      "lon": -36.75,
-      "lugar": "Georgia del Sur",
-      "km": 60
-     }
-    },
-    {
-     "texto": "Entre ellos hay montañas y glaciares que nadie ha cruzado jamás.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "South Georgia mountains glacier",
-       "South Georgia Allardyce Range"
-      ]
-     }
-    },
-    {
-     "texto": "Shackleton, Worsley y Tom Crean deciden cruzarlas a pie, sin mapa, con una cuerda y tornillos del bote clavados en las botas para no resbalar.",
-     "escena": {
-      "tipo": "ficha",
-      "nombre": "Tom Crean",
-      "sub": "Marinero del Endurance",
-      "buscar": [
-       "Tom Crean explorer"
-      ]
-     }
-    },
-    {
-     "texto": "Caminan treinta y seis horas casi sin parar.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "RECREACIÓN",
-      "sub": "Cruce de Georgia del Sur"
-     }
-    },
-    {
-     "texto": "Ya de noche, en una ladera, no pueden bajar. Se sientan sobre la cuerda enrollada, como en un trineo, y se lanzan cuesta abajo en la oscuridad.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "36 HORAS",
-      "sub": "Sin parar"
-     }
-    },
-    {
-     "texto": "El veinte de mayo de mil novecientos dieciséis, escuchan a lo lejos el silbato de la estación ballenera de Stromness.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Stromness whaling station",
-       "Stromness South Georgia"
-      ]
-     }
-    },
-    {
-     "texto": "Llegan barbudos, negros de grasa, con la ropa destrozada. El jefe de la estación no los reconoce. Y uno de ellos le dice: me llamo Shackleton.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Stromness South Georgia station",
-       "Stromness whaling"
-      ]
-     }
-    },
-    {
-     "texto": "Pero todavía quedan veintidós hombres en la isla Elefante, y el hielo no deja pasar a los barcos.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "22 HOMBRES",
-      "sub": "Siguen en la isla Elefante"
-     }
-    },
-    {
-     "texto": "Shackleton lo intenta tres veces, con tres barcos distintos. Las tres veces el hielo los obliga a volver.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "3 INTENTOS",
-      "sub": "Fallidos"
-     }
-    },
-    {
-     "texto": "El cuarto intento es en un pequeño barco de la Armada de Chile, el Yelcho, al mando del piloto Luis Pardo.",
-     "escena": {
-      "tipo": "ficha",
-      "nombre": "Luis Pardo",
-      "sub": "Piloto de la Armada de Chile",
-      "buscar": [
-       "Luis Pardo Villalón",
-       "Yelcho"
-      ]
-     }
-    },
-    {
-     "texto": "El treinta de agosto de mil novecientos dieciséis, el Yelcho aparece frente a la isla Elefante.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "RECREACIÓN",
-      "sub": "Llega el Yelcho"
-     }
-    },
-    {
-     "texto": "Desde la playa, los hombres ven el barco. Shackleton se acerca en un bote y les grita si están todos bien.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Yelcho Elephant Island 1916",
-       "Yelcho rescue"
-      ]
-     }
-    },
-    {
-     "texto": "Estaban vivos. Los veintidós. Habían pasado más de cuatro meses bajo los botes.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "TODOS VIVOS",
-      "sub": "30 de agosto de 1916"
-     }
-    },
-    {
-     "texto": "Después de casi dos años en la Antártida, los veintiocho hombres del Endurance volvieron a casa. No murió ninguno.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Shackleton Yelcho Punta Arenas",
-       "Endurance expedition members"
-      ]
-     }
-    },
-    {
-     "texto": "¿Y el barco? Durante más de cien años nadie supo dónde estaba.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "107 AÑOS",
-      "sub": "Perdido bajo el hielo"
-     }
-    },
-    {
-     "texto": "En marzo de dos mil veintidós, una expedición con robots submarinos lo encontró a más de tres mil metros de profundidad, en el mar de Weddell.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=1aEKdCQv3jI",
-      "desde": 20,
-      "dur": 7,
-      "buscar_video": [
-       "Endurance wreck 2022"
-      ]
-     }
-    },
-    {
-     "texto": "Está casi intacto. En la popa todavía se lee su nombre: Endurance.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=oih165--Xis",
-      "desde": 15,
-      "dur": 7,
-      "buscar_video": [
-       "Endurance wreck"
-      ]
-     }
-    },
-    {
-     "texto": "Estaba a solo unos seis kilómetros del punto que había anotado el capitán Worsley, más de cien años antes.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "3.008 METROS",
-      "sub": "Mar de Weddell"
-     }
-    },
-    {
-     "texto": "Shackleton nunca cruzó la Antártida. Pero logró algo mucho más difícil: no perder a ninguno de sus hombres.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Ernest Shackleton grave Grytviken",
-       "Ernest Shackleton"
-      ]
-     }
-    },
-    {
-     "texto": "Si te gustó esta historia, suscríbete a Ridmer y cuéntame en los comentarios: ¿tú te habrías subido a ese bote?",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "James Caird Dulwich College",
-       "James Caird boat museum"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "eid": "largo1t",
-   "tipo": "tiktok",
-   "encargo": "largo1",
-   "hora_youtube": "18:00",
-   "articulo": "Expedición Imperial Transantártica (Shackleton y el Endurance)",
-   "fuente": "https://es.wikipedia.org/wiki/Expedici%C3%B3n_Imperial_Trans-Ant%C3%A1rtica",
-   "titulo_video": " ",
-   "titulo_youtube": "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
-   "titulos_opciones": [
-    "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
-    "Su barco se HUNDIÓ en la Antártida… y aun así volvieron TODOS",
-    "1.300 km en un bote de 7 metros por el mar más peligroso del mundo 🌊",
-    "La increíble historia de Shackleton y el Endurance, paso a paso",
-    "Atrapados 497 días sin pisar tierra: así sobrevivieron",
-    "Encontraron su barco 107 años después a 3.000 metros de profundidad",
-    "El barco de Chile que salvó a 22 hombres en la Antártida",
-    "¿Cómo sobrevivieron 28 hombres en el hielo sin barco?"
-   ],
-   "descripcion_youtube": "28 hombres atrapados en el hielo de la Antártida. Video completo en YouTube: Ridmer.\n#antartida #supervivencia #historiasreales #ridmer",
-   "etiquetas": [
-    "Shackleton",
-    "Endurance",
-    "Ridmer"
-   ],
-   "musica": "epico",
-   "miniatura": {
-    "texto": "28 HOMBRES"
-   },
-   "gancho": 2,
-   "segmentos": [
-    {
-     "texto": "Veintiocho hombres atrapados en el hielo de la Antártida, a miles de kilómetros de cualquier ser humano.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "1915",
-      "sub": "Mar de Weddell · Antártida"
-     }
-    },
-    {
-     "texto": "Su barco se rompe, se hunde… y nadie en el mundo sabe dónde están. Esta es la historia de Shackleton y el Endurance.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
-      "desde": 30,
-      "dur": 7,
-      "buscar_video": [
-       "Endurance Shackleton",
-       "Antarctic ice ship"
-      ]
-     }
-    },
-    {
-     "texto": "En mil novecientos catorce, el explorador irlandés Ernest Shackleton tiene un plan que nadie ha logrado: cruzar a pie todo el continente antártico, de un mar al otro.",
-     "escena": {
-      "tipo": "ficha",
-      "nombre": "Ernest Shackleton",
-      "sub": "Explorador",
-      "buscar": [
-       "Ernest Shackleton portrait",
-       "Ernest Shackleton"
-      ]
-     }
-    },
-    {
-     "texto": "Pero a mediados de enero de mil novecientos quince, a pocos días de su destino, el hielo se cierra alrededor del barco.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "ENERO DE 1915",
-      "sub": "Mar de Weddell"
-     }
-    },
-    {
-     "texto": "El Endurance queda congelado en medio del mar. No puede avanzar ni retroceder.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Endurance trapped in ice",
-       "Endurance in the ice Hurley"
-      ]
-     }
-    },
-    {
-     "texto": "Y entonces, el hielo empieza a apretar.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "RECREACIÓN",
-      "sub": "El hielo aprieta"
-     }
-    },
-    {
-     "texto": "Los bloques empujan contra el casco. La madera cruje día y noche, y las vigas se doblan como ramas.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=gqJDqjS8RLE",
-      "desde": 40,
-      "dur": 7,
-      "buscar_video": [
-       "Endurance crushed"
-      ]
-     }
-    },
-    {
-     "texto": "El veintisiete de octubre de mil novecientos quince entra agua por todas partes. Shackleton da la orden: abandonar el barco.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Endurance crushed ice",
-       "Endurance wreck ice Hurley"
-      ]
-     }
-    },
-    {
-     "texto": "Ahora viven sobre una enorme placa de hielo que flota en medio del océano.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "RECREACIÓN",
-      "sub": "Campamento sobre el hielo"
-     }
-    },
-    {
-     "texto": "En abril de mil novecientos dieciséis el hielo empieza a romperse por completo. Es el momento: suben a los tres botes.",
-     "escena": {
-      "tipo": "fecha",
-      "texto": "ABRIL DE 1916",
-      "sub": "A los botes"
-     }
-    },
-    {
-     "texto": "El quince de abril llegan a la isla Elefante. Por primera vez en cuatrocientos noventa y siete días, pisan tierra firme.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Elephant Island Antarctica",
-       "Elephant Island Point Wild"
-      ]
-     }
-    },
-    {
-     "texto": "Pero la isla es una roca helada, sin nadie, lejos de las rutas de los barcos. Ahí nadie los va a encontrar.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Elephant Island",
-       "Point Wild Elephant Island"
-      ]
-     }
-    },
-    {
-     "texto": "Shackleton toma una decisión desesperada: ir a buscar ayuda en uno de los botes, de solo siete metros de largo.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "James Caird boat",
-       "James Caird"
-      ]
-     }
-    },
-    {
-     "texto": "El destino es la isla de Georgia del Sur, donde hay estaciones balleneras. Está a unos mil trescientos kilómetros, cruzando uno de los mares más peligrosos del planeta.",
-     "escena": {
-      "tipo": "ruta",
-      "a": [
-       -61.1,
-       -55.2
+      "eid": "urg1",
+      "tipo": "fb",
+      "urgente": true,
+      "hora_fb": "ya",
+      "hora_short": "ya",
+      "articulo": "Muerte de Michael Caine (1-dic-2026)",
+      "fuente": "https://www.rte.ie/entertainment/2026/1201/1601352-michael-caine-double-oscar-winner-dies-aged-93/",
+      "nota": "Confirmado por RTÉ (IE), Deadline, Yahoo, LADbible, TV Guide UK, IBTimes UK, PinkNews, Univision, Reforma, NTN24, El Financiero, Primera Hora, ¡Hola!. Murió el martes 1 de diciembre por la mañana en su casa, rodeado de su familia (comunicado familiar). Causa no informada.",
+      "titulo_video": " ",
+      "titulo_youtube": "Murió Michael Caine, el legendario Alfred de Batman, a los 93 años",
+      "titulos_opciones": [
+        "Murió Michael Caine, el legendario Alfred de Batman, a los 93 años",
+        "ÚLTIMA HORA: muere Michael Caine, ganador de dos Óscar",
+        "Adiós a Alfred: el mundo despide a Michael Caine 🕊️",
+        "Murió en paz, en su casa, rodeado de su familia: adiós a Michael Caine",
+        "Más de 100 películas y 2 ÓSCAR: muere Michael Caine a los 93",
+        "Hollywood pierde a una leyenda: muere Sir Michael Caine"
       ],
-      "b": [
-       -54.25,
-       -36.5
+      "descripcion_youtube": "Sir Michael Caine, ganador de dos premios Óscar y recordado como Alfred en la trilogía de Batman, murió este martes 1 de diciembre de 2026 a los 93 años, en su casa y rodeado de su familia, según confirmó su familia en un comunicado.\n#MichaelCaine #Batman #noticias #ridmer",
+      "etiquetas": [
+        "Michael Caine",
+        "Alfred",
+        "Batman",
+        "muere",
+        "noticias",
+        "Óscar",
+        "ridmer"
       ],
-      "na": "ISLA ELEFANTE",
-      "nb": "GEORGIA DEL SUR"
-     }
+      "texto_facebook": "Muere Michael Caine, el legendario Alfred de Batman, a los 93 años 🕊️ Su familia confirmó que murió en paz esta mañana, en su casa. #MichaelCaine #Batman #Noticias",
+      "texto_tiktok": "Muere Michael Caine, el Alfred de Batman, a los 93 años 🕊️ #michaelcaine #batman #noticias #ridmer",
+      "miniatura": {
+        "img": 1,
+        "texto": "ADIÓS, MICHAEL CAINE"
+      },
+      "gancho": 1,
+      "musica": "epico",
+      "segmentos": [
+        {
+          "texto": "Murió Michael Caine, el Alfred de Batman.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=EXeTwQWrcwY",
+            "desde": 20,
+            "dur": 6,
+            "buscar_video": [
+              "Michael Caine",
+              "London Thames"
+            ]
+          },
+          "short": true
+        },
+        {
+          "texto": "Tenía noventa y tres años.",
+          "escena": {
+            "tipo": "contador",
+            "n": 93,
+            "texto": "AÑOS",
+            "sub": "Michael Caine"
+          },
+          "short": true
+        },
+        {
+          "texto": "Su familia confirmó que murió en paz esta mañana, este martes, en su casa.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "1 DE DICIEMBRE",
+            "sub": "Martes · 2026"
+          },
+          "short": true
+        },
+        {
+          "texto": "Estaba rodeado de su esposa Shakira, de sus hijos y de sus nietos.",
+          "escena": {
+            "tipo": "foto",
+            "img": 1
+          }
+        },
+        {
+          "texto": "Su familia dijo que se fue como él habría querido.",
+          "escena": {
+            "tipo": "cita",
+            "texto": "Murió en paz esta mañana, como él habría querido.",
+            "autor": "Familia de Michael Caine"
+          },
+          "short": true
+        },
+        {
+          "texto": "Nació en Londres en mil novecientos treinta y tres, con el nombre de Maurice Micklewhite.",
+          "escena": {
+            "tipo": "ficha",
+            "nombre": "Michael Caine",
+            "sub": "Maurice Micklewhite · 1933",
+            "img": 6
+          },
+          "short": true
+        },
+        {
+          "texto": "Hasta ahora no se ha informado la causa de su muerte.",
+          "escena": {
+            "tipo": "foto",
+            "img": 7
+          }
+        },
+        {
+          "texto": "Hizo más de cien películas en siete décadas de carrera.",
+          "escena": {
+            "tipo": "foto",
+            "img": 3
+          }
+        },
+        {
+          "texto": "Brilló en Zulú, Alfie y El trabajo en Italia.",
+          "escena": {
+            "tipo": "foto",
+            "img": 8
+          }
+        },
+        {
+          "texto": "Ganó dos premios Óscar, por Hannah y sus hermanas y Las normas de la casa de la sidra.",
+          "escena": {
+            "tipo": "linea_tiempo",
+            "hitos": [
+              [
+                "1986",
+                "Hannah y sus hermanas"
+              ],
+              [
+                "1999",
+                "Las normas de la casa de la sidra"
+              ],
+              [
+                "2026",
+                "Muere a los 93 años"
+              ]
+            ]
+          },
+          "short": true
+        },
+        {
+          "texto": "Y una nueva generación lo conoció como Alfred, el fiel mayordomo de Batman.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=EXeTwQWrcwY",
+            "desde": 60,
+            "dur": 6,
+            "buscar_video": [
+              "Michael Caine",
+              "London Thames"
+            ]
+          },
+          "short": true
+        },
+        {
+          "texto": "En dos mil veintitrés se retiró de la actuación, a los noventa años.",
+          "escena": {
+            "tipo": "foto",
+            "img": 4
+          }
+        },
+        {
+          "texto": "Su último protagónico fue The Great Escaper.",
+          "escena": {
+            "tipo": "foto",
+            "img": 5
+          }
+        },
+        {
+          "texto": "Descanse en paz, Sir Michael Caine. Comparte esta noticia y sigue a Ridmer.",
+          "escena": {
+            "tipo": "foto",
+            "img": 1
+          },
+          "short": true,
+          "rotulo": "LEYENDA DEL CINE"
+        }
+      ]
     },
     {
-     "texto": "¿Qué pasó después? Lo que viene te va a dejar sin palabras. Mira el video completo en YouTube, en el canal Ridmer.",
-     "escena": {
+      "eid": "fb1",
+      "tipo": "fb",
+      "hora_fb": "14:00",
+      "articulo": "Planeador de Gimli (vuelo 143 de Air Canada, 1983)",
+      "fuente": "https://es.wikipedia.org/wiki/Vuelo_143_de_Air_Canada",
+      "titulo_video": " ",
+      "titulo_youtube": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱",
+      "titulos_opciones": [
+        "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱",
+        "Calcularon el combustible en LIBRAS en vez de kilos… y los motores se apagaron",
+        "Un Boeing 767 se convirtió en un PLANEADOR gigante",
+        "El piloto que aterrizó un avión SIN MOTORES en una pista de carreras",
+        "¿Cómo aterrizas un avión sin combustible? Este capitán lo hizo",
+        "69 personas a bordo y CERO motores: el planeador de Gimli",
+        "Las pantallas se apagaron en pleno vuelo… y él decidió PLANEAR"
+      ],
+      "descripcion_youtube": "23 de julio de 1983: un Boeing 767 de Air Canada se queda sin combustible en pleno vuelo. Lo que hizo el capitán Bob Pearson parece imposible.\n#aviones #historiasreales #datoscuriosos #ridmer",
+      "etiquetas": [
+        "planeador de Gimli",
+        "Gimli Glider",
+        "Air Canada 143",
+        "aviones",
+        "historias reales",
+        "Ridmer"
+      ],
+      "texto_facebook": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱 69 personas a bordo… y los dos motores apagados. #HistoriasReales #Aviones #DatosCuriosos",
+      "texto_tiktok": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱 Un error de libras y kilos apagó los dos motores… y el capitán decidió planear. #aviones #historiasreales #datoscuriosos #pilotos #ridmer",
+      "musica": "tension",
+      "miniatura": {
+        "texto": "SIN COMBUSTIBLE"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "Se quedaron sin combustible a doce mil metros de altura.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "23 DE JULIO DE 1983",
+            "sub": "Canadá"
+          }
+        },
+        {
+          "texto": "Canadá, mil novecientos ochenta y tres. Un Boeing de Air Canada vuela con sesenta y nueve personas.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=bAYJc4zzFlw",
+            "desde": 20,
+            "dur": 6,
+            "buscar_video": [
+              "Boeing 767 takeoff",
+              "Air Canada Boeing 767"
+            ]
+          }
+        },
+        {
+          "texto": "En tierra calcularon el combustible en libras… en vez de kilos.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "LIBRAS ≠ KILOS",
+            "sub": "El error en tierra"
+          }
+        },
+        {
+          "texto": "El avión llevaba menos de la mitad de lo que necesitaba.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Gimli Glider",
+              "C-GAUN Boeing 767"
+            ]
+          }
+        },
+        {
+          "texto": "Sobre Ontario se apaga un motor… y luego el otro.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "MOTORES APAGADOS",
+            "sub": "41.000 pies"
+          }
+        },
+        {
+          "texto": "Las pantallas de la cabina se quedan negras.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=kjYwtBlQr14",
+            "desde": 60,
+            "dur": 6,
+            "buscar_video": [
+              "Boeing 767 cockpit"
+            ]
+          }
+        },
+        {
+          "texto": "El capitán Bob Pearson era piloto de planeadores. Y decide planear.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Gimli Glider C-GAUN",
+              "Air Canada 767 C-GAUN"
+            ]
+          }
+        },
+        {
+          "texto": "El copiloto recuerda una vieja base militar: Gimli.",
+          "escena": {
+            "tipo": "mapa",
+            "lat": 50.628,
+            "lon": -97.043,
+            "lugar": "Gimli, Manitoba",
+            "km": 4
+          }
+        },
+        {
+          "texto": "Pero esa pista ya era de carreras, y ese día había familias sobre ella.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=J32s7DBbkZw",
+            "desde": 120,
+            "dur": 6,
+            "buscar_video": [
+              "drag racing strip"
+            ]
+          }
+        },
+        {
+          "texto": "Para perder altura, Pearson cruza el avión de lado, como un planeador.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "RECREACIÓN",
+            "sub": "Gimli"
+          }
+        },
+        {
+          "texto": "Toca la pista, la rueda delantera se rompe… y el avión frena antes de llegar a la gente.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=TcV5W4PxBLQ",
+            "desde": 40,
+            "dur": 6,
+            "buscar_video": [
+              "Gimli Glider"
+            ]
+          }
+        },
+        {
+          "texto": "Nadie murió. Desde entonces lo llaman el planeador de Gimli.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Gimli Glider Boeing 767",
+              "Gimli Glider Mojave"
+            ]
+          }
+        },
+        {
+          "texto": "Comparte esta historia y sigue a Ridmer para más.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Air Canada Boeing 767-200"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eid": "fb1s",
+      "tipo": "short",
+      "encargo": "fb1",
+      "hora_youtube": "14:00",
+      "articulo": "Planeador de Gimli (vuelo 143 de Air Canada, 1983)",
+      "fuente": "https://es.wikipedia.org/wiki/Vuelo_143_de_Air_Canada",
+      "titulo_video": " ",
+      "titulo_youtube": "Se quedaron SIN COMBUSTIBLE a 12.000 metros #shorts",
+      "titulos_opciones": [
+        "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱",
+        "Calcularon el combustible en LIBRAS en vez de kilos… y los motores se apagaron",
+        "Un Boeing 767 se convirtió en un PLANEADOR gigante",
+        "El piloto que aterrizó un avión SIN MOTORES en una pista de carreras",
+        "¿Cómo aterrizas un avión sin combustible? Este capitán lo hizo",
+        "69 personas a bordo y CERO motores: el planeador de Gimli",
+        "Las pantallas se apagaron en pleno vuelo… y él decidió PLANEAR"
+      ],
+      "descripcion_youtube": "El planeador de Gimli, 1983.\n#aviones #shorts #historiasreales #ridmer",
+      "etiquetas": [
+        "Gimli Glider",
+        "aviones",
+        "shorts",
+        "Ridmer"
+      ],
+      "musica": "tension",
+      "miniatura": {
+        "texto": "SIN COMBUSTIBLE"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "Se quedaron sin combustible a doce mil metros de altura.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "23 DE JULIO DE 1983",
+            "sub": "Canadá"
+          }
+        },
+        {
+          "texto": "Mil novecientos ochenta y tres. Un Boeing de Air Canada con sesenta y nueve personas.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=bAYJc4zzFlw",
+            "desde": 20,
+            "dur": 5,
+            "buscar_video": [
+              "Boeing 767 takeoff"
+            ]
+          }
+        },
+        {
+          "texto": "Calcularon el combustible en libras en vez de kilos: llevaba menos de la mitad.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "LIBRAS ≠ KILOS",
+            "sub": ""
+          }
+        },
+        {
+          "texto": "En pleno vuelo se apagan los dos motores.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "MOTORES APAGADOS",
+            "sub": ""
+          }
+        },
+        {
+          "texto": "Pero el capitán era piloto de planeadores… y planea hasta una vieja base militar.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Gimli Glider",
+              "C-GAUN Boeing 767"
+            ]
+          }
+        },
+        {
+          "texto": "Cruza el avión de lado para frenar y aterriza en una pista de carreras.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "RECREACIÓN",
+            "sub": "Gimli"
+          }
+        },
+        {
+          "texto": "Nadie murió. Sígueme en Ridmer para más.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=TcV5W4PxBLQ",
+            "desde": 40,
+            "dur": 5,
+            "buscar_video": [
+              "Gimli Glider"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eid": "fb2",
+      "tipo": "fb",
+      "hora_fb": "18:30",
+      "articulo": "Tercera pandemia de peste (Waldemar Haffkine)",
+      "fuente": "https://es.wikipedia.org/wiki/Tercera_pandemia_de_peste",
+      "titulo_video": " ",
+      "titulo_youtube": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱",
+      "titulos_opciones": [
+        "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱",
+        "La peste mató a 10 MILLONES en la India… hasta que llegó este hombre",
+        "Hizo una vacuna en un PASILLO en solo 3 meses",
+        "El científico que se usó a sí mismo como CONEJILLO DE INDIAS",
+        "¿Quién se atreve a probar una vacuna en su propio cuerpo? Él lo hizo",
+        "Waldemar Haffkine: el héroe que el mundo OLVIDÓ",
+        "De Odesa a Bombay: el hombre que frenó la peste"
+      ],
+      "descripcion_youtube": "Bombay, 1896: llega la peste bubónica. Un científico de Odesa hace una vacuna en tres meses… y la prueba primero en su propio cuerpo.\n#historiasreales #ciencia #datoscuriosos #ridmer",
+      "etiquetas": [
+        "Waldemar Haffkine",
+        "peste bubónica",
+        "vacuna",
+        "Bombay 1896",
+        "historia",
+        "ciencia",
+        "Ridmer"
+      ],
+      "texto_facebook": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱 #HistoriasReales #Ciencia #DatosCuriosos",
+      "texto_tiktok": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱 La hizo en un pasillo en solo 3 meses y salvó a millones. #historia #ciencia #datoscuriosos #historiasreales #ridmer",
+      "musica": "misterio",
+      "miniatura": {
+        "img": 3,
+        "texto": "SE LA INYECTÓ"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "Se inyectó su propia vacuna contra la peste.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "10 DE ENERO DE 1897",
+            "sub": "Bombay, India"
+          }
+        },
+        {
+          "texto": "Bombay, India, mil ochocientos noventa y seis. Llega la peste bubónica.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=rZE_1TDTdTo",
+            "desde": 15,
+            "dur": 6,
+            "buscar_video": [
+              "Bombay plague 1896",
+              "plague 1900"
+            ]
+          }
+        },
+        {
+          "texto": "Había empezado en China en mil ochocientos cincuenta y cinco, y viajaba en barcos, con ratas y pulgas.",
+          "escena": {
+            "tipo": "foto",
+            "img": 7
+          }
+        },
+        {
+          "texto": "Solo en la India terminaría matando a unos diez millones de personas.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "10 MILLONES",
+            "sub": "Muertos en la India"
+          }
+        },
+        {
+          "texto": "El gobierno llama a un científico de Odesa: Waldemar Haffkine.",
+          "escena": {
+            "tipo": "ficha",
+            "nombre": "Waldemar Haffkine",
+            "sub": "Bacteriólogo",
+            "buscar": [
+              "Waldemar Haffkine"
+            ]
+          }
+        },
+        {
+          "texto": "Le dan un pasillo de una escuela de medicina, un empleado y tres ayudantes.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "UN PASILLO",
+            "sub": "Grant Medical College"
+          }
+        },
+        {
+          "texto": "Trabaja día y noche. En solo tres meses, tiene una vacuna.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=4xj0v8Bd4pM",
+            "desde": 30,
+            "dur": 6,
+            "buscar_video": [
+              "laboratory glassware",
+              "microscope"
+            ]
+          }
+        },
+        {
+          "texto": "Pero falta lo más peligroso: probarla en un ser humano.",
+          "escena": {
+            "tipo": "foto",
+            "img": 1
+          }
+        },
+        {
+          "texto": "El diez de enero de mil ochocientos noventa y siete, se la inyecta él mismo.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "RECREACIÓN",
+            "sub": "Bombay"
+          }
+        },
+        {
+          "texto": "Y sobrevive. Después la prueban cientos de voluntarios, y entre los vacunados mueren muchos menos.",
+          "escena": {
+            "tipo": "foto",
+            "img": 3
+          }
+        },
+        {
+          "texto": "Con los años, millones de personas recibieron su vacuna.",
+          "escena": {
+            "tipo": "foto",
+            "img": 12
+          }
+        },
+        {
+          "texto": "Hoy, su laboratorio en Bombay lleva su nombre: Instituto Haffkine.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Haffkine Institute",
+              "Haffkine Institute Mumbai"
+            ]
+          }
+        },
+        {
+          "texto": "Comparte esta historia y sigue a Ridmer para más.",
+          "escena": {
+            "tipo": "foto",
+            "img": 8
+          }
+        }
+      ]
+    },
+    {
+      "eid": "fb2s",
+      "tipo": "short",
+      "encargo": "fb2",
+      "hora_youtube": "19:00",
+      "articulo": "Tercera pandemia de peste (Waldemar Haffkine)",
+      "fuente": "https://es.wikipedia.org/wiki/Tercera_pandemia_de_peste",
+      "titulo_video": " ",
+      "titulo_youtube": "Se inyectó su propia vacuna contra la PESTE #shorts",
+      "titulos_opciones": [
+        "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱",
+        "La peste mató a 10 MILLONES en la India… hasta que llegó este hombre",
+        "Hizo una vacuna en un PASILLO en solo 3 meses",
+        "El científico que se usó a sí mismo como CONEJILLO DE INDIAS",
+        "¿Quién se atreve a probar una vacuna en su propio cuerpo? Él lo hizo",
+        "Waldemar Haffkine: el héroe que el mundo OLVIDÓ",
+        "De Odesa a Bombay: el hombre que frenó la peste"
+      ],
+      "descripcion_youtube": "Waldemar Haffkine y la peste de Bombay.\n#historia #ciencia #shorts #ridmer",
+      "etiquetas": [
+        "Haffkine",
+        "peste",
+        "shorts",
+        "Ridmer"
+      ],
+      "musica": "misterio",
+      "miniatura": {
+        "img": 3,
+        "texto": "SE LA INYECTÓ"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "Se inyectó su propia vacuna contra la peste.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "10 DE ENERO DE 1897",
+            "sub": "Bombay, India"
+          }
+        },
+        {
+          "texto": "India, mil ochocientos noventa y seis. La peste bubónica llega a Bombay.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=rZE_1TDTdTo",
+            "desde": 15,
+            "dur": 5,
+            "buscar_video": [
+              "Bombay plague 1896"
+            ]
+          }
+        },
+        {
+          "texto": "El científico Waldemar Haffkine trabaja en un pasillo, día y noche.",
+          "escena": {
+            "tipo": "ficha",
+            "nombre": "Waldemar Haffkine",
+            "sub": "Bacteriólogo",
+            "buscar": [
+              "Waldemar Haffkine"
+            ]
+          }
+        },
+        {
+          "texto": "En tres meses tiene una vacuna. Pero nadie la ha probado.",
+          "escena": {
+            "tipo": "foto",
+            "img": 1
+          }
+        },
+        {
+          "texto": "Así que se la inyecta él mismo.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "RECREACIÓN",
+            "sub": "Bombay"
+          }
+        },
+        {
+          "texto": "Sobrevive, y millones reciben su vacuna. En la India la peste mató a unos diez millones.",
+          "escena": {
+            "tipo": "foto",
+            "img": 3
+          }
+        },
+        {
+          "texto": "Hoy un instituto lleva su nombre. Sígueme en Ridmer para más.",
+          "escena": {
+            "tipo": "foto",
+            "img": 12
+          }
+        }
+      ]
+    },
+    {
+      "eid": "fb3",
+      "tipo": "fb",
+      "hora_fb": "21:00",
+      "articulo": "Manuscrito Voynich",
+      "fuente": "https://es.wikipedia.org/wiki/Manuscrito_Voynich",
+      "titulo_video": " ",
+      "titulo_youtube": "Nadie ha podido LEER este libro en 600 años 😱",
+      "titulos_opciones": [
+        "Nadie ha podido LEER este libro en 600 años 😱",
+        "El libro escrito en un idioma que NO EXISTE",
+        "Un emperador pagó 600 monedas de ORO por un libro que nadie entiende",
+        "Ni los descifradores de la Segunda Guerra Mundial pudieron leerlo",
+        "Plantas que no existen y un alfabeto IMPOSIBLE: el manuscrito Voynich",
+        "¿Código, idioma perdido o ENGAÑO? El libro más misterioso del mundo",
+        "La ciencia lo fechó en 1404… y sigue siendo un misterio"
+      ],
+      "descripcion_youtube": "Unas 240 páginas en un alfabeto que no existe en ningún otro lugar, con plantas que nadie reconoce. El manuscrito Voynich sigue sin descifrarse.\n#misterio #datoscuriosos #historiasreales #ridmer",
+      "etiquetas": [
+        "manuscrito Voynich",
+        "misterio",
+        "libro misterioso",
+        "códigos",
+        "Ridmer"
+      ],
+      "texto_facebook": "Nadie ha podido LEER este libro en 600 años 😱 Ni los mejores descifradores del mundo. #Misterio #DatosCuriosos #HistoriasReales",
+      "texto_tiktok": "Nadie ha podido LEER este libro en 600 años 😱 Un alfabeto que no existe, plantas que nadie reconoce… y ni los descifradores de la guerra pudieron. #misterio #datoscuriosos #voynich #historiasreales #ridmer",
+      "musica": "misterio",
+      "miniatura": {
+        "texto": "NADIE LO PUEDE LEER"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "Nadie ha podido leer este libro en seiscientos años.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "EL MANUSCRITO VOYNICH",
+            "sub": ""
+          }
+        },
+        {
+          "texto": "Es el manuscrito Voynich: unas doscientas cuarenta páginas en un alfabeto que no existe en ningún otro lugar.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Voynich manuscript",
+              "Voynich Manuscript page"
+            ]
+          }
+        },
+        {
+          "texto": "Está lleno de plantas que nadie ha logrado reconocer…",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Voynich manuscript plant",
+              "Voynich manuscript herbal"
+            ]
+          }
+        },
+        {
+          "texto": "…mapas de estrellas, y figuras humanas dentro de extraños estanques.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Voynich manuscript astronomical",
+              "Voynich manuscript zodiac"
+            ]
+          }
+        },
+        {
+          "texto": "En mil novecientos doce, el librero Wilfrid Voynich lo compra en una villa cerca de Roma.",
+          "escena": {
+            "tipo": "ficha",
+            "nombre": "Wilfrid Voynich",
+            "sub": "Librero",
+            "buscar": [
+              "Wilfrid Voynich"
+            ]
+          }
+        },
+        {
+          "texto": "Trae una carta de mil seiscientos sesenta y cinco: el emperador Rodolfo segundo habría pagado seiscientas monedas de oro por él.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Rudolf II Holy Roman Emperor portrait"
+            ]
+          }
+        },
+        {
+          "texto": "En el siglo veinte, los descifradores de códigos de Estados Unidos lo intentan.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "RECREACIÓN",
+            "sub": "Descifradores"
+          }
+        },
+        {
+          "texto": "Y fracasan.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "William F. Friedman"
+            ]
+          }
+        },
+        {
+          "texto": "En dos mil nueve, la Universidad de Arizona analiza el pergamino con carbono catorce.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=SV4hePE4C5o",
+            "desde": 40,
+            "dur": 6,
+            "buscar_video": [
+              "Voynich manuscript"
+            ]
+          }
+        },
+        {
+          "texto": "Resultado: lo hicieron entre mil cuatrocientos cuatro y mil cuatrocientos treinta y ocho.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "1404 – 1438",
+            "sub": "Carbono 14"
+          }
+        },
+        {
+          "texto": "¿Es un idioma perdido, un código secreto… o un engaño? Nadie lo sabe.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=z5Y2ehXaRsg",
+            "desde": 60,
+            "dur": 6,
+            "buscar_video": [
+              "Voynich manuscript"
+            ]
+          }
+        },
+        {
+          "texto": "Hoy lo guarda la Universidad de Yale.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Beinecke Rare Book Library"
+            ]
+          }
+        },
+        {
+          "texto": "Comparte esta historia y sigue a Ridmer para más.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Voynich manuscript folio"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eid": "largo1",
+      "tipo": "largo",
+      "hora_youtube": "18:00",
+      "articulo": "Expedición Imperial Transantártica (Shackleton y el Endurance)",
+      "fuente": "https://es.wikipedia.org/wiki/Expedici%C3%B3n_Imperial_Trans-Ant%C3%A1rtica",
+      "titulo_video": " ",
+      "titulo_youtube": "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
+      "titulos_opciones": [
+        "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
+        "Su barco se HUNDIÓ en la Antártida… y aun así volvieron TODOS",
+        "1.300 km en un bote de 7 metros por el mar más peligroso del mundo 🌊",
+        "La increíble historia de Shackleton y el Endurance, paso a paso",
+        "Atrapados 497 días sin pisar tierra: así sobrevivieron",
+        "Encontraron su barco 107 años después a 3.000 metros de profundidad",
+        "El barco de Chile que salvó a 22 hombres en la Antártida",
+        "¿Cómo sobrevivieron 28 hombres en el hielo sin barco?"
+      ],
+      "descripcion_youtube": "1915: el Endurance de Ernest Shackleton queda atrapado en el hielo de la Antártida. El barco se hunde y 28 hombres quedan solos sobre el hielo. Paso a paso: los botes, la isla Elefante, 1.300 km en un bote de 7 metros, el cruce de Georgia del Sur y el rescate en el barco chileno Yelcho.\n#antartida #supervivencia #historiasreales #ridmer",
+      "etiquetas": [
+        "Shackleton",
+        "Endurance",
+        "Antártida",
+        "supervivencia",
+        "James Caird",
+        "Yelcho",
+        "Luis Pardo",
+        "historias reales",
+        "Ridmer"
+      ],
+      "musica": "epico",
+      "miniatura": {
+        "texto": "28 HOMBRES"
+      },
+      "gancho": 2,
+      "segmentos": [
+        {
+          "texto": "Veintiocho hombres atrapados en el hielo de la Antártida, a miles de kilómetros de cualquier ser humano.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "1915",
+            "sub": "Mar de Weddell · Antártida"
+          }
+        },
+        {
+          "texto": "Su barco se rompe, se hunde… y nadie en el mundo sabe dónde están. Esta es la increíble historia de Ernest Shackleton y el Endurance, contada paso a paso.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
+            "desde": 30,
+            "dur": 7,
+            "buscar_video": [
+              "Endurance Shackleton",
+              "Antarctic ice ship"
+            ]
+          }
+        },
+        {
+          "texto": "En mil novecientos catorce, el explorador irlandés Ernest Shackleton tiene un plan que nadie ha logrado: cruzar a pie todo el continente antártico, de un mar al otro.",
+          "escena": {
+            "tipo": "ficha",
+            "nombre": "Ernest Shackleton",
+            "sub": "Explorador",
+            "buscar": [
+              "Ernest Shackleton portrait",
+              "Ernest Shackleton"
+            ]
+          }
+        },
+        {
+          "texto": "Serían casi tres mil kilómetros sobre hielo y nieve, con vientos que congelan la piel en minutos.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Antarctica ice sheet",
+              "Antarctic plateau"
+            ]
+          }
+        },
+        {
+          "texto": "Para llegar compra un barco de madera construido en Noruega, muy resistente, y lo bautiza Endurance, que significa resistencia.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Endurance ship Frank Hurley",
+              "Endurance under full sail"
+            ]
+          }
+        },
+        {
+          "texto": "El cinco de diciembre de mil novecientos catorce, el Endurance zarpa de la isla de Georgia del Sur, con veintiocho hombres a bordo.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "5 DE DICIEMBRE DE 1914",
+            "sub": "Georgia del Sur"
+          }
+        },
+        {
+          "texto": "Entre ellos va un fotógrafo australiano, Frank Hurley. Gracias a sus fotos y a su cámara de cine, hoy podemos ver lo que pasó.",
+          "escena": {
+            "tipo": "ficha",
+            "nombre": "Frank Hurley",
+            "sub": "Fotógrafo de la expedición",
+            "buscar": [
+              "Frank Hurley photographer",
+              "Frank Hurley"
+            ]
+          }
+        },
+        {
+          "texto": "Navegan hacia el sur, al mar de Weddell. Y muy pronto el agua se llena de bloques de hielo.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
+            "desde": 90,
+            "dur": 7,
+            "buscar_video": [
+              "Antarctic pack ice ship"
+            ]
+          }
+        },
+        {
+          "texto": "Durante semanas, el barco avanza rompiendo el hielo con la proa, abriéndose paso metro a metro.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=gqJDqjS8RLE",
+            "desde": 10,
+            "dur": 6,
+            "buscar_video": [
+              "icebreaker pack ice"
+            ]
+          }
+        },
+        {
+          "texto": "Pero a mediados de enero de mil novecientos quince, a pocos días de su destino, el hielo se cierra alrededor del barco.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "ENERO DE 1915",
+            "sub": "Mar de Weddell"
+          }
+        },
+        {
+          "texto": "El Endurance queda congelado en medio del mar. No puede avanzar ni retroceder.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Endurance trapped in ice",
+              "Endurance in the ice Hurley"
+            ]
+          }
+        },
+        {
+          "texto": "Los hombres bajan con picos, sierras y palas para abrirle un canal. Trabajan horas. Es inútil.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Endurance crew cutting ice",
+              "Endurance expedition ice"
+            ]
+          }
+        },
+        {
+          "texto": "Llega el invierno antártico. Durante meses el sol casi no sale, y el frío es brutal.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Endurance at night Hurley",
+              "Endurance night ice"
+            ]
+          }
+        },
+        {
+          "texto": "Los hombres convierten el barco en su casa. Juegan fútbol sobre el hielo, cuidan a los perros de trineo… y esperan.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
+            "desde": 200,
+            "dur": 7,
+            "buscar_video": [
+              "Endurance expedition football"
+            ]
+          }
+        },
+        {
+          "texto": "Mientras tanto, el hielo arrastra el barco cientos de kilómetros, lentamente, como un río congelado.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "10 MESES",
+            "sub": "A la deriva en el hielo"
+          }
+        },
+        {
+          "texto": "Y entonces, el hielo empieza a apretar.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "RECREACIÓN",
+            "sub": "El hielo aprieta"
+          }
+        },
+        {
+          "texto": "Los bloques empujan contra el casco. La madera cruje día y noche, y las vigas se doblan como ramas.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=gqJDqjS8RLE",
+            "desde": 40,
+            "dur": 7,
+            "buscar_video": [
+              "Endurance crushed"
+            ]
+          }
+        },
+        {
+          "texto": "El veintisiete de octubre de mil novecientos quince entra agua por todas partes. Shackleton da la orden: abandonar el barco.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Endurance crushed ice",
+              "Endurance wreck ice Hurley"
+            ]
+          }
+        },
+        {
+          "texto": "Los veintiocho bajan al hielo con tres botes salvavidas, comida, trineos y tiendas de campaña.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Endurance expedition lifeboat",
+              "James Caird boat ice"
+            ]
+          }
+        },
+        {
+          "texto": "Ahora viven sobre una enorme placa de hielo que flota en medio del océano.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "RECREACIÓN",
+            "sub": "Campamento sobre el hielo"
+          }
+        },
+        {
+          "texto": "Desde ahí ven cómo su barco se rompe poco a poco.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
+            "desde": 300,
+            "dur": 7,
+            "buscar_video": [
+              "Endurance sinking"
+            ]
+          }
+        },
+        {
+          "texto": "El veintiuno de noviembre, el Endurance se hunde y desaparece bajo el hielo.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "21 DE NOVIEMBRE DE 1915",
+            "sub": "El Endurance se hunde"
+          }
+        },
+        {
+          "texto": "Shackleton reúne a sus hombres. Ya no se trata de cruzar la Antártida. Ahora el único objetivo es volver a casa. Todos.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Ernest Shackleton 1915",
+              "Shackleton Endurance expedition"
+            ]
+          }
+        },
+        {
+          "texto": "Pasan meses acampando sobre el hielo. Comen focas y pingüinos, y duermen en bolsas de piel siempre húmedas.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Patience Camp Endurance",
+              "Ocean Camp Endurance"
+            ]
+          }
+        },
+        {
+          "texto": "La placa se mueve con ellos, empujada por el viento y las corrientes, y cada semana se hace más pequeña.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Antarctic ice floe",
+              "Weddell Sea ice floe"
+            ]
+          }
+        },
+        {
+          "texto": "En abril de mil novecientos dieciséis el hielo empieza a romperse por completo. Es el momento: suben a los tres botes.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "ABRIL DE 1916",
+            "sub": "A los botes"
+          }
+        },
+        {
+          "texto": "Durante siete días reman entre bloques de hielo, empapados, con las manos congeladas y casi sin dormir.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=gqJDqjS8RLE",
+            "desde": 70,
+            "dur": 6,
+            "buscar_video": [
+              "rowing boat icy sea"
+            ]
+          }
+        },
+        {
+          "texto": "Una noche, el hielo donde acampan se parte justo debajo de una tienda, y un hombre cae al agua dentro de su bolsa de dormir. Shackleton lo saca con sus propias manos.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "UNA NOCHE",
+            "sub": "El hielo se parte"
+          }
+        },
+        {
+          "texto": "El quince de abril llegan a la isla Elefante. Por primera vez en cuatrocientos noventa y siete días, pisan tierra firme.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Elephant Island Antarctica",
+              "Elephant Island Point Wild"
+            ]
+          }
+        },
+        {
+          "texto": "Pero la isla es una roca helada, sin nadie, lejos de las rutas de los barcos. Ahí nadie los va a encontrar.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Elephant Island",
+              "Point Wild Elephant Island"
+            ]
+          }
+        },
+        {
+          "texto": "Shackleton toma una decisión desesperada: ir a buscar ayuda en uno de los botes, de solo siete metros de largo.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "James Caird boat",
+              "James Caird"
+            ]
+          }
+        },
+        {
+          "texto": "El destino es la isla de Georgia del Sur, donde hay estaciones balleneras. Está a unos mil trescientos kilómetros, cruzando uno de los mares más peligrosos del planeta.",
+          "escena": {
+            "tipo": "ruta",
+            "a": [
+              -61.1,
+              -55.2
+            ],
+            "b": [
+              -54.25,
+              -36.5
+            ],
+            "na": "ISLA ELEFANTE",
+            "nb": "GEORGIA DEL SUR"
+          }
+        },
+        {
+          "texto": "El veinticuatro de abril parte con cinco hombres en el bote James Caird. Los otros veintidós se quedan en la isla, esperando.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Launching the James Caird",
+              "James Caird Elephant Island"
+            ]
+          }
+        },
+        {
+          "texto": "Los que se quedan dan vuelta los dos botes que les quedan, y viven debajo de ellos, como en una cueva.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Elephant Island hut boats",
+              "Elephant Island men 1916"
+            ]
+          }
+        },
+        {
+          "texto": "En el mar, el James Caird enfrenta olas gigantes y vientos huracanados.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "RECREACIÓN",
+            "sub": "El James Caird"
+          }
+        },
+        {
+          "texto": "El agua que salpica se congela sobre el bote. Tienen que subir a romper el hielo con hachas, porque el peso los puede hundir.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=MqjwACOVgdE",
+            "desde": 120,
+            "dur": 6,
+            "buscar_video": [
+              "stormy sea waves boat"
+            ]
+          }
+        },
+        {
+          "texto": "Para no perderse, el capitán Frank Worsley calcula la posición con un sextante… pero entre las nubes casi nunca puede ver el sol.",
+          "escena": {
+            "tipo": "ficha",
+            "nombre": "Frank Worsley",
+            "sub": "Capitán del Endurance",
+            "buscar": [
+              "Frank Worsley"
+            ]
+          }
+        },
+        {
+          "texto": "Si se equivoca por poco, pasarán de largo la isla y se perderán en el océano.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "1.300 KM",
+            "sub": "En un bote de 7 metros"
+          }
+        },
+        {
+          "texto": "Después de dieciséis días en el mar, el diez de mayo, ven tierra. Es Georgia del Sur. Lo lograron.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "South Georgia island coast",
+              "King Haakon Bay"
+            ]
+          }
+        },
+        {
+          "texto": "Pero llegaron al lado equivocado de la isla. Las estaciones balleneras están del otro lado.",
+          "escena": {
+            "tipo": "mapa",
+            "lat": -54.25,
+            "lon": -36.75,
+            "lugar": "Georgia del Sur",
+            "km": 60
+          }
+        },
+        {
+          "texto": "Entre ellos hay montañas y glaciares que nadie ha cruzado jamás.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "South Georgia mountains glacier",
+              "South Georgia Allardyce Range"
+            ]
+          }
+        },
+        {
+          "texto": "Shackleton, Worsley y Tom Crean deciden cruzarlas a pie, sin mapa, con una cuerda y tornillos del bote clavados en las botas para no resbalar.",
+          "escena": {
+            "tipo": "ficha",
+            "nombre": "Tom Crean",
+            "sub": "Marinero del Endurance",
+            "buscar": [
+              "Tom Crean explorer"
+            ]
+          }
+        },
+        {
+          "texto": "Caminan treinta y seis horas casi sin parar.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "RECREACIÓN",
+            "sub": "Cruce de Georgia del Sur"
+          }
+        },
+        {
+          "texto": "Ya de noche, en una ladera, no pueden bajar. Se sientan sobre la cuerda enrollada, como en un trineo, y se lanzan cuesta abajo en la oscuridad.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "36 HORAS",
+            "sub": "Sin parar"
+          }
+        },
+        {
+          "texto": "El veinte de mayo de mil novecientos dieciséis, escuchan a lo lejos el silbato de la estación ballenera de Stromness.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Stromness whaling station",
+              "Stromness South Georgia"
+            ]
+          }
+        },
+        {
+          "texto": "Llegan barbudos, negros de grasa, con la ropa destrozada. El jefe de la estación no los reconoce. Y uno de ellos le dice: me llamo Shackleton.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Stromness South Georgia station",
+              "Stromness whaling"
+            ]
+          }
+        },
+        {
+          "texto": "Pero todavía quedan veintidós hombres en la isla Elefante, y el hielo no deja pasar a los barcos.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "22 HOMBRES",
+            "sub": "Siguen en la isla Elefante"
+          }
+        },
+        {
+          "texto": "Shackleton lo intenta tres veces, con tres barcos distintos. Las tres veces el hielo los obliga a volver.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "3 INTENTOS",
+            "sub": "Fallidos"
+          }
+        },
+        {
+          "texto": "El cuarto intento es en un pequeño barco de la Armada de Chile, el Yelcho, al mando del piloto Luis Pardo.",
+          "escena": {
+            "tipo": "ficha",
+            "nombre": "Luis Pardo",
+            "sub": "Piloto de la Armada de Chile",
+            "buscar": [
+              "Luis Pardo Villalón",
+              "Yelcho"
+            ]
+          }
+        },
+        {
+          "texto": "El treinta de agosto de mil novecientos dieciséis, el Yelcho aparece frente a la isla Elefante.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "RECREACIÓN",
+            "sub": "Llega el Yelcho"
+          }
+        },
+        {
+          "texto": "Desde la playa, los hombres ven el barco. Shackleton se acerca en un bote y les grita si están todos bien.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Yelcho Elephant Island 1916",
+              "Yelcho rescue"
+            ]
+          }
+        },
+        {
+          "texto": "Estaban vivos. Los veintidós. Habían pasado más de cuatro meses bajo los botes.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "TODOS VIVOS",
+            "sub": "30 de agosto de 1916"
+          }
+        },
+        {
+          "texto": "Después de casi dos años en la Antártida, los veintiocho hombres del Endurance volvieron a casa. No murió ninguno.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Shackleton Yelcho Punta Arenas",
+              "Endurance expedition members"
+            ]
+          }
+        },
+        {
+          "texto": "¿Y el barco? Durante más de cien años nadie supo dónde estaba.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "107 AÑOS",
+            "sub": "Perdido bajo el hielo"
+          }
+        },
+        {
+          "texto": "En marzo de dos mil veintidós, una expedición con robots submarinos lo encontró a más de tres mil metros de profundidad, en el mar de Weddell.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=1aEKdCQv3jI",
+            "desde": 20,
+            "dur": 7,
+            "buscar_video": [
+              "Endurance wreck 2022"
+            ]
+          }
+        },
+        {
+          "texto": "Está casi intacto. En la popa todavía se lee su nombre: Endurance.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=oih165--Xis",
+            "desde": 15,
+            "dur": 7,
+            "buscar_video": [
+              "Endurance wreck"
+            ]
+          }
+        },
+        {
+          "texto": "Estaba a solo unos seis kilómetros del punto que había anotado el capitán Worsley, más de cien años antes.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "3.008 METROS",
+            "sub": "Mar de Weddell"
+          }
+        },
+        {
+          "texto": "Shackleton nunca cruzó la Antártida. Pero logró algo mucho más difícil: no perder a ninguno de sus hombres.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Ernest Shackleton grave Grytviken",
+              "Ernest Shackleton"
+            ]
+          }
+        },
+        {
+          "texto": "Si te gustó esta historia, suscríbete a Ridmer y cuéntame en los comentarios: ¿tú te habrías subido a ese bote?",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "James Caird Dulwich College",
+              "James Caird boat museum"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eid": "largo1t",
+      "tipo": "tiktok",
+      "encargo": "largo1",
+      "hora_youtube": "18:00",
+      "articulo": "Expedición Imperial Transantártica (Shackleton y el Endurance)",
+      "fuente": "https://es.wikipedia.org/wiki/Expedici%C3%B3n_Imperial_Trans-Ant%C3%A1rtica",
+      "titulo_video": " ",
+      "titulo_youtube": "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
+      "titulos_opciones": [
+        "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
+        "Su barco se HUNDIÓ en la Antártida… y aun así volvieron TODOS",
+        "1.300 km en un bote de 7 metros por el mar más peligroso del mundo 🌊",
+        "La increíble historia de Shackleton y el Endurance, paso a paso",
+        "Atrapados 497 días sin pisar tierra: así sobrevivieron",
+        "Encontraron su barco 107 años después a 3.000 metros de profundidad",
+        "El barco de Chile que salvó a 22 hombres en la Antártida",
+        "¿Cómo sobrevivieron 28 hombres en el hielo sin barco?"
+      ],
+      "descripcion_youtube": "28 hombres atrapados en el hielo de la Antártida. Video completo en YouTube: Ridmer.\n#antartida #supervivencia #historiasreales #ridmer",
+      "etiquetas": [
+        "Shackleton",
+        "Endurance",
+        "Ridmer"
+      ],
+      "musica": "epico",
+      "miniatura": {
+        "texto": "28 HOMBRES"
+      },
+      "gancho": 2,
+      "segmentos": [
+        {
+          "texto": "Veintiocho hombres atrapados en el hielo de la Antártida, a miles de kilómetros de cualquier ser humano.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "1915",
+            "sub": "Mar de Weddell · Antártida"
+          }
+        },
+        {
+          "texto": "Su barco se rompe, se hunde… y nadie en el mundo sabe dónde están. Esta es la historia de Shackleton y el Endurance.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
+            "desde": 30,
+            "dur": 7,
+            "buscar_video": [
+              "Endurance Shackleton",
+              "Antarctic ice ship"
+            ]
+          }
+        },
+        {
+          "texto": "En mil novecientos catorce, el explorador irlandés Ernest Shackleton tiene un plan que nadie ha logrado: cruzar a pie todo el continente antártico, de un mar al otro.",
+          "escena": {
+            "tipo": "ficha",
+            "nombre": "Ernest Shackleton",
+            "sub": "Explorador",
+            "buscar": [
+              "Ernest Shackleton portrait",
+              "Ernest Shackleton"
+            ]
+          }
+        },
+        {
+          "texto": "Pero a mediados de enero de mil novecientos quince, a pocos días de su destino, el hielo se cierra alrededor del barco.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "ENERO DE 1915",
+            "sub": "Mar de Weddell"
+          }
+        },
+        {
+          "texto": "El Endurance queda congelado en medio del mar. No puede avanzar ni retroceder.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Endurance trapped in ice",
+              "Endurance in the ice Hurley"
+            ]
+          }
+        },
+        {
+          "texto": "Y entonces, el hielo empieza a apretar.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "RECREACIÓN",
+            "sub": "El hielo aprieta"
+          }
+        },
+        {
+          "texto": "Los bloques empujan contra el casco. La madera cruje día y noche, y las vigas se doblan como ramas.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=gqJDqjS8RLE",
+            "desde": 40,
+            "dur": 7,
+            "buscar_video": [
+              "Endurance crushed"
+            ]
+          }
+        },
+        {
+          "texto": "El veintisiete de octubre de mil novecientos quince entra agua por todas partes. Shackleton da la orden: abandonar el barco.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Endurance crushed ice",
+              "Endurance wreck ice Hurley"
+            ]
+          }
+        },
+        {
+          "texto": "Ahora viven sobre una enorme placa de hielo que flota en medio del océano.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "RECREACIÓN",
+            "sub": "Campamento sobre el hielo"
+          }
+        },
+        {
+          "texto": "En abril de mil novecientos dieciséis el hielo empieza a romperse por completo. Es el momento: suben a los tres botes.",
+          "escena": {
+            "tipo": "fecha",
+            "texto": "ABRIL DE 1916",
+            "sub": "A los botes"
+          }
+        },
+        {
+          "texto": "El quince de abril llegan a la isla Elefante. Por primera vez en cuatrocientos noventa y siete días, pisan tierra firme.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Elephant Island Antarctica",
+              "Elephant Island Point Wild"
+            ]
+          }
+        },
+        {
+          "texto": "Pero la isla es una roca helada, sin nadie, lejos de las rutas de los barcos. Ahí nadie los va a encontrar.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "Elephant Island",
+              "Point Wild Elephant Island"
+            ]
+          }
+        },
+        {
+          "texto": "Shackleton toma una decisión desesperada: ir a buscar ayuda en uno de los botes, de solo siete metros de largo.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "James Caird boat",
+              "James Caird"
+            ]
+          }
+        },
+        {
+          "texto": "El destino es la isla de Georgia del Sur, donde hay estaciones balleneras. Está a unos mil trescientos kilómetros, cruzando uno de los mares más peligrosos del planeta.",
+          "escena": {
+            "tipo": "ruta",
+            "a": [
+              -61.1,
+              -55.2
+            ],
+            "b": [
+              -54.25,
+              -36.5
+            ],
+            "na": "ISLA ELEFANTE",
+            "nb": "GEORGIA DEL SUR"
+          }
+        },
+        {
+          "texto": "¿Qué pasó después? Lo que viene te va a dejar sin palabras. Mira el video completo en YouTube, en el canal Ridmer.",
+          "escena": {
+            "tipo": "foto",
+            "buscar": [
+              "James Caird boat",
+              "Endurance Shackleton"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "eid": "fb1f",
       "tipo": "foto",
-      "buscar": [
-       "James Caird boat",
-       "Endurance Shackleton"
-      ]
-     }
+      "omitir": true,
+      "hora_foto": "15:30",
+      "titulo_youtube": "Se quedaron sin combustible a 12.000 metros de altura… y el capitán decidió planear",
+      "texto_foto": "Se quedaron sin combustible a 12.000 metros de altura 😱\n\nEra el 23 de julio de 1983. Un Boeing 767 de Air Canada volaba de Montreal a Edmonton con 69 personas a bordo. En tierra habían cometido un error increíble: al calcular el combustible usaron libras en vez de kilos. El avión llevaba menos de la mitad de lo que necesitaba.\n\nSobre Ontario sonó una alarma. Se apagó un motor… y luego el otro. Casi todas las pantallas de la cabina quedaron negras.\n\nPor suerte, el capitán Bob Pearson también era piloto de planeadores. Su copiloto, Maurice Quintal, recordó una vieja base militar en Gimli, Manitoba. Pero esa pista ya se usaba para carreras de autos, y ese día había familias sobre ella. Para perder altura, Pearson cruzó el avión de lado, como se hace en un planeador. Al tocar la pista se rompió la rueda delantera… y el avión frenó antes de llegar a la gente.\n\nNadie murió. Desde entonces lo llaman \"el planeador de Gimli\".\n\n¿Tú habrías mantenido la calma en esa cabina?\n#HistoriasReales #Aviones #DatosCuriosos"
+    },
+    {
+      "eid": "fb2f",
+      "tipo": "foto",
+      "omitir": true,
+      "hora_foto": "20:00",
+      "titulo_youtube": "Nadie ha podido leer este libro en 600 años",
+      "texto_foto": "Nadie ha podido leer este libro en 600 años 😱\n\nSe llama el manuscrito Voynich. Tiene unas 240 páginas escritas en un alfabeto que no aparece en ningún otro lugar del mundo. Está lleno de dibujos de plantas que nadie ha logrado reconocer, mapas de estrellas y figuras humanas dentro de extraños estanques.\n\nEn 1912, el librero Wilfrid Voynich lo compró en una villa cerca de Roma. Dentro venía una carta de 1665 que decía que el emperador Rodolfo II había pagado 600 monedas de oro por él.\n\nEn el siglo XX, los mejores descifradores de códigos de Estados Unidos intentaron leerlo. Fracasaron. En 2009, la Universidad de Arizona analizó el pergamino con carbono 14: fue hecho entre 1404 y 1438.\n\n¿Es un idioma perdido, un código secreto… o un engaño de hace seis siglos? Hoy lo guarda la Universidad de Yale y cualquiera puede verlo en internet, pero nadie ha podido leer ni una sola frase.\n\n¿Tú qué crees que dice?\n#Misterio #DatosCuriosos #HistoriasReales"
+    },
+    {
+      "eid": "fb1b",
+      "tipo": "fb",
+      "articulo": "Planeador de Gimli (vuelo 143 de Air Canada, 1983)",
+      "fuente": "https://es.wikipedia.org/wiki/Vuelo_143_de_Air_Canada",
+      "titulo_video": " ",
+      "titulo_youtube": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱",
+      "titulos_opciones": [
+        "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱",
+        "Calcularon el combustible en LIBRAS en vez de kilos… y los motores se apagaron",
+        "Un Boeing 767 se convirtió en un PLANEADOR gigante",
+        "El piloto que aterrizó un avión SIN MOTORES en una pista de carreras",
+        "¿Cómo aterrizas un avión sin combustible? Este capitán lo hizo",
+        "69 personas a bordo y CERO motores: el planeador de Gimli",
+        "Las pantallas se apagaron en pleno vuelo… y él decidió PLANEAR"
+      ],
+      "descripcion_youtube": "23 de julio de 1983: un Boeing 767 de Air Canada se queda sin combustible en pleno vuelo. Lo que hizo el capitán Bob Pearson parece imposible.\n#aviones #historiasreales #datoscuriosos #ridmer",
+      "etiquetas": [
+        "planeador de Gimli",
+        "Gimli Glider",
+        "Air Canada 143",
+        "aviones",
+        "historias reales",
+        "Ridmer"
+      ],
+      "texto_facebook": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱 69 personas a bordo… y los dos motores apagados. #HistoriasReales #Aviones #DatosCuriosos",
+      "texto_tiktok": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱 Un error de libras y kilos apagó los dos motores… y el capitán decidió planear. #aviones #historiasreales #datoscuriosos #pilotos #ridmer",
+      "musica": "tension",
+      "miniatura": {
+        "texto": "SIN COMBUSTIBLE"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "Canadá, mil novecientos ochenta y tres. Un Boeing de Air Canada vuela con sesenta y nueve personas.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=bAYJc4zzFlw",
+            "desde": 20,
+            "dur": 6,
+            "buscar_video": [
+              "Boeing 767 takeoff",
+              "Air Canada Boeing 767",
+              "Boeing 767 landing",
+              "airliner landing",
+              "Boeing 767"
+            ]
+          }
+        },
+        {
+          "texto": "Las pantallas de la cabina se quedan negras.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=kjYwtBlQr14",
+            "desde": 60,
+            "dur": 6,
+            "buscar_video": [
+              "Boeing 767 cockpit",
+              "Boeing 767 landing",
+              "airliner landing",
+              "Boeing 767"
+            ]
+          }
+        },
+        {
+          "texto": "Pero esa pista ya era de carreras, y ese día había familias sobre ella.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=J32s7DBbkZw",
+            "desde": 120,
+            "dur": 6,
+            "buscar_video": [
+              "drag racing strip",
+              "Boeing 767 landing",
+              "airliner landing",
+              "Boeing 767"
+            ]
+          }
+        },
+        {
+          "texto": "Toca la pista, la rueda delantera se rompe… y el avión frena antes de llegar a la gente.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=TcV5W4PxBLQ",
+            "desde": 40,
+            "dur": 6,
+            "buscar_video": [
+              "Gimli Glider",
+              "Boeing 767 landing",
+              "airliner landing",
+              "Boeing 767"
+            ]
+          }
+        }
+      ],
+      "encargo": "fb1",
+      "omitir": true,
+      "notas": "SOLO para bajar los videos reales de fb1 (se entrega como fb1). No publicar."
+    },
+    {
+      "eid": "fb2b",
+      "tipo": "fb",
+      "articulo": "Tercera pandemia de peste (Waldemar Haffkine)",
+      "fuente": "https://es.wikipedia.org/wiki/Tercera_pandemia_de_peste",
+      "titulo_video": " ",
+      "titulo_youtube": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱",
+      "titulos_opciones": [
+        "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱",
+        "La peste mató a 10 MILLONES en la India… hasta que llegó este hombre",
+        "Hizo una vacuna en un PASILLO en solo 3 meses",
+        "El científico que se usó a sí mismo como CONEJILLO DE INDIAS",
+        "¿Quién se atreve a probar una vacuna en su propio cuerpo? Él lo hizo",
+        "Waldemar Haffkine: el héroe que el mundo OLVIDÓ",
+        "De Odesa a Bombay: el hombre que frenó la peste"
+      ],
+      "descripcion_youtube": "Bombay, 1896: llega la peste bubónica. Un científico de Odesa hace una vacuna en tres meses… y la prueba primero en su propio cuerpo.\n#historiasreales #ciencia #datoscuriosos #ridmer",
+      "etiquetas": [
+        "Waldemar Haffkine",
+        "peste bubónica",
+        "vacuna",
+        "Bombay 1896",
+        "historia",
+        "ciencia",
+        "Ridmer"
+      ],
+      "texto_facebook": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱 #HistoriasReales #Ciencia #DatosCuriosos",
+      "texto_tiktok": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱 La hizo en un pasillo en solo 3 meses y salvó a millones. #historia #ciencia #datoscuriosos #historiasreales #ridmer",
+      "musica": "misterio",
+      "miniatura": {
+        "img": 3,
+        "texto": "SE LA INYECTÓ"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "Bombay, India, mil ochocientos noventa y seis. Llega la peste bubónica.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=rZE_1TDTdTo",
+            "desde": 15,
+            "dur": 6,
+            "buscar_video": [
+              "Bombay plague 1896",
+              "plague 1900",
+              "plague 1900",
+              "Bombay 1900",
+              "laboratory 1900"
+            ]
+          }
+        },
+        {
+          "texto": "Trabaja día y noche. En solo tres meses, tiene una vacuna.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=4xj0v8Bd4pM",
+            "desde": 30,
+            "dur": 6,
+            "buscar_video": [
+              "laboratory glassware",
+              "microscope",
+              "plague 1900",
+              "Bombay 1900",
+              "laboratory 1900"
+            ]
+          }
+        }
+      ],
+      "encargo": "fb2",
+      "omitir": true,
+      "notas": "SOLO para bajar los videos reales de fb2 (se entrega como fb2). No publicar."
+    },
+    {
+      "eid": "fb3b",
+      "tipo": "fb",
+      "articulo": "Manuscrito Voynich",
+      "fuente": "https://es.wikipedia.org/wiki/Manuscrito_Voynich",
+      "titulo_video": " ",
+      "titulo_youtube": "Nadie ha podido LEER este libro en 600 años 😱",
+      "titulos_opciones": [
+        "Nadie ha podido LEER este libro en 600 años 😱",
+        "El libro escrito en un idioma que NO EXISTE",
+        "Un emperador pagó 600 monedas de ORO por un libro que nadie entiende",
+        "Ni los descifradores de la Segunda Guerra Mundial pudieron leerlo",
+        "Plantas que no existen y un alfabeto IMPOSIBLE: el manuscrito Voynich",
+        "¿Código, idioma perdido o ENGAÑO? El libro más misterioso del mundo",
+        "La ciencia lo fechó en 1404… y sigue siendo un misterio"
+      ],
+      "descripcion_youtube": "Unas 240 páginas en un alfabeto que no existe en ningún otro lugar, con plantas que nadie reconoce. El manuscrito Voynich sigue sin descifrarse.\n#misterio #datoscuriosos #historiasreales #ridmer",
+      "etiquetas": [
+        "manuscrito Voynich",
+        "misterio",
+        "libro misterioso",
+        "códigos",
+        "Ridmer"
+      ],
+      "texto_facebook": "Nadie ha podido LEER este libro en 600 años 😱 Ni los mejores descifradores del mundo. #Misterio #DatosCuriosos #HistoriasReales",
+      "texto_tiktok": "Nadie ha podido LEER este libro en 600 años 😱 Un alfabeto que no existe, plantas que nadie reconoce… y ni los descifradores de la guerra pudieron. #misterio #datoscuriosos #voynich #historiasreales #ridmer",
+      "musica": "misterio",
+      "miniatura": {
+        "texto": "NADIE LO PUEDE LEER"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "En dos mil nueve, la Universidad de Arizona analiza el pergamino con carbono catorce.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=SV4hePE4C5o",
+            "desde": 40,
+            "dur": 6,
+            "buscar_video": [
+              "Voynich manuscript",
+              "Voynich manuscript",
+              "medieval manuscript"
+            ]
+          }
+        },
+        {
+          "texto": "¿Es un idioma perdido, un código secreto… o un engaño? Nadie lo sabe.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=z5Y2ehXaRsg",
+            "desde": 60,
+            "dur": 6,
+            "buscar_video": [
+              "Voynich manuscript",
+              "Voynich manuscript",
+              "medieval manuscript"
+            ]
+          }
+        }
+      ],
+      "encargo": "fb3",
+      "omitir": true,
+      "notas": "SOLO para bajar los videos reales de fb3 (se entrega como fb3). No publicar."
+    },
+    {
+      "eid": "largo1b",
+      "tipo": "largo",
+      "articulo": "Expedición Imperial Transantártica (Shackleton y el Endurance)",
+      "fuente": "https://es.wikipedia.org/wiki/Expedici%C3%B3n_Imperial_Trans-Ant%C3%A1rtica",
+      "titulo_video": " ",
+      "titulo_youtube": "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
+      "titulos_opciones": [
+        "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
+        "Su barco se HUNDIÓ en la Antártida… y aun así volvieron TODOS",
+        "1.300 km en un bote de 7 metros por el mar más peligroso del mundo 🌊",
+        "La increíble historia de Shackleton y el Endurance, paso a paso",
+        "Atrapados 497 días sin pisar tierra: así sobrevivieron",
+        "Encontraron su barco 107 años después a 3.000 metros de profundidad",
+        "El barco de Chile que salvó a 22 hombres en la Antártida",
+        "¿Cómo sobrevivieron 28 hombres en el hielo sin barco?"
+      ],
+      "descripcion_youtube": "1915: el Endurance de Ernest Shackleton queda atrapado en el hielo de la Antártida. El barco se hunde y 28 hombres quedan solos sobre el hielo. Paso a paso: los botes, la isla Elefante, 1.300 km en un bote de 7 metros, el cruce de Georgia del Sur y el rescate en el barco chileno Yelcho.\n#antartida #supervivencia #historiasreales #ridmer",
+      "etiquetas": [
+        "Shackleton",
+        "Endurance",
+        "Antártida",
+        "supervivencia",
+        "James Caird",
+        "Yelcho",
+        "Luis Pardo",
+        "historias reales",
+        "Ridmer"
+      ],
+      "musica": "epico",
+      "miniatura": {
+        "texto": "28 HOMBRES"
+      },
+      "gancho": 2,
+      "segmentos": [
+        {
+          "texto": "Su barco se rompe, se hunde… y nadie en el mundo sabe dónde están. Esta es la increíble historia de Ernest Shackleton y el Endurance, contada paso a paso.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
+            "desde": 30,
+            "dur": 7,
+            "buscar_video": [
+              "Endurance Shackleton",
+              "Antarctic ice ship",
+              "South 1919 Shackleton",
+              "Shackleton Endurance",
+              "Antarctic expedition 1915",
+              "Antarctica ice",
+              "sea ice ship"
+            ]
+          }
+        },
+        {
+          "texto": "Navegan hacia el sur, al mar de Weddell. Y muy pronto el agua se llena de bloques de hielo.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
+            "desde": 90,
+            "dur": 7,
+            "buscar_video": [
+              "Antarctic pack ice ship",
+              "South 1919 Shackleton",
+              "Shackleton Endurance",
+              "Antarctic expedition 1915",
+              "Antarctica ice",
+              "sea ice ship"
+            ]
+          }
+        },
+        {
+          "texto": "Durante semanas, el barco avanza rompiendo el hielo con la proa, abriéndose paso metro a metro.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=gqJDqjS8RLE",
+            "desde": 10,
+            "dur": 6,
+            "buscar_video": [
+              "icebreaker pack ice",
+              "South 1919 Shackleton",
+              "Shackleton Endurance",
+              "Antarctic expedition 1915",
+              "Antarctica ice",
+              "sea ice ship"
+            ]
+          }
+        },
+        {
+          "texto": "Los hombres convierten el barco en su casa. Juegan fútbol sobre el hielo, cuidan a los perros de trineo… y esperan.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
+            "desde": 200,
+            "dur": 7,
+            "buscar_video": [
+              "Endurance expedition football",
+              "South 1919 Shackleton",
+              "Shackleton Endurance",
+              "Antarctic expedition 1915",
+              "Antarctica ice",
+              "sea ice ship"
+            ]
+          }
+        },
+        {
+          "texto": "Los bloques empujan contra el casco. La madera cruje día y noche, y las vigas se doblan como ramas.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=gqJDqjS8RLE",
+            "desde": 40,
+            "dur": 7,
+            "buscar_video": [
+              "Endurance crushed",
+              "South 1919 Shackleton",
+              "Shackleton Endurance",
+              "Antarctic expedition 1915",
+              "Antarctica ice",
+              "sea ice ship"
+            ]
+          }
+        },
+        {
+          "texto": "Desde ahí ven cómo su barco se rompe poco a poco.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
+            "desde": 300,
+            "dur": 7,
+            "buscar_video": [
+              "Endurance sinking",
+              "South 1919 Shackleton",
+              "Shackleton Endurance",
+              "Antarctic expedition 1915",
+              "Antarctica ice",
+              "sea ice ship"
+            ]
+          }
+        },
+        {
+          "texto": "Durante siete días reman entre bloques de hielo, empapados, con las manos congeladas y casi sin dormir.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=gqJDqjS8RLE",
+            "desde": 70,
+            "dur": 6,
+            "buscar_video": [
+              "rowing boat icy sea",
+              "South 1919 Shackleton",
+              "Shackleton Endurance",
+              "Antarctic expedition 1915",
+              "Antarctica ice",
+              "sea ice ship"
+            ]
+          }
+        },
+        {
+          "texto": "El agua que salpica se congela sobre el bote. Tienen que subir a romper el hielo con hachas, porque el peso los puede hundir.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=MqjwACOVgdE",
+            "desde": 120,
+            "dur": 6,
+            "buscar_video": [
+              "stormy sea waves boat",
+              "South 1919 Shackleton",
+              "Shackleton Endurance",
+              "Antarctic expedition 1915",
+              "Antarctica ice",
+              "sea ice ship"
+            ]
+          }
+        },
+        {
+          "texto": "En marzo de dos mil veintidós, una expedición con robots submarinos lo encontró a más de tres mil metros de profundidad, en el mar de Weddell.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=1aEKdCQv3jI",
+            "desde": 20,
+            "dur": 7,
+            "buscar_video": [
+              "Endurance wreck 2022",
+              "South 1919 Shackleton",
+              "Shackleton Endurance",
+              "Antarctic expedition 1915",
+              "Antarctica ice",
+              "sea ice ship"
+            ]
+          }
+        },
+        {
+          "texto": "Está casi intacto. En la popa todavía se lee su nombre: Endurance.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=oih165--Xis",
+            "desde": 15,
+            "dur": 7,
+            "buscar_video": [
+              "Endurance wreck",
+              "South 1919 Shackleton",
+              "Shackleton Endurance",
+              "Antarctic expedition 1915",
+              "Antarctica ice",
+              "sea ice ship"
+            ]
+          }
+        }
+      ],
+      "encargo": "largo1",
+      "omitir": true,
+      "notas": "SOLO para bajar los videos reales de largo1 (se entrega como largo1). No publicar."
+    },
+    {
+      "eid": "fb1c",
+      "tipo": "fb",
+      "articulo": "Planeador de Gimli (vuelo 143 de Air Canada, 1983)",
+      "fuente": "https://es.wikipedia.org/wiki/Vuelo_143_de_Air_Canada",
+      "titulo_video": " ",
+      "titulo_youtube": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱",
+      "titulos_opciones": [
+        "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱",
+        "Calcularon el combustible en LIBRAS en vez de kilos… y los motores se apagaron",
+        "Un Boeing 767 se convirtió en un PLANEADOR gigante",
+        "El piloto que aterrizó un avión SIN MOTORES en una pista de carreras",
+        "¿Cómo aterrizas un avión sin combustible? Este capitán lo hizo",
+        "69 personas a bordo y CERO motores: el planeador de Gimli",
+        "Las pantallas se apagaron en pleno vuelo… y él decidió PLANEAR"
+      ],
+      "descripcion_youtube": "23 de julio de 1983: un Boeing 767 de Air Canada se queda sin combustible en pleno vuelo. Lo que hizo el capitán Bob Pearson parece imposible.\n#aviones #historiasreales #datoscuriosos #ridmer",
+      "etiquetas": [
+        "planeador de Gimli",
+        "Gimli Glider",
+        "Air Canada 143",
+        "aviones",
+        "historias reales",
+        "Ridmer"
+      ],
+      "texto_facebook": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱 69 personas a bordo… y los dos motores apagados. #HistoriasReales #Aviones #DatosCuriosos",
+      "texto_tiktok": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱 Un error de libras y kilos apagó los dos motores… y el capitán decidió planear. #aviones #historiasreales #datoscuriosos #pilotos #ridmer",
+      "musica": "tension",
+      "miniatura": {
+        "texto": "SIN COMBUSTIBLE"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "Fragmento de video.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=11QGsgztFOI",
+            "desde": 30,
+            "dur": 6,
+            "buscar_video": [
+              "Boeing 767 cockpit"
+            ]
+          }
+        },
+        {
+          "texto": "Fragmento de video.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=wSF7vohFNPI",
+            "desde": 45,
+            "dur": 6,
+            "buscar_video": [
+              "airplane landing runway"
+            ]
+          }
+        },
+        {
+          "texto": "Fragmento de video.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=rr-ztnbjYvo",
+            "desde": 90,
+            "dur": 6,
+            "buscar_video": [
+              "Boeing 767"
+            ]
+          }
+        }
+      ],
+      "encargo": "fb1",
+      "omitir": true,
+      "notas": "SOLO para bajar videos reales de fb1 (2.º intento). No publicar."
+    },
+    {
+      "eid": "fb2c",
+      "tipo": "fb",
+      "articulo": "Tercera pandemia de peste (Waldemar Haffkine)",
+      "fuente": "https://es.wikipedia.org/wiki/Tercera_pandemia_de_peste",
+      "titulo_video": " ",
+      "titulo_youtube": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱",
+      "titulos_opciones": [
+        "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱",
+        "La peste mató a 10 MILLONES en la India… hasta que llegó este hombre",
+        "Hizo una vacuna en un PASILLO en solo 3 meses",
+        "El científico que se usó a sí mismo como CONEJILLO DE INDIAS",
+        "¿Quién se atreve a probar una vacuna en su propio cuerpo? Él lo hizo",
+        "Waldemar Haffkine: el héroe que el mundo OLVIDÓ",
+        "De Odesa a Bombay: el hombre que frenó la peste"
+      ],
+      "descripcion_youtube": "Bombay, 1896: llega la peste bubónica. Un científico de Odesa hace una vacuna en tres meses… y la prueba primero en su propio cuerpo.\n#historiasreales #ciencia #datoscuriosos #ridmer",
+      "etiquetas": [
+        "Waldemar Haffkine",
+        "peste bubónica",
+        "vacuna",
+        "Bombay 1896",
+        "historia",
+        "ciencia",
+        "Ridmer"
+      ],
+      "texto_facebook": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱 #HistoriasReales #Ciencia #DatosCuriosos",
+      "texto_tiktok": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱 La hizo en un pasillo en solo 3 meses y salvó a millones. #historia #ciencia #datoscuriosos #historiasreales #ridmer",
+      "musica": "misterio",
+      "miniatura": {
+        "img": 3,
+        "texto": "SE LA INYECTÓ"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "Fragmento de video.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=6lkAnGuz-PA",
+            "desde": 10,
+            "dur": 6,
+            "buscar_video": [
+              "Mumbai 1900"
+            ]
+          }
+        },
+        {
+          "texto": "Fragmento de video.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=5uUufi_desU",
+            "desde": 20,
+            "dur": 6,
+            "buscar_video": [
+              "plague"
+            ]
+          }
+        },
+        {
+          "texto": "Fragmento de video.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=rZE_1TDTdTo",
+            "desde": 40,
+            "dur": 6,
+            "buscar_video": [
+              "microscope bacteria"
+            ]
+          }
+        }
+      ],
+      "encargo": "fb2",
+      "omitir": true,
+      "notas": "SOLO para bajar videos reales de fb2 (2.º intento). No publicar."
+    },
+    {
+      "eid": "fb3c",
+      "tipo": "fb",
+      "articulo": "Manuscrito Voynich",
+      "fuente": "https://es.wikipedia.org/wiki/Manuscrito_Voynich",
+      "titulo_video": " ",
+      "titulo_youtube": "Nadie ha podido LEER este libro en 600 años 😱",
+      "titulos_opciones": [
+        "Nadie ha podido LEER este libro en 600 años 😱",
+        "El libro escrito en un idioma que NO EXISTE",
+        "Un emperador pagó 600 monedas de ORO por un libro que nadie entiende",
+        "Ni los descifradores de la Segunda Guerra Mundial pudieron leerlo",
+        "Plantas que no existen y un alfabeto IMPOSIBLE: el manuscrito Voynich",
+        "¿Código, idioma perdido o ENGAÑO? El libro más misterioso del mundo",
+        "La ciencia lo fechó en 1404… y sigue siendo un misterio"
+      ],
+      "descripcion_youtube": "Unas 240 páginas en un alfabeto que no existe en ningún otro lugar, con plantas que nadie reconoce. El manuscrito Voynich sigue sin descifrarse.\n#misterio #datoscuriosos #historiasreales #ridmer",
+      "etiquetas": [
+        "manuscrito Voynich",
+        "misterio",
+        "libro misterioso",
+        "códigos",
+        "Ridmer"
+      ],
+      "texto_facebook": "Nadie ha podido LEER este libro en 600 años 😱 Ni los mejores descifradores del mundo. #Misterio #DatosCuriosos #HistoriasReales",
+      "texto_tiktok": "Nadie ha podido LEER este libro en 600 años 😱 Un alfabeto que no existe, plantas que nadie reconoce… y ni los descifradores de la guerra pudieron. #misterio #datoscuriosos #voynich #historiasreales #ridmer",
+      "musica": "misterio",
+      "miniatura": {
+        "texto": "NADIE LO PUEDE LEER"
+      },
+      "gancho": 1,
+      "segmentos": [
+        {
+          "texto": "Fragmento de video.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=6vSzfhWQGqU",
+            "desde": 30,
+            "dur": 6,
+            "buscar_video": [
+              "manuscript pages"
+            ]
+          }
+        },
+        {
+          "texto": "Fragmento de video.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=jkEqEQZtzKs",
+            "desde": 40,
+            "dur": 6,
+            "buscar_video": [
+              "old book pages"
+            ]
+          }
+        }
+      ],
+      "encargo": "fb3",
+      "omitir": true,
+      "notas": "SOLO para bajar videos reales de fb3 (2.º intento). No publicar."
+    },
+    {
+      "eid": "largo1c",
+      "tipo": "largo",
+      "articulo": "Expedición Imperial Transantártica (Shackleton y el Endurance)",
+      "fuente": "https://es.wikipedia.org/wiki/Expedici%C3%B3n_Imperial_Trans-Ant%C3%A1rtica",
+      "titulo_video": " ",
+      "titulo_youtube": "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
+      "titulos_opciones": [
+        "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
+        "Su barco se HUNDIÓ en la Antártida… y aun así volvieron TODOS",
+        "1.300 km en un bote de 7 metros por el mar más peligroso del mundo 🌊",
+        "La increíble historia de Shackleton y el Endurance, paso a paso",
+        "Atrapados 497 días sin pisar tierra: así sobrevivieron",
+        "Encontraron su barco 107 años después a 3.000 metros de profundidad",
+        "El barco de Chile que salvó a 22 hombres en la Antártida",
+        "¿Cómo sobrevivieron 28 hombres en el hielo sin barco?"
+      ],
+      "descripcion_youtube": "1915: el Endurance de Ernest Shackleton queda atrapado en el hielo de la Antártida. El barco se hunde y 28 hombres quedan solos sobre el hielo. Paso a paso: los botes, la isla Elefante, 1.300 km en un bote de 7 metros, el cruce de Georgia del Sur y el rescate en el barco chileno Yelcho.\n#antartida #supervivencia #historiasreales #ridmer",
+      "etiquetas": [
+        "Shackleton",
+        "Endurance",
+        "Antártida",
+        "supervivencia",
+        "James Caird",
+        "Yelcho",
+        "Luis Pardo",
+        "historias reales",
+        "Ridmer"
+      ],
+      "musica": "epico",
+      "miniatura": {
+        "texto": "28 HOMBRES"
+      },
+      "gancho": 2,
+      "segmentos": [
+        {
+          "texto": "Fragmento de video.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=z6-ysLdzFH4",
+            "desde": 5,
+            "dur": 6,
+            "buscar_video": [
+              "Antarctic sea ice"
+            ]
+          }
+        },
+        {
+          "texto": "Fragmento de video.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=z6-ysLdzFH4",
+            "desde": 40,
+            "dur": 6,
+            "buscar_video": [
+              "icebreaker ice"
+            ]
+          }
+        },
+        {
+          "texto": "Fragmento de video.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=KSKoOJp2aP0",
+            "desde": 20,
+            "dur": 6,
+            "buscar_video": [
+              "shipwreck"
+            ]
+          }
+        },
+        {
+          "texto": "Fragmento de video.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=1hJy5f31ShE",
+            "desde": 30,
+            "dur": 6,
+            "buscar_video": [
+              "shipwreck underwater"
+            ]
+          }
+        },
+        {
+          "texto": "Fragmento de video.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=MqjwACOVgdE",
+            "desde": 200,
+            "dur": 6,
+            "buscar_video": [
+              "stormy sea"
+            ]
+          }
+        },
+        {
+          "texto": "Fragmento de video.",
+          "escena": {
+            "tipo": "video",
+            "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
+            "desde": 400,
+            "dur": 6,
+            "buscar_video": [
+              "Antarctica"
+            ]
+          }
+        }
+      ],
+      "encargo": "largo1",
+      "omitir": true,
+      "notas": "SOLO para bajar videos reales de largo1 (2.º intento). No publicar."
+    },
+    {
+      "eid": "urg2",
+      "tipo": "fb",
+      "urgente": true,
+      "omitir": true,
+      "nota": "Duplicado de urg1 (Michael Caine), ya publicado."
+    },
+    {
+      "eid": "urg3",
+      "tipo": "fb",
+      "urgente": true,
+      "omitir": true,
+      "nota": "Duplicado de urg1 (Michael Caine), ya publicado."
+    },
+    {
+      "eid": "urg5",
+      "tipo": "fb",
+      "urgente": true,
+      "omitir": true,
+      "nota": "Duplicado de urg4 (Warren Buffett), ya publicado."
+    },
+    {
+      "eid": "urg6",
+      "tipo": "fb",
+      "urgente": true,
+      "omitir": true,
+      "nota": "Duplicado de urg4 (Warren Buffett), ya publicado."
     }
-   ]
-  },
-  {
-   "eid": "fb1f",
-   "tipo": "foto",
-   "omitir": true,
-   "hora_foto": "15:30",
-   "titulo_youtube": "Se quedaron sin combustible a 12.000 metros de altura… y el capitán decidió planear",
-   "texto_foto": "Se quedaron sin combustible a 12.000 metros de altura 😱\n\nEra el 23 de julio de 1983. Un Boeing 767 de Air Canada volaba de Montreal a Edmonton con 69 personas a bordo. En tierra habían cometido un error increíble: al calcular el combustible usaron libras en vez de kilos. El avión llevaba menos de la mitad de lo que necesitaba.\n\nSobre Ontario sonó una alarma. Se apagó un motor… y luego el otro. Casi todas las pantallas de la cabina quedaron negras.\n\nPor suerte, el capitán Bob Pearson también era piloto de planeadores. Su copiloto, Maurice Quintal, recordó una vieja base militar en Gimli, Manitoba. Pero esa pista ya se usaba para carreras de autos, y ese día había familias sobre ella. Para perder altura, Pearson cruzó el avión de lado, como se hace en un planeador. Al tocar la pista se rompió la rueda delantera… y el avión frenó antes de llegar a la gente.\n\nNadie murió. Desde entonces lo llaman \"el planeador de Gimli\".\n\n¿Tú habrías mantenido la calma en esa cabina?\n#HistoriasReales #Aviones #DatosCuriosos"
-  },
-  {
-   "eid": "fb2f",
-   "tipo": "foto",
-   "omitir": true,
-   "hora_foto": "20:00",
-   "titulo_youtube": "Nadie ha podido leer este libro en 600 años",
-   "texto_foto": "Nadie ha podido leer este libro en 600 años 😱\n\nSe llama el manuscrito Voynich. Tiene unas 240 páginas escritas en un alfabeto que no aparece en ningún otro lugar del mundo. Está lleno de dibujos de plantas que nadie ha logrado reconocer, mapas de estrellas y figuras humanas dentro de extraños estanques.\n\nEn 1912, el librero Wilfrid Voynich lo compró en una villa cerca de Roma. Dentro venía una carta de 1665 que decía que el emperador Rodolfo II había pagado 600 monedas de oro por él.\n\nEn el siglo XX, los mejores descifradores de códigos de Estados Unidos intentaron leerlo. Fracasaron. En 2009, la Universidad de Arizona analizó el pergamino con carbono 14: fue hecho entre 1404 y 1438.\n\n¿Es un idioma perdido, un código secreto… o un engaño de hace seis siglos? Hoy lo guarda la Universidad de Yale y cualquiera puede verlo en internet, pero nadie ha podido leer ni una sola frase.\n\n¿Tú qué crees que dice?\n#Misterio #DatosCuriosos #HistoriasReales"
-  },
-  {
-   "eid": "fb1b",
-   "tipo": "fb",
-   "articulo": "Planeador de Gimli (vuelo 143 de Air Canada, 1983)",
-   "fuente": "https://es.wikipedia.org/wiki/Vuelo_143_de_Air_Canada",
-   "titulo_video": " ",
-   "titulo_youtube": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱",
-   "titulos_opciones": [
-    "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱",
-    "Calcularon el combustible en LIBRAS en vez de kilos… y los motores se apagaron",
-    "Un Boeing 767 se convirtió en un PLANEADOR gigante",
-    "El piloto que aterrizó un avión SIN MOTORES en una pista de carreras",
-    "¿Cómo aterrizas un avión sin combustible? Este capitán lo hizo",
-    "69 personas a bordo y CERO motores: el planeador de Gimli",
-    "Las pantallas se apagaron en pleno vuelo… y él decidió PLANEAR"
-   ],
-   "descripcion_youtube": "23 de julio de 1983: un Boeing 767 de Air Canada se queda sin combustible en pleno vuelo. Lo que hizo el capitán Bob Pearson parece imposible.\n#aviones #historiasreales #datoscuriosos #ridmer",
-   "etiquetas": [
-    "planeador de Gimli",
-    "Gimli Glider",
-    "Air Canada 143",
-    "aviones",
-    "historias reales",
-    "Ridmer"
-   ],
-   "texto_facebook": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱 69 personas a bordo… y los dos motores apagados. #HistoriasReales #Aviones #DatosCuriosos",
-   "texto_tiktok": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱 Un error de libras y kilos apagó los dos motores… y el capitán decidió planear. #aviones #historiasreales #datoscuriosos #pilotos #ridmer",
-   "musica": "tension",
-   "miniatura": {
-    "texto": "SIN COMBUSTIBLE"
-   },
-   "gancho": 1,
-   "segmentos": [
-    {
-     "texto": "Canadá, mil novecientos ochenta y tres. Un Boeing de Air Canada vuela con sesenta y nueve personas.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=bAYJc4zzFlw",
-      "desde": 20,
-      "dur": 6,
-      "buscar_video": [
-       "Boeing 767 takeoff",
-       "Air Canada Boeing 767",
-       "Boeing 767 landing",
-       "airliner landing",
-       "Boeing 767"
-      ]
-     }
-    },
-    {
-     "texto": "Las pantallas de la cabina se quedan negras.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=kjYwtBlQr14",
-      "desde": 60,
-      "dur": 6,
-      "buscar_video": [
-       "Boeing 767 cockpit",
-       "Boeing 767 landing",
-       "airliner landing",
-       "Boeing 767"
-      ]
-     }
-    },
-    {
-     "texto": "Pero esa pista ya era de carreras, y ese día había familias sobre ella.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=J32s7DBbkZw",
-      "desde": 120,
-      "dur": 6,
-      "buscar_video": [
-       "drag racing strip",
-       "Boeing 767 landing",
-       "airliner landing",
-       "Boeing 767"
-      ]
-     }
-    },
-    {
-     "texto": "Toca la pista, la rueda delantera se rompe… y el avión frena antes de llegar a la gente.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=TcV5W4PxBLQ",
-      "desde": 40,
-      "dur": 6,
-      "buscar_video": [
-       "Gimli Glider",
-       "Boeing 767 landing",
-       "airliner landing",
-       "Boeing 767"
-      ]
-     }
-    }
-   ],
-   "encargo": "fb1",
-   "omitir": true,
-   "notas": "SOLO para bajar los videos reales de fb1 (se entrega como fb1). No publicar."
-  },
-  {
-   "eid": "fb2b",
-   "tipo": "fb",
-   "articulo": "Tercera pandemia de peste (Waldemar Haffkine)",
-   "fuente": "https://es.wikipedia.org/wiki/Tercera_pandemia_de_peste",
-   "titulo_video": " ",
-   "titulo_youtube": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱",
-   "titulos_opciones": [
-    "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱",
-    "La peste mató a 10 MILLONES en la India… hasta que llegó este hombre",
-    "Hizo una vacuna en un PASILLO en solo 3 meses",
-    "El científico que se usó a sí mismo como CONEJILLO DE INDIAS",
-    "¿Quién se atreve a probar una vacuna en su propio cuerpo? Él lo hizo",
-    "Waldemar Haffkine: el héroe que el mundo OLVIDÓ",
-    "De Odesa a Bombay: el hombre que frenó la peste"
-   ],
-   "descripcion_youtube": "Bombay, 1896: llega la peste bubónica. Un científico de Odesa hace una vacuna en tres meses… y la prueba primero en su propio cuerpo.\n#historiasreales #ciencia #datoscuriosos #ridmer",
-   "etiquetas": [
-    "Waldemar Haffkine",
-    "peste bubónica",
-    "vacuna",
-    "Bombay 1896",
-    "historia",
-    "ciencia",
-    "Ridmer"
-   ],
-   "texto_facebook": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱 #HistoriasReales #Ciencia #DatosCuriosos",
-   "texto_tiktok": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱 La hizo en un pasillo en solo 3 meses y salvó a millones. #historia #ciencia #datoscuriosos #historiasreales #ridmer",
-   "musica": "misterio",
-   "miniatura": {
-    "img": 3,
-    "texto": "SE LA INYECTÓ"
-   },
-   "gancho": 1,
-   "segmentos": [
-    {
-     "texto": "Bombay, India, mil ochocientos noventa y seis. Llega la peste bubónica.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=rZE_1TDTdTo",
-      "desde": 15,
-      "dur": 6,
-      "buscar_video": [
-       "Bombay plague 1896",
-       "plague 1900",
-       "plague 1900",
-       "Bombay 1900",
-       "laboratory 1900"
-      ]
-     }
-    },
-    {
-     "texto": "Trabaja día y noche. En solo tres meses, tiene una vacuna.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=4xj0v8Bd4pM",
-      "desde": 30,
-      "dur": 6,
-      "buscar_video": [
-       "laboratory glassware",
-       "microscope",
-       "plague 1900",
-       "Bombay 1900",
-       "laboratory 1900"
-      ]
-     }
-    }
-   ],
-   "encargo": "fb2",
-   "omitir": true,
-   "notas": "SOLO para bajar los videos reales de fb2 (se entrega como fb2). No publicar."
-  },
-  {
-   "eid": "fb3b",
-   "tipo": "fb",
-   "articulo": "Manuscrito Voynich",
-   "fuente": "https://es.wikipedia.org/wiki/Manuscrito_Voynich",
-   "titulo_video": " ",
-   "titulo_youtube": "Nadie ha podido LEER este libro en 600 años 😱",
-   "titulos_opciones": [
-    "Nadie ha podido LEER este libro en 600 años 😱",
-    "El libro escrito en un idioma que NO EXISTE",
-    "Un emperador pagó 600 monedas de ORO por un libro que nadie entiende",
-    "Ni los descifradores de la Segunda Guerra Mundial pudieron leerlo",
-    "Plantas que no existen y un alfabeto IMPOSIBLE: el manuscrito Voynich",
-    "¿Código, idioma perdido o ENGAÑO? El libro más misterioso del mundo",
-    "La ciencia lo fechó en 1404… y sigue siendo un misterio"
-   ],
-   "descripcion_youtube": "Unas 240 páginas en un alfabeto que no existe en ningún otro lugar, con plantas que nadie reconoce. El manuscrito Voynich sigue sin descifrarse.\n#misterio #datoscuriosos #historiasreales #ridmer",
-   "etiquetas": [
-    "manuscrito Voynich",
-    "misterio",
-    "libro misterioso",
-    "códigos",
-    "Ridmer"
-   ],
-   "texto_facebook": "Nadie ha podido LEER este libro en 600 años 😱 Ni los mejores descifradores del mundo. #Misterio #DatosCuriosos #HistoriasReales",
-   "texto_tiktok": "Nadie ha podido LEER este libro en 600 años 😱 Un alfabeto que no existe, plantas que nadie reconoce… y ni los descifradores de la guerra pudieron. #misterio #datoscuriosos #voynich #historiasreales #ridmer",
-   "musica": "misterio",
-   "miniatura": {
-    "texto": "NADIE LO PUEDE LEER"
-   },
-   "gancho": 1,
-   "segmentos": [
-    {
-     "texto": "En dos mil nueve, la Universidad de Arizona analiza el pergamino con carbono catorce.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=SV4hePE4C5o",
-      "desde": 40,
-      "dur": 6,
-      "buscar_video": [
-       "Voynich manuscript",
-       "Voynich manuscript",
-       "medieval manuscript"
-      ]
-     }
-    },
-    {
-     "texto": "¿Es un idioma perdido, un código secreto… o un engaño? Nadie lo sabe.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=z5Y2ehXaRsg",
-      "desde": 60,
-      "dur": 6,
-      "buscar_video": [
-       "Voynich manuscript",
-       "Voynich manuscript",
-       "medieval manuscript"
-      ]
-     }
-    }
-   ],
-   "encargo": "fb3",
-   "omitir": true,
-   "notas": "SOLO para bajar los videos reales de fb3 (se entrega como fb3). No publicar."
-  },
-  {
-   "eid": "largo1b",
-   "tipo": "largo",
-   "articulo": "Expedición Imperial Transantártica (Shackleton y el Endurance)",
-   "fuente": "https://es.wikipedia.org/wiki/Expedici%C3%B3n_Imperial_Trans-Ant%C3%A1rtica",
-   "titulo_video": " ",
-   "titulo_youtube": "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
-   "titulos_opciones": [
-    "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
-    "Su barco se HUNDIÓ en la Antártida… y aun así volvieron TODOS",
-    "1.300 km en un bote de 7 metros por el mar más peligroso del mundo 🌊",
-    "La increíble historia de Shackleton y el Endurance, paso a paso",
-    "Atrapados 497 días sin pisar tierra: así sobrevivieron",
-    "Encontraron su barco 107 años después a 3.000 metros de profundidad",
-    "El barco de Chile que salvó a 22 hombres en la Antártida",
-    "¿Cómo sobrevivieron 28 hombres en el hielo sin barco?"
-   ],
-   "descripcion_youtube": "1915: el Endurance de Ernest Shackleton queda atrapado en el hielo de la Antártida. El barco se hunde y 28 hombres quedan solos sobre el hielo. Paso a paso: los botes, la isla Elefante, 1.300 km en un bote de 7 metros, el cruce de Georgia del Sur y el rescate en el barco chileno Yelcho.\n#antartida #supervivencia #historiasreales #ridmer",
-   "etiquetas": [
-    "Shackleton",
-    "Endurance",
-    "Antártida",
-    "supervivencia",
-    "James Caird",
-    "Yelcho",
-    "Luis Pardo",
-    "historias reales",
-    "Ridmer"
-   ],
-   "musica": "epico",
-   "miniatura": {
-    "texto": "28 HOMBRES"
-   },
-   "gancho": 2,
-   "segmentos": [
-    {
-     "texto": "Su barco se rompe, se hunde… y nadie en el mundo sabe dónde están. Esta es la increíble historia de Ernest Shackleton y el Endurance, contada paso a paso.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
-      "desde": 30,
-      "dur": 7,
-      "buscar_video": [
-       "Endurance Shackleton",
-       "Antarctic ice ship",
-       "South 1919 Shackleton",
-       "Shackleton Endurance",
-       "Antarctic expedition 1915",
-       "Antarctica ice",
-       "sea ice ship"
-      ]
-     }
-    },
-    {
-     "texto": "Navegan hacia el sur, al mar de Weddell. Y muy pronto el agua se llena de bloques de hielo.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
-      "desde": 90,
-      "dur": 7,
-      "buscar_video": [
-       "Antarctic pack ice ship",
-       "South 1919 Shackleton",
-       "Shackleton Endurance",
-       "Antarctic expedition 1915",
-       "Antarctica ice",
-       "sea ice ship"
-      ]
-     }
-    },
-    {
-     "texto": "Durante semanas, el barco avanza rompiendo el hielo con la proa, abriéndose paso metro a metro.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=gqJDqjS8RLE",
-      "desde": 10,
-      "dur": 6,
-      "buscar_video": [
-       "icebreaker pack ice",
-       "South 1919 Shackleton",
-       "Shackleton Endurance",
-       "Antarctic expedition 1915",
-       "Antarctica ice",
-       "sea ice ship"
-      ]
-     }
-    },
-    {
-     "texto": "Los hombres convierten el barco en su casa. Juegan fútbol sobre el hielo, cuidan a los perros de trineo… y esperan.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
-      "desde": 200,
-      "dur": 7,
-      "buscar_video": [
-       "Endurance expedition football",
-       "South 1919 Shackleton",
-       "Shackleton Endurance",
-       "Antarctic expedition 1915",
-       "Antarctica ice",
-       "sea ice ship"
-      ]
-     }
-    },
-    {
-     "texto": "Los bloques empujan contra el casco. La madera cruje día y noche, y las vigas se doblan como ramas.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=gqJDqjS8RLE",
-      "desde": 40,
-      "dur": 7,
-      "buscar_video": [
-       "Endurance crushed",
-       "South 1919 Shackleton",
-       "Shackleton Endurance",
-       "Antarctic expedition 1915",
-       "Antarctica ice",
-       "sea ice ship"
-      ]
-     }
-    },
-    {
-     "texto": "Desde ahí ven cómo su barco se rompe poco a poco.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
-      "desde": 300,
-      "dur": 7,
-      "buscar_video": [
-       "Endurance sinking",
-       "South 1919 Shackleton",
-       "Shackleton Endurance",
-       "Antarctic expedition 1915",
-       "Antarctica ice",
-       "sea ice ship"
-      ]
-     }
-    },
-    {
-     "texto": "Durante siete días reman entre bloques de hielo, empapados, con las manos congeladas y casi sin dormir.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=gqJDqjS8RLE",
-      "desde": 70,
-      "dur": 6,
-      "buscar_video": [
-       "rowing boat icy sea",
-       "South 1919 Shackleton",
-       "Shackleton Endurance",
-       "Antarctic expedition 1915",
-       "Antarctica ice",
-       "sea ice ship"
-      ]
-     }
-    },
-    {
-     "texto": "El agua que salpica se congela sobre el bote. Tienen que subir a romper el hielo con hachas, porque el peso los puede hundir.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=MqjwACOVgdE",
-      "desde": 120,
-      "dur": 6,
-      "buscar_video": [
-       "stormy sea waves boat",
-       "South 1919 Shackleton",
-       "Shackleton Endurance",
-       "Antarctic expedition 1915",
-       "Antarctica ice",
-       "sea ice ship"
-      ]
-     }
-    },
-    {
-     "texto": "En marzo de dos mil veintidós, una expedición con robots submarinos lo encontró a más de tres mil metros de profundidad, en el mar de Weddell.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=1aEKdCQv3jI",
-      "desde": 20,
-      "dur": 7,
-      "buscar_video": [
-       "Endurance wreck 2022",
-       "South 1919 Shackleton",
-       "Shackleton Endurance",
-       "Antarctic expedition 1915",
-       "Antarctica ice",
-       "sea ice ship"
-      ]
-     }
-    },
-    {
-     "texto": "Está casi intacto. En la popa todavía se lee su nombre: Endurance.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=oih165--Xis",
-      "desde": 15,
-      "dur": 7,
-      "buscar_video": [
-       "Endurance wreck",
-       "South 1919 Shackleton",
-       "Shackleton Endurance",
-       "Antarctic expedition 1915",
-       "Antarctica ice",
-       "sea ice ship"
-      ]
-     }
-    }
-   ],
-   "encargo": "largo1",
-   "omitir": true,
-   "notas": "SOLO para bajar los videos reales de largo1 (se entrega como largo1). No publicar."
-  },
-  {
-   "eid": "fb1c",
-   "tipo": "fb",
-   "articulo": "Planeador de Gimli (vuelo 143 de Air Canada, 1983)",
-   "fuente": "https://es.wikipedia.org/wiki/Vuelo_143_de_Air_Canada",
-   "titulo_video": " ",
-   "titulo_youtube": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱",
-   "titulos_opciones": [
-    "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱",
-    "Calcularon el combustible en LIBRAS en vez de kilos… y los motores se apagaron",
-    "Un Boeing 767 se convirtió en un PLANEADOR gigante",
-    "El piloto que aterrizó un avión SIN MOTORES en una pista de carreras",
-    "¿Cómo aterrizas un avión sin combustible? Este capitán lo hizo",
-    "69 personas a bordo y CERO motores: el planeador de Gimli",
-    "Las pantallas se apagaron en pleno vuelo… y él decidió PLANEAR"
-   ],
-   "descripcion_youtube": "23 de julio de 1983: un Boeing 767 de Air Canada se queda sin combustible en pleno vuelo. Lo que hizo el capitán Bob Pearson parece imposible.\n#aviones #historiasreales #datoscuriosos #ridmer",
-   "etiquetas": [
-    "planeador de Gimli",
-    "Gimli Glider",
-    "Air Canada 143",
-    "aviones",
-    "historias reales",
-    "Ridmer"
-   ],
-   "texto_facebook": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱 69 personas a bordo… y los dos motores apagados. #HistoriasReales #Aviones #DatosCuriosos",
-   "texto_tiktok": "Se quedaron SIN COMBUSTIBLE a 12.000 metros de altura 😱 Un error de libras y kilos apagó los dos motores… y el capitán decidió planear. #aviones #historiasreales #datoscuriosos #pilotos #ridmer",
-   "musica": "tension",
-   "miniatura": {
-    "texto": "SIN COMBUSTIBLE"
-   },
-   "gancho": 1,
-   "segmentos": [
-    {
-     "texto": "Fragmento de video.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=11QGsgztFOI",
-      "desde": 30,
-      "dur": 6,
-      "buscar_video": [
-       "Boeing 767 cockpit"
-      ]
-     }
-    },
-    {
-     "texto": "Fragmento de video.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=wSF7vohFNPI",
-      "desde": 45,
-      "dur": 6,
-      "buscar_video": [
-       "airplane landing runway"
-      ]
-     }
-    },
-    {
-     "texto": "Fragmento de video.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=rr-ztnbjYvo",
-      "desde": 90,
-      "dur": 6,
-      "buscar_video": [
-       "Boeing 767"
-      ]
-     }
-    }
-   ],
-   "encargo": "fb1",
-   "omitir": true,
-   "notas": "SOLO para bajar videos reales de fb1 (2.º intento). No publicar."
-  },
-  {
-   "eid": "fb2c",
-   "tipo": "fb",
-   "articulo": "Tercera pandemia de peste (Waldemar Haffkine)",
-   "fuente": "https://es.wikipedia.org/wiki/Tercera_pandemia_de_peste",
-   "titulo_video": " ",
-   "titulo_youtube": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱",
-   "titulos_opciones": [
-    "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱",
-    "La peste mató a 10 MILLONES en la India… hasta que llegó este hombre",
-    "Hizo una vacuna en un PASILLO en solo 3 meses",
-    "El científico que se usó a sí mismo como CONEJILLO DE INDIAS",
-    "¿Quién se atreve a probar una vacuna en su propio cuerpo? Él lo hizo",
-    "Waldemar Haffkine: el héroe que el mundo OLVIDÓ",
-    "De Odesa a Bombay: el hombre que frenó la peste"
-   ],
-   "descripcion_youtube": "Bombay, 1896: llega la peste bubónica. Un científico de Odesa hace una vacuna en tres meses… y la prueba primero en su propio cuerpo.\n#historiasreales #ciencia #datoscuriosos #ridmer",
-   "etiquetas": [
-    "Waldemar Haffkine",
-    "peste bubónica",
-    "vacuna",
-    "Bombay 1896",
-    "historia",
-    "ciencia",
-    "Ridmer"
-   ],
-   "texto_facebook": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱 #HistoriasReales #Ciencia #DatosCuriosos",
-   "texto_tiktok": "Se inyectó su propia vacuna contra la PESTE… sin saber si lo mataría 😱 La hizo en un pasillo en solo 3 meses y salvó a millones. #historia #ciencia #datoscuriosos #historiasreales #ridmer",
-   "musica": "misterio",
-   "miniatura": {
-    "img": 3,
-    "texto": "SE LA INYECTÓ"
-   },
-   "gancho": 1,
-   "segmentos": [
-    {
-     "texto": "Fragmento de video.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=6lkAnGuz-PA",
-      "desde": 10,
-      "dur": 6,
-      "buscar_video": [
-       "Mumbai 1900"
-      ]
-     }
-    },
-    {
-     "texto": "Fragmento de video.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=5uUufi_desU",
-      "desde": 20,
-      "dur": 6,
-      "buscar_video": [
-       "plague"
-      ]
-     }
-    },
-    {
-     "texto": "Fragmento de video.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=rZE_1TDTdTo",
-      "desde": 40,
-      "dur": 6,
-      "buscar_video": [
-       "microscope bacteria"
-      ]
-     }
-    }
-   ],
-   "encargo": "fb2",
-   "omitir": true,
-   "notas": "SOLO para bajar videos reales de fb2 (2.º intento). No publicar."
-  },
-  {
-   "eid": "fb3c",
-   "tipo": "fb",
-   "articulo": "Manuscrito Voynich",
-   "fuente": "https://es.wikipedia.org/wiki/Manuscrito_Voynich",
-   "titulo_video": " ",
-   "titulo_youtube": "Nadie ha podido LEER este libro en 600 años 😱",
-   "titulos_opciones": [
-    "Nadie ha podido LEER este libro en 600 años 😱",
-    "El libro escrito en un idioma que NO EXISTE",
-    "Un emperador pagó 600 monedas de ORO por un libro que nadie entiende",
-    "Ni los descifradores de la Segunda Guerra Mundial pudieron leerlo",
-    "Plantas que no existen y un alfabeto IMPOSIBLE: el manuscrito Voynich",
-    "¿Código, idioma perdido o ENGAÑO? El libro más misterioso del mundo",
-    "La ciencia lo fechó en 1404… y sigue siendo un misterio"
-   ],
-   "descripcion_youtube": "Unas 240 páginas en un alfabeto que no existe en ningún otro lugar, con plantas que nadie reconoce. El manuscrito Voynich sigue sin descifrarse.\n#misterio #datoscuriosos #historiasreales #ridmer",
-   "etiquetas": [
-    "manuscrito Voynich",
-    "misterio",
-    "libro misterioso",
-    "códigos",
-    "Ridmer"
-   ],
-   "texto_facebook": "Nadie ha podido LEER este libro en 600 años 😱 Ni los mejores descifradores del mundo. #Misterio #DatosCuriosos #HistoriasReales",
-   "texto_tiktok": "Nadie ha podido LEER este libro en 600 años 😱 Un alfabeto que no existe, plantas que nadie reconoce… y ni los descifradores de la guerra pudieron. #misterio #datoscuriosos #voynich #historiasreales #ridmer",
-   "musica": "misterio",
-   "miniatura": {
-    "texto": "NADIE LO PUEDE LEER"
-   },
-   "gancho": 1,
-   "segmentos": [
-    {
-     "texto": "Fragmento de video.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=6vSzfhWQGqU",
-      "desde": 30,
-      "dur": 6,
-      "buscar_video": [
-       "manuscript pages"
-      ]
-     }
-    },
-    {
-     "texto": "Fragmento de video.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=jkEqEQZtzKs",
-      "desde": 40,
-      "dur": 6,
-      "buscar_video": [
-       "old book pages"
-      ]
-     }
-    }
-   ],
-   "encargo": "fb3",
-   "omitir": true,
-   "notas": "SOLO para bajar videos reales de fb3 (2.º intento). No publicar."
-  },
-  {
-   "eid": "largo1c",
-   "tipo": "largo",
-   "articulo": "Expedición Imperial Transantártica (Shackleton y el Endurance)",
-   "fuente": "https://es.wikipedia.org/wiki/Expedici%C3%B3n_Imperial_Trans-Ant%C3%A1rtica",
-   "titulo_video": " ",
-   "titulo_youtube": "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
-   "titulos_opciones": [
-    "28 HOMBRES atrapados en el hielo… y nadie sabía dónde estaban",
-    "Su barco se HUNDIÓ en la Antártida… y aun así volvieron TODOS",
-    "1.300 km en un bote de 7 metros por el mar más peligroso del mundo 🌊",
-    "La increíble historia de Shackleton y el Endurance, paso a paso",
-    "Atrapados 497 días sin pisar tierra: así sobrevivieron",
-    "Encontraron su barco 107 años después a 3.000 metros de profundidad",
-    "El barco de Chile que salvó a 22 hombres en la Antártida",
-    "¿Cómo sobrevivieron 28 hombres en el hielo sin barco?"
-   ],
-   "descripcion_youtube": "1915: el Endurance de Ernest Shackleton queda atrapado en el hielo de la Antártida. El barco se hunde y 28 hombres quedan solos sobre el hielo. Paso a paso: los botes, la isla Elefante, 1.300 km en un bote de 7 metros, el cruce de Georgia del Sur y el rescate en el barco chileno Yelcho.\n#antartida #supervivencia #historiasreales #ridmer",
-   "etiquetas": [
-    "Shackleton",
-    "Endurance",
-    "Antártida",
-    "supervivencia",
-    "James Caird",
-    "Yelcho",
-    "Luis Pardo",
-    "historias reales",
-    "Ridmer"
-   ],
-   "musica": "epico",
-   "miniatura": {
-    "texto": "28 HOMBRES"
-   },
-   "gancho": 2,
-   "segmentos": [
-    {
-     "texto": "Fragmento de video.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=z6-ysLdzFH4",
-      "desde": 5,
-      "dur": 6,
-      "buscar_video": [
-       "Antarctic sea ice"
-      ]
-     }
-    },
-    {
-     "texto": "Fragmento de video.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=z6-ysLdzFH4",
-      "desde": 40,
-      "dur": 6,
-      "buscar_video": [
-       "icebreaker ice"
-      ]
-     }
-    },
-    {
-     "texto": "Fragmento de video.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=KSKoOJp2aP0",
-      "desde": 20,
-      "dur": 6,
-      "buscar_video": [
-       "shipwreck"
-      ]
-     }
-    },
-    {
-     "texto": "Fragmento de video.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=1hJy5f31ShE",
-      "desde": 30,
-      "dur": 6,
-      "buscar_video": [
-       "shipwreck underwater"
-      ]
-     }
-    },
-    {
-     "texto": "Fragmento de video.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=MqjwACOVgdE",
-      "desde": 200,
-      "dur": 6,
-      "buscar_video": [
-       "stormy sea"
-      ]
-     }
-    },
-    {
-     "texto": "Fragmento de video.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=BJ-6RJkuLlQ",
-      "desde": 400,
-      "dur": 6,
-      "buscar_video": [
-       "Antarctica"
-      ]
-     }
-    }
-   ],
-   "encargo": "largo1",
-   "omitir": true,
-   "notas": "SOLO para bajar videos reales de largo1 (2.º intento). No publicar."
-  },
-  {
-   "eid": "urg2",
-   "tipo": "fb",
-   "urgente": true,
-   "omitir": true,
-   "nota": "Duplicado de urg1 (Michael Caine), ya publicado."
-  },
-  {
-   "eid": "urg3",
-   "tipo": "fb",
-   "urgente": true,
-   "omitir": true,
-   "nota": "Duplicado de urg1 (Michael Caine), ya publicado."
-  }
- ]
+  ]
 }
