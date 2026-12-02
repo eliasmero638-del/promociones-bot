@@ -4,6 +4,189 @@
  "notas": "Sin noticias mundiales (ningún encargo es noticia). fb1 La Joya ya se contó el 16-nov → reemplazado por el planeador de Gimli (tema propio). fb2 peste contada desde Waldemar Haffkine (encargo fb2). fb3 manuscrito Voynich y largo1 Shackleton/Endurance: temas propios (no había encargo de fb3 ni de largo, pero hay_largo=true). fb1b/fb2b/fb3b/largo1b: copias SOLO para volver a bajar los videos reales (el primer material llegó sin ningún video: el teléfono no estaba conectado); se entregan como fb1/fb2/fb3/largo1.",
  "videos": [
   {
+   "eid": "urg4",
+   "tipo": "fb",
+   "urgente": true,
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "articulo": "Muerte de Warren Buffett (1-dic-2026)",
+   "fuente": "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
+   "nota": "Comunicado de Berkshire Hathaway (1-dic): murió en paz hoy a los 96; causa no informada. Confirmado por EFE, El País, La Vanguardia, CNN en Español, Infobae, El Tiempo, El Universo, Expansión, El Financiero, Reuters, NBC, CNBC, WSJ, NPR, France 24, CTV.",
+   "titulo_video": " ",
+   "titulo_youtube": "Murió Warren Buffett, el Oráculo de Omaha, a los 96 años",
+   "titulos_opciones": [
+    "Murió Warren Buffett, el Oráculo de Omaha, a los 96 años",
+    "ÚLTIMA HORA: muere Warren Buffett, el inversor más famoso del mundo",
+    "Fue de los más RICOS del mundo… y decidió regalar su fortuna: adiós a Warren Buffett",
+    "Adiós al Oráculo de Omaha 🕊️",
+    "Muere Warren Buffett a los 96: «El mundo perdió a un hombre que significó tanto»",
+    "El hombre que convirtió Berkshire en un gigante: muere Warren Buffett"
+   ],
+   "descripcion_youtube": "Warren Buffett, el legendario inversor conocido como el Oráculo de Omaha, murió este martes 1 de diciembre de 2026 a los 96 años, según anunció Berkshire Hathaway. La causa no fue informada.\n#WarrenBuffett #noticias #ultimahora #ridmer",
+   "etiquetas": [
+    "Warren Buffett",
+    "Oráculo de Omaha",
+    "Berkshire Hathaway",
+    "muere",
+    "noticias",
+    "última hora",
+    "ridmer"
+   ],
+   "texto_facebook": "Muere Warren Buffett, el Oráculo de Omaha, a los 96 años 🕊️ Berkshire Hathaway confirmó que murió en paz este martes. #WarrenBuffett #ÚltimaHora #Noticias",
+   "texto_tiktok": "Muere Warren Buffett, el Oráculo de Omaha, a los 96 años 🕊️ #warrenbuffett #noticias #ultimahora #ridmer",
+   "miniatura": {
+    "img": 1,
+    "texto": "ADIÓS, WARREN BUFFETT"
+   },
+   "gancho": 1,
+   "musica": "epico",
+   "segmentos": [
+    {
+     "texto": "Murió Warren Buffett, el Oráculo de Omaha.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=sYiv4AMq9Tk",
+      "desde": 900,
+      "dur": 6,
+      "buscar_video": [
+       "Warren Buffett",
+       "Omaha Nebraska"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Tenía noventa y seis años.",
+     "escena": {
+      "tipo": "contador",
+      "n": 96,
+      "texto": "AÑOS",
+      "sub": "Warren Buffett"
+     },
+     "short": true
+    },
+    {
+     "texto": "Berkshire Hathaway, la empresa que él convirtió en un gigante, lo anunció este martes.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1 DE DICIEMBRE",
+      "sub": "Martes · 2026"
+     },
+     "short": true
+    },
+    {
+     "texto": "Según el comunicado, murió en paz.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     },
+     "short": true
+    },
+    {
+     "texto": "Hasta ahora no se ha informado la causa de su muerte.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "Su hijo Howard, presidente de la junta, dijo que el mundo perdió a un hombre que significó mucho para muchos.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Berkshire y el mundo perdieron a un hombre que significó tanto para tantos.",
+      "autor": "Howard Buffett"
+     },
+     "short": true
+    },
+    {
+     "texto": "Nació en Omaha, Nebraska, en mil novecientos treinta.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Warren Buffett",
+      "sub": "Omaha · 1930",
+      "img": 3
+     }
+    },
+    {
+     "texto": "Desde allí levantó uno de los mayores imperios financieros de la historia.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 41.2565,
+      "lon": -95.9345,
+      "lugar": "Omaha, Nebraska",
+      "km": 8
+     },
+     "short": true
+    },
+    {
+     "texto": "Fue uno de los hombres más ricos del mundo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=sYiv4AMq9Tk",
+      "desde": 1500,
+      "dur": 5,
+      "buscar_video": [
+       "Warren Buffett",
+       "Omaha Nebraska"
+      ]
+     }
+    },
+    {
+     "texto": "Sus cartas anuales a los accionistas se leían en todo el mundo.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "Y aun así decidió regalar la mayor parte de su fortuna.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     },
+     "short": true
+    },
+    {
+     "texto": "A finales de dos mil veinticinco dejó la dirección de Berkshire, a los noventa y cinco años.",
+     "escena": {
+      "tipo": "linea_tiempo",
+      "hitos": [
+       [
+        "1930",
+        "Nace en Omaha"
+       ],
+       [
+        "2025",
+        "Deja la dirección"
+       ],
+       [
+        "2026",
+        "Muere a los 96"
+       ]
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Greg Abel, su sucesor, lo despidió así: todos en Berkshire lo extrañaremos.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Todos en Berkshire lo extrañaremos.",
+      "autor": "Greg Abel, CEO de Berkshire"
+     }
+    },
+    {
+     "texto": "Descanse en paz, Warren Buffett. Comparte esta noticia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     },
+     "short": true,
+     "rotulo": "EL ORÁCULO DE OMAHA"
+    }
+   ]
+  },
+  {
    "eid": "urg1",
    "tipo": "fb",
    "urgente": true,
@@ -2448,6 +2631,20 @@
    "encargo": "largo1",
    "omitir": true,
    "notas": "SOLO para bajar videos reales de largo1 (2.º intento). No publicar."
+  },
+  {
+   "eid": "urg2",
+   "tipo": "fb",
+   "urgente": true,
+   "omitir": true,
+   "nota": "Duplicado de urg1 (Michael Caine), ya publicado."
+  },
+  {
+   "eid": "urg3",
+   "tipo": "fb",
+   "urgente": true,
+   "omitir": true,
+   "nota": "Duplicado de urg1 (Michael Caine), ya publicado."
   }
  ]
 }
