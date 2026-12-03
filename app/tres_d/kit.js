@@ -2766,3 +2766,53 @@ export function santuarioCupula(sc, x = 0, y = 0, z = 0) {
   const puerta = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 2.0), M.mat(0x120c08)); puerta.position.set(0, 1.0, 2.16); casa.add(puerta);
   return casa;
 }
+
+// ===================== 3-dic: precipicio de hielo en tormenta (alpinismo), cuerda roja, cordillera de canal (estrecho), aurora roja, mapa digital =====================
+/** Precipicio de hielo de noche en tormenta: meseta de nieve arriba (y=0, z<0) y pared de hielo que cae ~30 m en z=0. Devuelve nieve(t) (copos). */
+export function precipicioHielo(sc) {
+  M.cielo(sc, '#05070d', '#1d2638'); sc.fog = new THREE.FogExp2(0x1a2232, 0.035);
+  sc.add(new THREE.HemisphereLight(0x9ab0dd, 0x141822, 0.9));
+  const l = new THREE.DirectionalLight(0xb8c8ff, 1.6); l.position.set(-10, 20, 14); l.castShadow = true; l.shadow.mapSize.set(2048, 2048);
+  Object.assign(l.shadow.camera, { left: -20, right: 20, top: 20, bottom: -20, near: 1, far: 80 }); sc.add(l);
+  const nv = M.mat(0xc6d2e6, { roughness: 0.9, flatShading: true }), hi = M.mat(0x8fb0c8, { roughness: 0.3, metalness: 0.1, flatShading: true });
+  const g = new THREE.PlaneGeometry(60, 40, 40, 30); g.rotateX(-Math.PI / 2); g.translate(0, 0, -20);
+  const pa = g.attributes.position; for (let i = 0; i < pa.count; i++) { const x = pa.getX(i), z = pa.getZ(i); pa.setY(i, (z < -1 ? (-1 - z) * 0.35 : 0) + Math.sin(x * 0.7 + z) * 0.08); }
+  g.computeVertexNormals(); const piso = new THREE.Mesh(g, nv); piso.receiveShadow = true; sc.add(piso);
+  const az = _azar(5);
+  for (let i = 0; i < 26; i++) { const w = 1.5 + az() * 2.5, h = 30, d = 0.6 + az() * 1.2;
+    const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), hi); b.position.set(-24 + i * 1.9, -h / 2 + 0.05, -d / 2 + 0.2 + az() * 0.25); b.rotation.y = (az() - 0.5) * 0.3; b.castShadow = b.receiveShadow = true; sc.add(b); }
+  const n = 3500, p = new Float32Array(n * 3); for (let i = 0; i < n; i++) p.set([(az() - 0.5) * 30, -14 + az() * 24, -8 + az() * 18], i * 3);
+  const gg = new THREE.BufferGeometry(); gg.setAttribute('position', new THREE.BufferAttribute(p, 3));
+  const copos = new THREE.Points(gg, new THREE.PointsMaterial({ color: 0xffffff, size: 0.05, transparent: true, opacity: 0.85, depthWrite: false })); sc.add(copos);
+  return { nieve(t) { copos.position.set(((t * 7) % 12) - 6, -((t * 2.5) % 6), 0); } };
+}
+/** Cuerda (cilindro fino) entre dos puntos: c.poner(A, B) con THREE.Vector3. Para atarla a una persona usa el hueso 'Bip01_Spine2'. */
+export function cuerda(sc, color = 0xd8462a, r = 0.018) {
+  const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, 1, 6), new THREE.MeshStandardMaterial({ color, roughness: 0.7 })); sc.add(m);
+  m.poner = (A, B) => { const L = A.distanceTo(B); m.scale.set(1, Math.max(0.001, L), 1); m.position.copy(A).add(B).multiplyScalar(0.5);
+    m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), B.clone().sub(A).normalize()); };
+  return m;
+}
+/** Fila de montañas con cumbres nevadas a lo largo de X, a una distancia z del centro (lado 1 = +Z, -1 = -Z). Dos filas = un canal/estrecho. */
+export function cordillera(sc, { z = 60, lado = 1, nieve = 0xe4e8ee, roca = 0x3a3c40, n = 16, semilla = 3, x0 = -160, paso = 22 } = {}) {
+  const az = _azar(semilla);
+  for (let i = 0; i < n; i++) { const h = 25 + az() * 45, r = 18 + az() * 20, x = x0 + i * paso + az() * 8, zz = lado * (z + az() * 25);
+    const c = new THREE.Mesh(new THREE.ConeGeometry(r, h, 6), M.mat(roca, { flatShading: true })); c.position.set(x, h / 2 - 4, zz); c.rotation.y = az() * 3; sc.add(c);
+    const cap = new THREE.Mesh(new THREE.ConeGeometry(r * 0.45, h * 0.45, 6), M.mat(nieve, { flatShading: true })); cap.position.set(x, h * 0.77 - 4, zz); cap.rotation.y = c.rotation.y; sc.add(cap); }
+}
+/** Aurora (cortinas de luz roja y verde que ondulan) en el cielo hacia -Z. Devuelve mover(t). Ej.: tormenta solar de 1859. */
+export function aurora(sc, { n = 5, z = -60, rojo = 1 } = {}) {
+  const cv = document.createElement('canvas'); cv.width = 64; cv.height = 256; const g = cv.getContext('2d');
+  const gr = g.createLinearGradient(0, 0, 0, 256);
+  gr.addColorStop(0, 'rgba(200,30,60,0)'); gr.addColorStop(0.25, `rgba(200,20,50,${0.7 * rojo})`); gr.addColorStop(0.65, 'rgba(220,40,70,0.6)'); gr.addColorStop(0.85, 'rgba(80,255,140,0.75)'); gr.addColorStop(1, 'rgba(80,255,140,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 64, 256); const tx = new THREE.CanvasTexture(cv);
+  const cortinas = [];
+  for (let i = 0; i < n; i++) {
+    const geo = new THREE.PlaneGeometry(140, 50, 60, 1); const base = geo.attributes.position.array.slice();
+    const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ map: tx, transparent: true, opacity: 0.2, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, fog: false }));
+    m.position.set((i - n / 2) * 30, 34 + (i % 3) * 6, z - i * 9); m.rotation.y = (i % 2 ? 0.25 : -0.2); sc.add(m); cortinas.push({ m, base, f: i * 1.7 });
+  }
+  return t => cortinas.forEach(({ m, base, f }) => { const a = m.geometry.attributes.position.array;
+    for (let k = 0; k < a.length; k += 3) a[k + 2] = base[k + 2] + Math.sin(base[k] * 0.06 + t * 0.9 + f) * 6 + Math.sin(base[k] * 0.17 - t * 1.6 + f) * 2;
+    m.geometry.attributes.position.needsUpdate = true; m.material.opacity = 0.16 + 0.06 * Math.sin(t * 2 + f); });
+}
