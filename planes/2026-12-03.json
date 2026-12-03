@@ -1,0 +1,1451 @@
+{
+ "fecha": "2026-12-03",
+ "modo": "claude",
+ "videos": [
+  {
+   "eid": "fb1",
+   "tipo": "fb",
+   "hora_fb": "14:00",
+   "articulo": "Joe Simpson y Simon Yates (Siula Grande, Perú, 1985)",
+   "fuente": "https://en.wikipedia.org/wiki/Touching_the_Void_(book)",
+   "titulo_video": " ",
+   "titulo_youtube": "Su compañero cortó la cuerda… y Joe cayó al vacío 😱",
+   "titulos_opciones": [
+    "Su compañero cortó la cuerda… y Joe cayó al vacío 😱",
+    "Su compañero CORTÓ LA CUERDA… y él sobrevivió",
+    "Cayó a una grieta con la pierna rota… y salió arrastrándose 3 días",
+    "Lo dieron por MUERTO en los Andes de Perú… pero volvió",
+    "¿Tú habrías cortado la cuerda? Simon Yates lo hizo",
+    "Se arrastró 8 KILÓMETROS sin comida con la pierna rota",
+    "La historia real de Tocando el vacío en el Siula Grande",
+    "Llegó al campamento HORAS antes de que se fueran sin él"
+   ],
+   "descripcion_youtube": "Perú, 1985: Joe Simpson se rompe la pierna bajando del Siula Grande y su compañero tiene que cortar la cuerda.\n#supervivencia #historiasreales #peru #ridmer",
+   "etiquetas": [
+    "Joe Simpson",
+    "Simon Yates",
+    "Siula Grande",
+    "Tocando el vacío",
+    "supervivencia",
+    "Perú",
+    "Ridmer"
+   ],
+   "texto_facebook": "Su compañero cortó la cuerda… y Joe cayó a una grieta en los Andes 😱 Lo que pasó después parece imposible. #HistoriasReales #Supervivencia #DatosCuriosos",
+   "texto_tiktok": "Su compañero CORTÓ LA CUERDA… y él sobrevivió 😱 Cayó a una grieta en los Andes de Perú con la pierna rota y salió arrastrándose tres días. #supervivencia #historiasreales #peru #andes #datoscuriosos",
+   "musica": "tension",
+   "miniatura": {
+    "texto": "CORTÓ LA CUERDA"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Su compañero cortó la cuerda.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1985",
+      "sub": "Siula Grande · Perú"
+     }
+    },
+    {
+     "texto": "Perú, mil novecientos ochenta y cinco. Joe Simpson y Simon Yates bajaban del Siula Grande, a más de seis mil metros.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=NgOmO-zSbJY",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Siula Grande",
+       "Cordillera Huayhuash"
+      ]
+     }
+    },
+    {
+     "texto": "Joe se cayó y se rompió la pierna.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Joe Simpson",
+      "sub": "Alpinista británico",
+      "buscar": [
+       "Joe Simpson mountaineer",
+       "Joe Simpson climber"
+      ]
+     }
+    },
+    {
+     "texto": "Simon lo bajaba con una cuerda de noventa metros, sentado en un hoyo de nieve.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "90 METROS DE CUERDA",
+      "sub": "Uno baja al otro"
+     }
+    },
+    {
+     "texto": "En plena tormenta, lo bajó sin verlo por un precipicio de hielo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=JnL6_6i3_uI",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "glacier ice cliff",
+       "serac"
+      ]
+     }
+    },
+    {
+     "texto": "Joe quedó colgando, y su peso arrastraba a Simon hacia el vacío.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "COLGANDO EN EL VACÍO",
+      "sub": "En plena tormenta"
+     }
+    },
+    {
+     "texto": "Después de más de una hora, Simon sacó su navaja… y cortó la cuerda.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Simon Yates mountaineer",
+       "Simon Yates climber"
+      ]
+     }
+    },
+    {
+     "texto": "Joe cayó a una grieta del glaciar. Al día siguiente, Simon lo dio por muerto.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PxfaOBVz1M0",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "glacier crevasse",
+       "crevasse"
+      ]
+     }
+    },
+    {
+     "texto": "Pero Joe no podía trepar, así que bajó más hondo… y encontró una salida hacia el sol.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DENTRO DE LA GRIETA",
+      "sub": "Siula Grande"
+     }
+    },
+    {
+     "texto": "Se arrastró ocho kilómetros durante tres días, sin comida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cordillera Huayhuash glacier",
+       "Siula Grande glacier"
+      ]
+     }
+    },
+    {
+     "texto": "Llegó al campamento pocas horas antes de que Simon se fuera.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Laguna Sarapococha",
+       "Cordillera Huayhuash lake"
+      ]
+     }
+    },
+    {
+     "texto": "Comparte esta historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Joe Simpson",
+       "Touching the Void"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1s",
+   "tipo": "short",
+   "encargo": "fb1",
+   "hora_youtube": "14:00",
+   "articulo": "Joe Simpson y Simon Yates (Siula Grande, Perú, 1985)",
+   "fuente": "https://en.wikipedia.org/wiki/Touching_the_Void_(book)",
+   "titulo_video": " ",
+   "titulo_youtube": "Su compañero CORTÓ LA CUERDA… y él sobrevivió #shorts",
+   "titulos_opciones": [
+    "Su compañero cortó la cuerda… y Joe cayó al vacío 😱",
+    "Su compañero CORTÓ LA CUERDA… y él sobrevivió",
+    "Cayó a una grieta con la pierna rota… y salió arrastrándose 3 días",
+    "Lo dieron por MUERTO en los Andes de Perú… pero volvió",
+    "¿Tú habrías cortado la cuerda? Simon Yates lo hizo",
+    "Se arrastró 8 KILÓMETROS sin comida con la pierna rota",
+    "La historia real de Tocando el vacío en el Siula Grande",
+    "Llegó al campamento HORAS antes de que se fueran sin él"
+   ],
+   "descripcion_youtube": "Siula Grande, Perú, 1985.\n#supervivencia #shorts #historiasreales #ridmer",
+   "etiquetas": [
+    "Joe Simpson",
+    "Siula Grande",
+    "shorts",
+    "Ridmer"
+   ],
+   "musica": "tension",
+   "miniatura": {
+    "texto": "CORTÓ LA CUERDA"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Su compañero cortó la cuerda.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1985",
+      "sub": "Siula Grande · Perú"
+     }
+    },
+    {
+     "texto": "Perú, mil novecientos ochenta y cinco. Joe Simpson se rompió la pierna bajando del Siula Grande.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=NgOmO-zSbJY",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Siula Grande",
+       "Cordillera Huayhuash"
+      ]
+     }
+    },
+    {
+     "texto": "Su amigo Simon lo bajaba con una cuerda, en plena tormenta.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "90 METROS DE CUERDA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Joe quedó colgando sobre un precipicio, y su peso arrastraba a Simon.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "COLGANDO EN EL VACÍO",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Simon cortó la cuerda. Joe cayó a una grieta y lo dieron por muerto.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PxfaOBVz1M0",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "glacier crevasse"
+      ]
+     }
+    },
+    {
+     "texto": "Pero bajó más hondo, encontró la salida y se arrastró tres días.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DENTRO DE LA GRIETA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Llegó al campamento horas antes de que Simon se fuera. Sígueme en Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Laguna Sarapococha",
+       "Cordillera Huayhuash lake"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2",
+   "tipo": "fb",
+   "hora_fb": "18:30",
+   "articulo": "Isla Sandy (isla fantasma del Mar del Coral)",
+   "fuente": "https://en.wikipedia.org/wiki/Sandy_Island,_New_Caledonia",
+   "titulo_video": " ",
+   "titulo_youtube": "Esta isla salía en Google Maps… y NO EXISTÍA 😱",
+   "titulos_opciones": [
+    "Esta isla salía en Google Maps… y NO EXISTÍA 😱",
+    "Una isla más grande que Manhattan… que nunca existió",
+    "Fueron a buscar una isla de los mapas y encontraron 1.300 metros de mar",
+    "Estuvo en los mapas 136 AÑOS… y era falsa",
+    "Google tuvo que BORRAR esta isla de sus mapas",
+    "¿Qué vio el barco que la descubrió en 1876?",
+    "La isla fantasma del Mar del Coral"
+   ],
+   "descripcion_youtube": "Durante más de cien años, la isla Sandy apareció en los mapas del Mar del Coral. En 2012 unos científicos fueron a verla.\n#misterio #datoscuriosos #historiasreales #ridmer",
+   "etiquetas": [
+    "isla Sandy",
+    "isla fantasma",
+    "Google Maps",
+    "Mar del Coral",
+    "misterio",
+    "Ridmer"
+   ],
+   "texto_facebook": "Esta isla salía en Google Maps… y NO EXISTÍA 😱 Unos científicos fueron a buscarla y encontraron otra cosa. #Misterio #DatosCuriosos #HistoriasReales",
+   "texto_tiktok": "Esta isla salía en Google Maps… y NO EXISTÍA 😱 Estuvo 136 años en los mapas hasta que unos científicos fueron a verla. #misterio #datoscuriosos #googlemaps #islafantasma #historiasreales",
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "NO EXISTÍA"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Esta isla salía en Google Maps… y no existía.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "NOVIEMBRE DE 2012",
+      "sub": "Mar del Coral"
+     }
+    },
+    {
+     "texto": "Se llamaba isla Sandy, en el Mar del Coral, entre Australia y Nueva Caledonia.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -19.22,
+      "lon": 159.93,
+      "lugar": "Isla Sandy",
+      "km": 30
+     }
+    },
+    {
+     "texto": "Era más grande que Manhattan, y aparecía en los mapas desde mil ochocientos setenta y seis.",
+     "escena": {
+      "tipo": "foto",
+      "img": 6
+     }
+    },
+    {
+     "texto": "Ese año, un ballenero llamado Velocity dijo haberla visto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "whaling ship 19th century",
+       "whaling bark"
+      ]
+     }
+    },
+    {
+     "texto": "Durante más de cien años se copió de mapa en mapa… hasta llegar a Google.",
+     "escena": {
+      "tipo": "foto",
+      "img": 3
+     }
+    },
+    {
+     "texto": "En dos mil doce, unos científicos australianos pasaron cerca en el barco Southern Surveyor.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "RV Southern Surveyor",
+       "research vessel Southern Surveyor"
+      ]
+     }
+    },
+    {
+     "texto": "Vieron que sus mapas no coincidían: unos mostraban la isla y otros no. Así que fueron a verla.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "FUERON A VERLA",
+      "sub": "Barco Southern Surveyor"
+     }
+    },
+    {
+     "texto": "Donde debía haber playa, el sonar marcaba más de mil trescientos metros de profundidad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1.300 METROS",
+      "sub": "de profundidad"
+     }
+    },
+    {
+     "texto": "Solo había mar abierto. La isla nunca existió.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=C8vsUo4yeAg",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "open ocean waves",
+       "Pacific Ocean"
+      ]
+     }
+    },
+    {
+     "texto": "A los pocos días, Google la borró de sus mapas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sandy Island Google Earth",
+       "Coral Sea satellite"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué vio el ballenero? Quizá una balsa de piedra pómez flotando, que de lejos parece tierra.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=RfkI-1JJtQE",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "pumice raft",
+       "pumice"
+      ]
+     }
+    },
+    {
+     "texto": "Comparte esta historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2s",
+   "tipo": "short",
+   "encargo": "fb2",
+   "hora_youtube": "19:00",
+   "articulo": "Isla Sandy (isla fantasma del Mar del Coral)",
+   "fuente": "https://en.wikipedia.org/wiki/Sandy_Island,_New_Caledonia",
+   "titulo_video": " ",
+   "titulo_youtube": "Esta isla salía en Google Maps… y NO EXISTÍA #shorts",
+   "titulos_opciones": [
+    "Esta isla salía en Google Maps… y NO EXISTÍA 😱",
+    "Una isla más grande que Manhattan… que nunca existió",
+    "Fueron a buscar una isla de los mapas y encontraron 1.300 metros de mar",
+    "Estuvo en los mapas 136 AÑOS… y era falsa",
+    "Google tuvo que BORRAR esta isla de sus mapas",
+    "¿Qué vio el barco que la descubrió en 1876?",
+    "La isla fantasma del Mar del Coral"
+   ],
+   "descripcion_youtube": "La isla Sandy, Mar del Coral.\n#misterio #shorts #datoscuriosos #ridmer",
+   "etiquetas": [
+    "isla Sandy",
+    "isla fantasma",
+    "shorts",
+    "Ridmer"
+   ],
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "NO EXISTÍA"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Esta isla salía en Google Maps… y no existía.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "NOVIEMBRE DE 2012",
+      "sub": "Mar del Coral"
+     }
+    },
+    {
+     "texto": "Isla Sandy, en el Mar del Coral. Aparecía en los mapas desde mil ochocientos setenta y seis.",
+     "escena": {
+      "tipo": "foto",
+      "img": 6
+     }
+    },
+    {
+     "texto": "Más de cien años se copió de mapa en mapa.",
+     "escena": {
+      "tipo": "foto",
+      "img": 3
+     }
+    },
+    {
+     "texto": "En dos mil doce, unos científicos australianos fueron a buscarla en barco.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "FUERON A VERLA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Donde debía estar la isla, había mil trescientos metros de mar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1.300 METROS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Nunca existió, y Google la borró de sus mapas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=C8vsUo4yeAg",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "open ocean waves"
+      ]
+     }
+    },
+    {
+     "texto": "Quizá el ballenero vio una balsa de piedra pómez flotando. Sígueme en Ridmer para más.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=RfkI-1JJtQE",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "pumice raft"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb3",
+   "tipo": "fb",
+   "hora_fb": "21:00",
+   "articulo": "Evento Carrington (tormenta solar de 1859)",
+   "fuente": "https://es.wikipedia.org/wiki/Evento_Carrington",
+   "titulo_video": " ",
+   "titulo_youtube": "La tormenta solar más fuerte de la historia 😱",
+   "titulos_opciones": [
+    "La tormenta solar más fuerte de la historia 😱",
+    "En 1859 el cielo se volvió ROJO de noche… y los telégrafos echaron chispas",
+    "Hubo auroras en CUBA y COLOMBIA… y nadie sabía por qué",
+    "Los telégrafos funcionaron SIN BATERÍAS por una tormenta del Sol",
+    "Se levantaron a desayunar a la medianoche: creyeron que ya amanecía",
+    "¿Qué pasaría si el evento Carrington ocurriera HOY?",
+    "El día que el Sol casi apaga el mundo"
+   ],
+   "descripcion_youtube": "Septiembre de 1859: una llamarada del Sol provoca auroras hasta en el Caribe y los telégrafos echan chispas.\n#ciencia #datoscuriosos #historiasreales #ridmer",
+   "etiquetas": [
+    "evento Carrington",
+    "tormenta solar",
+    "auroras",
+    "telégrafo",
+    "ciencia",
+    "Ridmer"
+   ],
+   "texto_facebook": "El cielo se volvió rojo de noche… y los telégrafos empezaron a echar chispas 😱 La tormenta solar más fuerte de la historia. #DatosCuriosos #Ciencia #HistoriasReales",
+   "texto_tiktok": "La tormenta solar más fuerte de la historia 😱 En 1859 hubo auroras hasta en Cuba y Colombia, y los telégrafos echaban chispas. ¿Qué pasaría hoy? #ciencia #datoscuriosos #tormentasolar #auroras #historiasreales",
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "EL CIELO ARDIÓ"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "El cielo se volvió rojo de noche.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SEPTIEMBRE DE 1859",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Primero de septiembre de mil ochocientos cincuenta y nueve. El astrónomo Richard Carrington dibujaba manchas del Sol.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Richard Carrington",
+      "sub": "Astrónomo inglés",
+      "buscar": [
+       "Richard Christopher Carrington",
+       "Richard Carrington astronomer"
+      ]
+     }
+    },
+    {
+     "texto": "De pronto vio dos destellos de luz blanca, enormes.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Ski2JSA-Xh0",
+      "desde": 8,
+      "dur": 6,
+      "buscar_video": [
+       "solar flare",
+       "Sun flare SDO"
+      ]
+     }
+    },
+    {
+     "texto": "Era una llamarada gigante. En diecisiete horas, la tormenta del Sol llegó a la Tierra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Carrington sunspot drawing 1859",
+       "Carrington flare 1859"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche hubo auroras hasta en Cuba, en Colombia y en Hawái.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=-gZQpErt3pU",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "aurora",
+       "aurora borealis"
+      ]
+     }
+    },
+    {
+     "texto": "En Estados Unidos había tanta luz, que se podía leer el periódico.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "red aurora sky",
+       "aurora borealis red"
+      ]
+     }
+    },
+    {
+     "texto": "Unos mineros de las Montañas Rocosas se levantaron a preparar el desayuno… creyendo que ya amanecía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rocky Mountains night sky aurora",
+       "Colorado Rocky Mountains night"
+      ]
+     }
+    },
+    {
+     "texto": "Y los telégrafos enloquecieron: soltaban chispas y daban descargas a los operadores.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "CHISPAS EN LOS TELÉGRAFOS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Entre Boston y Portland desconectaron las baterías… y siguieron enviando mensajes con la corriente del cielo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=AMl-YBa4FGM",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "telegraph key",
+       "Morse telegraph"
+      ]
+     }
+    },
+    {
+     "texto": "Fue la tormenta solar más fuerte jamás registrada.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA MÁS FUERTE",
+      "sub": "de la historia"
+     }
+    },
+    {
+     "texto": "Si una así llegara hoy, podría dañar satélites y redes eléctricas en todo el mundo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "¿Y SI PASA HOY?",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Comparte esta historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=_qjxvyQ3s3Y",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "aurora timelapse"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "largo1",
+   "tipo": "largo",
+   "hora_youtube": "18:00",
+   "articulo": "Estrecho de Magallanes (expedición de Magallanes y Elcano, 1519-1522)",
+   "fuente": "https://es.wikipedia.org/wiki/Estrecho_de_Magallanes",
+   "titulo_video": " ",
+   "titulo_youtube": "Salieron 239 hombres a dar la vuelta al mundo… solo volvieron 18 😱",
+   "titulos_opciones": [
+    "Salieron 239 hombres a dar la vuelta al mundo… solo volvieron 18 😱",
+    "Comían CUERO y ratas en medio del océano: la expedición de Magallanes",
+    "Buscaban un paso secreto en América… y lo encontraron en Chile",
+    "Tres meses en el Pacífico SIN TIERRA a la vista",
+    "La primera vuelta al mundo, paso a paso: 3 años, 5 barcos y 18 sobrevivientes",
+    "Llegaron a España… y descubrieron que habían PERDIDO UN DÍA",
+    "Así encontraron el Estrecho de Magallanes hace 500 años",
+    "¿Por qué el Pacífico se llama Pacífico? Esta es la historia"
+   ],
+   "descripcion_youtube": "1519: cinco naves y 239 hombres salen de España para llegar a Asia navegando hacia el oeste. Paso a paso: el motín, cómo encontraron el Estrecho de Magallanes, Tierra del Fuego, tres meses comiendo cuero en el Pacífico, la muerte de Magallanes y el regreso de la Victoria con Elcano y 18 hombres.\n#historia #magallanes #historiasreales #ridmer",
+   "etiquetas": [
+    "Magallanes",
+    "Elcano",
+    "Estrecho de Magallanes",
+    "primera vuelta al mundo",
+    "Nao Victoria",
+    "Pigafetta",
+    "Tierra del Fuego",
+    "historia",
+    "Ridmer"
+   ],
+   "musica": "epico",
+   "miniatura": {
+    "texto": "SOLO VOLVIERON 18"
+   },
+   "gancho": 2,
+   "segmentos": [
+    {
+     "texto": "Cinco barcos de madera. Doscientos treinta y nueve hombres. Y un plan que nadie había logrado: dar la vuelta al mundo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1519",
+      "sub": "Sanlúcar de Barrameda · España"
+     }
+    },
+    {
+     "texto": "Tres años después volvió un solo barco… con dieciocho hombres. Esta es la historia de la expedición de Magallanes, paso a paso.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=n8nmmiFGw6I",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "Nao Victoria replica",
+       "carrack sailing"
+      ]
+     }
+    },
+    {
+     "texto": "En el siglo dieciséis, las especias valían una fortuna. El clavo de olor y la nuez moscada venían de unas islas lejanas de Asia: las Molucas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "cloves spice",
+       "Maluku Islands"
+      ]
+     }
+    },
+    {
+     "texto": "Portugal controlaba la ruta por el este, rodeando África. España necesitaba otro camino.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cantino planisphere",
+       "16th century world map"
+      ]
+     }
+    },
+    {
+     "texto": "Quien llegara primero a esas islas por otra ruta podía hacerse muy rico.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "nutmeg spice",
+       "spices market"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces apareció un navegante portugués, Fernando de Magallanes, con una idea arriesgada: llegar a las Molucas navegando hacia el oeste.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Fernando de Magallanes",
+      "sub": "Navegante portugués",
+      "img": 12
+     }
+    },
+    {
+     "texto": "Ya había navegado por África y Asia con los portugueses. Pero el rey de Portugal no quiso apoyar su plan, así que fue a ofrecérselo a España.",
+     "escena": {
+      "tipo": "foto",
+      "img": 13
+     }
+    },
+    {
+     "texto": "Solo había un problema: en medio estaba América. Y nadie sabía si existía un paso para cruzarla.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Magellan expedition route map",
+       "Magellan voyage map"
+      ]
+     }
+    },
+    {
+     "texto": "El rey Carlos Primero le dio cinco naves: la Trinidad, la San Antonio, la Concepción, la Victoria y la Santiago.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nao Victoria",
+       "Nao Victoria replica"
+      ]
+     }
+    },
+    {
+     "texto": "El veinte de septiembre de mil quinientos diecinueve zarparon de Sanlúcar de Barrameda.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "20 DE SEPTIEMBRE DE 1519",
+      "sub": "Sanlúcar de Barrameda"
+     }
+    },
+    {
+     "texto": "Entre los tripulantes iba un joven italiano, Antonio Pigafetta, que escribió un diario de todo el viaje. Gracias a él sabemos lo que pasó.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Antonio Pigafetta",
+      "sub": "Cronista del viaje",
+      "buscar": [
+       "Antonio Pigafetta",
+       "Pigafetta"
+      ]
+     }
+    },
+    {
+     "texto": "Cruzaron el Atlántico y llegaron a la costa de Brasil. Luego bajaron hacia el sur, buscando una entrada.",
+     "escena": {
+      "tipo": "ruta",
+      "a": [
+       36.78,
+       -6.35
+      ],
+      "b": [
+       -22.9,
+       -43.2
+      ],
+      "na": "SANLÚCAR",
+      "nb": "RÍO DE JANEIRO"
+     }
+    },
+    {
+     "texto": "En el Río de la Plata creyeron haberla encontrado. Pero el agua era dulce: era solo un río enorme.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rio de la Plata",
+       "Río de la Plata aerial"
+      ]
+     }
+    },
+    {
+     "texto": "Siguieron bajando por la Patagonia, con frío y tormentas cada vez peores.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Patagonia coast",
+       "Patagonia Argentina coast"
+      ]
+     }
+    },
+    {
+     "texto": "Al llegar el invierno se refugiaron en una bahía, San Julián. Allí pasaron casi cinco meses.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -49.31,
+      "lon": -67.72,
+      "lugar": "Puerto San Julián",
+      "km": 20
+     }
+    },
+    {
+     "texto": "Varios capitanes, cansados y sin fe, se rebelaron. Magallanes recuperó el mando y siguió adelante.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "UN MOTÍN",
+      "sub": "Puerto San Julián · 1520"
+     }
+    },
+    {
+     "texto": "Allí también conocieron a los habitantes de la región. Pigafetta los describió tan altos que la tierra quedó con un nombre: Patagonia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tehuelche people",
+       "Tehuelche"
+      ]
+     }
+    },
+    {
+     "texto": "Y perdieron el primer barco: la Santiago, que fue a explorar, naufragó en una tormenta. Su tripulación volvió caminando por la costa.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "NAUFRAGA LA SANTIAGO",
+      "sub": "1520"
+     }
+    },
+    {
+     "texto": "El veintiuno de octubre de mil quinientos veinte vieron un cabo y, detrás, una bahía que se metía en la tierra.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "21 DE OCTUBRE DE 1520",
+      "sub": "Cabo Vírgenes"
+     }
+    },
+    {
+     "texto": "Magallanes mandó a dos naves a explorar. Una tormenta las empujó hacia un canal estrecho y todos creyeron que se iban a estrellar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL CANAL",
+      "sub": "Primera Angostura"
+     }
+    },
+    {
+     "texto": "Pero el canal se abría. Y el agua seguía siendo salada. Era el paso que buscaban.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "Las naves volvieron disparando sus cañones y con las banderas al viento. Habían encontrado la entrada.",
+     "escena": {
+      "tipo": "foto",
+      "img": 16
+     }
+    },
+    {
+     "texto": "Durante más de un mes avanzaron por un laberinto de canales, entre montañas nevadas y vientos que bajaban de golpe.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Katx1eiEuNc",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "Strait of Magellan",
+       "Strait of Magellan ship"
+      ]
+     }
+    },
+    {
+     "texto": "Cada noche veían fuegos en la costa del sur: eran las fogatas de los pueblos que vivían allí. Por eso la llamaron Tierra del Fuego.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "TIERRA DEL FUEGO",
+      "sub": "Las fogatas en la costa"
+     }
+    },
+    {
+     "texto": "Pero en medio del estrecho, la San Antonio, el barco con más comida, desapareció. Su tripulación se rebeló y regresó a España.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DESERTA LA SAN ANTONIO",
+      "sub": "Noviembre de 1520"
+     }
+    },
+    {
+     "texto": "El veintiocho de noviembre, después de unos seiscientos kilómetros, salieron por fin a un océano nuevo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "28 DE NOVIEMBRE DE 1520",
+      "sub": "Fin del estrecho"
+     }
+    },
+    {
+     "texto": "Según Pigafetta, al ver el mar abierto, Magallanes lloró de alegría.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=2G6WLsU3G-g",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "Strait of Magellan",
+       "Pacific Ocean"
+      ]
+     }
+    },
+    {
+     "texto": "El agua estaba tan tranquila que Magallanes lo llamó Mar Pacífico.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pacific Ocean calm",
+       "calm ocean horizon"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy ese paso, en el sur de Chile, lleva su nombre: el Estrecho de Magallanes.",
+     "escena": {
+      "tipo": "foto",
+      "img": 17
+     }
+    },
+    {
+     "texto": "Creían que las Molucas estaban cerca. No sabían que tenían por delante el océano más grande del planeta.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=CeOZKKHIv34",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "Pacific Ocean",
+       "open ocean"
+      ]
+     }
+    },
+    {
+     "texto": "Pasaron tres meses y veinte días sin poder conseguir comida fresca.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "3 MESES Y 20 DÍAS",
+      "sub": "sin comida fresca"
+     }
+    },
+    {
+     "texto": "Pigafetta lo contó así: el bizcocho se volvió polvo lleno de gusanos, y el agua se puso amarilla y podrida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ship biscuit hardtack",
+       "hardtack"
+      ]
+     }
+    },
+    {
+     "texto": "Cuando se acabó todo, comieron los cueros que cubrían las vergas de los mástiles. Los dejaban en el mar cuatro o cinco días para ablandarlos, y luego los asaban.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "COMÍAN CUERO",
+      "sub": "Océano Pacífico · 1521"
+     }
+    },
+    {
+     "texto": "También comieron aserrín. Y las ratas se vendían a medio ducado cada una.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MEDIO DUCADO POR UNA RATA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Muchos enfermaron de escorbuto: se les hinchaban las encías y no podían comer. Diecinueve hombres murieron en la travesía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "scurvy",
+       "scurvy illustration"
+      ]
+     }
+    },
+    {
+     "texto": "En todo ese tiempo solo vieron dos islas pequeñas, sin agua ni comida. Las llamaron las Islas Infortunadas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pacific atoll aerial",
+       "small uninhabited island Pacific"
+      ]
+     }
+    },
+    {
+     "texto": "Pigafetta escribió que no creía que nadie volviera a intentar un viaje así.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pigafetta journal manuscript",
+       "Antonio Pigafetta"
+      ]
+     }
+    },
+    {
+     "texto": "Al fin, en marzo de mil quinientos veintiuno, llegaron a Guam, en las islas Marianas, y pudieron comer.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 13.44,
+      "lon": 144.79,
+      "lugar": "Guam",
+      "km": 30
+     }
+    },
+    {
+     "texto": "Días después llegaron a las Filipinas. Ningún europeo había llegado antes a esas islas navegando hacia el oeste.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Philippines islands aerial",
+       "Cebu coast"
+      ]
+     }
+    },
+    {
+     "texto": "Pero allí la expedición perdió a su capitán. En abril, Magallanes murió en un combate en la isla de Mactán.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mactan shrine Magellan",
+       "Mactan Cebu"
+      ]
+     }
+    },
+    {
+     "texto": "Quedaban muy pocos hombres para tres barcos. Así que quemaron la Concepción y siguieron con la Trinidad y la Victoria.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "QUEMAN LA CONCEPCIÓN",
+      "sub": "1521"
+     }
+    },
+    {
+     "texto": "En noviembre llegaron por fin a las Molucas y llenaron las bodegas de clavo de olor.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tidore island",
+       "Maluku Tidore"
+      ]
+     }
+    },
+    {
+     "texto": "La Trinidad empezó a hacer agua. Intentó volver cruzando el Pacífico y terminó en manos de los portugueses.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA TRINIDAD NO VUELVE",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Solo quedaba la Victoria, al mando de un marino vasco: Juan Sebastián Elcano.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Juan Sebastián Elcano",
+      "sub": "Capitán de la Victoria",
+      "buscar": [
+       "Juan Sebastián Elcano",
+       "Juan Sebastian Elcano portrait"
+      ]
+     }
+    },
+    {
+     "texto": "Para no toparse con los portugueses, Elcano eligió el camino más difícil: cruzar el océano Índico por mar abierto y rodear África sin tocar sus puertos.",
+     "escena": {
+      "tipo": "ruta",
+      "a": [
+       -0.67,
+       127.4
+      ],
+      "b": [
+       -34.36,
+       18.47
+      ],
+      "na": "MOLUCAS",
+      "nb": "CABO DE BUENA ESPERANZA"
+     }
+    },
+    {
+     "texto": "El hambre volvió. Y otra vez, los hombres empezaron a morir uno tras otro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL HAMBRE VUELVE",
+      "sub": "Océano Índico · 1522"
+     }
+    },
+    {
+     "texto": "La Victoria hacía agua, y los hombres tenían que sacarla con bombas día y noche.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "HACÍA AGUA",
+      "sub": "La Victoria · 1522"
+     }
+    },
+    {
+     "texto": "En las islas de Cabo Verde pararon a buscar comida. Y ahí descubrieron algo increíble.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cape Verde Santiago island",
+       "Cabo Verde"
+      ]
+     }
+    },
+    {
+     "texto": "Según el diario de Pigafetta, era miércoles. Pero en tierra les dijeron que era jueves. Al dar la vuelta al mundo hacia el oeste, habían perdido un día.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "PERDIERON UN DÍA",
+      "sub": "Cabo Verde · 1522"
+     }
+    },
+    {
+     "texto": "Allí, trece hombres que bajaron a tierra fueron detenidos por los portugueses. La Victoria tuvo que huir sin ellos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "HUIR SIN ELLOS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "El seis de septiembre de mil quinientos veintidós, la Victoria entró por fin en Sanlúcar de Barrameda.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "6 DE SEPTIEMBRE DE 1522",
+      "sub": "Sanlúcar de Barrameda"
+     }
+    },
+    {
+     "texto": "A bordo venían dieciocho hombres, flacos y enfermos. De los doscientos treinta y nueve que habían salido.",
+     "escena": {
+      "tipo": "contador",
+      "n": 18,
+      "texto": "VOLVIERON",
+      "sub": "de 239 que salieron"
+     }
+    },
+    {
+     "texto": "Entre ellos estaban Elcano y Pigafetta, con su diario.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Juan Sebastián Elcano",
+       "Antonio Pigafetta"
+      ]
+     }
+    },
+    {
+     "texto": "Días después, en Sevilla, caminaron descalzos y con velas en las manos hasta la iglesia, para cumplir una promesa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Seville cathedral",
+       "Sevilla catedral"
+      ]
+     }
+    },
+    {
+     "texto": "El clavo que traía la Victoria alcanzó para pagar todo el viaje. Y el rey le dio a Elcano un escudo con un globo terráqueo y una frase: «Fuiste el primero que me rodeó».",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Elcano coat of arms Primus circumdedisti me",
+       "Juan Sebastián Elcano monument"
+      ]
+     }
+    },
+    {
+     "texto": "Habían demostrado que se podía dar la vuelta al mundo, y que la Tierra era mucho más grande de lo que se creía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Magellan Elcano circumnavigation map",
+       "Victoria ship circumnavigation"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy, a orillas del estrecho, está la ciudad chilena de Punta Arenas.",
+     "escena": {
+      "tipo": "foto",
+      "img": 7
+     }
+    },
+    {
+     "texto": "Y por esas mismas aguas, durante siglos, pasaron los barcos que viajaban entre el Atlántico y el Pacífico, hasta que se abrió el Canal de Panamá.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Una réplica de la Victoria todavía navega por el mundo, para recordar a esos dieciocho hombres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=kadPQ6hv6GU",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "Nao Victoria replica"
+      ]
+     }
+    },
+    {
+     "texto": "Si te gustó esta historia, suscríbete a Ridmer y cuéntame en los comentarios: ¿tú te habrías subido a esos barcos?",
+     "escena": {
+      "tipo": "foto",
+      "img": 14
+     }
+    }
+   ]
+  },
+  {
+   "eid": "largo1t",
+   "tipo": "tiktok",
+   "encargo": "largo1",
+   "hora_youtube": "18:00",
+   "articulo": "Estrecho de Magallanes (expedición de Magallanes y Elcano, 1519-1522)",
+   "fuente": "https://es.wikipedia.org/wiki/Estrecho_de_Magallanes",
+   "titulo_video": " ",
+   "titulo_youtube": "Salieron 239 hombres a dar la vuelta al mundo… solo volvieron 18 😱",
+   "titulos_opciones": [
+    "Salieron 239 hombres a dar la vuelta al mundo… solo volvieron 18 😱",
+    "Comían CUERO y ratas en medio del océano: la expedición de Magallanes",
+    "Buscaban un paso secreto en América… y lo encontraron en Chile",
+    "Tres meses en el Pacífico SIN TIERRA a la vista",
+    "La primera vuelta al mundo, paso a paso: 3 años, 5 barcos y 18 sobrevivientes",
+    "Llegaron a España… y descubrieron que habían PERDIDO UN DÍA",
+    "Así encontraron el Estrecho de Magallanes hace 500 años",
+    "¿Por qué el Pacífico se llama Pacífico? Esta es la historia"
+   ],
+   "descripcion_youtube": "Salieron 239 hombres a dar la vuelta al mundo. Video completo en YouTube: Ridmer.\n#historia #magallanes #historiasreales #ridmer",
+   "etiquetas": [
+    "Magallanes",
+    "Elcano",
+    "Ridmer"
+   ],
+   "musica": "epico",
+   "miniatura": {
+    "texto": "SOLO VOLVIERON 18"
+   },
+   "gancho": 2,
+   "segmentos": [
+    {
+     "texto": "Cinco barcos de madera. Doscientos treinta y nueve hombres. Y un plan que nadie había logrado: dar la vuelta al mundo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1519",
+      "sub": "Sanlúcar de Barrameda · España"
+     }
+    },
+    {
+     "texto": "Tres años después volvió un solo barco… con dieciocho hombres. Esta es la historia de la expedición de Magallanes, paso a paso.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=n8nmmiFGw6I",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "Nao Victoria replica",
+       "carrack sailing"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces apareció un navegante portugués, Fernando de Magallanes, con una idea arriesgada: llegar a las Molucas navegando hacia el oeste.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Fernando de Magallanes",
+      "sub": "Navegante portugués",
+      "img": 12
+     }
+    },
+    {
+     "texto": "El veinte de septiembre de mil quinientos diecinueve zarparon de Sanlúcar de Barrameda.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "20 DE SEPTIEMBRE DE 1519",
+      "sub": "Sanlúcar de Barrameda"
+     }
+    },
+    {
+     "texto": "Bajaron por la costa de Sudamérica, con frío y tormentas, buscando una entrada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Patagonia coast",
+       "Patagonia Argentina coast"
+      ]
+     }
+    },
+    {
+     "texto": "Magallanes mandó a dos naves a explorar. Una tormenta las empujó hacia un canal estrecho y todos creyeron que se iban a estrellar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL CANAL",
+      "sub": "Primera Angostura"
+     }
+    },
+    {
+     "texto": "Pero el canal se abría. Y el agua seguía siendo salada. Era el paso que buscaban.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "Las naves volvieron disparando sus cañones y con las banderas al viento. Habían encontrado la entrada.",
+     "escena": {
+      "tipo": "foto",
+      "img": 16
+     }
+    },
+    {
+     "texto": "Cada noche veían fuegos en la costa del sur: eran las fogatas de los pueblos que vivían allí. Por eso la llamaron Tierra del Fuego.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "TIERRA DEL FUEGO",
+      "sub": "Las fogatas en la costa"
+     }
+    },
+    {
+     "texto": "Pero en medio del estrecho, la San Antonio, el barco con más comida, desapareció. Su tripulación se rebeló y regresó a España.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DESERTA LA SAN ANTONIO",
+      "sub": "Noviembre de 1520"
+     }
+    },
+    {
+     "texto": "Salieron a un océano nuevo y creyeron que Asia estaba cerca. No sabían que tenían por delante el océano más grande del planeta.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=CeOZKKHIv34",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "Pacific Ocean",
+       "open ocean"
+      ]
+     }
+    },
+    {
+     "texto": "Cuando se acabó todo, comieron los cueros que cubrían las vergas de los mástiles. Los dejaban en el mar cuatro o cinco días para ablandarlos, y luego los asaban.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "COMÍAN CUERO",
+      "sub": "Océano Pacífico · 1521"
+     }
+    },
+    {
+     "texto": "Muchos enfermaron de escorbuto: se les hinchaban las encías y no podían comer. Diecinueve hombres murieron en la travesía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "scurvy",
+       "scurvy illustration"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué pasó después? Lo que viene te va a dejar sin palabras. Mira el video completo en YouTube, en el canal Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "img": 12
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "15:30",
+   "titulo_youtube": "Su compañero cortó la cuerda… y él salió arrastrándose de una grieta",
+   "texto_foto": "Su compañero cortó la cuerda… y él sobrevivió 😱\n\nPerú, 1985. Los alpinistas británicos Joe Simpson y Simon Yates acababan de subir por primera vez la cara oeste del Siula Grande, una montaña de más de 6.300 metros en la cordillera Huayhuash.\n\nAl bajar, Joe se cayó y se rompió la pierna. Simon lo fue bajando con dos cuerdas unidas, de 90 metros en 90 metros. Pero en plena tormenta, sin poder verlo, lo bajó por el borde de un precipicio de hielo. Joe quedó colgando en el aire y su peso empezaba a arrastrar a Simon.\n\nDespués de más de una hora, Simon cortó la cuerda.\n\nJoe cayó dentro de una grieta del glaciar. Simon lo dio por muerto. Pero Joe bajó más hondo, encontró una salida y se arrastró tres días, sin comida, hasta el campamento. Llegó pocas horas antes de que Simon se fuera.\n\n¿Tú habrías cortado la cuerda?\n#HistoriasReales #Supervivencia #DatosCuriosos"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "20:00",
+   "titulo_youtube": "En 1859 el cielo se volvió rojo… y los telégrafos echaron chispas",
+   "texto_foto": "El cielo se volvió rojo de noche… y nadie sabía por qué 😱\n\n1 de septiembre de 1859. El astrónomo inglés Richard Carrington estaba dibujando las manchas del Sol cuando vio dos destellos de luz blanca enormes. Era una llamarada gigante.\n\nUnas 17 horas después, la tormenta solar llegó a la Tierra. Hubo auroras hasta en Cuba, Colombia y Hawái. En Estados Unidos había tanta luz que la gente podía leer el periódico de noche, y unos mineros de las Montañas Rocosas se levantaron a preparar el desayuno creyendo que ya amanecía.\n\nLos telégrafos enloquecieron: soltaban chispas, daban descargas a los operadores y quemaban el papel. Entre Boston y Portland, los operadores desconectaron las baterías y siguieron enviando mensajes solo con la corriente que llegaba del cielo.\n\nFue la tormenta solar más fuerte jamás registrada.\n\n¿Qué crees que pasaría si una así llegara hoy?\n#DatosCuriosos #Ciencia #HistoriasReales"
+  }
+ ]
+}
