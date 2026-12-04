@@ -219,6 +219,35 @@
     }
    ],
    "hoja": "res1/hoja.jpg"
+  },
+  {
+   "eid": "urg1",
+   "tipo": "fb",
+   "titulo": "Explosion at Russian nuclear research facility kills five",
+   "titulo_sugerido": "Explosion at Russian nuclear research facility kills five",
+   "fuente": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPM0pySlRiUmFMQUc1dEk5YWFrU1FwRTlpcDBKZUJlZ25Bd2dJTXR1Q1NJdGdlakg5Y2xiWllpeGRFT3l0cms3dTBkNzIwdjlsejZjZTVBb0RwZ0RMcllHTHRsTFJLQl9vUV9XNUNRYmVpX2c5QndaYkRXV1dPOEFvc2dCdVBTMzgzQWNIcmItOUh2LTNxRjFpdk1aN3dWYVJLOXJzZ0U2c1ljUlpudkxOX2NLYm5fVkxRZjZpYWd0MEJud2hvZ3I4ekgwUVdBUnNpaDcxY3J1NkpVOGREZzA3U0xvcUZxeGx2ZnRKdmJteUNoZ21fdHF6NG9Icw?oc=5",
+   "texto": "- Explosión en centro de investigación nuclear de Rusia causa 5 muertos; no hubo fuga de radiación - LancasterOnline (LancasterOnline, Fri, 04 Dec 2026 12:18:19 GMT):  Explosión en centro de investigación nuclear de Rusia causa 5 muertos; no hubo fuga de radiación    LancasterOnline \n- Explosión en un centro nuclear de Rusia deja cinco personas muertas; descartan fuga radiactiva - LatinUS (LatinUS, Fri, 04 Dec 2026 13:53:48 GMT):  Explosión en un centro nuclear de Rusia deja cinco personas muertas; descartan fuga radiactiva    LatinUS \n- Rusia investiga la explosión en un centro de investigación nuclear. - Vietnam.vn (Vietnam.vn, Fri, 04 Dec 2026 14:58:40 GMT):  Rusia investiga la explosión en un centro de investigación nuclear.    Vietnam.vn \n- Putin y los secretos de Sarov: una explosión mortal sacude uno de los pilares militares de Rusia - MUNDIARIO (MUNDIARIO, Fri, 04 Dec 2026 14:06:47 GMT):  Putin y los secretos de Sarov: una explosión mortal sacude uno de los pilares militares de Rusia    MUNDIARIO \n- Explosión en un centro de investigación nuclear de Rusia dejó 5 muertos - EL UNIVERSAL (EL UNIVERSAL, Fri, 04 Dec 2026 13:32:55 GMT):  Explosión en un centro de investigación nuclear de Rusia dejó 5 muertos    EL UNIVERSAL \n- Explosión en centro nuclear ruso deja cinco trabajadores muertos - El Horizonte (El Horizonte, Fri, 04 Dec 2026 13:51:10 GMT):  Explosión en centro nuclear ruso deja cinco trabajadores muertos    El Horizonte \n- Five dead at Russian nuclear arms research facility after ammunition explosion - Reuters (Reuters, Fri, 04 Dec 2026 14:59:19 GMT):  Five dead at Russian nuclear arms research facility after ammunition explosion    Reuters \n- Explosion at Russian Nuclear-Research Facility Kills Five - WSJ (WSJ, Fri, 04 Dec 2026 14:54:00 GMT):  Explosion at Russian Nuclear-Research Facility Kills Five    WSJ \n- Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked - AP News (AP News, Fri, 04 Dec 2026 15:00:00 GMT):  Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked    AP News \n- Five dead at Russian nuclear arms research facility after ammunition explosion - Arab News (Arab News, Fri, 04 Dec 2026 14:48:18 GMT):  Five dead at Russian nuclear arms research facility after ammunition explosion    Arab News \n- Blast at Russia's main nuclear research center kills 5 employees - DW.com (DW.com, Fri, 04 Dec 2026 12:40:31 GMT):  Blast at Russia's main nuclear research center kills 5 employees    DW.com ",
+   "candidatos": [
+    {
+     "n": 1,
+     "desc": "Trinity shot color.jpg",
+     "q": "Russian nuclear lab explosion"
+    },
+    {
+     "n": 2,
+     "desc": "Little Boy bomb.jpg",
+     "q": "Russian nuclear weapons lab"
+    },
+    {
+     "n": 3,
+     "desc": "Castle Bravo Blast.jpg",
+     "q": "Russian nuclear weapons lab"
+    }
+   ],
+   "hoja": "urg1/hoja.jpg",
+   "urgente": true,
+   "creado": 1796396809.5480163,
+   "resumen": "Five dead at Russian nuclear arms research facility after ammunition explosion; officials say no radiation leaked"
   }
  ],
  "creado": 1796367775.5850105
