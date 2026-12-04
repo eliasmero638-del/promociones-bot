@@ -292,6 +292,35 @@
    "urgente": true,
    "creado": 1796408999.6844316,
    "resumen": "Five people died in an explosion at a Russian nuclear research facility, with no radiation leak reported."
+  },
+  {
+   "eid": "urg3",
+   "tipo": "fb",
+   "titulo": "Explosión en centro nuclear de Rusia deja cinco muertos",
+   "titulo_sugerido": "Explosión en centro nuclear de Rusia deja cinco muertos",
+   "fuente": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tbHlEdmlNZkZ5cHhuS1Zvc1BpRlpLdG5TZlNPTmlfMzNnRDlodVpYVXE2LUZwR2NHS19Ud2hOMDdsRVJIOV81eWFQaWFLN0RmMmlBZkpydDZQYUtq0gFiQVVfeXFMTWNpWjBSTUh5MVhIUXF4bVpjLXZrbVZJN1pfckRqN1JTVEU2dWxfcmFNWEs4VlNXZmZNZDVLWDM3NWlQaDNFTU1PakFaX3pSNEtnTVB5amZvdTVFc2lUNEVPSGc?oc=5",
+   "texto": "- 5 personas mueren en una explosión en el principal centro nuclear de Rusia, según las autoridades - BBC (BBC, Fri, 04 Dec 2026 17:14:08 GMT):  5 personas mueren en una explosión en el principal centro nuclear de Rusia, según las autoridades    BBC \n- Mueren 5 en explosión en centro de investigación nuclear de Rusia; sin fuga de radiación, aseguran - Chron (Chron, Fri, 04 Dec 2026 16:52:30 GMT):  Mueren 5 en explosión en centro de investigación nuclear de Rusia; sin fuga de radiación, aseguran    Chron \n- Explosión en base nuclear rusa deja al menos 5 muertos y jefe de Nvidia admite contrabando de chips - Euronews.com (Euronews.com, Fri, 04 Dec 2026 17:05:55 GMT):  Explosión en base nuclear rusa deja al menos 5 muertos y jefe de Nvidia admite contrabando de chips    Euronews.com \n- Explosión en centro nuclear de Rusia deja cinco trabajadores fallecidos - https://www.elexpres.com/ (https://www.elexpres.com/, Fri, 04 Dec 2026 19:14:00 GMT):  Explosión en centro nuclear de Rusia deja cinco trabajadores fallecidos    https://www.elexpres.com/ \n- Explosion at Russian Nuclear-Research Facility Kills Five - WSJ (WSJ, Fri, 04 Dec 2026 17:43:00 GMT):  Explosion at Russian Nuclear-Research Facility Kills Five    WSJ \n- Blast at Russia's main nuclear research center kills 5 employees - DW.com (DW.com, Fri, 04 Dec 2026 18:22:30 GMT):  Blast at Russia's main nuclear research center kills 5 employees    DW.com \n- Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked - AP News (AP News, Fri, 04 Dec 2026 18:55:00 GMT):  Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked    AP News \n- Explosion at Russia nuclear research site kills five - WORLD News Group (WORLD News Group, Fri, 04 Dec 2026 17:44:00 GMT):  Explosion at Russia nuclear research site kills five    WORLD News Group ",
+   "candidatos": [
+    {
+     "n": 1,
+     "desc": "Oil Fires in Iraq (88666).jpg",
+     "q": "Russian nuclear research center fire"
+    },
+    {
+     "n": 2,
+     "desc": "B-1 and B-3 Test Stands at NASA’s Plum Brook Station.jpg",
+     "q": "Russian nuclear research center fire"
+    },
+    {
+     "n": 3,
+     "desc": "Skylab Shroud in the Space Power Facility (GRC-1970-C-03691).jpg",
+     "q": "Russian nuclear research center fire"
+    }
+   ],
+   "hoja": "urg3/hoja.jpg",
+   "urgente": true,
+   "creado": 1796413881.086411,
+   "resumen": "Una explosión en el principal centro de investigación nuclear de Rusia causó la muerte de cinco trabajadores. Las autoridades aseguraron que no hubo fuga de radiación."
   }
  ],
  "creado": 1796367775.5850105
