@@ -1,0 +1,17 @@
+{
+ "fecha": "2026-12-04",
+ "videos": [
+  {
+   "eid": "fb2",
+   "archivos": {
+    "fb": [
+     "fb2_fb.mp4.00",
+     "fb2_fb.mp4.01"
+    ]
+   },
+   "miniatura": "fb2_miniatura.jpg",
+   "guion": "",
+   "cambios": {}
+  }
+ ]
+}
