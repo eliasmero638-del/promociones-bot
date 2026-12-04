@@ -1,0 +1,682 @@
+{
+ "fecha": "2026-12-04",
+ "modo": "claude",
+ "videos": [
+  {
+   "eid": "fb1",
+   "tipo": "fb",
+   "hora_fb": "14:00",
+   "articulo": "Álvar Núñez Cabeza de Vaca (Naufragios)",
+   "fuente": "https://es.wikipedia.org/wiki/Naufragios_y_comentarios",
+   "titulo_video": " ",
+   "titulo_youtube": "Caminó OCHO AÑOS por América… sin nada 😱",
+   "titulos_opciones": [
+    "Caminó OCHO AÑOS por América… sin nada 😱",
+    "Naufragó en Texas y caminó descalzo hasta México",
+    "Llegaron 600 a conquistar la Florida… solo 4 volvieron",
+    "De conquistador a CURANDERO: la increíble historia de Cabeza de Vaca",
+    "Hizo balsas con pieles de caballo… y el mar lo lanzó a Texas",
+    "¿Cómo sobrevivió 8 años perdido en América del Norte?",
+    "Cuando volvió con los españoles, NADIE lo reconoció"
+   ],
+   "descripcion_youtube": "1528: un naufragio dejó a Cabeza de Vaca en Texas. Ocho años después apareció en México.\n#historiasreales #supervivencia #mexico #ridmer",
+   "etiquetas": [
+    "Cabeza de Vaca",
+    "Naufragios",
+    "Narváez",
+    "Texas",
+    "México",
+    "supervivencia",
+    "Ridmer"
+   ],
+   "texto_facebook": "Caminó ocho años por América… sin nada 😱 Naufragó en Texas y apareció en México convertido en curandero. #HistoriasReales #Supervivencia #DatosCuriosos",
+   "texto_tiktok": "Caminó OCHO AÑOS por América sin nada 😱 Naufragó en Texas en 1528 y apareció en México convertido en curandero. #historiasreales #supervivencia #mexico #texas #datoscuriosos",
+   "musica": "epico",
+   "miniatura": {
+    "texto": "8 AÑOS PERDIDO"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Caminó ocho años por América… sin nada. Todo empezó con un naufragio.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1528",
+      "sub": "Golfo de México"
+     }
+    },
+    {
+     "texto": "Mil quinientos veintisiete. Seiscientos hombres salieron de España para conquistar la Florida.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Entre ellos iba Álvar Núñez Cabeza de Vaca, el tesorero.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Álvar Núñez Cabeza de Vaca",
+      "sub": "Explorador español",
+      "buscar": [
+       "Alvar Nunez Cabeza de Vaca",
+       "Cabeza de Vaca explorer"
+      ]
+     }
+    },
+    {
+     "texto": "En la Florida perdieron sus barcos y se quedaron sin forma de volver.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Florida coast swamp",
+       "Tampa Bay"
+      ]
+     }
+    },
+    {
+     "texto": "Así que fabricaron cinco balsas, con pieles de caballo, y usaron sus camisas como velas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "5 BALSAS",
+      "sub": "Pieles de caballo"
+     }
+    },
+    {
+     "texto": "Una tormenta las destrozó, y las olas lo lanzaron a una isla de Texas.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Galveston beach waves",
+       "storm waves beach"
+      ]
+     }
+    },
+    {
+     "texto": "Ese invierno, casi todos murieron de frío y hambre.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ISLA DEL MALHADO",
+      "sub": "Texas · 1528"
+     }
+    },
+    {
+     "texto": "Los indígenas lo hicieron trabajar. Él se volvió comerciante… y curandero.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "CURANDERO",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Años después, solo cuatro seguían vivos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "4 DE 600",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Caminaron descalzos miles de kilómetros, de Texas hasta el norte de México.",
+     "escena": {
+      "tipo": "ruta",
+      "a": [
+       29.3,
+       -94.8
+      ],
+      "b": [
+       25.8,
+       -108.4
+      ],
+      "na": "TEXAS",
+      "nb": "SINALOA"
+     }
+    },
+    {
+     "texto": "Cientos de indígenas los seguían, porque decían que curaban a los enfermos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Chihuahuan desert",
+       "Sonoran desert"
+      ]
+     }
+    },
+    {
+     "texto": "En mil quinientos treinta y seis, por fin encontraron a otros españoles.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cabeza de Vaca Naufragios 1542",
+       "Naufragios Cabeza de Vaca book"
+      ]
+     }
+    },
+    {
+     "texto": "Comparte esta historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cabeza de Vaca statue",
+       "Alvar Nunez Cabeza de Vaca"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1s",
+   "tipo": "short",
+   "encargo": "fb1",
+   "hora_youtube": "14:00",
+   "articulo": "Álvar Núñez Cabeza de Vaca (Naufragios)",
+   "fuente": "https://es.wikipedia.org/wiki/Naufragios_y_comentarios",
+   "titulo_video": " ",
+   "titulo_youtube": "Caminó OCHO AÑOS por América… sin nada #shorts",
+   "titulos_opciones": [
+    "Caminó OCHO AÑOS por América… sin nada 😱",
+    "Naufragó en Texas y caminó descalzo hasta México",
+    "Llegaron 600 a conquistar la Florida… solo 4 volvieron",
+    "De conquistador a CURANDERO: la increíble historia de Cabeza de Vaca",
+    "Hizo balsas con pieles de caballo… y el mar lo lanzó a Texas",
+    "¿Cómo sobrevivió 8 años perdido en América del Norte?",
+    "Cuando volvió con los españoles, NADIE lo reconoció"
+   ],
+   "descripcion_youtube": "Texas y México, 1528-1536.\n#historiasreales #shorts #supervivencia #ridmer",
+   "etiquetas": [
+    "Cabeza de Vaca",
+    "shorts",
+    "Ridmer"
+   ],
+   "musica": "epico",
+   "miniatura": {
+    "texto": "8 AÑOS PERDIDO"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Caminó ocho años por América… sin nada.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1528",
+      "sub": "Golfo de México"
+     }
+    },
+    {
+     "texto": "Mil quinientos veintiocho. Cabeza de Vaca y sus compañeros se quedaron sin barcos en la Florida.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Hicieron balsas con pieles de caballo, y una tormenta lo lanzó a Texas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "5 BALSAS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Los indígenas lo hicieron trabajar, y se volvió curandero.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "CURANDERO",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Con tres sobrevivientes caminó descalzo hasta el norte de México.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Chihuahuan desert",
+       "Sonoran desert"
+      ]
+     }
+    },
+    {
+     "texto": "En mil quinientos treinta y seis encontró a otros españoles. De seiscientos, solo volvieron cuatro. Sígueme en Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Alvar Nunez Cabeza de Vaca",
+       "Cabeza de Vaca explorer"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2",
+   "tipo": "fb",
+   "hora_fb": "18:30",
+   "articulo": "John Byron y el naufragio del HMS Wager (1741)",
+   "fuente": "https://es.wikipedia.org/wiki/John_Byron",
+   "titulo_video": " ",
+   "titulo_youtube": "Su barco se partió en el FIN DEL MUNDO… y él tenía 17 años",
+   "titulos_opciones": [
+    "Su barco se partió en el FIN DEL MUNDO… y él tenía 17 años",
+    "Naufragaron en Chile en 1741… y solo 4 volvieron",
+    "Comían algas bajo la lluvia: el naufragio del HMS Wager",
+    "La tripulación se REBELÓ en una isla perdida de la Patagonia",
+    "El abuelo de Lord Byron sobrevivió a ESTE naufragio",
+    "140 llegaron a la orilla… ¿cuántos volvieron a casa?",
+    "Atravesaron el estrecho de Magallanes en un bote… y llegaron a Brasil"
+   ],
+   "descripcion_youtube": "Patagonia chilena, 1741: el HMS Wager se destroza contra las rocas.\n#historiasreales #supervivencia #chile #ridmer",
+   "etiquetas": [
+    "HMS Wager",
+    "John Byron",
+    "naufragio",
+    "Patagonia",
+    "Chile",
+    "supervivencia",
+    "Ridmer"
+   ],
+   "texto_facebook": "Su barco se partió en el fin del mundo… y él tenía 17 años 😱 Lo que vivieron en esa isla de Chile parece imposible. #HistoriasReales #Supervivencia #DatosCuriosos",
+   "texto_tiktok": "Naufragaron en la Patagonia en 1741… y solo 4 volvieron 😱 Uno era un muchacho de 17 años: el abuelo de Lord Byron. #historiasreales #supervivencia #chile #naufragio #datoscuriosos",
+   "musica": "tension",
+   "miniatura": {
+    "img": 6,
+    "texto": "SOLO 4 VOLVIERON"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Su barco se partió en el fin del mundo. Y él solo tenía diecisiete años.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1741",
+      "sub": "Patagonia · Chile"
+     }
+    },
+    {
+     "texto": "Mil setecientos cuarenta y uno. El barco inglés Wager cruzaba el sur de Chile en una tormenta.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "stormy sea ship",
+       "Cape Horn storm"
+      ]
+     }
+    },
+    {
+     "texto": "Chocó contra las rocas de una isla perdida de la Patagonia.",
+     "escena": {
+      "tipo": "foto",
+      "img": 6
+     }
+    },
+    {
+     "texto": "Unos ciento cuarenta hombres llegaron a la orilla.",
+     "escena": {
+      "tipo": "foto",
+      "img": 7
+     }
+    },
+    {
+     "texto": "Entre ellos, un guardiamarina de diecisiete años: John Byron.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "John Byron",
+      "sub": "Guardiamarina · 17 años",
+      "img": 2
+     }
+    },
+    {
+     "texto": "Llovía casi todos los días. Comían algas y apio silvestre.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ISLA WAGER",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Muchos empezaron a morir de hambre.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Patagonia rain coast",
+       "Chilean fjords"
+      ]
+     }
+    },
+    {
+     "texto": "La tripulación se rebeló contra el capitán y se dividió en dos grupos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DOS GRUPOS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Unos ochenta alargaron un bote y cruzaron el estrecho de Magallanes hasta Brasil. Llegaron unos treinta.",
+     "escena": {
+      "tipo": "ruta",
+      "a": [
+       -47.7,
+       -75.1
+      ],
+      "b": [
+       -32.0,
+       -52.1
+      ],
+      "na": "ISLA WAGER",
+      "nb": "BRASIL",
+      "c": [
+       -53.5,
+       -70.9
+      ],
+      "nc": "MAGALLANES"
+     }
+    },
+    {
+     "texto": "Byron se quedó con el capitán. Un guía indígena los llevó en canoa hasta la isla de Chiloé.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Chiloe island",
+       "Patagonia fjord boat"
+      ]
+     }
+    },
+    {
+     "texto": "De unos veinte, solo cuatro sobrevivieron.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "4 DE 20",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Cinco años después volvió a Inglaterra… y llegó a ser almirante.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    },
+    {
+     "texto": "Su nieto fue el poeta Lord Byron. Comparte esta historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lord Byron portrait",
+       "George Gordon Byron"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2s",
+   "tipo": "short",
+   "encargo": "fb2",
+   "hora_youtube": "19:00",
+   "articulo": "John Byron y el naufragio del HMS Wager (1741)",
+   "fuente": "https://es.wikipedia.org/wiki/John_Byron",
+   "titulo_video": " ",
+   "titulo_youtube": "Naufragaron en la Patagonia… y solo 4 volvieron #shorts",
+   "titulos_opciones": [
+    "Su barco se partió en el FIN DEL MUNDO… y él tenía 17 años",
+    "Naufragaron en Chile en 1741… y solo 4 volvieron",
+    "Comían algas bajo la lluvia: el naufragio del HMS Wager",
+    "La tripulación se REBELÓ en una isla perdida de la Patagonia",
+    "El abuelo de Lord Byron sobrevivió a ESTE naufragio",
+    "140 llegaron a la orilla… ¿cuántos volvieron a casa?",
+    "Atravesaron el estrecho de Magallanes en un bote… y llegaron a Brasil"
+   ],
+   "descripcion_youtube": "Patagonia chilena, 1741.\n#historiasreales #shorts #supervivencia #ridmer",
+   "etiquetas": [
+    "HMS Wager",
+    "John Byron",
+    "shorts",
+    "Ridmer"
+   ],
+   "musica": "tension",
+   "miniatura": {
+    "img": 6,
+    "texto": "SOLO 4 VOLVIERON"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Su barco se partió en el fin del mundo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1741",
+      "sub": "Patagonia · Chile"
+     }
+    },
+    {
+     "texto": "Mil setecientos cuarenta y uno. El barco inglés Wager chocó contra una isla del sur de Chile.",
+     "escena": {
+      "tipo": "foto",
+      "img": 6
+     }
+    },
+    {
+     "texto": "Entre los náufragos iba John Byron, de diecisiete años.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "John Byron",
+      "sub": "17 años",
+      "img": 2
+     }
+    },
+    {
+     "texto": "Bajo la lluvia, comían algas y apio silvestre.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ISLA WAGER",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "La tripulación se rebeló y se dividió. Unos se fueron en bote hasta Brasil.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "stormy sea boat",
+       "Strait of Magellan"
+      ]
+     }
+    },
+    {
+     "texto": "Byron siguió con el capitán, en canoa, hasta Chiloé. De unos veinte, solo cuatro sobrevivieron.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "4 DE 20",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Llegó a ser almirante, y su nieto fue el poeta Lord Byron. Sígueme en Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb3",
+   "tipo": "fb",
+   "hora_fb": "21:00",
+   "articulo": "Lady Be Good (bombardero B-24, 1943)",
+   "fuente": "https://en.wikipedia.org/wiki/Lady_Be_Good_(aircraft)",
+   "titulo_video": " ",
+   "titulo_youtube": "Un avión desapareció en 1943… y APARECIÓ INTACTO en el desierto",
+   "titulos_opciones": [
+    "Un avión desapareció en 1943… y APARECIÓ INTACTO en el desierto",
+    "Lo encontraron 15 años después: la radio aún funcionaba 😱",
+    "Pasaron sobre su base de noche… y siguieron volando al desierto",
+    "El té del termo todavía se podía beber… 15 años después",
+    "¿Dónde estaba la tripulación del Lady Be Good?",
+    "Caminaron 8 DÍAS por el Sahara con una sola cantimplora",
+    "El bombardero fantasma del Sahara"
+   ],
+   "descripcion_youtube": "Libia, 1943: un bombardero no volvió a su base. En 1958 lo encontraron casi intacto en medio del Sahara.\n#misterio #historiasreales #aviones #ridmer",
+   "etiquetas": [
+    "Lady Be Good",
+    "B-24",
+    "Sahara",
+    "Libia",
+    "misterio",
+    "aviones",
+    "Ridmer"
+   ],
+   "texto_facebook": "Un avión desapareció en 1943… y apareció intacto en medio del desierto 😱 Pero adentro no había nadie. #Misterio #HistoriasReales #DatosCuriosos",
+   "texto_tiktok": "Un avión desapareció en 1943… y lo encontraron INTACTO 15 años después en el Sahara 😱 La radio funcionaba. Pero adentro no había nadie. #misterio #historiasreales #aviones #sahara #datoscuriosos",
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "APARECIÓ INTACTO"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Un avión desapareció en mil novecientos cuarenta y tres… y apareció intacto.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1943",
+      "sub": "Desierto de Libia"
+     }
+    },
+    {
+     "texto": "Cuatro de abril de mil novecientos cuarenta y tres. El bombardero Lady Be Good despegó de Libia para atacar Nápoles.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=d9W5P3-mxwY",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "B-24 Liberator flight",
+       "B-24 bomber"
+      ]
+     }
+    },
+    {
+     "texto": "Llevaba nueve tripulantes. Era su primera misión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lady Be Good crew",
+       "Lady Be Good B-24 crew 1943"
+      ]
+     }
+    },
+    {
+     "texto": "De regreso, ya de noche, pasaron sobre su base… sin darse cuenta.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SOBRE SU BASE",
+      "sub": "Soluch · Libia"
+     }
+    },
+    {
+     "texto": "Y siguieron volando hacia el sur, sobre el desierto.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Sahara desert aerial",
+       "Libyan desert"
+      ]
+     }
+    },
+    {
+     "texto": "Sin combustible, saltaron en paracaídas en la oscuridad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EN PARACAÍDAS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "El avión nunca apareció. Los dieron por desaparecidos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lady Be Good B-24D",
+       "B-24D Liberator 1943"
+      ]
+     }
+    },
+    {
+     "texto": "Quince años después, unos petroleros lo encontraron, a setecientos diez kilómetros de su base.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=HBS4lx0RwgI",
+      "desde": 90,
+      "dur": 6,
+      "buscar_video": [
+       "Lady Be Good wreck",
+       "Sahara desert"
+      ]
+     }
+    },
+    {
+     "texto": "Estaba casi intacto. La radio funcionaba, y un termo de té todavía se podía beber.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lady Be Good wreck 1959",
+       "Lady Be Good wreckage desert"
+      ]
+     }
+    },
+    {
+     "texto": "Pero adentro no había nadie.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "NO HABÍA NADIE",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "El diario del copiloto lo explicó: caminaron ocho días al norte, con una sola cantimplora.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "8 DÍAS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Recorrieron unos ciento treinta kilómetros. A uno de ellos nunca lo encontraron.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lady Be Good propeller",
+       "Lady Be Good museum"
+      ]
+     }
+    },
+    {
+     "texto": "Comparte esta historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lady Be Good wreck 1959",
+       "Lady Be Good desert"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "15:30",
+   "titulo_youtube": "Naufragó en Texas… y caminó ocho años hasta México",
+   "texto_foto": "Caminó ocho años por América… sin nada 😱\n\nEn 1527 salieron de España unos 600 hombres para conquistar la Florida. Uno de ellos era Álvar Núñez Cabeza de Vaca, el tesorero.\n\nEn la Florida perdieron los barcos. Para escapar construyeron cinco balsas con pieles de caballo y usaron sus camisas como velas. Una tormenta las destrozó y el mar lanzó a Cabeza de Vaca a una isla de Texas. Ese invierno casi todos murieron de frío y de hambre.\n\nLos indígenas lo hicieron trabajar. Él se volvió comerciante… y curandero. Años después, solo quedaban cuatro: Cabeza de Vaca, Dorantes, Castillo y Estebanico. Caminaron descalzos miles de kilómetros, de Texas hasta el norte de México, seguidos por cientos de indígenas que creían que curaban a los enfermos.\n\nEn 1536 encontraron a otros españoles en Sinaloa. De 600 hombres, solo volvieron cuatro. Después escribió todo en un libro: Naufragios.\n\n¿Tú habrías sobrevivido ocho años así?\n#HistoriasReales #Supervivencia #DatosCuriosos"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "20:00",
+   "titulo_youtube": "Un avión desapareció en 1943… y apareció intacto en el desierto",
+   "texto_foto": "Un avión desapareció en 1943… y lo encontraron intacto 15 años después 😱\n\nEl 4 de abril de 1943, el bombardero estadounidense Lady Be Good despegó de Libia en su primera misión, con nueve tripulantes. De regreso, ya de noche, pasaron sobre su base sin darse cuenta y siguieron volando hacia el sur, sobre el desierto. Sin combustible, saltaron en paracaídas en la oscuridad.\n\nEl avión nunca apareció. En 1958, unos exploradores petroleros lo vieron en medio del Sahara, a unos 710 kilómetros de su base. Estaba casi entero: las ametralladoras y la radio funcionaban y un termo de té todavía se podía beber.\n\nPero adentro no había nadie.\n\nEl diario del copiloto contó el resto: caminaron ocho días hacia el norte compartiendo una sola cantimplora, unos 130 kilómetros. Encontraron a ocho de los nueve. Al último nunca lo hallaron.\n\n¿Tú habrías esperado junto al avión o habrías caminado?\n#Misterio #HistoriasReales #DatosCuriosos"
+  }
+ ]
+}
