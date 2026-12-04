@@ -248,6 +248,50 @@
    "urgente": true,
    "creado": 1796396809.5480163,
    "resumen": "Five dead at Russian nuclear arms research facility after ammunition explosion; officials say no radiation leaked"
+  },
+  {
+   "eid": "urg2",
+   "tipo": "fb",
+   "titulo": "Explosion at Russian Nuclear-Research Facility Kills Five",
+   "titulo_sugerido": "Explosion at Russian Nuclear-Research Facility Kills Five",
+   "fuente": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTjdVeElzMk1tQjFQMFhscjBRUHZtVzVHbzk3MEdtaV8wa0tWMWNQOWRmUlctNW1EdlY0Q3hMNTVtd21zWHd2Y3luVnBBd2FQZ2JXb0JEY2h2OUxVZHhza2pNbkFiSzU2QUdJa1QzN3c0NnBlVlVhbkpXU2o0UGtJeFVRX25LQmowUVRKdmhaSzlPTnR1V3Y4OU5hNzgwZ3REeUZ6aUxCLTRGWHdUa2RaV1pQalU2VlZBUnFra09Pc3pITWhXQXc?oc=5",
+   "texto": "- Mueren 5 en explosión en centro de investigación nuclear de Rusia; sin fuga de radiación, aseguran - The Morning Call (The Morning Call, Fri, 04 Dec 2026 16:51:46 GMT):  Mueren 5 en explosión en centro de investigación nuclear de Rusia; sin fuga de radiación, aseguran    The Morning Call \n- 5 personas mueren en una explosión en el principal centro nuclear de Rusia, según las autoridades - BBC (BBC, Fri, 04 Dec 2026 17:14:08 GMT):  5 personas mueren en una explosión en el principal centro nuclear de Rusia, según las autoridades    BBC \n- Una explosión en una base nuclear rusa deja al menos 5 muertos y Huang admite el contrabando de chips - Yahoo (Yahoo, Fri, 04 Dec 2026 17:55:23 GMT):  Una explosión en una base nuclear rusa deja al menos 5 muertos y Huang admite el contrabando de chips    Yahoo \n- Mueren cinco trabajadores en una explosión en el centro nuclear ruso de Sarov - https://fomoera.com/ (https://fomoera.com/, Fri, 04 Dec 2026 16:50:23 GMT):  Mueren cinco trabajadores en una explosión en el centro nuclear ruso de Sarov    https://fomoera.com/ \n- Explosion at Russian Nuclear-Research Facility Kills Five - WSJ (WSJ, Fri, 04 Dec 2026 16:53:00 GMT):  Explosion at Russian Nuclear-Research Facility Kills Five    WSJ \n- Explosion at Russia nuclear research site kills five - WORLD News Group (WORLD News Group, Fri, 04 Dec 2026 17:44:00 GMT):  Explosion at Russia nuclear research site kills five    WORLD News Group \n- Five killed in explosion at Russian nuclear centre, officials say - BBC (BBC, Fri, 04 Dec 2026 15:41:38 GMT):  Five killed in explosion at Russian nuclear centre, officials say    BBC ",
+   "candidatos": [
+    {
+     "n": 1,
+     "desc": "Tsar Bomba Revised.jpg",
+     "q": "Russian nuclear research explosion"
+    },
+    {
+     "n": 2,
+     "desc": "GKPersei-MiniSuperNova-20150316.jpg",
+     "q": "Russian nuclear research explosion"
+    },
+    {
+     "n": 3,
+     "desc": "NASA Telescopes Chase Down “Green Monster” in Star’s Debris (casa-flat).jpg",
+     "q": "Russian nuclear research explosion"
+    },
+    {
+     "n": 4,
+     "desc": "Library Staff operate a Microfilm Reader at the Lewis Research Center (GRC-1961-C-563",
+     "q": "Russian nuclear research building"
+    },
+    {
+     "n": 5,
+     "desc": "Главный корпус МИФИ 11 апреля 2015 года.JPG",
+     "q": "Russian nuclear research building"
+    },
+    {
+     "n": 6,
+     "desc": "Gagarinsky District, Moscow, Russia - panoramio (114).jpg",
+     "q": "Russian nuclear research building"
+    }
+   ],
+   "hoja": "urg2/hoja.jpg",
+   "urgente": true,
+   "creado": 1796408999.6844316,
+   "resumen": "Five people died in an explosion at a Russian nuclear research facility, with no radiation leak reported."
   }
  ],
  "creado": 1796367775.5850105
