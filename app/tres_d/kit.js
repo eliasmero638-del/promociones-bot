@@ -2816,3 +2816,216 @@ export function aurora(sc, { n = 5, z = -60, rojo = 1 } = {}) {
     for (let k = 0; k < a.length; k += 3) a[k + 2] = base[k + 2] + Math.sin(base[k] * 0.06 + t * 0.9 + f) * 6 + Math.sin(base[k] * 0.17 - t * 1.6 + f) * 2;
     m.geometry.attributes.position.needsUpdate = true; m.material.opacity = 0.16 + 0.06 * Math.sin(t * 2 + f); });
 }
+
+// ===================== 5-dic: pueblo minero de EE. UU. en invierno (Centralia), grieta con humo, hoyo que se abre con vapor,
+// agua que sube en un túnel de mina, chorro de agua, torre de perforación, boca de pozo, cápsula de rescate (Fénix / Quecreek),
+// refugio de mina con bancas y broca que atraviesa el techo =====================
+function _texAsfalto() {
+  const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+  g.fillStyle = '#2b2b2d'; g.fillRect(0, 0, 256, 256);
+  for (let i = 0; i < 4000; i++) { const v = 30 + Math.random() * 40; g.fillStyle = `rgb(${v},${v},${v + 2})`; g.fillRect(Math.random() * 256, Math.random() * 256, 2, 2); }
+  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+/** Calle de un pueblo minero de Pensilvania en invierno (años 60-80): asfalto a lo largo de Z (x≈0, z de -70 a 15), casas de madera de 2 pisos
+ *  pegadas (row homes) a ambos lados, postes con cables, árboles sin hojas, cerros con bosque y cielo gris. noche=true → atardecer frío. */
+export function calleMinera(sc, { semilla = 5, noche = false } = {}) {
+  const az = _azar(semilla);
+  M.cielo(sc, noche ? '#2a3140' : '#8d96a0', noche ? '#b89a86' : '#d8d8d4'); sc.fog = new THREE.Fog(noche ? 0x5a5a66 : 0xc8c8c6, 30, 130);
+  M.luces(sc, { sol: noche ? 0.9 : 1.6, cielo_: noche ? 0.6 : 1.2, dir: [-12, 18, 10], color: noche ? 0xffc8a0 : 0xf4f0ea });
+  M.caja(sc, 220, 0.2, 220, 0, -0.1, 0, M.matTex(M.TEX.arena(), [50, 50], 0x6f6a58));
+  M.caja(sc, 8, 0.05, 100, 0, 0.0, -25, M.matTex(_texAsfalto(), [3, 40], 0xffffff));
+  for (let z = 12; z > -70; z -= 4) M.caja(sc, 0.15, 0.06, 2, 0, 0.03, z, M.mat(0xd8c860), false);
+  const colores = [0xe8e2d4, 0x8a9aa6, 0xb59a72, 0x9a5a48, 0xd8d0b8, 0x6a7a68, 0xc8c0a8];
+  const casas = [];
+  for (const lado of [-1, 1]) for (let z = 10; z > -66;) {
+    const w = 4.2 + az() * 1.6, h = 6 + az() * 0.6, d = 8, x = lado * (6.5 + d / 2);
+    const g = new THREE.Group(); g.position.set(x, 0, z - w / 2); sc.add(g);
+    const add = (W_, H_, D_, x_, y_, z_, m, s = true) => { const b = new THREE.Mesh(new THREE.BoxGeometry(W_, H_, D_), m); b.position.set(x_, y_, z_); b.castShadow = s; b.receiveShadow = true; g.add(b); return b; };
+    const pared = M.matTex(M.TEX.concreto(), [1, 1], colores[Math.floor(az() * colores.length)]);
+    add(d, h, w - 0.08, 0, h / 2, 0, pared);
+    const t1 = add(d * 0.62, 0.12, w + 0.2, -lado * 0.1, h + 1.0, 0, M.mat(0x3a3a3e)); t1.rotation.z = lado * 0.45;
+    const fx = -lado * (d / 2 + 0.03);
+    for (const y of [1.3, 4.2]) for (const zz of [-w / 4, w / 4]) { add(0.06, 1.3, 0.8, fx, y + 0.6, zz, M.mat(0x1d2430, { roughness: 0.15, metalness: 0.5 }), false); add(0.07, 1.45, 0.95, fx - lado * 0.01, y + 0.6, zz, M.mat(0xf0ece0), false); }
+    add(1.6, 0.15, w, fx - lado * 0.8, 2.8, 0, M.mat(0xf0ece0)); for (const zz of [-w / 2 + 0.2, w / 2 - 0.2]) add(0.12, 2.8, 0.12, fx - lado * 1.5, 1.4, zz, M.mat(0xf0ece0));
+    add(1.8, 0.2, w, fx - lado * 0.9, 0.1, 0, M.mat(0x8a8478));
+    casas.push(g); z -= w;
+  }
+  for (let z = 8; z > -66; z -= 14) { M.caja(sc, 0.22, 8, 0.22, 4.6, 4, z, M.mat(0x5a4a3a)); M.caja(sc, 1.4, 0.1, 0.1, 4.3, 7.6, z, M.mat(0x5a4a3a)); }
+  for (const y of [7.5, 7.2]) M.caja(sc, 0.025, 0.025, 80, 4.6, y, -28, M.mat(0x111111), false);
+  const ramaM = M.mat(0x3a3028);
+  for (let i = 0; i < 14; i++) { const x = (az() < 0.5 ? -1 : 1) * (5.2 + az() * 0.6), z = 8 - i * 6 - az() * 2;
+    const tr = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.16, 5, 6), ramaM); tr.position.set(x, 2.5, z); tr.castShadow = true; sc.add(tr);
+    for (let j = 0; j < 6; j++) { const r = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.05, 2.2, 4), ramaM); r.position.set(x, 3.6 + j * 0.25, z); r.rotation.set(az() * 1.2 - 0.6, az() * 6, az() * 1.4 - 0.7); r.translateY(0.9); sc.add(r); } }
+  for (let i = 0; i < 7; i++) { const c = new THREE.Mesh(new THREE.SphereGeometry(45 + az() * 25, 16, 10), M.mat(0x3c4236, { flatShading: true })); c.scale.y = 0.4; c.position.set(-110 + i * 36, -8, -150 - az() * 30); sc.add(c); }
+  return { casas };
+}
+/** Grieta en el suelo con brillo naranja abajo y vapor/humo blanco que sale (incendio subterráneo). gr.mover(t, k) k = intensidad 0..1. */
+export function grietaHumeante(sc, x = 0, z = 0, { largo = 3, giro = 0, alto = 6, semilla = 3 } = {}) {
+  const g = new THREE.Group(); g.position.set(x, 0.035, z); g.rotation.y = giro; sc.add(g); const az = _azar(semilla);
+  const brasa = emis(0xff5a10, 2.2), negro = M.mat(0x0a0806);
+  let px = -largo / 2; for (let i = 0; i < 9; i++) { const l = largo / 9, w = 0.06 + az() * 0.1;
+    const b = new THREE.Mesh(new THREE.BoxGeometry(l * 1.1, 0.02, w + 0.08), negro); b.position.set(px + l / 2, 0, (az() - 0.5) * 0.25); b.rotation.y = (az() - 0.5) * 0.5; g.add(b);
+    const f = new THREE.Mesh(new THREE.BoxGeometry(l * 1.05, 0.03, w), brasa); f.position.copy(b.position); f.position.y = 0.005; f.rotation.y = b.rotation.y; g.add(f); px += l; }
+  const luz = new THREE.PointLight(0xff6a20, 6, 5, 1.6); luz.position.set(0, 0.3, 0); g.add(luz);
+  const humo = columnaHumo(g, { n: 34, alto, ancho: 2.8, color: '215,215,212', op: 0.32 });
+  return { g, mover(t, k = 1) { humo.mover(t, k); luz.intensity = (4 + Math.sin(t * 7) * 1.5) * k; brasa.emissiveIntensity = 1.4 + Math.sin(t * 5 + 1) * 0.6; } };
+}
+/** Hoyo que se abre en el suelo (hundimiento) con vapor y brillo abajo. h.abrir(k 0..1) agranda el hoyo; h.mover(t). Radio final r. */
+export function hoyoVapor(sc, x = 0, z = 0, { r = 1.2, hondo = 6 } = {}) {
+  const g = new THREE.Group(); g.position.set(x, 0, z); sc.add(g);
+  const pozo = new THREE.Mesh(new THREE.CylinderGeometry(1, 0.8, hondo, 24, 1, true), new THREE.MeshStandardMaterial({ color: 0x2a1e14, roughness: 1, side: THREE.BackSide }));
+  pozo.position.y = -hondo / 2; g.add(pozo);
+  const fondo = new THREE.Mesh(new THREE.CircleGeometry(0.8, 20), emis(0xff4a10, 1.5)); fondo.rotation.x = -Math.PI / 2; fondo.position.y = -hondo + 0.05; g.add(fondo);
+  const cb = document.createElement('canvas'); cb.width = cb.height = 128; const gb = cb.getContext('2d'); const rb = gb.createRadialGradient(64, 64, 0, 64, 64, 64);
+  rb.addColorStop(0, '#ff6a20'); rb.addColorStop(0.18, '#5a1c08'); rb.addColorStop(0.45, '#0a0503'); rb.addColorStop(1, '#1a120a'); gb.fillStyle = rb; gb.fillRect(0, 0, 128, 128);
+  const boca = new THREE.Mesh(new THREE.CircleGeometry(1, 28), new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(cb), fog: false })); boca.rotation.x = -Math.PI / 2; boca.position.y = 0.09; g.add(boca);
+  const borde = new THREE.Mesh(new THREE.TorusGeometry(1.02, 0.07, 6, 28), M.mat(0x3a2c1c)); borde.rotation.x = Math.PI / 2; borde.position.y = 0.09; g.add(borde);
+  const luz = new THREE.PointLight(0xff7030, 0, 8, 1.4); luz.position.y = 0.6; g.add(luz);
+  const humo = columnaHumo(g, { n: 30, alto: 8, ancho: 2.6, color: '230,230,228', op: 0.42 });
+  const terr = []; for (let i = 0; i < 18; i++) { const b = new THREE.Mesh(new THREE.DodecahedronGeometry(0.12 + Math.random() * 0.15, 0), M.mat(0x5a4630)); b.userData.a = Math.random() * 6.28; b.userData.v = Math.random(); g.add(b); terr.push(b); }
+  let ka = 0;
+  return { g, abrir(k) { ka = Math.max(0.001, k); const s = r * ka; pozo.scale.set(s, 1, s); boca.scale.setScalar(s); borde.scale.set(s, s, 1); fondo.scale.setScalar(s); pozo.visible = boca.visible = borde.visible = k > 0.01; luz.intensity = 12 * ka;
+      terr.forEach(b => { const kk = Math.min(1, k * 1.5); b.position.set(Math.cos(b.userData.a) * s * 0.9, 0.05 - kk * kk * (1 + b.userData.v * 3), Math.sin(b.userData.a) * s * 0.9); b.visible = k > 0.02 && k < 0.9; }); },
+    mover(t) { humo.mover(t, Math.min(1, ka * 1.4)); } };
+}
+/** Agua oscura que sube dentro de un túnel (inundación). a.nivel(y) pone la altura; a.mover(t) mueve las ondas. Ancho x de -ancho/2 a ancho/2. */
+export function aguaSube(sc, { ancho = 6.5, largo = 50, z = -10, color = 0x5a7a74 } = {}) {
+  const tex = _texOndas('#2a3e3a', 'rgba(200,225,215,0.35)'); tex.repeat.set(3, 18);
+  const m = new THREE.MeshStandardMaterial({ map: tex, color, roughness: 0.12, metalness: 0.3, transparent: true, opacity: 0.97, emissive: 0x0c1614, emissiveIntensity: 1 });
+  const p = new THREE.Mesh(new THREE.PlaneGeometry(ancho, largo, 1, 1), m); p.rotation.x = -Math.PI / 2; p.position.set(0, 0.05, z); p.receiveShadow = true; sc.add(p);
+  return { p, nivel(y) { p.position.y = y; p.visible = y > 0.02; }, mover(t) { tex.offset.set(Math.sin(t * 0.7) * 0.05, -t * 0.12); } };
+}
+/** Chorro de agua a presión que sale de una pared (partículas). c.mover(t, k) k = fuerza 0..1. Sale desde (x,y,z) hacia dir [dx,dy,dz]. */
+export function chorroAgua(sc, x, y, z, dir = [1, 0, 0], { n = 220, vel = 9, ancho = 0.5 } = {}) {
+  const c = document.createElement('canvas'); c.width = c.height = 64; const g2 = c.getContext('2d');
+  const gr = g2.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, 'rgba(215,230,235,0.95)'); gr.addColorStop(1, 'rgba(160,190,200,0)'); g2.fillStyle = gr; g2.fillRect(0, 0, 64, 64);
+  const tx = new THREE.CanvasTexture(c), d = new THREE.Vector3(...dir).normalize(), ps = [];
+  for (let i = 0; i < n; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tx, transparent: true, depthWrite: false, opacity: 0.8 }));
+    sp.userData = { f: Math.random(), dy: (Math.random() - 0.5) * ancho, dz: (Math.random() - 0.5) * ancho, v: 0.8 + Math.random() * 0.4 }; sp.visible = false; sc.add(sp); ps.push(sp); }
+  return { mover(t, k = 1) { ps.forEach(sp => { const u = sp.userData, f = (u.f + t * 0.9 * u.v) % 1, s = f * vel * 0.7 * Math.max(0.2, k);
+      sp.visible = k > 0.02; sp.position.set(x + d.x * s, y + d.y * s + u.dy * (1 + f * 2) - 4.9 * (f * 0.7) ** 2, z + d.z * s + u.dz * (1 + f * 3));
+      sp.scale.setScalar((0.25 + f * 1.1) * (0.5 + k * 0.5)); sp.material.opacity = 0.55 * (1 - f * 0.6) * Math.min(1, k * 2); }); } };
+}
+/** Torre de perforación de rescate (estructura roja con luces de trabajo) en (x,0,z), ~16 m de alto. t.mover(t) gira la barra. */
+export function torrePerforacion(sc, x = 0, z = 0, { color = 0xb8321e, alto = 16 } = {}) {
+  const g = new THREE.Group(); g.position.set(x, 0, z); sc.add(g); const ac = M.mat(color, { roughness: 0.5, metalness: 0.4 }), gr = M.mat(0x3a3c3e, { metalness: 0.6 });
+  M.caja(g, 7, 1.2, 3.2, -1.5, 0.6, 0, M.mat(0xd8a020, { metalness: 0.3 })); M.caja(g, 2.4, 2.2, 3.2, -4, 1.7, 0, M.mat(0xd8a020, { metalness: 0.3 }));
+  for (const [px, pz] of [[-0.7, -0.7], [0.7, -0.7], [-0.7, 0.7], [0.7, 0.7]]) { const p = new THREE.Mesh(new THREE.BoxGeometry(0.18, alto, 0.18), ac); p.position.set(px * (1 - 0.0), alto / 2 + 1.2, pz); p.castShadow = true; g.add(p); }
+  for (let y = 2.5; y < alto; y += 1.6) { M.caja(g, 1.6, 0.08, 0.08, 0, y, -0.7, ac, false); M.caja(g, 1.6, 0.08, 0.08, 0, y, 0.7, ac, false); M.caja(g, 0.08, 0.08, 1.6, -0.7, y, 0, ac, false); M.caja(g, 0.08, 0.08, 1.6, 0.7, y, 0, ac, false); }
+  const barra = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, alto - 2, 12), gr); barra.position.set(0, alto / 2 + 1, 0); g.add(barra);
+  const marcas = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.5, 0.06), M.mat(0xeeeeee)); marcas.position.set(0, 3, 0.16); barra.add(marcas); marcas.position.set(0, 0, 0.16);
+  for (const y of [alto + 1, alto * 0.55]) { const f = new THREE.Mesh(new THREE.BoxGeometry(0.4, 0.3, 0.2), emis(0xfff2c8, 3)); f.position.set(0.9, y, 0.9); g.add(f);
+    const l = new THREE.SpotLight(0xfff0d0, 120, 40, 0.8, 0.6, 1.3); l.position.set(0.9, y, 0.9); const tg = new THREE.Object3D(); tg.position.set(4, 0, 6); g.add(tg); l.target = tg; g.add(l); }
+  return { g, mover(t) { barra.rotation.y = t * 6; } };
+}
+/** Boca del pozo de rescate: tubo de acero que sale del suelo, castillete (marco) con polea arriba y cable. Centro en (x,0,z).
+ *  Úsalo con capsulaRescate: pon la cápsula en (x, y, z) y súbela. */
+export function bocaPozo(sc, x = 0, z = 0, { alto = 7, color = 0xc8c8c4 } = {}) {
+  const g = new THREE.Group(); g.position.set(x, 0, z); sc.add(g); const ac = M.mat(color, { metalness: 0.6, roughness: 0.35 });
+  const tubo = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.55, 0.6, 24, 1, true), M.mat(0x6a6c6e, { metalness: 0.7, side: THREE.DoubleSide })); tubo.position.y = 0.3; g.add(tubo);
+  const hueco = new THREE.Mesh(new THREE.CircleGeometry(0.53, 24), new THREE.MeshBasicMaterial({ color: 0x020202 })); hueco.rotation.x = -Math.PI / 2; hueco.position.y = 0.32; g.add(hueco);
+  for (const s of [-1, 1]) { const p = new THREE.Mesh(new THREE.BoxGeometry(0.22, alto, 0.22), ac); p.position.set(s * 1.4, alto / 2, 0); p.rotation.z = -s * 0.12; p.castShadow = true; g.add(p); }
+  M.caja(g, 2.6, 0.25, 0.3, 0, alto - 0.1, 0, ac);
+  const rueda = new THREE.Mesh(new THREE.TorusGeometry(0.55, 0.08, 8, 24), M.mat(0xd83a1e, { metalness: 0.4 })); rueda.position.set(0, alto + 0.3, 0); g.add(rueda);
+  const cable = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 1, 6), M.mat(0x222222)); g.add(cable);
+  return { g, rueda, cable(yTop) { const h = Math.max(0.05, alto - yTop); cable.scale.y = h; cable.position.set(0, yTop + h / 2, 0); }, mover(t) { rueda.rotation.z = -t * 3; } };
+}
+/** Cápsula de rescate cilíndrica (Fénix 2 de Chile: blanca con franjas rojas y azules; o amarilla como la de Quecreek). Alto ~3,9 m, la base en y=0
+ *  del grupo. c.g = grupo; c.luz(k) prende la baliza de arriba. tipo: 'fenix' | 'amarilla'. */
+export function capsulaRescate(sc, { tipo = 'fenix' } = {}) {
+  const g = new THREE.Group(); sc.add(g); const blanco = M.mat(tipo === 'fenix' ? 0xf2f2ee : 0xe8b820, { roughness: 0.35, metalness: 0.35 });
+  const cuerpo = new THREE.Mesh(new THREE.CylinderGeometry(0.27, 0.27, 2.9, 28), blanco); cuerpo.position.y = 1.75; cuerpo.castShadow = true; g.add(cuerpo);
+  if (tipo === 'fenix') { const rojo = M.mat(0xc8202a, { roughness: 0.4, metalness: 0.3 }), azul = M.mat(0x1f3f9a, { roughness: 0.4, metalness: 0.3 });
+    for (const [y, m] of [[0.75, azul], [2.75, rojo], [3.05, azul]]) { const f = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.28, 0.22, 28), m); f.position.y = y; g.add(f); } }
+  const reja = M.mat(0x4a4c4e, { metalness: 0.7 });
+  for (let i = 0; i < 6; i++) { const r = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.9, 6), reja); const a = i / 6 * Math.PI * 2; r.position.set(Math.cos(a) * 0.29, 1.5, Math.sin(a) * 0.29); g.add(r); }
+  const ventana = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.9, 0.3), M.mat(0x0c1218, { roughness: 0.1, metalness: 0.8 })); ventana.position.set(0.25, 1.5, 0); g.add(ventana);
+  const tapa = new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.29, 0.25, 24), reja); tapa.position.y = 3.3; g.add(tapa);
+  const arg = new THREE.Mesh(new THREE.TorusGeometry(0.12, 0.03, 6, 16), reja); arg.position.y = 3.5; g.add(arg);
+  for (const s of [-1, 1]) { const rd = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 0.06, 12), M.mat(0x111111)); rd.rotation.x = Math.PI / 2; rd.position.set(0, 2.9, s * 0.3); g.add(rd); }
+  const bal = new THREE.Mesh(new THREE.SphereGeometry(0.06, 8, 8), emis(0xff3020, 3)); bal.position.y = 3.62; g.add(bal); const lb = new THREE.PointLight(0xff4020, 0, 5); lb.position.y = 3.65; g.add(lb);
+  const base = new THREE.Mesh(new THREE.CylinderGeometry(0.29, 0.2, 0.3, 24), reja); base.position.y = 0.15; g.add(base);
+  return { g, luz(k) { bal.visible = k > 0.5; lb.intensity = k > 0.5 ? 4 : 0; } };
+}
+/** Refugio de una mina (cuarto pequeño en la roca, 6 x 5 m, techo a 3 m): bancas de madera a los lados (asiento a y≈0.45 en x=±1.9),
+ *  botiquín blanco con cruz, tanques de oxígeno, cajas, latas sobre una mesita en (0,0,-1.2), una lámpara débil. Entrada hacia +Z. */
+export function refugioMina(sc, { luz = 1 } = {}) {
+  sc.background = new THREE.Color(0x030303); sc.fog = new THREE.FogExp2(0x0a0806, 0.05);
+  sc.add(new THREE.HemisphereLight(0x8a7a68, 0x0c0a08, 0.22 * luz));
+  const roca = M.matTex(M.TEX.roca(), [4, 2], 0x7a6e62), az = _azar(7);
+  M.caja(sc, 8, 0.3, 9, 0, -0.15, -1, M.matTex(M.TEX.arena(), [3, 3], 0x5a5046));
+  for (let i = 0; i < 40; i++) { const r = new THREE.Mesh(new THREE.DodecahedronGeometry(1.1 + az() * 0.7, 1), roca); const a = az();
+    if (i < 14) r.position.set(-3.4 - az() * 0.4, az() * 3, -5 + az() * 9); else if (i < 28) r.position.set(3.4 + az() * 0.4, az() * 3, -5 + az() * 9); else r.position.set(-3 + az() * 6, 3.4 + az() * 0.4, -5 + az() * 9);
+    r.receiveShadow = true; sc.add(r); }
+  for (let x = -3; x <= 3; x += 1.2) { const r = new THREE.Mesh(new THREE.DodecahedronGeometry(1.4, 1), roca); r.position.set(x, 1.2 + az() * 1.4, -4.6); sc.add(r); }
+  const mad = M.mat(0x6a4a2e, { roughness: 0.9 });
+  for (const s of [-1, 1]) { M.caja(sc, 0.55, 0.08, 6, s * 1.9, 0.45, -1, mad); for (const zz of [-3.6, -1, 1.6]) M.caja(sc, 0.08, 0.45, 0.08, s * 1.9, 0.22, zz, mad); }
+  M.caja(sc, 0.9, 0.06, 0.6, 0, 0.6, -1.2, mad); for (const [px, pz] of [[-0.4, -0.25], [0.4, -0.25], [-0.4, 0.25], [0.4, 0.25]]) M.caja(sc, 0.05, 0.6, 0.05, px, 0.3, -1.2 + pz, mad, false);
+  const lata = M.mat(0xb8bcc0, { metalness: 0.8, roughness: 0.3 }), etiqueta = M.mat(0x2a6ab0);
+  for (let i = 0; i < 5; i++) { const l = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.045, 0.05, 14), lata); l.position.set(-0.3 + i * 0.13, 0.655, -1.25 + (i % 2) * 0.12); sc.add(l);
+    const e = new THREE.Mesh(new THREE.CylinderGeometry(0.046, 0.046, 0.025, 14), etiqueta); e.position.copy(l.position); sc.add(e); }
+  const caja = M.caja(sc, 0.6, 0.45, 0.25, 2.6, 1.6, -3.9, M.mat(0xf0f0ea)); const cr = M.mat(0xd02020);
+  M.caja(sc, 0.3, 0.08, 0.02, 2.6, 1.6, -3.76, cr, false); M.caja(sc, 0.08, 0.3, 0.02, 2.6, 1.6, -3.76, cr, false);
+  for (let i = 0; i < 3; i++) { const t = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 1.1, 14), M.mat(0x2a7a3a, { metalness: 0.4, roughness: 0.4 })); t.position.set(-2.7 + i * 0.25, 0.55, -3.9); t.castShadow = true; sc.add(t); }
+  for (let i = 0; i < 3; i++) M.caja(sc, 0.5, 0.4, 0.4, 2.7, 0.2 + i * 0.41, 1.8, M.mat(0x7a6a50));
+  const foco = new THREE.Mesh(new THREE.SphereGeometry(0.06, 10, 8), emis(0xffd890, 2)); foco.position.set(0, 2.75, -1); sc.add(foco);
+  const l = new THREE.PointLight(0xffc880, 5 * luz, 7, 1.5); l.position.set(0, 2.6, -1); l.castShadow = true; l.shadow.mapSize.set(512, 512); sc.add(l);
+  return { foco: l };
+}
+/** Broca de acero que atraviesa el techo de roca (sonda de rescate). b.bajar(y) pone la punta a esa altura (y=3.2 → todavía no sale);
+ *  b.mover(t) la hace girar y suelta polvito. Centro en (x, z). */
+export function brocaTecho(sc, x = 0, z = 0, { techo = 3.3 } = {}) {
+  const g = new THREE.Group(); g.position.set(x, 0, z); sc.add(g);
+  const barra = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 6, 12), M.mat(0x8a8c8e, { metalness: 0.8, roughness: 0.3 })); g.add(barra);
+  const punta = new THREE.Mesh(new THREE.ConeGeometry(0.11, 0.3, 10), M.mat(0x6a6050, { metalness: 0.9, roughness: 0.35 })); punta.rotation.x = Math.PI; g.add(punta);
+  const tierra = []; for (let i = 0; i < 40; i++) { const p = new THREE.Mesh(new THREE.DodecahedronGeometry(0.025 + Math.random() * 0.04, 0), M.mat(0x6a5a48)); p.userData = { f: Math.random(), a: Math.random() * 6.3, r: Math.random() * 0.4 }; g.add(p); tierra.push(p); }
+  let yp = techo + 0.5;
+  const res = { g, bajar(y) { yp = y; punta.position.y = y; barra.position.y = y + 3.15; },
+    mover(t) { barra.rotation.y = t * 8; punta.rotation.y = t * 8; const sale = yp < techo;
+      tierra.forEach(p => { const f = (p.userData.f + t * 0.8) % 1; p.visible = sale; p.position.set(Math.cos(p.userData.a) * (0.1 + p.userData.r * f), techo - f * f * 3.2, Math.sin(p.userData.a) * (0.1 + p.userData.r * f)); }); } };
+  res.bajar(yp); return res;
+}
+/** Nave alargada oscura con 4 luces blancas y una luz verde (relato de Valentich, 1978). Largo ~14 m a lo largo de X. n.g; n.pulso(t). */
+export function naveCuatroLuces(sc, escala = 1) {
+  const g = new THREE.Group(); sc.add(g);
+  const cuerpo = new THREE.Mesh(new THREE.SphereGeometry(1, 28, 16), M.mat(0x2a2e34, { metalness: 0.9, roughness: 0.25 })); cuerpo.scale.set(7, 1.1, 2.4); g.add(cuerpo);
+  const lz = []; for (const x of [-5, -1.7, 1.7, 5]) { const s = brilloSprite('#ffffff', 4, 1); s.position.set(x, -0.9, 0); g.add(s); lz.push(s); const c = brilloSprite('#dfe8ff', 1.2, 1); c.position.set(x, -0.95, 0); g.add(c); }
+  const v = brilloSprite('#40ff70', 5, 1); v.position.set(0, 0.6, 0); g.add(v);
+  const luz = new THREE.PointLight(0xccffdd, 0, 60, 1.3); g.add(luz);
+  g.scale.setScalar(escala);
+  return { g, luz, pulso(t) { lz.forEach((s, i) => s.scale.setScalar(4 + Math.sin(t * 6 + i * 1.7) * 0.8)); v.scale.setScalar(5 + Math.sin(t * 4) * 1.2); } };
+}
+/** Desierto de Atacama (Chile) de día: tierra café sin plantas, cerros pelados alrededor, cielo limpio. Boca de mina con marco de madera
+ *  en el cerro del fondo (portal en (0, 0, -18), mirando a +Z). noche=true → cielo de noche con estrellas (para el rescate). */
+export function desiertoAtacama(sc, { noche = false, semilla = 5 } = {}) {
+  const az = _azar(semilla);
+  if (noche) { M.cielo(sc, '#03050c', '#1a2236'); sc.fog = new THREE.Fog(0x141a28, 40, 160); sc.add(new THREE.HemisphereLight(0x5a6a90, 0x1a1410, 0.5)); }
+  else { M.cielo(sc, '#3f74c4', '#d6e2ee'); sc.fog = new THREE.Fog(0xd8d4c8, 50, 220); M.luces(sc, { sol: 2.8, cielo_: 1.0, dir: [14, 22, 10], color: 0xfff2dc }); }
+  M.caja(sc, 400, 0.2, 400, 0, -0.1, 0, M.matTex(M.TEX.arena(), [80, 80], 0xa07c58));
+  const tierra = M.matTex(M.TEX.arena(), [10, 5], 0x8e6a48);
+  for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2 + az() * 0.3, d = 60 + az() * 50, r = 25 + az() * 25;
+    const c = new THREE.Mesh(new THREE.SphereGeometry(r, 28, 14, 0, Math.PI * 2, 0, Math.PI / 2), tierra); c.scale.y = 0.35 + az() * 0.25; c.position.set(Math.cos(a) * d, -0.5, Math.sin(a) * d - 20); sc.add(c); }
+  const cerro = new THREE.Mesh(new THREE.SphereGeometry(22, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2), tierra); cerro.scale.set(1.2, 0.55, 1); cerro.position.set(0, -0.3, -38); sc.add(cerro);
+  const mad = M.mat(0x5a4632, { roughness: 0.9 });
+  M.caja(sc, 6, 6, 4, 0, 3, -19.5, M.mat(0x7e5e40)); M.caja(sc, 4, 4.2, 0.3, 0, 2.1, -17.4, new THREE.MeshBasicMaterial({ color: 0x050403 }));
+  M.caja(sc, 0.4, 4.6, 0.4, -2.2, 2.3, -17.3, mad); M.caja(sc, 0.4, 4.6, 0.4, 2.2, 2.3, -17.3, mad); M.caja(sc, 5, 0.45, 0.45, 0, 4.6, -17.3, mad);
+  const cart = document.createElement('canvas'); cart.width = 512; cart.height = 128; const g = cart.getContext('2d'); g.fillStyle = '#e8dcc0'; g.fillRect(0, 0, 512, 128); g.fillStyle = '#3a2a18'; g.font = 'bold 64px sans-serif'; g.textAlign = 'center'; g.fillText('MINA SAN JOSÉ', 256, 86);
+  const tc = new THREE.CanvasTexture(cart); tc.colorSpace = THREE.SRGBColorSpace; const letrero = new THREE.Mesh(new THREE.PlaneGeometry(4, 1), new THREE.MeshStandardMaterial({ map: tc })); letrero.position.set(0, 5.5, -17.05); sc.add(letrero);
+  for (let i = 0; i < 40; i++) { const r = new THREE.Mesh(new THREE.IcosahedronGeometry(0.15 + az() * 0.5, 0), M.mat(0x6e5a48, { flatShading: true })); r.position.set((az() - 0.5) * 40, 0.05, 10 - az() * 28); if (Math.abs(r.position.x) < 3) continue; r.castShadow = true; sc.add(r); }
+  if (noche) { const n = 900, p = new Float32Array(n * 3); for (let i = 0; i < n; i++) { const a = az() * 6.28, b = az() * 1.2 + 0.15; p[i * 3] = Math.cos(a) * Math.cos(b) * 150; p[i * 3 + 1] = Math.sin(b) * 150; p[i * 3 + 2] = Math.sin(a) * Math.cos(b) * 150; }
+    const gg = new THREE.BufferGeometry(); gg.setAttribute('position', new THREE.BufferAttribute(p, 3)); sc.add(new THREE.Points(gg, new THREE.PointsMaterial({ color: 0xffffff, size: 0.6, sizeAttenuation: true, fog: false }))); }
+  return { letrero };
+}
+/** Bandera de Chile en un mástil (x,z), alto ~4 m. b.mover(t) la hace ondear. */
+export function banderaChile(sc, x = 0, z = 0, { alto = 4, giro = 0 } = {}) {
+  const c = document.createElement('canvas'); c.width = 300; c.height = 200; const g = c.getContext('2d');
+  g.fillStyle = '#ffffff'; g.fillRect(0, 0, 300, 100); g.fillStyle = '#d52b1e'; g.fillRect(0, 100, 300, 100); g.fillStyle = '#0039a6'; g.fillRect(0, 0, 100, 100);
+  g.fillStyle = '#ffffff'; g.beginPath(); for (let i = 0; i < 10; i++) { const r = i % 2 ? 12 : 30, a = -Math.PI / 2 + i * Math.PI / 5; g.lineTo(50 + Math.cos(a) * r, 50 + Math.sin(a) * r); } g.fill();
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
+  const geo = new THREE.PlaneGeometry(1.5, 1, 16, 4), base = geo.attributes.position.array.slice();
+  const tela = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ map: t, side: THREE.DoubleSide, roughness: 0.8 }));
+  const gr = new THREE.Group(); gr.position.set(x, 0, z); gr.rotation.y = giro * Math.PI / 180; sc.add(gr);
+  const palo = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, alto, 6), M.mat(0x8a8a8a)); palo.position.y = alto / 2; gr.add(palo);
+  tela.position.set(0.77, alto - 0.55, 0); gr.add(tela);
+  return { g: gr, mover(tt) { const a = geo.attributes.position.array; for (let i = 0; i < a.length; i += 3) { const xx = base[i] + 0.75; a[i + 2] = Math.sin(xx * 4 - tt * 5) * 0.1 * xx; } geo.attributes.position.needsUpdate = true; } };
+}
