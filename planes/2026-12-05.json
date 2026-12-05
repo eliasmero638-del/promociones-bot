@@ -1,0 +1,1512 @@
+{
+ "fecha": "2026-12-05",
+ "modo": "claude",
+ "videos": [
+  {
+   "eid": "fb1",
+   "tipo": "fb",
+   "hora_fb": "14:00",
+   "articulo": "Incendio de la mina de Centralia (Pensilvania, 1962)",
+   "fuente": "https://en.wikipedia.org/wiki/Centralia_mine_fire",
+   "titulo_video": " ",
+   "titulo_youtube": "Este pueblo arde bajo tierra desde 1962 😱",
+   "titulos_opciones": [
+    "Este pueblo arde bajo tierra desde 1962 😱",
+    "Un pueblo de Estados Unidos lleva más de 60 AÑOS en llamas… por debajo",
+    "El suelo se abrió y casi se traga a un niño de 12 años",
+    "Centralia: el pueblo que nadie puede apagar",
+    "Quemaron basura en 1962… y el fuego NUNCA se apagó",
+    "¿Por qué en este pueblo solo viven 5 personas?",
+    "La gasolina de su tanque estaba a 78 GRADOS… por el fuego de abajo",
+    "Podría seguir ardiendo 250 años más"
+   ],
+   "descripcion_youtube": "Centralia, Pensilvania: un incendio en una mina de carbón empezó en 1962 y todavía arde bajo el pueblo.\n#historiasreales #datoscuriosos #misterio #ridmer",
+   "etiquetas": [
+    "Centralia",
+    "Pensilvania",
+    "incendio de mina",
+    "pueblo fantasma",
+    "datos curiosos",
+    "Ridmer"
+   ],
+   "texto_facebook": "Este pueblo arde bajo tierra desde 1962 😱 El suelo se abrió bajo los pies de un niño… #HistoriasReales #DatosCuriosos #Misterio",
+   "texto_tiktok": "Este pueblo arde bajo tierra desde 1962 😱 Un día el suelo se abrió bajo los pies de un niño de 12 años. Hoy solo viven 5 personas en Centralia. #historiasreales #datoscuriosos #misterio #centralia #pueblofantasma",
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "ARDE BAJO TIERRA"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Este pueblo arde bajo tierra… desde hace más de sesenta años.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1962",
+      "sub": "Centralia · Pensilvania"
+     }
+    },
+    {
+     "texto": "Centralia, Pensilvania: un pueblo de mineros de carbón.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=OL3_4HbWCNc",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Centralia Pennsylvania",
+       "Centralia smoke"
+      ]
+     }
+    },
+    {
+     "texto": "En mil novecientos sesenta y dos quemaron basura en una vieja mina.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MAYO DE 1962",
+      "sub": "Basurero en una mina vieja"
+     }
+    },
+    {
+     "texto": "Pero el fuego bajó por la tierra… y encendió una veta de carbón.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Centralia mine fire",
+       "Centralia Pennsylvania smoke"
+      ]
+     }
+    },
+    {
+     "texto": "Nadie pudo apagarlo. El humo empezó a salir por las grietas de las calles.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=jUL2popFEEc",
+      "desde": 75,
+      "dur": 6,
+      "buscar_video": [
+       "Centralia Pennsylvania",
+       "smoke ground"
+      ]
+     }
+    },
+    {
+     "texto": "En mil novecientos setenta y nueve, una gasolinera midió su tanque: la gasolina estaba a setenta y ocho grados.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "78 °C",
+      "sub": "Tanque de gasolina · 1979"
+     }
+    },
+    {
+     "texto": "En mil novecientos ochenta y uno, la tierra se abrió bajo los pies de Todd, un niño de doce años.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1981",
+      "sub": "Todd Domboski · 12 años"
+     }
+    },
+    {
+     "texto": "Quedó colgando de unas raíces, sobre un hoyo lleno de humo tóxico… hasta que su primo lo sacó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Centralia sinkhole",
+       "Centralia Pennsylvania"
+      ]
+     }
+    },
+    {
+     "texto": "El gobierno pagó para que todos se fueran, y demolieron las casas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=MFLOghhVM0Q",
+      "desde": 150,
+      "dur": 6,
+      "buscar_video": [
+       "Centralia Pennsylvania",
+       "abandoned town"
+      ]
+     }
+    },
+    {
+     "texto": "En dos mil dos perdió hasta su código postal. Hoy viven ahí cinco personas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "5 HABITANTES",
+      "sub": "Censo de 2020"
+     }
+    },
+    {
+     "texto": "Y el fuego podría arder doscientos cincuenta años más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Centralia Pennsylvania smoke",
+       "Centralia road"
+      ]
+     }
+    },
+    {
+     "texto": "Comparte esta historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Centralia Pennsylvania",
+       "Centralia graffiti highway"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1s",
+   "tipo": "short",
+   "encargo": "fb1",
+   "hora_youtube": "14:00",
+   "articulo": "Incendio de la mina de Centralia (Pensilvania, 1962)",
+   "fuente": "https://en.wikipedia.org/wiki/Centralia_mine_fire",
+   "titulo_video": " ",
+   "titulo_youtube": "Este pueblo ARDE bajo tierra desde 1962 #shorts",
+   "titulos_opciones": [
+    "Este pueblo arde bajo tierra desde 1962 😱",
+    "Un pueblo de Estados Unidos lleva más de 60 AÑOS en llamas… por debajo",
+    "El suelo se abrió y casi se traga a un niño de 12 años",
+    "Centralia: el pueblo que nadie puede apagar",
+    "Quemaron basura en 1962… y el fuego NUNCA se apagó",
+    "¿Por qué en este pueblo solo viven 5 personas?",
+    "La gasolina de su tanque estaba a 78 GRADOS… por el fuego de abajo",
+    "Podría seguir ardiendo 250 años más"
+   ],
+   "descripcion_youtube": "Centralia, Pensilvania: el pueblo que arde bajo tierra.\n#datoscuriosos #shorts #historiasreales #ridmer",
+   "etiquetas": [
+    "Centralia",
+    "shorts",
+    "datos curiosos",
+    "Ridmer"
+   ],
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "ARDE BAJO TIERRA"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Este pueblo arde bajo tierra.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1962",
+      "sub": "Centralia · Pensilvania"
+     }
+    },
+    {
+     "texto": "Centralia, Pensilvania, mil novecientos sesenta y dos. Quemaron basura en una vieja mina… y el fuego encendió el carbón de abajo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=OL3_4HbWCNc",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Centralia Pennsylvania"
+      ]
+     }
+    },
+    {
+     "texto": "Nunca lo pudieron apagar. El humo sale por las grietas de las calles.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=jUL2popFEEc",
+      "desde": 75,
+      "dur": 6,
+      "buscar_video": [
+       "Centralia smoke"
+      ]
+     }
+    },
+    {
+     "texto": "En mil novecientos ochenta y uno, la tierra se abrió bajo un niño de doce años. Su primo lo sacó justo a tiempo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1981",
+      "sub": "Todd · 12 años"
+     }
+    },
+    {
+     "texto": "Hoy en Centralia viven solo cinco personas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "5 HABITANTES",
+      "sub": "Censo de 2020"
+     }
+    },
+    {
+     "texto": "Y el fuego podría seguir doscientos cincuenta años más. Sígueme en Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Centralia Pennsylvania smoke"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2",
+   "tipo": "fb",
+   "hora_fb": "18:30",
+   "articulo": "Desaparición de Frederick Valentich (1978)",
+   "fuente": "https://en.wikipedia.org/wiki/Disappearance_of_Frederick_Valentich",
+   "titulo_video": " ",
+   "titulo_youtube": "Sus últimas palabras por radio: “NO ES UN AVIÓN” 😱",
+   "titulos_opciones": [
+    "Sus últimas palabras por radio: “NO ES UN AVIÓN” 😱",
+    "Un piloto de 20 años vio una nave con 4 luces… y DESAPARECIÓ",
+    "Le dijo a la torre que algo volaba encima de él… y nunca más se supo nada",
+    "El misterio de Frederick Valentich: el piloto que se esfumó en 1978",
+    "¿Qué vio Frederick Valentich sobre el mar de Australia?",
+    "Llamó por radio asustado… y después solo se escuchó un ruido metálico",
+    "Nunca encontraron ni al piloto ni a su avioneta",
+    "La torre le dijo que no había ningún avión… pero él lo estaba viendo"
+   ],
+   "descripcion_youtube": "21 de octubre de 1978: Frederick Valentich reporta por radio una nave con luces sobre el estrecho de Bass… y desaparece.\n#misterio #ovni #historiasreales #ridmer",
+   "etiquetas": [
+    "Frederick Valentich",
+    "ovni",
+    "estrecho de Bass",
+    "Australia",
+    "misterio",
+    "Ridmer"
+   ],
+   "texto_facebook": "“No es un avión”… fueron sus últimas palabras por radio 😱 Nunca encontraron ni al piloto ni a su avioneta. #Misterio #Ovni #HistoriasReales",
+   "texto_tiktok": "Sus últimas palabras por radio: “NO ES UN AVIÓN” 😱 Frederick Valentich, 20 años, vio una nave con luces sobre el mar de Australia… y desapareció para siempre. #misterio #ovni #historiasreales #australia #aviones",
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "NO ES UN AVIÓN"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "No es un avión… fueron sus últimas palabras.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1978",
+      "sub": "Estrecho de Bass · Australia"
+     }
+    },
+    {
+     "texto": "Australia, mil novecientos setenta y ocho. Frederick Valentich, piloto de veinte años, despega en una avioneta Cessna.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Frederick Valentich",
+      "sub": "Piloto · 20 años",
+      "buscar": [
+       "Frederick Valentich",
+       "Valentich pilot"
+      ]
+     }
+    },
+    {
+     "texto": "Va hacia la isla King, cruzando de noche el estrecho de Bass.",
+     "escena": {
+      "tipo": "ruta",
+      "a": [
+       -37.98,
+       145.1
+      ],
+      "b": [
+       -39.88,
+       143.88
+      ],
+      "na": "MELBOURNE",
+      "nb": "ISLA KING",
+      "corte": 0.55
+     }
+    },
+    {
+     "texto": "A las siete y seis llama por radio: un avión grande, con cuatro luces, vuela cerca de él.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "19:06",
+      "sub": "Llamada por radio"
+     }
+    },
+    {
+     "texto": "La torre responde que ahí no hay ningún avión.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=XZIinrPTj7c",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Bass Strait",
+       "air traffic control radio"
+      ]
+     }
+    },
+    {
+     "texto": "Él insiste: la nave pasa por encima, rapidísimo, con una luz verde.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cessna 182 night",
+       "Cessna 182"
+      ]
+     }
+    },
+    {
+     "texto": "Luego avisa que su motor empieza a fallar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cessna 182",
+       "Cessna 182 cockpit"
+      ]
+     }
+    },
+    {
+     "texto": "Le preguntan qué es esa nave. Y él responde: no es un avión.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "It's not an aircraft.",
+      "autor": "Frederick Valentich, por radio"
+     }
+    },
+    {
+     "texto": "Después, por la radio solo se escucha un ruido metálico… y silencio.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SILENCIO",
+      "sub": "19:12"
+     }
+    },
+    {
+     "texto": "Lo buscaron por mar y aire. No encontraron nada.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=tNzTuGonWEo",
+      "desde": 120,
+      "dur": 6,
+      "buscar_video": [
+       "Lockheed P-3 Orion",
+       "Bass Strait"
+      ]
+     }
+    },
+    {
+     "texto": "Cinco años después, el mar arrastró a una isla una pieza de un Cessna como el suyo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Flinders Island",
+       "Flinders Island coast"
+      ]
+     }
+    },
+    {
+     "texto": "Pero de Frederick y de su avioneta nunca más se supo nada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Bass Strait",
+       "King Island Tasmania"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué crees que vio? Comenta y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Frederick Valentich",
+       "Cessna 182"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2s",
+   "tipo": "short",
+   "encargo": "fb2",
+   "hora_youtube": "19:00",
+   "articulo": "Desaparición de Frederick Valentich (1978)",
+   "fuente": "https://en.wikipedia.org/wiki/Disappearance_of_Frederick_Valentich",
+   "titulo_video": " ",
+   "titulo_youtube": "Sus últimas palabras: “NO ES UN AVIÓN” #shorts",
+   "titulos_opciones": [
+    "Sus últimas palabras por radio: “NO ES UN AVIÓN” 😱",
+    "Un piloto de 20 años vio una nave con 4 luces… y DESAPARECIÓ",
+    "Le dijo a la torre que algo volaba encima de él… y nunca más se supo nada",
+    "El misterio de Frederick Valentich: el piloto que se esfumó en 1978",
+    "¿Qué vio Frederick Valentich sobre el mar de Australia?",
+    "Llamó por radio asustado… y después solo se escuchó un ruido metálico",
+    "Nunca encontraron ni al piloto ni a su avioneta",
+    "La torre le dijo que no había ningún avión… pero él lo estaba viendo"
+   ],
+   "descripcion_youtube": "Frederick Valentich, 1978.\n#misterio #ovni #shorts #ridmer",
+   "etiquetas": [
+    "Frederick Valentich",
+    "ovni",
+    "shorts",
+    "Ridmer"
+   ],
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "NO ES UN AVIÓN"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "No es un avión.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1978",
+      "sub": "Estrecho de Bass · Australia"
+     }
+    },
+    {
+     "texto": "Mil novecientos setenta y ocho. Frederick Valentich, piloto de veinte años, vuela de noche sobre el mar de Australia.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=XZIinrPTj7c",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Bass Strait"
+      ]
+     }
+    },
+    {
+     "texto": "Por radio avisa que una nave con cuatro luces vuela encima de él. La torre dice que ahí no hay nada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cessna 182 night"
+      ]
+     }
+    },
+    {
+     "texto": "Su motor falla. Y dice: no es un avión.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "It's not an aircraft.",
+      "autor": "Frederick Valentich"
+     }
+    },
+    {
+     "texto": "Luego, un ruido metálico… y silencio.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SILENCIO",
+      "sub": "19:12"
+     }
+    },
+    {
+     "texto": "Nunca encontraron ni al piloto ni a su avioneta. Sígueme en Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Bass Strait"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb3",
+   "tipo": "fb",
+   "hora_fb": "21:00",
+   "articulo": "Rescate de la mina Quecreek (Pensilvania, 2002)",
+   "fuente": "https://en.wikipedia.org/wiki/Quecreek_Mine_Rescue",
+   "titulo_video": " ",
+   "titulo_youtube": "Nueve mineros atrapados… y el agua SUBÍA 😱",
+   "titulos_opciones": [
+    "Nueve mineros atrapados… y el agua SUBÍA 😱",
+    "Rompieron una pared… y entró una mina entera de agua",
+    "Se ataron con una cuerda para que los encontraran juntos",
+    "77 HORAS bajo tierra: el milagro de Quecreek",
+    "Golpearon el tubo 9 veces… estaban TODOS vivos",
+    "Los mapas estaban mal… y casi les cuesta la vida",
+    "Escribieron cartas de despedida y las guardaron en un balde",
+    "¿Cómo salieron vivos los 9 mineros de Quecreek?"
+   ],
+   "descripcion_youtube": "Julio de 2002: nueve mineros quedan atrapados en una mina inundada de Pensilvania. 77 horas después…\n#supervivencia #historiasreales #rescate #ridmer",
+   "etiquetas": [
+    "Quecreek",
+    "mineros",
+    "rescate",
+    "supervivencia",
+    "Pensilvania",
+    "Ridmer"
+   ],
+   "texto_facebook": "Nueve mineros atrapados… y el agua subía 😱 Se ataron con una cuerda para que los encontraran juntos. #HistoriasReales #Supervivencia #Rescate",
+   "texto_tiktok": "Nueve mineros atrapados bajo tierra… y el agua SUBÍA 😱 Golpearon un tubo nueve veces para decir que estaban vivos. El milagro de Quecreek, 2002. #historiasreales #supervivencia #rescate #mineros #datoscuriosos",
+   "musica": "tension",
+   "miniatura": {
+    "texto": "77 HORAS"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Nueve mineros atrapados… y el agua subía.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2002",
+      "sub": "Quecreek · Pensilvania"
+     }
+    },
+    {
+     "texto": "Pensilvania, julio de dos mil dos. Dieciocho mineros trabajan de noche en una mina de carbón.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=AKKmFXQWSk8",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "coal mine",
+       "Quecreek mine"
+      ]
+     }
+    },
+    {
+     "texto": "De pronto rompen la pared de una mina vieja y abandonada… que estaba llena de agua.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MAPAS EQUIVOCADOS",
+      "sub": "La mina vieja estaba al lado"
+     }
+    },
+    {
+     "texto": "Los mapas estaban mal. Millones de litros entran de golpe.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Quecreek mine",
+       "flooded coal mine"
+      ]
+     }
+    },
+    {
+     "texto": "Nueve logran escapar. Los otros nueve quedan atrapados, a setenta metros bajo tierra.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=xhj_R1uELgk",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Quecreek mine rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Arriba, en una granja, perforan un hoyo y les mandan aire caliente a presión.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "AIRE A PRESIÓN",
+      "sub": "Granja de los Arnold"
+     }
+    },
+    {
+     "texto": "El aire frena el agua. Y abajo, alguien golpea el tubo nueve veces: estaban todos vivos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "9 GOLPES",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "El frío no paraba. Se ataron con una cuerda, para que, si morían, los encontraran juntos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Quecreek miners",
+       "Quecreek mine rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Y escribieron cartas de despedida, que guardaron en un balde.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=cqRXLgyzAec",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Quecreek mine rescue"
+      ]
+     }
+    },
+    {
+     "texto": "La broca del rescate se rompió. Perdieron casi un día.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=nDOLj6umhKg",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "drilling rig"
+      ]
+     }
+    },
+    {
+     "texto": "Tras setenta y siete horas, una cápsula bajó por el pozo… y los subió uno por uno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Quecreek rescue capsule",
+       "Quecreek mine rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Los nueve salieron vivos: el milagro de Quecreek.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=pxviyb4BOeo",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "Quecreek mine rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Comparte esta historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Quecreek Mine Rescue memorial",
+       "Quecreek"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "largo1",
+   "tipo": "largo",
+   "hora_youtube": "18:00",
+   "articulo": "Accidente de la mina San José (Los 33, Chile, 2010)",
+   "fuente": "https://es.wikipedia.org/wiki/Accidente_de_la_mina_San_Jos%C3%A9",
+   "titulo_video": " ",
+   "titulo_youtube": "33 hombres atrapados a 700 METROS… con comida para 2 días 😱",
+   "titulos_opciones": [
+    "33 hombres atrapados a 700 METROS… con comida para 2 días 😱",
+    "Comían 2 cucharadas de atún cada 48 horas… durante 17 días",
+    "“Estamos bien en el refugio los 33”: la historia completa",
+    "69 DÍAS bajo tierra: cómo sacaron vivos a los 33 mineros de Chile",
+    "Nadie sabía si estaban vivos… hasta que subió una broca con un papel",
+    "El rescate que vieron millones: la cápsula Fénix, paso a paso",
+    "Los mapas no servían, la salida estaba tapada… y aun así salieron TODOS",
+    "¿Cómo sobrevivieron 33 mineros 69 días bajo tierra?"
+   ],
+   "descripcion_youtube": "5 de agosto de 2010: un derrumbe deja atrapados a 33 mineros a 700 metros de profundidad en la mina San José, Chile. Paso a paso: cómo racionaron la comida, la sonda que los encontró el día 17, las palomas, los planes A, B y C, la cápsula Fénix y el rescate de los 69 días.\n#historiasreales #supervivencia #chile #los33 #ridmer",
+   "etiquetas": [
+    "Los 33",
+    "mineros chilenos",
+    "mina San José",
+    "Copiapó",
+    "cápsula Fénix",
+    "rescate",
+    "supervivencia",
+    "Chile",
+    "Ridmer"
+   ],
+   "musica": "epico",
+   "miniatura": {
+    "texto": "69 DÍAS BAJO TIERRA"
+   },
+   "gancho": 2,
+   "segmentos": [
+    {
+     "texto": "Treinta y tres hombres. Setecientos metros bajo tierra. Y comida para solo dos días.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "5 DE AGOSTO DE 2010",
+      "sub": "Mina San José · Chile"
+     }
+    },
+    {
+     "texto": "Durante diecisiete días nadie supo si estaban vivos. Esta es la historia de los treinta y tres mineros de Chile, paso a paso.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=08DqOt_BO-0",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "Chilean miners rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Desierto de Atacama, en el norte de Chile. Cerca de la ciudad de Copiapó está la mina San José, una vieja mina de oro y cobre.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -27.37,
+      "lon": -70.33,
+      "lugar": "Copiapó · Atacama",
+      "km": 30
+     }
+    },
+    {
+     "texto": "Para llegar al fondo, los camiones bajaban por una rampa en espiral, que daba vueltas y vueltas dentro de la montaña.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "San José mine Copiapó",
+       "Mina San José Chile"
+      ]
+     }
+    },
+    {
+     "texto": "Los mineros sabían que era una mina peligrosa. Las paredes crujían, y ya había habido accidentes.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Atacama desert mine",
+       "Mina San José"
+      ]
+     }
+    },
+    {
+     "texto": "El jueves cinco de agosto de dos mil diez, después del almuerzo, un turno de treinta y tres hombres trabajaba en lo más profundo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "5 DE AGOSTO · 2010",
+      "sub": "14:00 aprox."
+     }
+    },
+    {
+     "texto": "Entre ellos estaba Luis Urzúa, el jefe de turno, de cincuenta y cuatro años.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Luis Urzúa",
+      "sub": "Jefe de turno · 54 años",
+      "buscar": [
+       "Luis Urzúa minero",
+       "Luis Urzua Chilean miner"
+      ]
+     }
+    },
+    {
+     "texto": "También estaban Mario Sepúlveda, Florencio Ávalos y Edison Peña. El mayor, Mario Gómez, tenía sesenta y tres años. El más joven, Jimmy Sánchez, solo diecinueve.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chilean miners 2010",
+       "Los 33 mineros"
+      ]
+     }
+    },
+    {
+     "texto": "De pronto se escuchó un estruendo enorme. Dentro de la montaña, se desprendió un bloque de roca gigantesco.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DERRUMBE",
+      "sub": "Mina San José"
+     }
+    },
+    {
+     "texto": "Una nube de polvo llenó los túneles. Durante horas, casi no pudieron ver ni respirar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "POLVO",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Cuando el polvo bajó, subieron por la rampa… y encontraron el camino tapado por una pared de roca.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mina San José derrumbe",
+       "San Jose mine collapse"
+      ]
+     }
+    },
+    {
+     "texto": "Intentaron subir por una chimenea de ventilación, pero la escalera estaba incompleta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "mine ventilation shaft",
+       "mine ladder"
+      ]
+     }
+    },
+    {
+     "texto": "Dos días después, otro derrumbe cerró ese camino. Ya no había salida.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SIN SALIDA",
+      "sub": "7 de agosto"
+     }
+    },
+    {
+     "texto": "Se refugiaron en un cuarto de emergencia, a unos setecientos metros de profundidad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "700 METROS",
+      "sub": "Bajo tierra"
+     }
+    },
+    {
+     "texto": "Era un cuarto pequeño, con bancas, un botiquín y poca ventilación. El calor pasaba de treinta grados, y la humedad era altísima.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "+30 °C",
+      "sub": "Humedad altísima"
+     }
+    },
+    {
+     "texto": "Para tener luz, usaban las lámparas de sus cascos y las baterías de las máquinas que quedaron abajo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "miner helmet lamp",
+       "underground mine"
+      ]
+     }
+    },
+    {
+     "texto": "Ahí había comida para dos días: unas latas de atún, leche, galletas y algo de agua.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "canned tuna",
+       "emergency food mine"
+      ]
+     }
+    },
+    {
+     "texto": "Luis Urzúa organizó todo. Cada dos días, cada hombre comía dos cucharadas de atún, un sorbo de leche y un pedazo de galleta.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2 CUCHARADAS",
+      "sub": "Cada 48 horas"
+     }
+    },
+    {
+     "texto": "Así estiraron la comida de dos días… durante más de dos semanas, sin saber si alguien los buscaba.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "17 DÍAS",
+      "sub": "Sin contacto"
+     }
+    },
+    {
+     "texto": "Arriba, las familias llegaron a la mina y armaron carpas en medio del desierto. Lo llamaron Campamento Esperanza.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Campamento Esperanza",
+       "Camp Hope Chile miners"
+      ]
+     }
+    },
+    {
+     "texto": "El gobierno tomó el control del rescate. Pero nadie sabía en qué túnel estaban, ni si seguían vivos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Xr4sHhUVmJ8",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "Copiapo mine rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Empezaron a perforar sondas: agujeros del ancho de un puño, a ciegas, buscando el refugio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "drilling rig Chile mine rescue",
+       "Copiapo drilling"
+      ]
+     }
+    },
+    {
+     "texto": "Varias fallaron. Se desviaban dentro de la roca y pasaban de largo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SONDAS FALLIDAS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Abajo, los mineros escuchaban las máquinas cada vez más cerca… y después, cada vez más lejos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ESPERA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Los días pasaban. Bajaban de peso. Bebían el agua de los tanques de las máquinas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "mine tunnel lamp",
+       "underground mine"
+      ]
+     }
+    },
+    {
+     "texto": "Algunos escribieron cartas de despedida para sus familias.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "miner helmet",
+       "underground mine"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta que el día diecisiete, el veintidós de agosto, una sonda llegó muy cerca del refugio.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "22 DE AGOSTO",
+      "sub": "Día 17"
+     }
+    },
+    {
+     "texto": "Oyeron el ruido cada vez más fuerte… y de pronto, la punta de acero atravesó la roca.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DÍA 17",
+      "sub": "La sonda llega"
+     }
+    },
+    {
+     "texto": "Los mineros golpearon la broca con martillos, la pintaron… y le amarraron unos papeles.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "drill bit",
+       "Chile mine drill bit"
+      ]
+     }
+    },
+    {
+     "texto": "Cuando la subieron, en uno de esos papeles decía, con letras rojas:",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Estamos bien en el refugio los 33",
+       "Chilean miners note"
+      ]
+     }
+    },
+    {
+     "texto": "Estamos bien en el refugio los treinta y tres.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Estamos bien en el refugio los 33",
+      "autor": "Mensaje de los mineros · 22 de agosto de 2010"
+     }
+    },
+    {
+     "texto": "El presidente mostró el papel a las cámaras. Y todo Chile salió a las calles a celebrar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sebastián Piñera estamos bien en el refugio",
+       "Chile celebration miners"
+      ]
+     }
+    },
+    {
+     "texto": "Estaban vivos. Pero ahora venía lo más difícil: sacarlos a través de setecientos metros de roca dura.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "700 METROS DE ROCA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Por ese pequeño agujero empezaron a bajarles todo, dentro de unos tubos que llamaron palomas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LAS PALOMAS",
+      "sub": "Tubos de rescate"
+     }
+    },
+    {
+     "texto": "Primero les mandaron suero y glucosa: después de tantos días sin comer, sus cuerpos no aguantarían comida de golpe.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "glucose serum",
+       "Chilean miners supplies"
+      ]
+     }
+    },
+    {
+     "texto": "Comida, agua, medicinas, cartas de sus familias… y hasta una cámara para verlos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chilean miners video underground",
+       "Chilean miners 2010"
+      ]
+     }
+    },
+    {
+     "texto": "También les bajaron un teléfono. Y por primera vez, en casi un mes, escucharon la voz de sus familias.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA PRIMERA LLAMADA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Los expertos dijeron que el rescate podía tardar meses. Así que abrieron tres caminos a la vez: el Plan A, el Plan B y el Plan C.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "PLAN A · B · C",
+      "sub": "Tres perforadoras"
+     }
+    },
+    {
+     "texto": "El Plan A era una perforadora enorme que avanzaba lento. El Plan B, una máquina que agrandaba el agujero de la sonda. Y el Plan C, una perforadora petrolera traída desde lejos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Strata 950 drill",
+       "drilling rig Chile"
+      ]
+     }
+    },
+    {
+     "texto": "Tres máquinas perforadoras distintas, avanzando contra la roca, día y noche.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=wyvKGUOC-xM",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "drilling rig",
+       "Chile mine rescue drill"
+      ]
+     }
+    },
+    {
+     "texto": "El Plan B tuvo problemas: su broca se rompió al chocar con fierros de la mina, y tuvieron que sacar los pedazos uno por uno.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "BROCA ROTA",
+      "sub": "Plan B"
+     }
+    },
+    {
+     "texto": "Abajo, los treinta y tres se organizaron en turnos: trabajaban, limpiaban, hacían ejercicio y rezaban.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chilean miners underground",
+       "Los 33 mineros"
+      ]
+     }
+    },
+    {
+     "texto": "Uno de ellos, Edison Peña, corría kilómetros por los túneles, con sus botas de minero.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Edison Peña",
+       "Edison Pena runner"
+      ]
+     }
+    },
+    {
+     "texto": "Y Mario Sepúlveda grababa videos para animar a todos allá arriba.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mario Sepúlveda minero",
+       "Chilean miners video"
+      ]
+     }
+    },
+    {
+     "texto": "El nueve de octubre, la máquina del Plan B llegó por fin hasta ellos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "9 DE OCTUBRE",
+      "sub": "El Plan B llega"
+     }
+    },
+    {
+     "texto": "Faltaba una cosa: una cápsula para subir a cada hombre por un agujero de poco más de medio metro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MEDIO METRO",
+      "sub": "De ancho"
+     }
+    },
+    {
+     "texto": "La Armada de Chile la construyó, con ayuda de la NASA. La pintaron con los colores de la bandera y la llamaron Fénix.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Fénix 2 capsule",
+       "Fenix capsule Chile"
+      ]
+     }
+    },
+    {
+     "texto": "La probaron varias veces, subiendo y bajando vacía, antes de arriesgar la vida de un solo hombre.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "PRUEBAS",
+      "sub": "Fénix 2"
+     }
+    },
+    {
+     "texto": "Medía unos cuatro metros de largo, y tenía oxígeno, un arnés y comunicación con la superficie.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=XTnTiHT5jn0",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "Fenix capsule"
+      ]
+     }
+    },
+    {
+     "texto": "La noche del doce de octubre, cientos de millones de personas miraban por televisión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chilean miners rescue night",
+       "Campamento Esperanza night"
+      ]
+     }
+    },
+    {
+     "texto": "Primero bajó un rescatista. Después, la cápsula empezó a subir, con el primer minero adentro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "12 DE OCTUBRE",
+      "sub": "Comienza el rescate"
+     }
+    },
+    {
+     "texto": "Antes de subir, cada minero se ponía un traje especial, lentes oscuros y un cinturón que medía su corazón.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Fenix capsule rescue miner",
+       "Chilean miner rescue suit"
+      ]
+     }
+    },
+    {
+     "texto": "Unos quince minutos de subida, girando despacio dentro de la roca.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "15 MINUTOS",
+      "sub": "De subida"
+     }
+    },
+    {
+     "texto": "Pasada la medianoche, ya trece de octubre, salió Florencio Ávalos. Lo esperaban su esposa y su hijo, que no paraba de llorar.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=8q2vx9KPJA8",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "Chilean miners rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Uno tras otro fueron saliendo. Mario Sepúlveda salió gritando, y le regaló al presidente piedras de la mina.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=zCUGUFN-NQE",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Chilean miners rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Afuera, cada vez que alguien salía, miles de personas gritaban: ¡Chi, chi, chi, le, le, le!",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chile flag celebration miners",
+       "Campamento Esperanza"
+      ]
+     }
+    },
+    {
+     "texto": "Salían con lentes oscuros, para cuidar sus ojos después de tantos días sin ver el sol.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chilean miner sunglasses rescue",
+       "Chilean miners rescued"
+      ]
+     }
+    },
+    {
+     "texto": "El último fue Luis Urzúa, el jefe de turno, como el capitán que es el último en dejar el barco.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Luis Urzúa rescate",
+       "Luis Urzua Pinera"
+      ]
+     }
+    },
+    {
+     "texto": "Era la noche del trece de octubre. Habían pasado sesenta y nueve días.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "69 DÍAS",
+      "sub": "Bajo tierra"
+     }
+    },
+    {
+     "texto": "El rescate completo tomó casi veintidós horas. Y el último en salir fue Manuel González, el rescatista que había bajado primero.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Manuel González rescatista",
+       "Chilean miners rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Los treinta y tres salieron vivos. Nunca nadie había sobrevivido tanto tiempo atrapado bajo tierra.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=4jop1xUiznM",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Chilean miners rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Su historia se contó en libros y en una película: Los treinta y tres.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Los 33 película",
+       "The 33 film"
+      ]
+     }
+    },
+    {
+     "texto": "La mina San José quedó cerrada para siempre. Y el papel con letras rojas se volvió parte de la historia de Chile.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mina San José memorial",
+       "San Jose mine Chile"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú habrías aguantado sesenta y nueve días bajo tierra? Cuéntanos en los comentarios. Y suscríbete a Ridmer para más historias como esta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chilean miners rescue",
+       "Copiapó miners"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "largo1t",
+   "tipo": "tiktok",
+   "encargo": "largo1",
+   "hora_youtube": "18:00",
+   "articulo": "Accidente de la mina San José (Los 33, Chile, 2010)",
+   "fuente": "https://es.wikipedia.org/wiki/Accidente_de_la_mina_San_Jos%C3%A9",
+   "titulo_video": " ",
+   "titulo_youtube": "33 hombres atrapados a 700 METROS… con comida para 2 días 😱",
+   "titulos_opciones": [
+    "33 hombres atrapados a 700 METROS… con comida para 2 días 😱",
+    "Comían 2 cucharadas de atún cada 48 horas… durante 17 días",
+    "“Estamos bien en el refugio los 33”: la historia completa",
+    "69 DÍAS bajo tierra: cómo sacaron vivos a los 33 mineros de Chile",
+    "Nadie sabía si estaban vivos… hasta que subió una broca con un papel",
+    "El rescate que vieron millones: la cápsula Fénix, paso a paso",
+    "Los mapas no servían, la salida estaba tapada… y aun así salieron TODOS",
+    "¿Cómo sobrevivieron 33 mineros 69 días bajo tierra?"
+   ],
+   "descripcion_youtube": "33 mineros atrapados a 700 metros con comida para 2 días. Video completo en YouTube: Ridmer.\n#historiasreales #supervivencia #chile #ridmer",
+   "etiquetas": [
+    "Los 33",
+    "mineros",
+    "Chile",
+    "Ridmer"
+   ],
+   "musica": "epico",
+   "miniatura": {
+    "texto": "69 DÍAS BAJO TIERRA"
+   },
+   "gancho": 2,
+   "segmentos": [
+    {
+     "texto": "Treinta y tres hombres. Setecientos metros bajo tierra. Y comida para solo dos días.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "5 DE AGOSTO DE 2010",
+      "sub": "Mina San José · Chile"
+     }
+    },
+    {
+     "texto": "Durante diecisiete días nadie supo si estaban vivos. Esta es la historia de los treinta y tres mineros de Chile, paso a paso.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=08DqOt_BO-0",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "Chilean miners rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Mina San José, desierto de Atacama, Chile. Un turno de treinta y tres hombres trabaja en lo más profundo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "San José mine Copiapó"
+      ]
+     }
+    },
+    {
+     "texto": "De pronto, un estruendo. Un bloque de roca gigantesco se desprende dentro de la montaña.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DERRUMBE",
+      "sub": "Mina San José"
+     }
+    },
+    {
+     "texto": "Una nube de polvo llena los túneles. Cuando por fin pueden ver, la salida está tapada por una pared de roca.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SIN SALIDA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Intentan subir por una chimenea de ventilación. La escalera está incompleta. Dos días después, otro derrumbe la cierra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "mine ventilation shaft"
+      ]
+     }
+    },
+    {
+     "texto": "Se refugian a setecientos metros de profundidad, con comida para solo dos días.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "700 METROS",
+      "sub": "Bajo tierra"
+     }
+    },
+    {
+     "texto": "El jefe de turno, Luis Urzúa, decide racionarla: dos cucharadas de atún cada dos días, por hombre.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Luis Urzúa",
+      "sub": "Jefe de turno · 54 años",
+      "buscar": [
+       "Luis Urzúa minero"
+      ]
+     }
+    },
+    {
+     "texto": "El calor pasa de treinta grados. Beben el agua de los tanques de las máquinas, con sabor a aceite.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "+30 °C",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Arriba, las familias acampan en el desierto. Las máquinas perforan a ciegas, buscándolos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Campamento Esperanza"
+      ]
+     }
+    },
+    {
+     "texto": "Abajo escuchan las brocas acercarse… y alejarse otra vez.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "17 DÍAS",
+      "sub": "Sin contacto"
+     }
+    },
+    {
+     "texto": "Hasta que el día diecisiete, una sonda rompe la roca, junto a ellos. Los mineros le amarran unos papeles.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=08DqOt_BO-0",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "drilling rig"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué decían esos papeles? ¿Y cómo sacaron a treinta y tres hombres de setecientos metros de roca?",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "¿QUÉ DECÍAN?",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "¿Qué pasó después? Lo que viene te va a dejar sin palabras. Mira el video completo en YouTube, en el canal Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chilean miners rescue"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "15:30",
+   "titulo_youtube": "Este pueblo arde bajo tierra desde 1962… y nadie lo puede apagar",
+   "texto_foto": "Este pueblo arde bajo tierra desde 1962… y nadie lo puede apagar 😱\n\nCentralia, Pensilvania, era un pueblo de mineros de carbón. En mayo de 1962 quemaron basura en el hoyo de una vieja mina. El fuego bajó por la tierra y encendió una veta de carbón… y nunca se apagó.\n\nCon los años, el humo empezó a salir por las grietas de las calles. En 1979, el dueño de una gasolinera midió su tanque: la gasolina estaba a casi 78 grados. En 1981, la tierra se abrió en un patio bajo los pies de Todd Domboski, un niño de 12 años. Quedó colgando de unas raíces sobre un hoyo lleno de humo tóxico, hasta que su primo lo sacó.\n\nEl gobierno pagó para que la gente se fuera y las casas fueron demolidas. En 2002 el pueblo perdió hasta su código postal. Hoy viven ahí solo 5 personas… y el fuego podría seguir ardiendo 250 años más.\n\n¿Tú te quedarías a vivir en Centralia?\n#HistoriasReales #DatosCuriosos #Misterio"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "20:00",
+   "titulo_youtube": "Nueve mineros atrapados, el agua subía… y se ataron con una cuerda",
+   "texto_foto": "Nueve mineros atrapados bajo tierra… y el agua subía 😱\n\nPensilvania, 24 de julio de 2002. Dieciocho mineros trabajaban de noche en la mina de carbón Quecreek. De pronto rompieron la pared de una mina vieja y abandonada que estaba llena de agua: los mapas estaban equivocados. Millones de litros entraron de golpe.\n\nNueve lograron escapar. Los otros nueve quedaron atrapados a unos 70 metros de profundidad. Arriba, en una granja, perforaron un hoyo pequeño y les mandaron aire caliente a presión, que frenó el agua. Abajo, alguien golpeó el tubo nueve veces: estaban todos vivos.\n\nCon frío y sin saber si saldrían, se ataron con una cuerda para que, si morían, los encontraran juntos, y escribieron cartas de despedida. Después de 77 horas, una cápsula amarilla bajó por el pozo y los subió uno por uno. Salieron los nueve con vida.\n\n¿Tú habrías aguantado 77 horas ahí abajo?\n#HistoriasReales #Supervivencia #Rescate"
+  },
+  {
+   "eid": "res1",
+   "tipo": "fb",
+   "omitir": true
+  }
+ ]
+}
