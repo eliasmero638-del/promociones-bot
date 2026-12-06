@@ -1,0 +1,426 @@
+{
+ "eid": "fb1s",
+ "hook_fin": 3.61,
+ "duracion_voz": 36.425,
+ "segmentos": [
+  {
+   "texto": "Ochenta minutos bajo el hielo… y vivió.",
+   "t0": 0.0,
+   "img": "esc_00.jpg",
+   "escena": {
+    "tipo": "fecha",
+    "texto": "1999",
+    "sub": "Narvik · Noruega"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Noruega, mil novecientos noventa y nueve. La médica Anna Bågenholm cayó esquiando en un arroyo congelado.",
+   "t0": 3.61,
+   "img": "v_01.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=_ubC729lpQE",
+    "desde": 20,
+    "dur": 6,
+    "buscar_video": [
+     "frozen waterfall"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El hielo se rompió y quedó atrapada debajo. Solo sus esquís quedaron afuera.",
+   "t0": 11.82,
+   "img": "esc_02.jpg",
+   "escena": {
+    "tipo": "fecha",
+    "texto": "80 MINUTOS",
+    "sub": "bajo el hielo"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "La sacaron sin pulso. Su cuerpo estaba a trece coma siete grados.",
+   "t0": 18.34,
+   "img": "v_03.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=gi-unkXYU2A",
+    "desde": 40,
+    "dur": 6,
+    "buscar_video": [
+     "ice water"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Los médicos le calentaron la sangre con una máquina durante horas.",
+   "t0": 24.95,
+   "img": "esc_04.jpg",
+   "escena": {
+    "tipo": "fecha",
+    "texto": "13,7 °C",
+    "sub": "temperatura de su cuerpo"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y su corazón volvió a latir. Hoy es radióloga. Sígueme en Ridmer para más.",
+   "t0": 31.18,
+   "img": "esc_05.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Tromsø hospital",
+     "Anna Bågenholm"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  }
+ ],
+ "palabras": [
+  [
+   0.08,
+   0.54,
+   "80"
+  ],
+  [
+   0.54,
+   1.28,
+   "minutos"
+  ],
+  [
+   1.28,
+   1.74,
+   "bajo"
+  ],
+  [
+   1.74,
+   1.92,
+   "el"
+  ],
+  [
+   1.92,
+   2.38,
+   "hielo"
+  ],
+  [
+   3.28,
+   3.61,
+   "y"
+  ],
+  [
+   3.69,
+   4.61,
+   "noruega"
+  ],
+  [
+   5.25,
+   5.95,
+   "1999"
+  ],
+  [
+   7.01,
+   7.51,
+   "la"
+  ],
+  [
+   7.51,
+   7.97,
+   "médica"
+  ],
+  [
+   7.97,
+   8.43,
+   "anna"
+  ],
+  [
+   8.43,
+   9.11,
+   "bogenholm"
+  ],
+  [
+   9.11,
+   9.69,
+   "cayó"
+  ],
+  [
+   9.69,
+   10.17,
+   "esqueando"
+  ],
+  [
+   10.17,
+   10.37,
+   "en"
+  ],
+  [
+   10.37,
+   10.51,
+   "un"
+  ],
+  [
+   10.51,
+   10.93,
+   "arroyo"
+  ],
+  [
+   10.93,
+   11.55,
+   "congelado"
+  ],
+  [
+   12.07,
+   12.59,
+   "el"
+  ],
+  [
+   12.59,
+   12.87,
+   "hielo"
+  ],
+  [
+   12.87,
+   12.99,
+   "se"
+  ],
+  [
+   12.99,
+   13.41,
+   "rompió"
+  ],
+  [
+   13.41,
+   13.87,
+   "y"
+  ],
+  [
+   13.87,
+   14.11,
+   "quedó"
+  ],
+  [
+   14.11,
+   14.67,
+   "atrapada"
+  ],
+  [
+   14.67,
+   15.09,
+   "debajo"
+  ],
+  [
+   15.09,
+   16.35,
+   "sólo"
+  ],
+  [
+   16.35,
+   16.63,
+   "sus"
+  ],
+  [
+   16.63,
+   17.05,
+   "esquís"
+  ],
+  [
+   17.05,
+   17.55,
+   "quedaron"
+  ],
+  [
+   17.55,
+   17.99,
+   "afuera"
+  ],
+  [
+   18.59,
+   19.13,
+   "la"
+  ],
+  [
+   19.13,
+   19.55,
+   "sacaron"
+  ],
+  [
+   19.55,
+   19.77,
+   "sin"
+  ],
+  [
+   19.77,
+   20.25,
+   "pulso"
+  ],
+  [
+   20.25,
+   21.13,
+   "su"
+  ],
+  [
+   21.13,
+   21.43,
+   "cuerpo"
+  ],
+  [
+   21.43,
+   21.77,
+   "estaba"
+  ],
+  [
+   21.77,
+   22.01,
+   "a"
+  ],
+  [
+   22.01,
+   22.33,
+   "13"
+  ],
+  [
+   22.33,
+   23.03,
+   ",7"
+  ],
+  [
+   23.03,
+   23.79,
+   "grados"
+  ],
+  [
+   23.79,
+   24.55,
+   "los"
+  ],
+  [
+   24.55,
+   24.93,
+   "médicos"
+  ],
+  [
+   24.93,
+   25.09,
+   "le"
+  ],
+  [
+   25.09,
+   25.63,
+   "calentaron"
+  ],
+  [
+   25.63,
+   25.77,
+   "la"
+  ],
+  [
+   25.77,
+   26.05,
+   "sangre"
+  ],
+  [
+   26.05,
+   26.29,
+   "con"
+  ],
+  [
+   26.29,
+   26.45,
+   "una"
+  ],
+  [
+   26.45,
+   26.77,
+   "máquina"
+  ],
+  [
+   26.77,
+   27.13,
+   "durante"
+  ],
+  [
+   27.13,
+   27.63,
+   "horas"
+  ],
+  [
+   27.63,
+   28.77,
+   "y"
+  ],
+  [
+   28.77,
+   28.89,
+   "su"
+  ],
+  [
+   28.89,
+   29.23,
+   "corazón"
+  ],
+  [
+   29.23,
+   30.15,
+   "volvió"
+  ],
+  [
+   30.15,
+   30.25,
+   "a"
+  ],
+  [
+   30.25,
+   30.75,
+   "latir"
+  ],
+  [
+   31.43,
+   32.01,
+   "hoy"
+  ],
+  [
+   32.01,
+   32.67,
+   "es"
+  ],
+  [
+   32.67,
+   33.73,
+   "radióloga"
+  ],
+  [
+   33.73,
+   34.77,
+   "sígueme"
+  ],
+  [
+   34.77,
+   34.95,
+   "en"
+  ],
+  [
+   34.95,
+   35.19,
+   "ritmer"
+  ],
+  [
+   35.19,
+   35.45,
+   "para"
+  ],
+  [
+   35.45,
+   35.69,
+   "más"
+  ]
+ ]
+}

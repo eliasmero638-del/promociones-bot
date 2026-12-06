@@ -1,0 +1,901 @@
+{
+ "eid": "fb2",
+ "hook_fin": 3.97,
+ "duracion_voz": 63.703,
+ "segmentos": [
+  {
+   "texto": "Intentó dispararle a un ovni… y sus armas se apagaron.",
+   "t0": 0.0,
+   "img": "esc_00.jpg",
+   "escena": {
+    "tipo": "fecha",
+    "texto": "1976",
+    "sub": "Teherán · Irán"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Teherán, septiembre de mil novecientos setenta y seis.",
+   "t0": 3.97,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=RAJbHueiX3w",
+    "desde": 15,
+    "dur": 6,
+    "buscar_video": [
+     "Tehran night city lights",
+     "night sky light"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Varias personas llamaron al aeropuerto: había una luz brillante sobre la ciudad.",
+   "t0": 8.04,
+   "img": "esc_02.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Mehrabad airport 1970s",
+     "Tehran 1970s"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "A la una y media despegó un caza F-4. Al acercarse, sus instrumentos y la radio murieron.",
+   "t0": 13.13,
+   "img": "esc_03.jpg",
+   "escena": {
+    "tipo": "fecha",
+    "texto": "1:30 A. M.",
+    "sub": "Primer caza F-4"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Dio la vuelta… y todo volvió a funcionar.",
+   "t0": 21.0,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=S-0EA4Krozc",
+    "desde": 30,
+    "dur": 6,
+    "buscar_video": [
+     "F-4 Phantom takeoff",
+     "F-4 Phantom"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Diez minutos después salió otro caza, con el mayor Parviz Jafari.",
+   "t0": 24.46,
+   "img": "esc_05.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Parviz Jafari",
+     "Parviz Jafari pilot"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Su radar lo detectó: enorme, con luces rojas, verdes, naranjas y azules.",
+   "t0": 29.24,
+   "img": "esc_06.jpg",
+   "escena": {
+    "tipo": "fecha",
+    "texto": "50 KM",
+    "sub": "contacto de radar"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Entonces un objeto redondo salió de la luz… y fue directo hacia él.",
+   "t0": 35.88,
+   "img": "v_07.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=96lo1zaOSL0",
+    "desde": 40,
+    "dur": 6,
+    "buscar_video": [
+     "F-4 Phantom night",
+     "jet night flight"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Jafari quiso disparar un misil, pero el panel de armas se apagó, y también la radio.",
+   "t0": 41.04,
+   "img": "esc_08.jpg",
+   "escena": {
+    "tipo": "fecha",
+    "texto": "AIM-9",
+    "sub": "el misil que nunca salió"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El objeto lo siguió unos segundos… y volvió a la luz grande.",
+   "t0": 47.16,
+   "img": "v_09.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=m_eoMSI1KNU",
+    "desde": 60,
+    "dur": 6,
+    "buscar_video": [
+     "UFO lights night sky",
+     "bright light sky"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El informe llegó a la Casa Blanca. Unos dicen que fue Júpiter; otros, que no tiene explicación.",
+   "t0": 51.28,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "1976 Tehran UFO incident DIA report",
+     "Defense Intelligence Agency report 1976"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "¿Tú qué crees que vieron? Comparte esta historia y sigue a Ridmer.",
+   "t0": 58.14,
+   "img": "esc_11.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "F-4 Phantom Iran",
+     "F-4 Phantom II"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  }
+ ],
+ "palabras": [
+  [
+   0.08,
+   0.8,
+   "Intentó"
+  ],
+  [
+   0.8,
+   1.44,
+   "dispararle"
+  ],
+  [
+   1.44,
+   1.54,
+   "a"
+  ],
+  [
+   1.54,
+   1.68,
+   "un"
+  ],
+  [
+   1.68,
+   2.0,
+   "ovni"
+  ],
+  [
+   2.0,
+   2.96,
+   "y"
+  ],
+  [
+   2.96,
+   3.14,
+   "sus"
+  ],
+  [
+   3.14,
+   3.48,
+   "armas"
+  ],
+  [
+   3.48,
+   3.97,
+   "se"
+  ],
+  [
+   4.05,
+   4.39,
+   "Te"
+  ],
+  [
+   4.39,
+   4.63,
+   "eran,"
+  ],
+  [
+   5.17,
+   5.81,
+   "septiembre"
+  ],
+  [
+   5.81,
+   5.95,
+   "de"
+  ],
+  [
+   5.95,
+   7.15,
+   "1976."
+  ],
+  [
+   8.29,
+   8.73,
+   "Varias"
+  ],
+  [
+   8.73,
+   9.05,
+   "personas"
+  ],
+  [
+   9.05,
+   9.57,
+   "llamaron"
+  ],
+  [
+   9.57,
+   9.75,
+   "al"
+  ],
+  [
+   9.75,
+   10.25,
+   "aeropuerto."
+  ],
+  [
+   10.89,
+   11.21,
+   "Había"
+  ],
+  [
+   11.21,
+   11.43,
+   "una"
+  ],
+  [
+   11.43,
+   11.69,
+   "luz"
+  ],
+  [
+   11.69,
+   12.37,
+   "brillante"
+  ],
+  [
+   12.37,
+   12.69,
+   "sobre"
+  ],
+  [
+   12.69,
+   12.85,
+   "la"
+  ],
+  [
+   12.85,
+   13.11,
+   "ciudad."
+  ],
+  [
+   13.11,
+   14.05,
+   "A"
+  ],
+  [
+   14.05,
+   14.17,
+   "la"
+  ],
+  [
+   14.17,
+   14.39,
+   "una"
+  ],
+  [
+   14.39,
+   14.55,
+   "y"
+  ],
+  [
+   14.55,
+   14.79,
+   "media"
+  ],
+  [
+   14.79,
+   15.41,
+   "despegó"
+  ],
+  [
+   15.41,
+   15.51,
+   "un"
+  ],
+  [
+   15.51,
+   15.79,
+   "casa"
+  ],
+  [
+   15.79,
+   16.63,
+   "F4."
+  ],
+  [
+   17.31,
+   17.55,
+   "Al"
+  ],
+  [
+   17.55,
+   18.09,
+   "acercarse,"
+  ],
+  [
+   18.47,
+   18.57,
+   "sus"
+  ],
+  [
+   18.57,
+   19.35,
+   "instrumentos"
+  ],
+  [
+   19.35,
+   19.47,
+   "y"
+  ],
+  [
+   19.47,
+   19.59,
+   "la"
+  ],
+  [
+   19.59,
+   19.89,
+   "radio"
+  ],
+  [
+   19.89,
+   20.49,
+   "murieron."
+  ],
+  [
+   21.25,
+   21.45,
+   "Dio"
+  ],
+  [
+   21.45,
+   21.59,
+   "la"
+  ],
+  [
+   21.59,
+   21.87,
+   "vuelta"
+  ],
+  [
+   21.87,
+   22.41,
+   "y"
+  ],
+  [
+   22.41,
+   22.67,
+   "todo"
+  ],
+  [
+   22.67,
+   23.23,
+   "volvió"
+  ],
+  [
+   23.23,
+   23.31,
+   "a"
+  ],
+  [
+   23.31,
+   23.87,
+   "funcionar."
+  ],
+  [
+   24.71,
+   25.07,
+   "10"
+  ],
+  [
+   25.07,
+   25.39,
+   "minutos"
+  ],
+  [
+   25.39,
+   25.81,
+   "después"
+  ],
+  [
+   25.81,
+   26.27,
+   "salió"
+  ],
+  [
+   26.27,
+   26.61,
+   "otro"
+  ],
+  [
+   26.61,
+   26.97,
+   "casa"
+  ],
+  [
+   26.97,
+   27.53,
+   "con"
+  ],
+  [
+   27.53,
+   27.65,
+   "el"
+  ],
+  [
+   27.65,
+   27.91,
+   "mayor"
+  ],
+  [
+   27.91,
+   28.55,
+   "parviz"
+  ],
+  [
+   28.55,
+   29.01,
+   "Haferi."
+  ],
+  [
+   29.49,
+   29.69,
+   "Su"
+  ],
+  [
+   29.69,
+   29.89,
+   "radar"
+  ],
+  [
+   29.89,
+   30.13,
+   "lo"
+  ],
+  [
+   30.13,
+   30.53,
+   "detectó"
+  ],
+  [
+   30.53,
+   31.43,
+   "enorme,"
+  ],
+  [
+   31.99,
+   32.17,
+   "con"
+  ],
+  [
+   32.17,
+   32.41,
+   "luces"
+  ],
+  [
+   32.41,
+   32.95,
+   "rojas,"
+  ],
+  [
+   33.47,
+   33.93,
+   "verdes,"
+  ],
+  [
+   34.23,
+   34.73,
+   "naranjas"
+  ],
+  [
+   34.73,
+   34.99,
+   "y"
+  ],
+  [
+   34.99,
+   35.33,
+   "azules."
+  ],
+  [
+   36.13,
+   36.59,
+   "Entonces"
+  ],
+  [
+   36.59,
+   37.17,
+   "un"
+  ],
+  [
+   37.17,
+   37.49,
+   "objeto"
+  ],
+  [
+   37.49,
+   37.97,
+   "redondo"
+  ],
+  [
+   37.97,
+   38.43,
+   "salió"
+  ],
+  [
+   38.43,
+   38.53,
+   "de"
+  ],
+  [
+   38.53,
+   38.65,
+   "la"
+  ],
+  [
+   38.65,
+   38.91,
+   "luz"
+  ],
+  [
+   38.91,
+   39.51,
+   "y"
+  ],
+  [
+   39.51,
+   39.77,
+   "fue"
+  ],
+  [
+   39.77,
+   40.31,
+   "directo"
+  ],
+  [
+   40.31,
+   40.47,
+   "hacia"
+  ],
+  [
+   40.47,
+   40.73,
+   "él."
+  ],
+  [
+   41.29,
+   41.91,
+   "Haferi"
+  ],
+  [
+   41.91,
+   42.09,
+   "quiso"
+  ],
+  [
+   42.09,
+   42.55,
+   "disparar"
+  ],
+  [
+   42.55,
+   42.67,
+   "un"
+  ],
+  [
+   42.67,
+   43.01,
+   "misil,"
+  ],
+  [
+   43.55,
+   43.69,
+   "pero"
+  ],
+  [
+   43.69,
+   43.79,
+   "el"
+  ],
+  [
+   43.79,
+   44.03,
+   "panel"
+  ],
+  [
+   44.03,
+   44.25,
+   "de"
+  ],
+  [
+   44.25,
+   44.49,
+   "armas"
+  ],
+  [
+   44.49,
+   44.85,
+   "se"
+  ],
+  [
+   44.85,
+   45.23,
+   "apagó"
+  ],
+  [
+   45.23,
+   45.81,
+   "y"
+  ],
+  [
+   45.81,
+   46.17,
+   "también"
+  ],
+  [
+   46.17,
+   46.33,
+   "la"
+  ],
+  [
+   46.33,
+   46.59,
+   "radio."
+  ],
+  [
+   47.41,
+   47.55,
+   "El"
+  ],
+  [
+   47.55,
+   47.81,
+   "objeto"
+  ],
+  [
+   47.81,
+   48.01,
+   "lo"
+  ],
+  [
+   48.01,
+   48.35,
+   "siguió"
+  ],
+  [
+   48.35,
+   48.51,
+   "unos"
+  ],
+  [
+   48.51,
+   48.93,
+   "segundos"
+  ],
+  [
+   48.93,
+   49.61,
+   "y"
+  ],
+  [
+   49.61,
+   50.03,
+   "volvió"
+  ],
+  [
+   50.03,
+   50.13,
+   "a"
+  ],
+  [
+   50.13,
+   50.21,
+   "la"
+  ],
+  [
+   50.21,
+   50.41,
+   "luz"
+  ],
+  [
+   50.41,
+   50.71,
+   "grande."
+  ],
+  [
+   51.53,
+   51.65,
+   "El"
+  ],
+  [
+   51.65,
+   52.05,
+   "informe"
+  ],
+  [
+   52.05,
+   52.23,
+   "llegó"
+  ],
+  [
+   52.23,
+   52.39,
+   "a"
+  ],
+  [
+   52.39,
+   52.45,
+   "la"
+  ],
+  [
+   52.45,
+   52.63,
+   "Casa"
+  ],
+  [
+   52.63,
+   52.97,
+   "Blanca."
+  ],
+  [
+   53.65,
+   53.91,
+   "Unos"
+  ],
+  [
+   53.91,
+   54.11,
+   "dicen"
+  ],
+  [
+   54.11,
+   54.27,
+   "que"
+  ],
+  [
+   54.27,
+   54.41,
+   "fue"
+  ],
+  [
+   54.41,
+   54.77,
+   "Júpiter,"
+  ],
+  [
+   55.39,
+   55.69,
+   "otros"
+  ],
+  [
+   55.69,
+   56.17,
+   "que"
+  ],
+  [
+   56.17,
+   56.43,
+   "no"
+  ],
+  [
+   56.43,
+   56.75,
+   "tiene"
+  ],
+  [
+   56.75,
+   57.41,
+   "explicación."
+  ],
+  [
+   58.39,
+   58.55,
+   "¿Tú"
+  ],
+  [
+   58.55,
+   58.79,
+   "qué"
+  ],
+  [
+   58.79,
+   59.15,
+   "crees"
+  ],
+  [
+   59.15,
+   59.27,
+   "que"
+  ],
+  [
+   59.27,
+   59.57,
+   "vieron?"
+  ],
+  [
+   60.35,
+   60.69,
+   "Comparte"
+  ],
+  [
+   60.69,
+   60.95,
+   "esta"
+  ],
+  [
+   60.95,
+   61.35,
+   "historia"
+  ],
+  [
+   61.35,
+   61.85,
+   "y"
+  ],
+  [
+   61.85,
+   62.19,
+   "sigue"
+  ],
+  [
+   62.19,
+   62.51,
+   "a"
+  ],
+  [
+   62.51,
+   62.83,
+   "Ritmer."
+  ]
+ ]
+}

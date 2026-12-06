@@ -1,0 +1,911 @@
+{
+ "eid": "fb3",
+ "hook_fin": 3.95,
+ "duracion_voz": 62.835,
+ "segmentos": [
+  {
+   "texto": "Un cohete de Estados Unidos cayó en el desierto de México.",
+   "t0": 0.0,
+   "img": "esc_00.jpg",
+   "escena": {
+    "tipo": "fecha",
+    "texto": "1970",
+    "sub": "Mapimí · Durango"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Julio de mil novecientos setenta. Desde Utah despegó un cohete de pruebas: el Athena.",
+   "t0": 3.95,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=NddwGikGnEA",
+    "desde": 20,
+    "dur": 6,
+    "buscar_video": [
+     "rocket launch night 1970",
+     "missile launch"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Su destino era el campo de misiles de White Sands, en Nuevo México.",
+   "t0": 10.57,
+   "img": "esc_02.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "White Sands Missile Range",
+     "Athena rocket"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Pero la última etapa se encendió antes de tiempo… y lo mandó cientos de kilómetros más lejos.",
+   "t0": 15.0,
+   "img": "esc_03.jpg",
+   "escena": {
+    "tipo": "fecha",
+    "texto": "+400 MILLAS",
+    "sub": "fuera de rumbo"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Los radares lo perdieron. Cayó en el desierto de Mapimí, entre Durango y Chihuahua.",
+   "t0": 22.38,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=RJypgSEQDGI",
+    "desde": 30,
+    "dur": 6,
+    "buscar_video": [
+     "Mapimi desert",
+     "Chihuahuan desert"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y llevaba dos pequeñas cápsulas de cobalto radiactivo.",
+   "t0": 28.56,
+   "img": "esc_05.jpg",
+   "escena": {
+    "tipo": "fecha",
+    "texto": "COBALTO 57",
+    "sub": "material radiactivo"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Lo buscaron desde el aire. Un avión especial tardó tres días en detectar la radiación.",
+   "t0": 32.7,
+   "img": "esc_06.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Mapimi Biosphere Reserve",
+     "Zona del Silencio Durango"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Encontraron un cráter pequeño, pedazos de metal… y arena contaminada.",
+   "t0": 38.58,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=dfURFkqTcJ4",
+    "desde": 45,
+    "dur": 6,
+    "buscar_video": [
+     "Zona del Silencio",
+     "desert crater"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Estados Unidos mandó un tren hasta el desierto para llevarse la tierra.",
+   "t0": 44.14,
+   "img": "esc_08.jpg",
+   "escena": {
+    "tipo": "fecha",
+    "texto": "60 TAMBORES",
+    "sub": "de tierra contaminada"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Después nació la leyenda: que ahí no funcionan los radios ni las brújulas.",
+   "t0": 48.68,
+   "img": "v_09.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=Gm75nzxQUr0",
+    "desde": 60,
+    "dur": 6,
+    "buscar_video": [
+     "Zona del Silencio Durango",
+     "Mapimi desert"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Los científicos de la reserva dicen que a ellos nunca les falló nada.",
+   "t0": 54.36,
+   "img": "esc_10.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Zona del Silencio Durango",
+     "Mapimi Biosphere Reserve"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "¿Tú irías? Comparte esta historia y sigue a Ridmer.",
+   "t0": 59.74,
+   "img": "esc_11.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Zona del Silencio monumento",
+     "Mapimi desert"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  }
+ ],
+ "palabras": [
+  [
+   0.08,
+   0.48,
+   "Un"
+  ],
+  [
+   0.48,
+   0.94,
+   "cohete"
+  ],
+  [
+   0.94,
+   1.12,
+   "de"
+  ],
+  [
+   1.12,
+   1.42,
+   "Estados"
+  ],
+  [
+   1.42,
+   1.96,
+   "Unidos"
+  ],
+  [
+   1.96,
+   3.02,
+   "cayó"
+  ],
+  [
+   3.02,
+   3.16,
+   "en"
+  ],
+  [
+   3.16,
+   3.28,
+   "el"
+  ],
+  [
+   3.28,
+   3.82,
+   "desierto"
+  ],
+  [
+   3.82,
+   3.95,
+   "de"
+  ],
+  [
+   4.03,
+   4.57,
+   "Julio"
+  ],
+  [
+   4.57,
+   4.65,
+   "de"
+  ],
+  [
+   4.65,
+   5.65,
+   "1970."
+  ],
+  [
+   6.85,
+   7.05,
+   "Desde"
+  ],
+  [
+   7.05,
+   7.45,
+   "Utah"
+  ],
+  [
+   7.45,
+   8.47,
+   "despegó"
+  ],
+  [
+   8.47,
+   8.55,
+   "un"
+  ],
+  [
+   8.55,
+   8.93,
+   "cohete"
+  ],
+  [
+   8.93,
+   9.05,
+   "de"
+  ],
+  [
+   9.05,
+   9.51,
+   "pruebas,"
+  ],
+  [
+   10.03,
+   10.13,
+   "el"
+  ],
+  [
+   10.13,
+   10.55,
+   "Atena."
+  ],
+  [
+   10.55,
+   11.35,
+   "Su"
+  ],
+  [
+   11.35,
+   11.81,
+   "destino"
+  ],
+  [
+   11.81,
+   12.03,
+   "era"
+  ],
+  [
+   12.03,
+   12.17,
+   "el"
+  ],
+  [
+   12.17,
+   12.37,
+   "campo"
+  ],
+  [
+   12.37,
+   12.55,
+   "de"
+  ],
+  [
+   12.55,
+   12.91,
+   "misiles"
+  ],
+  [
+   12.91,
+   13.07,
+   "de"
+  ],
+  [
+   13.07,
+   13.33,
+   "White"
+  ],
+  [
+   13.33,
+   13.71,
+   "Sands"
+  ],
+  [
+   13.71,
+   14.07,
+   "en"
+  ],
+  [
+   14.07,
+   14.29,
+   "Nuevo"
+  ],
+  [
+   14.29,
+   14.59,
+   "México."
+  ],
+  [
+   15.25,
+   15.81,
+   "Pero"
+  ],
+  [
+   15.81,
+   15.97,
+   "la"
+  ],
+  [
+   15.97,
+   16.33,
+   "última"
+  ],
+  [
+   16.33,
+   16.85,
+   "etapa"
+  ],
+  [
+   16.85,
+   17.13,
+   "se"
+  ],
+  [
+   17.13,
+   17.61,
+   "encendió"
+  ],
+  [
+   17.61,
+   18.05,
+   "antes"
+  ],
+  [
+   18.05,
+   18.23,
+   "de"
+  ],
+  [
+   18.23,
+   18.59,
+   "tiempo"
+  ],
+  [
+   18.59,
+   19.31,
+   "y"
+  ],
+  [
+   19.31,
+   19.41,
+   "lo"
+  ],
+  [
+   19.41,
+   19.69,
+   "mandó"
+  ],
+  [
+   19.69,
+   20.15,
+   "cientos"
+  ],
+  [
+   20.15,
+   20.39,
+   "de"
+  ],
+  [
+   20.39,
+   20.87,
+   "kilómetros"
+  ],
+  [
+   20.87,
+   21.35,
+   "más"
+  ],
+  [
+   21.35,
+   21.71,
+   "lejos."
+  ],
+  [
+   22.63,
+   22.91,
+   "Los"
+  ],
+  [
+   22.91,
+   23.45,
+   "radares"
+  ],
+  [
+   23.45,
+   23.59,
+   "lo"
+  ],
+  [
+   23.59,
+   23.99,
+   "perdieron."
+  ],
+  [
+   24.87,
+   25.11,
+   "Cayó"
+  ],
+  [
+   25.11,
+   25.23,
+   "en"
+  ],
+  [
+   25.23,
+   25.33,
+   "el"
+  ],
+  [
+   25.33,
+   25.77,
+   "desierto"
+  ],
+  [
+   25.77,
+   25.91,
+   "de"
+  ],
+  [
+   25.91,
+   26.35,
+   "Mapimí,"
+  ],
+  [
+   26.75,
+   27.07,
+   "entre"
+  ],
+  [
+   27.07,
+   27.51,
+   "Durango"
+  ],
+  [
+   27.51,
+   27.69,
+   "y"
+  ],
+  [
+   27.69,
+   28.25,
+   "Chihuahua,"
+  ],
+  [
+   28.81,
+   29.03,
+   "y"
+  ],
+  [
+   29.03,
+   29.35,
+   "llevaba"
+  ],
+  [
+   29.35,
+   29.69,
+   "dos"
+  ],
+  [
+   29.69,
+   30.37,
+   "pequeñas"
+  ],
+  [
+   30.37,
+   30.93,
+   "cápsulas"
+  ],
+  [
+   30.93,
+   31.17,
+   "de"
+  ],
+  [
+   31.17,
+   31.61,
+   "cobalto"
+  ],
+  [
+   31.61,
+   32.19,
+   "radioactivo."
+  ],
+  [
+   32.95,
+   33.11,
+   "Lo"
+  ],
+  [
+   33.11,
+   33.55,
+   "buscaron"
+  ],
+  [
+   33.55,
+   33.67,
+   "desde"
+  ],
+  [
+   33.67,
+   33.85,
+   "el"
+  ],
+  [
+   33.85,
+   33.99,
+   "aire."
+  ],
+  [
+   34.73,
+   34.89,
+   "Un"
+  ],
+  [
+   34.89,
+   35.07,
+   "avión"
+  ],
+  [
+   35.07,
+   35.39,
+   "especial"
+  ],
+  [
+   35.39,
+   35.93,
+   "tardó"
+  ],
+  [
+   35.93,
+   36.27,
+   "tres"
+  ],
+  [
+   36.27,
+   36.65,
+   "días"
+  ],
+  [
+   36.65,
+   36.85,
+   "en"
+  ],
+  [
+   36.85,
+   37.33,
+   "detectar"
+  ],
+  [
+   37.33,
+   37.47,
+   "la"
+  ],
+  [
+   37.47,
+   37.99,
+   "radiación."
+  ],
+  [
+   38.83,
+   39.47,
+   "Encontraron"
+  ],
+  [
+   39.47,
+   39.59,
+   "un"
+  ],
+  [
+   39.59,
+   39.85,
+   "cráter"
+  ],
+  [
+   39.85,
+   40.19,
+   "pequeño,"
+  ],
+  [
+   40.77,
+   41.15,
+   "pedazos"
+  ],
+  [
+   41.15,
+   41.31,
+   "de"
+  ],
+  [
+   41.31,
+   41.61,
+   "metal"
+  ],
+  [
+   41.61,
+   42.51,
+   "y"
+  ],
+  [
+   42.51,
+   42.79,
+   "arena"
+  ],
+  [
+   42.79,
+   43.59,
+   "contaminada."
+  ],
+  [
+   44.39,
+   44.97,
+   "Estados"
+  ],
+  [
+   44.97,
+   45.41,
+   "Unidos"
+  ],
+  [
+   45.41,
+   45.85,
+   "mandó"
+  ],
+  [
+   45.85,
+   46.01,
+   "un"
+  ],
+  [
+   46.01,
+   46.23,
+   "tren"
+  ],
+  [
+   46.23,
+   46.49,
+   "hasta"
+  ],
+  [
+   46.49,
+   46.61,
+   "el"
+  ],
+  [
+   46.61,
+   47.03,
+   "desierto"
+  ],
+  [
+   47.03,
+   47.27,
+   "para"
+  ],
+  [
+   47.27,
+   47.69,
+   "llevarse"
+  ],
+  [
+   47.69,
+   47.79,
+   "la"
+  ],
+  [
+   47.79,
+   48.05,
+   "tierra."
+  ],
+  [
+   48.93,
+   49.31,
+   "Después"
+  ],
+  [
+   49.31,
+   49.89,
+   "nació"
+  ],
+  [
+   49.89,
+   50.09,
+   "la"
+  ],
+  [
+   50.09,
+   50.47,
+   "leyenda,"
+  ],
+  [
+   51.09,
+   51.27,
+   "que"
+  ],
+  [
+   51.27,
+   51.47,
+   "ahí"
+  ],
+  [
+   51.47,
+   52.03,
+   "no"
+  ],
+  [
+   52.03,
+   52.47,
+   "funcionan"
+  ],
+  [
+   52.47,
+   52.61,
+   "los"
+  ],
+  [
+   52.61,
+   53.11,
+   "radios"
+  ],
+  [
+   53.11,
+   53.33,
+   "ni"
+  ],
+  [
+   53.33,
+   53.49,
+   "las"
+  ],
+  [
+   53.49,
+   53.85,
+   "brujulas."
+  ],
+  [
+   54.61,
+   54.85,
+   "Los"
+  ],
+  [
+   54.85,
+   55.33,
+   "científicos"
+  ],
+  [
+   55.33,
+   55.41,
+   "de"
+  ],
+  [
+   55.41,
+   55.49,
+   "la"
+  ],
+  [
+   55.49,
+   55.85,
+   "reserva"
+  ],
+  [
+   55.85,
+   56.03,
+   "dicen"
+  ],
+  [
+   56.03,
+   56.29,
+   "que"
+  ],
+  [
+   56.29,
+   56.75,
+   "a"
+  ],
+  [
+   56.75,
+   56.87,
+   "ellos"
+  ],
+  [
+   56.87,
+   57.19,
+   "nunca"
+  ],
+  [
+   57.19,
+   57.43,
+   "les"
+  ],
+  [
+   57.43,
+   57.63,
+   "falló"
+  ],
+  [
+   57.63,
+   57.89,
+   "nada."
+  ],
+  [
+   58.61,
+   58.83,
+   "¿Tú"
+  ],
+  [
+   58.83,
+   59.15,
+   "irías?"
+  ],
+  [
+   59.99,
+   60.33,
+   "Comparte"
+  ],
+  [
+   60.33,
+   60.51,
+   "esta"
+  ],
+  [
+   60.51,
+   60.83,
+   "historia"
+  ],
+  [
+   60.83,
+   61.35,
+   "y"
+  ],
+  [
+   61.35,
+   61.57,
+   "sigue"
+  ],
+  [
+   61.57,
+   61.71,
+   "a"
+  ],
+  [
+   61.71,
+   61.95,
+   "Ritmer."
+  ]
+ ]
+}

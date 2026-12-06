@@ -1,0 +1,440 @@
+{
+ "eid": "fb2s",
+ "hook_fin": 4.69,
+ "duracion_voz": 34.08,
+ "segmentos": [
+  {
+   "texto": "Quiso dispararle a un ovni… y sus armas se apagaron.",
+   "t0": 0.0,
+   "img": "esc_00.jpg",
+   "escena": {
+    "tipo": "fecha",
+    "texto": "1976",
+    "sub": "Teherán · Irán"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Teherán, mil novecientos setenta y seis. Una luz brillante flotaba sobre la ciudad.",
+   "t0": 4.69,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=RAJbHueiX3w",
+    "desde": 15,
+    "dur": 6,
+    "buscar_video": [
+     "Tehran night"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El primer caza que se acercó perdió todos sus instrumentos.",
+   "t0": 11.34,
+   "img": "esc_02.jpg",
+   "escena": {
+    "tipo": "fecha",
+    "texto": "1:30 A. M.",
+    "sub": "Primer caza F-4"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El segundo piloto vio salir un objeto redondo que fue directo hacia él.",
+   "t0": 15.42,
+   "img": "v_03.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=96lo1zaOSL0",
+    "desde": 40,
+    "dur": 6,
+    "buscar_video": [
+     "jet night"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Quiso disparar un misil… y el panel de armas se apagó.",
+   "t0": 20.22,
+   "img": "esc_04.jpg",
+   "escena": {
+    "tipo": "fecha",
+    "texto": "AIM-9",
+    "sub": "el misil que nunca salió"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El informe llegó hasta la Casa Blanca. Hasta hoy, nadie sabe qué fue. Sígueme en Ridmer para más.",
+   "t0": 24.82,
+   "img": "esc_05.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "F-4 Phantom II"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  }
+ ],
+ "palabras": [
+  [
+   0.08,
+   0.66,
+   "quiso"
+  ],
+  [
+   0.66,
+   1.4,
+   "dispararle"
+  ],
+  [
+   1.4,
+   1.78,
+   "a"
+  ],
+  [
+   1.78,
+   1.96,
+   "un"
+  ],
+  [
+   1.96,
+   2.46,
+   "ovni"
+  ],
+  [
+   2.46,
+   3.58,
+   "y"
+  ],
+  [
+   3.58,
+   3.78,
+   "sus"
+  ],
+  [
+   3.78,
+   4.18,
+   "armas"
+  ],
+  [
+   4.18,
+   4.69,
+   "se"
+  ],
+  [
+   4.77,
+   5.69,
+   "Teherán"
+  ],
+  [
+   6.43,
+   7.23,
+   "1976"
+  ],
+  [
+   8.45,
+   8.91,
+   "una"
+  ],
+  [
+   8.91,
+   9.13,
+   "luz"
+  ],
+  [
+   9.13,
+   9.59,
+   "brillante"
+  ],
+  [
+   9.59,
+   10.17,
+   "flotaba"
+  ],
+  [
+   10.17,
+   10.45,
+   "sobre"
+  ],
+  [
+   10.45,
+   10.61,
+   "la"
+  ],
+  [
+   10.61,
+   10.91,
+   "ciudad"
+  ],
+  [
+   11.59,
+   12.09,
+   "el"
+  ],
+  [
+   12.09,
+   12.33,
+   "primer"
+  ],
+  [
+   12.33,
+   12.67,
+   "casa"
+  ],
+  [
+   12.67,
+   12.85,
+   "que"
+  ],
+  [
+   12.85,
+   12.97,
+   "se"
+  ],
+  [
+   12.97,
+   13.37,
+   "acercó"
+  ],
+  [
+   13.37,
+   13.77,
+   "perdió"
+  ],
+  [
+   13.77,
+   14.07,
+   "todos"
+  ],
+  [
+   14.07,
+   14.35,
+   "sus"
+  ],
+  [
+   14.35,
+   15.15,
+   "instrumentos"
+  ],
+  [
+   15.67,
+   16.17,
+   "el"
+  ],
+  [
+   16.17,
+   16.43,
+   "segundo"
+  ],
+  [
+   16.43,
+   16.85,
+   "piloto"
+  ],
+  [
+   16.85,
+   17.09,
+   "vio"
+  ],
+  [
+   17.09,
+   17.33,
+   "salir"
+  ],
+  [
+   17.33,
+   17.55,
+   "un"
+  ],
+  [
+   17.55,
+   17.83,
+   "objeto"
+  ],
+  [
+   17.83,
+   18.31,
+   "redondo"
+  ],
+  [
+   18.31,
+   18.51,
+   "que"
+  ],
+  [
+   18.51,
+   18.67,
+   "fue"
+  ],
+  [
+   18.67,
+   19.29,
+   "directo"
+  ],
+  [
+   19.29,
+   19.51,
+   "hacia"
+  ],
+  [
+   19.51,
+   19.89,
+   "él"
+  ],
+  [
+   20.47,
+   20.97,
+   "quiso"
+  ],
+  [
+   20.97,
+   21.43,
+   "disparar"
+  ],
+  [
+   21.43,
+   21.53,
+   "un"
+  ],
+  [
+   21.53,
+   21.91,
+   "misil"
+  ],
+  [
+   21.91,
+   22.71,
+   "y"
+  ],
+  [
+   22.71,
+   22.83,
+   "el"
+  ],
+  [
+   22.83,
+   23.13,
+   "panel"
+  ],
+  [
+   23.13,
+   23.37,
+   "de"
+  ],
+  [
+   23.37,
+   23.61,
+   "armas"
+  ],
+  [
+   23.61,
+   24.01,
+   "se"
+  ],
+  [
+   24.01,
+   24.45,
+   "apagó"
+  ],
+  [
+   25.07,
+   25.59,
+   "el"
+  ],
+  [
+   25.59,
+   26.05,
+   "informe"
+  ],
+  [
+   26.05,
+   26.21,
+   "llegó"
+  ],
+  [
+   26.21,
+   26.51,
+   "hasta"
+  ],
+  [
+   26.51,
+   26.69,
+   "la"
+  ],
+  [
+   26.69,
+   26.95,
+   "casa"
+  ],
+  [
+   26.95,
+   27.41,
+   "blanca"
+  ],
+  [
+   28.09,
+   28.69,
+   "hasta"
+  ],
+  [
+   28.69,
+   29.03,
+   "hoy"
+  ],
+  [
+   29.03,
+   29.89,
+   "nadie"
+  ],
+  [
+   29.89,
+   30.33,
+   "sabe"
+  ],
+  [
+   30.33,
+   30.51,
+   "que"
+  ],
+  [
+   30.51,
+   30.77,
+   "fue"
+  ],
+  [
+   31.61,
+   32.21,
+   "sígueme"
+  ],
+  [
+   32.21,
+   32.35,
+   "en"
+  ],
+  [
+   32.35,
+   32.67,
+   "Riedmer"
+  ],
+  [
+   32.67,
+   32.89,
+   "para"
+  ],
+  [
+   32.89,
+   33.17,
+   "más"
+  ]
+ ]
+}
