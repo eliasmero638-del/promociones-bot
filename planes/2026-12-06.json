@@ -1,0 +1,686 @@
+{
+ "fecha": "2026-12-06",
+ "modo": "claude",
+ "videos": [
+  {
+   "eid": "fb1",
+   "tipo": "fb",
+   "hora_fb": "14:00",
+   "articulo": "Anna Bågenholm (hipotermia, Narvik, 1999)",
+   "fuente": "https://en.wikipedia.org/wiki/Anna_B%C3%A5genholm",
+   "titulo_video": " ",
+   "titulo_youtube": "Estuvo 80 MINUTOS bajo el hielo… y sobrevivió 😱",
+   "titulos_opciones": [
+    "Estuvo 80 MINUTOS bajo el hielo… y sobrevivió 😱",
+    "Su corazón se detuvo más de DOS HORAS… y hoy es doctora",
+    "Su cuerpo llegó a 13,7 GRADOS… y despertó",
+    "Cayó de cabeza en un río congelado y quedó ATRAPADA bajo el hielo",
+    "¿Cómo sobrevivió 80 minutos en agua helada?",
+    "Los médicos no se rindieron… y lograron lo imposible",
+    "Solo sus esquís quedaron fuera del hielo",
+    "Hoy trabaja en el hospital que la revivió"
+   ],
+   "descripcion_youtube": "Anna Bågenholm cayó bajo el hielo de un arroyo en Noruega y su corazón se detuvo. Lo que hicieron los médicos cambió la medicina.\n#historiasreales #supervivencia #datoscuriosos #ridmer",
+   "etiquetas": [
+    "Anna Bågenholm",
+    "hipotermia",
+    "supervivencia",
+    "Noruega",
+    "historias reales",
+    "Ridmer"
+   ],
+   "texto_facebook": "Estuvo 80 minutos atrapada bajo el hielo… y su corazón dejó de latir 😱 Lo que pasó después parece imposible. #HistoriasReales #Supervivencia #DatosCuriosos",
+   "texto_tiktok": "Estuvo 80 MINUTOS bajo el hielo… y sobrevivió 😱 Su corazón no latió por más de dos horas y su cuerpo llegó a 13,7 grados. Hoy es doctora. #historiasreales #supervivencia #datoscuriosos #hipotermia #noruega",
+   "musica": "tension",
+   "miniatura": {
+    "texto": "80 MIN BAJO EL HIELO"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Estuvo ochenta minutos atrapada bajo el hielo… y vivió.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1999",
+      "sub": "Narvik · Noruega"
+     }
+    },
+    {
+     "texto": "Narvik, Noruega, mayo de mil novecientos noventa y nueve.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=_ubC729lpQE",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Narvik Norway mountains snow",
+       "frozen waterfall"
+      ]
+     }
+    },
+    {
+     "texto": "Anna Bågenholm, una médica sueca de veintinueve años, esquiaba con dos colegas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Anna Bågenholm",
+       "Anna Bagenholm doctor"
+      ]
+     }
+    },
+    {
+     "texto": "En una bajada perdió el control… y cayó de cabeza sobre un arroyo congelado.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "20 CM",
+      "sub": "de hielo"
+     }
+    },
+    {
+     "texto": "El hielo se rompió y quedó atrapada debajo. Solo sus esquís quedaron afuera.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=gi-unkXYU2A",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "frozen stream ice",
+       "ice water"
+      ]
+     }
+    },
+    {
+     "texto": "Encontró una bolsa de aire y aguantó despierta unos cuarenta minutos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "40 MIN",
+      "sub": "respirando bajo el hielo"
+     }
+    },
+    {
+     "texto": "Sus amigos no podían romper el hielo. Un equipo de rescate abrió un hueco con una pala.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "80 MINUTOS",
+      "sub": "en el agua helada"
+     }
+    },
+    {
+     "texto": "La sacaron sin pulso y sin respirar. Un helicóptero la llevó a Tromsø.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=_ubC729lpQE",
+      "desde": 90,
+      "dur": 6,
+      "buscar_video": [
+       "rescue helicopter Norway",
+       "Sea King helicopter"
+      ]
+     }
+    },
+    {
+     "texto": "Su cuerpo estaba a trece coma siete grados. Nadie había sobrevivido a algo así.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "13,7 °C",
+      "sub": "temperatura de su cuerpo"
+     }
+    },
+    {
+     "texto": "Cien médicos trabajaron nueve horas. Una máquina le calentó la sangre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "University Hospital of North Norway Tromsø",
+       "heart lung machine"
+      ]
+     }
+    },
+    {
+     "texto": "Su corazón volvió a latir… después de dos horas y treinta y cinco minutos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=gi-unkXYU2A",
+      "desde": 150,
+      "dur": 6,
+      "buscar_video": [
+       "hospital heart monitor",
+       "intensive care"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy es radióloga en el hospital que la salvó. Comparte esta historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tromsø hospital",
+       "Anna Bågenholm"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1s",
+   "tipo": "short",
+   "encargo": "fb1",
+   "hora_youtube": "14:00",
+   "articulo": "Anna Bågenholm (hipotermia, Narvik, 1999)",
+   "fuente": "https://en.wikipedia.org/wiki/Anna_B%C3%A5genholm",
+   "titulo_video": " ",
+   "titulo_youtube": "Estuvo 80 MINUTOS bajo el hielo… y vivió #shorts",
+   "titulos_opciones": [
+    "Estuvo 80 MINUTOS bajo el hielo… y sobrevivió 😱",
+    "Su corazón se detuvo más de DOS HORAS… y hoy es doctora",
+    "Su cuerpo llegó a 13,7 GRADOS… y despertó",
+    "Cayó de cabeza en un río congelado y quedó ATRAPADA bajo el hielo",
+    "¿Cómo sobrevivió 80 minutos en agua helada?",
+    "Los médicos no se rindieron… y lograron lo imposible",
+    "Solo sus esquís quedaron fuera del hielo",
+    "Hoy trabaja en el hospital que la revivió"
+   ],
+   "descripcion_youtube": "Anna Bågenholm: 80 minutos bajo el hielo y 13,7 grados de temperatura.\n#shorts #historiasreales #supervivencia #ridmer",
+   "etiquetas": [
+    "Anna Bågenholm",
+    "shorts",
+    "supervivencia",
+    "Ridmer"
+   ],
+   "musica": "tension",
+   "miniatura": {
+    "texto": "80 MIN BAJO EL HIELO"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Ochenta minutos bajo el hielo… y vivió.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1999",
+      "sub": "Narvik · Noruega"
+     }
+    },
+    {
+     "texto": "Noruega, mil novecientos noventa y nueve. La médica Anna Bågenholm cayó esquiando en un arroyo congelado.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=_ubC729lpQE",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "frozen waterfall"
+      ]
+     }
+    },
+    {
+     "texto": "El hielo se rompió y quedó atrapada debajo. Solo sus esquís quedaron afuera.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "80 MINUTOS",
+      "sub": "bajo el hielo"
+     }
+    },
+    {
+     "texto": "La sacaron sin pulso. Su cuerpo estaba a trece coma siete grados.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=gi-unkXYU2A",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "ice water"
+      ]
+     }
+    },
+    {
+     "texto": "Los médicos le calentaron la sangre con una máquina durante horas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "13,7 °C",
+      "sub": "temperatura de su cuerpo"
+     }
+    },
+    {
+     "texto": "Y su corazón volvió a latir. Hoy es radióloga. Sígueme en Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tromsø hospital",
+       "Anna Bågenholm"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2",
+   "tipo": "fb",
+   "hora_fb": "18:30",
+   "articulo": "Incidente ovni de Teherán (1976)",
+   "fuente": "https://en.wikipedia.org/wiki/1976_Tehran_UFO_incident",
+   "titulo_video": " ",
+   "titulo_youtube": "Dos cazas persiguieron un OVNI sobre Irán… y sus armas se apagaron 😱",
+   "titulos_opciones": [
+    "Dos cazas persiguieron un OVNI sobre Irán… y sus armas se apagaron 😱",
+    "Intentó dispararle a un OVNI… y su avión se quedó sin armas",
+    "Algo salió del OVNI… y fue directo hacia el caza",
+    "Tehran 1976: el caso OVNI que llegó hasta la Casa Blanca",
+    "Los instrumentos del caza MURIERON al acercarse",
+    "¿Qué persiguieron estos pilotos sobre Teherán?",
+    "El informe secreto que lo llamó “sobresaliente”",
+    "Ni a Mach 2 lo pudieron alcanzar"
+   ],
+   "descripcion_youtube": "19 de septiembre de 1976: dos cazas F-4 de Irán salieron a interceptar una luz sobre Teherán. Lo que les pasó llegó a la Casa Blanca.\n#misterio #ovni #historiasreales #ridmer",
+   "etiquetas": [
+    "ovni",
+    "Teherán 1976",
+    "F-4",
+    "Parviz Jafari",
+    "misterio",
+    "Ridmer"
+   ],
+   "texto_facebook": "Intentó dispararle a un OVNI… y su avión se quedó sin armas 😱 El informe llegó hasta la Casa Blanca. #Misterio #Ovni #HistoriasReales",
+   "texto_tiktok": "Dos cazas persiguieron un OVNI sobre Irán… y sus armas se apagaron 😱 Teherán, 1976: el informe llegó a la Casa Blanca y a la CIA. #misterio #ovni #historiasreales #ufo #datoscuriosos",
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "SE APAGARON SUS ARMAS"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Intentó dispararle a un ovni… y sus armas se apagaron.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1976",
+      "sub": "Teherán · Irán"
+     }
+    },
+    {
+     "texto": "Teherán, septiembre de mil novecientos setenta y seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=RAJbHueiX3w",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "Tehran night city lights",
+       "night sky light"
+      ]
+     }
+    },
+    {
+     "texto": "Varias personas llamaron al aeropuerto: había una luz brillante sobre la ciudad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mehrabad airport 1970s",
+       "Tehran 1970s"
+      ]
+     }
+    },
+    {
+     "texto": "A la una y media despegó un caza F-4. Al acercarse, sus instrumentos y la radio murieron.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1:30 A. M.",
+      "sub": "Primer caza F-4"
+     }
+    },
+    {
+     "texto": "Dio la vuelta… y todo volvió a funcionar.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=S-0EA4Krozc",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "F-4 Phantom takeoff",
+       "F-4 Phantom"
+      ]
+     }
+    },
+    {
+     "texto": "Diez minutos después salió otro caza, con el mayor Parviz Jafari.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Parviz Jafari",
+       "Parviz Jafari pilot"
+      ]
+     }
+    },
+    {
+     "texto": "Su radar lo detectó: enorme, con luces rojas, verdes, naranjas y azules.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "50 KM",
+      "sub": "contacto de radar"
+     }
+    },
+    {
+     "texto": "Entonces un objeto redondo salió de la luz… y fue directo hacia él.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=96lo1zaOSL0",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "F-4 Phantom night",
+       "jet night flight"
+      ]
+     }
+    },
+    {
+     "texto": "Jafari quiso disparar un misil, pero el panel de armas se apagó, y también la radio.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "AIM-9",
+      "sub": "el misil que nunca salió"
+     }
+    },
+    {
+     "texto": "El objeto lo siguió unos segundos… y volvió a la luz grande.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=m_eoMSI1KNU",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "UFO lights night sky",
+       "bright light sky"
+      ]
+     }
+    },
+    {
+     "texto": "El informe llegó a la Casa Blanca. Unos dicen que fue Júpiter; otros, que no tiene explicación.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "1976 Tehran UFO incident DIA report",
+       "Defense Intelligence Agency report 1976"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú qué crees que vieron? Comparte esta historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "F-4 Phantom Iran",
+       "F-4 Phantom II"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2s",
+   "tipo": "short",
+   "encargo": "fb2",
+   "hora_youtube": "19:00",
+   "articulo": "Incidente ovni de Teherán (1976)",
+   "fuente": "https://en.wikipedia.org/wiki/1976_Tehran_UFO_incident",
+   "titulo_video": " ",
+   "titulo_youtube": "Quiso dispararle a un OVNI… y sus armas se APAGARON #shorts",
+   "titulos_opciones": [
+    "Dos cazas persiguieron un OVNI sobre Irán… y sus armas se apagaron 😱",
+    "Intentó dispararle a un OVNI… y su avión se quedó sin armas",
+    "Algo salió del OVNI… y fue directo hacia el caza",
+    "Tehran 1976: el caso OVNI que llegó hasta la Casa Blanca",
+    "Los instrumentos del caza MURIERON al acercarse",
+    "¿Qué persiguieron estos pilotos sobre Teherán?",
+    "El informe secreto que lo llamó “sobresaliente”",
+    "Ni a Mach 2 lo pudieron alcanzar"
+   ],
+   "descripcion_youtube": "Teherán, 1976: dos cazas F-4 contra una luz que nadie pudo explicar.\n#shorts #ovni #misterio #ridmer",
+   "etiquetas": [
+    "ovni",
+    "Teherán",
+    "shorts",
+    "Ridmer"
+   ],
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "SE APAGARON SUS ARMAS"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Quiso dispararle a un ovni… y sus armas se apagaron.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1976",
+      "sub": "Teherán · Irán"
+     }
+    },
+    {
+     "texto": "Teherán, mil novecientos setenta y seis. Una luz brillante flotaba sobre la ciudad.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=RAJbHueiX3w",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "Tehran night"
+      ]
+     }
+    },
+    {
+     "texto": "El primer caza que se acercó perdió todos sus instrumentos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1:30 A. M.",
+      "sub": "Primer caza F-4"
+     }
+    },
+    {
+     "texto": "El segundo piloto vio salir un objeto redondo que fue directo hacia él.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=96lo1zaOSL0",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "jet night"
+      ]
+     }
+    },
+    {
+     "texto": "Quiso disparar un misil… y el panel de armas se apagó.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "AIM-9",
+      "sub": "el misil que nunca salió"
+     }
+    },
+    {
+     "texto": "El informe llegó hasta la Casa Blanca. Hasta hoy, nadie sabe qué fue. Sígueme en Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "F-4 Phantom II"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb3",
+   "tipo": "fb",
+   "hora_fb": "21:00",
+   "articulo": "Zona del Silencio y el cohete Athena (Mapimí, Durango, 1970)",
+   "fuente": "https://en.wikipedia.org/wiki/Mapim%C3%AD_Silent_Zone",
+   "titulo_video": " ",
+   "titulo_youtube": "Un cohete de Estados Unidos cayó en el desierto de MÉXICO 😱",
+   "titulos_opciones": [
+    "Un cohete de Estados Unidos cayó en el desierto de MÉXICO 😱",
+    "Cayó con material RADIACTIVO… en Durango",
+    "Así nació la leyenda de la ZONA DEL SILENCIO",
+    "Tardaron 17 días en encontrarlo… y se llevaron la arena en tren",
+    "¿De verdad aquí no funcionan los radios?",
+    "El misil que se pasó 400 millas… y terminó en México",
+    "Lo que pasó en la Zona del Silencio en 1970",
+    "Llegaron en tren a llevarse la tierra contaminada"
+   ],
+   "descripcion_youtube": "11 de julio de 1970: un cohete Athena lanzado en Utah se desvió y cayó en el desierto de Mapimí, Durango, con material radiactivo. Así nació la leyenda de la Zona del Silencio.\n#misterio #mexico #historiasreales #ridmer",
+   "etiquetas": [
+    "Zona del Silencio",
+    "Mapimí",
+    "Durango",
+    "cohete Athena",
+    "misterio",
+    "Ridmer"
+   ],
+   "texto_facebook": "Un cohete de Estados Unidos cayó en el desierto de México… con material radiactivo 😱 Así nació la Zona del Silencio. #Misterio #México #HistoriasReales",
+   "texto_tiktok": "Un cohete de Estados Unidos cayó en el desierto de MÉXICO 😱 Llevaba material radiactivo y tardaron 17 días en encontrarlo. Así nació la Zona del Silencio. #misterio #mexico #durango #zonadelsilencio #historiasreales",
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "CAYÓ EN MÉXICO"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Un cohete de Estados Unidos cayó en el desierto de México.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1970",
+      "sub": "Mapimí · Durango"
+     }
+    },
+    {
+     "texto": "Julio de mil novecientos setenta. Desde Utah despegó un cohete de pruebas: el Athena.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=NddwGikGnEA",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "rocket launch night 1970",
+       "missile launch"
+      ]
+     }
+    },
+    {
+     "texto": "Su destino era el campo de misiles de White Sands, en Nuevo México.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "White Sands Missile Range",
+       "Athena rocket"
+      ]
+     }
+    },
+    {
+     "texto": "Pero la última etapa se encendió antes de tiempo… y lo mandó cientos de kilómetros más lejos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "+400 MILLAS",
+      "sub": "fuera de rumbo"
+     }
+    },
+    {
+     "texto": "Los radares lo perdieron. Cayó en el desierto de Mapimí, entre Durango y Chihuahua.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=RJypgSEQDGI",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Mapimi desert",
+       "Chihuahuan desert"
+      ]
+     }
+    },
+    {
+     "texto": "Y llevaba dos pequeñas cápsulas de cobalto radiactivo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "COBALTO 57",
+      "sub": "material radiactivo"
+     }
+    },
+    {
+     "texto": "Lo buscaron desde el aire. Un avión especial tardó tres días en detectar la radiación.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mapimi Biosphere Reserve",
+       "Zona del Silencio Durango"
+      ]
+     }
+    },
+    {
+     "texto": "Encontraron un cráter pequeño, pedazos de metal… y arena contaminada.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=dfURFkqTcJ4",
+      "desde": 45,
+      "dur": 6,
+      "buscar_video": [
+       "Zona del Silencio",
+       "desert crater"
+      ]
+     }
+    },
+    {
+     "texto": "Estados Unidos mandó un tren hasta el desierto para llevarse la tierra.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "60 TAMBORES",
+      "sub": "de tierra contaminada"
+     }
+    },
+    {
+     "texto": "Después nació la leyenda: que ahí no funcionan los radios ni las brújulas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Gm75nzxQUr0",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Zona del Silencio Durango",
+       "Mapimi desert"
+      ]
+     }
+    },
+    {
+     "texto": "Los científicos de la reserva dicen que a ellos nunca les falló nada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Zona del Silencio Durango",
+       "Mapimi Biosphere Reserve"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú irías? Comparte esta historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Zona del Silencio monumento",
+       "Mapimi desert"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "15:30",
+   "titulo_youtube": "Estuvo 80 minutos bajo el hielo… y su corazón volvió a latir",
+   "texto_foto": "Estuvo 80 minutos atrapada bajo el hielo… y vivió 😱\n\nEl 20 de mayo de 1999, Anna Bågenholm, una médica sueca de 29 años, esquiaba con dos colegas en las montañas de Narvik, Noruega. En una bajada perdió el control y cayó de cabeza sobre un arroyo congelado. El hielo, de 20 centímetros, se rompió y ella quedó atrapada debajo, con el agua helada corriendo. Solo sus pies y sus esquís quedaron afuera.\n\nEncontró una bolsa de aire y aguantó consciente unos 40 minutos. Sus amigos no podían romper el hielo; al fin, un equipo de rescate abrió un hueco con una pala. Estuvo 80 minutos en el agua. La sacaron sin pulso y sin respirar.\n\nLlegó al hospital de Tromsø con el cuerpo a 13,7 grados. Más de 100 médicos y enfermeras trabajaron 9 horas y una máquina le calentó la sangre. Su corazón volvió a latir después de 2 horas y 35 minutos. Hoy es radióloga en el mismo hospital que la salvó.\n\n¿Tú habrías aguantado?\n#HistoriasReales #Supervivencia #DatosCuriosos"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "20:00",
+   "titulo_youtube": "Un cohete de Estados Unidos cayó en el desierto de México… con material radiactivo",
+   "texto_foto": "Un cohete de Estados Unidos cayó en el desierto de México… y llevaba material radiactivo 😱\n\nEl 11 de julio de 1970 despegó desde Green River, Utah, un cohete de pruebas Athena. Debía caer en el campo de misiles de White Sands, en Nuevo México. Pero su última etapa se encendió antes de tiempo y lo mandó unas 400 millas más lejos. Los radares lo perdieron.\n\nCayó en el desierto de Mapimí, entre Durango y Chihuahua, con dos pequeñas cápsulas de cobalto 57. Lo buscaron desde el aire durante semanas: un avión especial tardó tres días en detectar la radiación. Hallaron un cráter pequeño, pedazos de metal y arena contaminada.\n\nEstados Unidos mandó un tren entero hasta Carrillo y se llevó 60 tambores de tierra. Después nació la leyenda de la Zona del Silencio: que ahí no funcionan los radios ni las brújulas. Los científicos de la reserva dicen que a ellos nunca les falló nada.\n\n¿Tú irías a la Zona del Silencio?\n#Misterio #México #HistoriasReales"
+  }
+ ]
+}
