@@ -3029,3 +3029,113 @@ export function banderaChile(sc, x = 0, z = 0, { alto = 4, giro = 0 } = {}) {
   tela.position.set(0.77, alto - 0.55, 0); gr.add(tela);
   return { g: gr, mover(tt) { const a = geo.attributes.position.array; for (let i = 0; i < a.length; i += 3) { const xx = base[i] + 0.75; a[i + 2] = Math.sin(xx * 4 - tt * 5) * 0.1 * xx; } geo.attributes.position.needsUpdate = true; } };
 }
+
+// ======================= 6-dic: arroyo helado en ladera nevada (Anna Bågenholm, Narvik 1999) =======================
+/** Arroyo congelado en una ladera nevada de día: franja de hielo a lo largo de X (z≈0.2), cascada helada al fondo, hueco con agua
+ *  negra y dos esquís que salen del hielo (g.visible = hueco). Devuelve {lad, g, agua, pedazos, sk, tira}. */
+export function arroyoHelado(s, { hueco = true, esquis = true } = {}) {
+  const lad = laderaNevada(s, { noche: false, incl: 18, bosque: 14, viento: 0.5 }); s.fog = new THREE.FogExp2(0xc8ced6, 0.007);
+  cordillera(s, { z: 70, lado: -1, nieve: 0xf2f4f8, roca: 0x5a5e66, n: 18, semilla: 6, x0: -170, paso: 20 });
+  for (let i = 0; i < 40; i++) { const h = 4 + (i % 4); const c = new THREE.Mesh(new THREE.ConeGeometry(1.2, h, 7), M.mat(0x26382c, { roughness: 1 })); const z = -14 - (i % 5) * 3; c.position.set(-30 + i * 1.6 + (i % 3), h / 2 + lad.alto(z) - 0.3, z); c.castShadow = true; s.add(c); }
+  const hielo = M.mat(0xbcd6e4, { roughness: 0.25, metalness: 0.1 });
+  const tira = new THREE.Mesh(new THREE.PlaneGeometry(60, 2.4), hielo); tira.rotation.x = -Math.PI / 2; tira.position.set(0, 0.025, 0.2); tira.receiveShadow = true; s.add(tira);
+  // rocas a los lados del arroyo
+  for (let i = 0; i < 26; i++) { const r = new THREE.Mesh(new THREE.IcosahedronGeometry(0.12 + (i % 5) * 0.05, 0), M.mat(0x4a4a50, { flatShading: true }));
+    r.position.set(-14 + i * 1.15, 0.08, (i % 2 ? 1.5 : -1.1) + Math.sin(i) * 0.2); r.scale.y = 0.55; r.castShadow = true; s.add(r); }
+  // cascada congelada al fondo (columnas de hielo)
+  for (let i = 0; i < 9; i++) { const c = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.45, 5 + (i % 3), 7), M.mat(0xd8eaf2, { roughness: 0.2, flatShading: true }));
+    c.position.set(-9 + i * 0.5, lad.alto(-5.2) + (5 + (i % 3)) / 2 - 0.4, -5.2 + Math.sin(i) * 0.2); s.add(c); }
+  const g = new THREE.Group(); s.add(g);
+  const agua = new THREE.Mesh(new THREE.CircleGeometry(0.75, 28), new THREE.MeshStandardMaterial({ color: 0x050b12, roughness: 0.05, metalness: 0.6 }));
+  agua.rotation.x = -Math.PI / 2; agua.position.set(0, 0.03, 0.2); g.add(agua);
+  const pedazos = [];
+  for (let i = 0; i < 10; i++) { const a = i / 10 * 6.28, b = new THREE.Mesh(new THREE.BoxGeometry(0.35 + (i % 3) * 0.1, 0.18, 0.3), hielo);
+    b.position.set(Math.cos(a) * 0.85, 0.06, 0.2 + Math.sin(a) * 0.85); b.rotation.set(0.25 * Math.sin(i * 3), a, 0.2 * Math.cos(i)); b.castShadow = true; g.add(b); pedazos.push(b); }
+  const sk = [];
+  if (esquis) for (const dx of [-0.13, 0.13]) { const e = new THREE.Mesh(new THREE.BoxGeometry(0.08, 1.7, 0.02), M.mat(0xc81e28, { roughness: 0.4 }));
+    e.position.set(dx, 0.72, 0.42); e.rotation.set(0.35, 0, dx * 0.25); e.castShadow = true; g.add(e); sk.push(e);
+    const bota = new THREE.Mesh(new THREE.BoxGeometry(0.11, 0.2, 0.26), M.mat(0x3a4250, { roughness: 0.6 })); bota.position.set(dx, 0.12, 0.2); bota.rotation.x = 0.35; g.add(bota); }
+  g.visible = hueco;
+  return { lad, g, agua, pedazos, sk, tira };
+}
+
+// ======================= 6-dic: cielo nocturno sobre una ciudad vista desde el aire + luz de colores (OVNI de Teherán, 1976) =======================
+/** Noche vista desde un avión: cielo con estrellas, suelo negro con miles de luces de ciudad (centro en (0,0), radio r) y cerros
+ *  oscuros al norte (-Z). El avión vuela a la altura que quieras (ej. y=60). Devuelve {estrellas}. */
+export function ciudadDesdeAire(sc, { r = 900, n = 9000, semilla = 11, cerros = true } = {}) {
+  M.cielo(sc, '#010208', '#0d1428'); sc.fog = new THREE.FogExp2(0x060a16, 0.0016);
+  sc.add(new THREE.HemisphereLight(0x5060a0, 0x0a0806, 0.5));
+  const lu = new THREE.DirectionalLight(0x8fa0ff, 0.6); lu.position.set(-30, 60, 20); sc.add(lu);
+  const piso = new THREE.Mesh(new THREE.PlaneGeometry(4000, 4000), M.mat(0x05060a, { roughness: 1 })); piso.rotation.x = -Math.PI / 2; sc.add(piso);
+  const az = _azar(semilla), p = new Float32Array(n * 3), c = new Float32Array(n * 3);
+  const cols = [[1, 0.75, 0.4], [1, 0.9, 0.65], [0.9, 0.95, 1], [1, 0.6, 0.25]];
+  for (let i = 0; i < n; i++) { const a = az() * 6.283, d = Math.pow(az(), 0.6) * r; p.set([Math.cos(a) * d + (az() - 0.5) * 30, 0.5, Math.sin(a) * d * 0.8], i * 3);
+    const k = cols[i % 4], b = 0.5 + az() * 0.5; c.set([k[0] * b, k[1] * b, k[2] * b], i * 3); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(p, 3)); g.setAttribute('color', new THREE.BufferAttribute(c, 3));
+  sc.add(new THREE.Points(g, new THREE.PointsMaterial({ size: 2.2, vertexColors: true, sizeAttenuation: true, fog: false })));
+  const ns = 1500, ps = new Float32Array(ns * 3); for (let i = 0; i < ns; i++) { const a = az() * 6.283, e = 0.05 + az() * 1.4; ps.set([Math.cos(a) * Math.cos(e) * 2500, Math.sin(e) * 2500, Math.sin(a) * Math.cos(e) * 2500], i * 3); }
+  const gs = new THREE.BufferGeometry(); gs.setAttribute('position', new THREE.BufferAttribute(ps, 3));
+  const estrellas = new THREE.Points(gs, new THREE.PointsMaterial({ color: 0xffffff, size: 2.5, sizeAttenuation: false, fog: false })); sc.add(estrellas);
+  if (cerros) for (let i = 0; i < 20; i++) { const h = 120 + az() * 200, m = new THREE.Mesh(new THREE.ConeGeometry(220 + az() * 200, h, 6), M.mat(0x07080c, { flatShading: true }));
+    m.position.set(-1600 + i * 170, h / 2 - 10, -1100 - az() * 300); sc.add(m); }
+  return { estrellas };
+}
+/** Luz enorme que cambia de color (rojo, verde, naranja, azul) tan brillante que no se ve el cuerpo; o.g = grupo, o.pulso(t).
+ *  o.bola = esfera brillante pequeña que puede salir de ella (o.bola.position relativo al mundo; o.bola.visible). */
+export function luzColores(sc, escala = 1) {
+  const g = new THREE.Group(); sc.add(g);
+  const nuc = brilloSprite('#ffffff', 10, 1); g.add(nuc);
+  const cs = ['#ff3030', '#30ff60', '#ff9a20', '#3080ff'], ls = cs.map((c, i) => { const s = brilloSprite(c, 26, 0.85); s.position.set(Math.cos(i * 1.57) * 4, Math.sin(i * 1.57) * 2, 0); g.add(s); return s; });
+  const halo = brilloSprite('#c8d8ff', 70, 0.35); g.add(halo);
+  const luz = new THREE.PointLight(0xffffff, 0, 400, 1.2); g.add(luz);
+  const bola = new THREE.Group(); bola.add(brilloSprite('#ffffff', 4, 1)); bola.add(brilloSprite('#ffd890', 11, 0.7)); bola.visible = false; sc.add(bola);
+  g.scale.setScalar(escala);
+  return { g, bola, luz, pulso(t) { ls.forEach((s, i) => { const k = 0.5 + 0.5 * Math.sin(t * 7 + i * 1.6); s.material.opacity = 0.35 + 0.65 * k; s.scale.setScalar(22 + 10 * k); });
+    nuc.scale.setScalar(9 + Math.sin(t * 13) * 1.5); luz.color.setHSL((t * 0.8) % 1, 1, 0.6); luz.intensity = 4000; } };
+}
+
+// ======================= 6-dic: cohete de pruebas Athena (1970), tren de carga y tambores (Zona del Silencio, Mapimí) =======================
+/** Cohete/misil de pruebas blanco de ~9 m (frente hacia +Y), con aletas negras y fuego en la cola. c.g = grupo; c.motor(on, t).
+ *  Inclínalo con c.g.rotation.z. */
+export function cohetePrueba(sc, { largo = 9 } = {}) {
+  const g = new THREE.Group(), bl = M.mat(0xf0efe8, { roughness: 0.4, metalness: 0.2 }), ng = M.mat(0x1a1a1c, { roughness: 0.5 });
+  const cu = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.5, largo, 20), bl); g.add(cu);
+  const pu = new THREE.Mesh(new THREE.ConeGeometry(0.45, 1.8, 20), bl); pu.position.y = largo / 2 + 0.9; g.add(pu);
+  for (let k = 0; k < 3; k++) { const b = new THREE.Mesh(new THREE.CylinderGeometry(0.51, 0.51, 0.18, 20), ng); b.position.y = -largo / 2 + 1.5 + k * 2.6; g.add(b); }
+  for (let i = 0; i < 4; i++) { const a = new THREE.Mesh(new THREE.BoxGeometry(0.06, 1.4, 1.0), ng); const r = i * Math.PI / 2; a.position.set(Math.cos(r) * 0.85, -largo / 2 + 0.7, Math.sin(r) * 0.85); a.rotation.y = -r; g.add(a); }
+  const fu = []; for (let i = 0; i < 12; i++) { const f = brilloSprite(i < 3 ? '#fff6d8' : i < 7 ? '#ffa040' : '#ff5010', 1.4 + i * 0.3, 1 - i * 0.06); g.add(f); fu.push(f); }
+  const luz = new THREE.PointLight(0xffa050, 0, 120, 1.4); luz.position.y = -largo / 2 - 1; g.add(luz);
+  g.traverse(o => { if (o.isMesh) o.castShadow = true; }); sc.add(g);
+  return { g, motor(on, t) { fu.forEach((f, i) => { f.visible = on; f.position.set(Math.sin(t * 30 + i) * 0.05, -largo / 2 - 0.4 - i * 0.55, 0); f.scale.setScalar((1.4 + i * 0.3) * (0.9 + 0.2 * Math.sin(t * 40 + i))); }); luz.intensity = on ? 400 : 0; } };
+}
+/** Tren de carga de los años 70 sobre una vía a lo largo de X (en z=0): locomotora diésel + n vagones (furgones, plataformas, tanques).
+ *  Devuelve {g, vagones}. Mueve g.position.x para que avance. */
+export function trenCarga(sc, { n = 6, semilla = 4 } = {}) {
+  const g = new THREE.Group(); sc.add(g); const az = _azar(semilla);
+  const riel = M.mat(0x5a5650, { metalness: 0.6, roughness: 0.5 }), dur = M.mat(0x4a3a2a, { roughness: 1 });
+  for (const z of [-0.72, 0.72]) M.caja(sc, 400, 0.12, 0.08, 0, 0.18, z, riel);
+  for (let x = -200; x < 200; x += 0.9) M.caja(sc, 0.25, 0.1, 2.4, x, 0.06, 0, dur, false);
+  const loco = new THREE.Group(); g.add(loco);
+  const ama = M.mat(0xd8a020, { roughness: 0.6 }), neg = M.mat(0x1c1c1e, { roughness: 0.7 });
+  const b1 = new THREE.Mesh(new THREE.BoxGeometry(14, 2.6, 2.9), ama); b1.position.y = 2.4; loco.add(b1);
+  const cab = new THREE.Mesh(new THREE.BoxGeometry(3, 1.2, 2.9), ama); cab.position.set(4.5, 4.3, 0); loco.add(cab);
+  const ven = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.6, 2.4), M.mat(0x2a3a48, { metalness: 0.8, roughness: 0.1 })); ven.position.set(6.02, 4.4, 0); loco.add(ven);
+  const ch = new THREE.Mesh(new THREE.BoxGeometry(14.5, 0.5, 3), neg); ch.position.y = 0.9; loco.add(ch);
+  const vagones = [loco]; let x = -15.5;
+  for (let i = 0; i < n; i++) { const v = new THREE.Group(); v.position.x = x; g.add(v); const tipo = i % 3;
+    const base = new THREE.Mesh(new THREE.BoxGeometry(13, 0.4, 2.9), neg); base.position.y = 1.0; v.add(base);
+    if (tipo === 0) { const c = new THREE.Mesh(new THREE.BoxGeometry(13, 3, 2.9), M.mat([0x7a3a24, 0x5a4a3a, 0x6a2a20][i % 3], { roughness: 0.9 })); c.position.y = 2.7; v.add(c); }
+    else if (tipo === 2) { const c = new THREE.Mesh(new THREE.CylinderGeometry(1.3, 1.3, 12, 18), M.mat(0x2a2a2c, { roughness: 0.6 })); c.rotation.z = Math.PI / 2; c.position.y = 2.5; v.add(c); }
+    for (const xx of [-4.5, 4.5]) for (const z of [-0.72, 0.72]) { const r = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.45, 0.15, 14), neg); r.rotation.x = Math.PI / 2; r.position.set(xx, 0.5, z); v.add(r); }
+    vagones.push(v); x -= 13.6; }
+  for (const xx of [-4.5, 4.5]) for (const z of [-0.72, 0.72]) { const r = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.5, 0.15, 14), neg); r.rotation.x = Math.PI / 2; r.position.set(xx, 0.5, z); loco.add(r); }
+  g.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+  return { g, vagones };
+}
+/** Tambor metálico de 200 litros (amarillo con banda negra) en (x, y, z). */
+export function tambor(sc, x = 0, y = 0, z = 0, color = 0xd8b020) {
+  const g = new THREE.Group(); g.position.set(x, y, z); sc.add(g);
+  const c = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.3, 0.88, 18), M.mat(color, { roughness: 0.5, metalness: 0.4 })); c.position.y = 0.44; c.castShadow = true; g.add(c);
+  for (const y of [0.3, 0.6]) { const b = new THREE.Mesh(new THREE.TorusGeometry(0.305, 0.015, 6, 24), M.mat(0x222222)); b.rotation.x = Math.PI / 2; b.position.y = y; g.add(b); }
+  return g;
+}
