@@ -43,7 +43,7 @@ def _videos_fb():
                     'texto': inf.get('description') or inf.get('title') or '', 'seg': float(inf.get('length') or 0)})
     # 7-dic: fuera los muy cortos (copias de 20 s) y las historias repetidas
     import respaldo as R
-    out = [v for v in out if v['seg'] == 0 or v['seg'] >= 40]
+    out = [v for v in out if (v['seg'] == 0 or v['seg'] >= 40) and R.es_3d(v['clave'])]   # solo los 3D
     return R.sin_repetidos(out, lambda v: v['titulo'] + ' ' + v['texto'][:120])
 
 
@@ -209,7 +209,7 @@ def conteo_txt():
         fbv = _videos_fb(); sh = _shorts_yt(); lg = _largos_yt()
         import respaldo as R
         crudo = len(glob.glob(os.path.join(D, 'fb', '*.mp4')))
-        return (f"Facebook/Instagram/TikTok {len(fbv)} (de {crudo} bajados) · YouTube Shorts {len(sh)} · "
+        return (f"Facebook/Instagram/TikTok {len(fbv)} (de {crudo} bajados, {len(R.no_3d())} automáticos sin 3D fuera) · YouTube Shorts {len(sh)} · "
                 f"YouTube largos {len(lg)}")
     except Exception as ex:
         return 'error ' + str(ex)[:80]

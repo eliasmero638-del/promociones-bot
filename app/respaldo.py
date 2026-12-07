@@ -135,6 +135,37 @@ def resumen_txt():
             f"Largos {c('yt/largo_*.mp4')}/{c('yt/largo_*.json')} · del servidor {c('servidor/*.mp4')}")
 
 
+def no_3d():
+    """7-dic: videos de Facebook que NO son 3D (las versiones automáticas del servidor, jid con "_auto").
+    Se sacan del registro del servidor (journalctl). Devuelve un set de ids de video de Facebook."""
+    f = os.path.join(D, 'no_3d.json')
+    try:
+        d = json.load(open(f))
+        if time.time() - d.get('t', 0) < 6 * 3600:
+            return set(d['ids'])
+    except Exception:
+        pass
+    ids = set()
+    try:
+        import subprocess
+        out = subprocess.run(['journalctl', '-u', 'clipero', '--since', '2026-11-13', '--no-pager', '-o', 'cat'],
+                             capture_output=True, text=True, timeout=120).stdout
+        for l in out.splitlines():
+            m = re.search(r'\[fabrica\] publicar (\S+_auto\S*) True (\d{8,})', l)
+            if m:
+                ids.add(m.group(2))
+    except Exception as e:
+        log('no pude leer el registro', e)
+    json.dump({'t': time.time(), 'ids': sorted(ids)}, open(f, 'w'))
+    return ids
+
+
+def es_3d(archivo):
+    """archivo de respaldo/fb: <fecha>_<hora>_<id>.mp4"""
+    m = re.search(r'_(\d{8,})\.mp4$', archivo)
+    return not (m and m.group(1) in no_3d())
+
+
 def _palabras(t):
     t = re.sub(r'#\w+', ' ', (t or '').lower())
     t = re.sub(r'[^a-záéíóúñü0-9 ]', ' ', t)
