@@ -229,6 +229,7 @@ class H(BaseHTTPRequestHandler):
                     j += ['--- respaldo --- ' + _rs.resumen_txt()]
                     import nuevas as _nv
                     j += ['--- nuevas --- ' + _nv.resumen_txt()]
+                    j += ['--- conteo --- ' + _nv.conteo_txt()]
                     _b = os.path.join(C.DATA, 'respaldo', 'bitacora.md')
                     if os.path.exists(_b):
                         j += ['--- bitácora ---'] + open(_b).read().splitlines()[-40:]

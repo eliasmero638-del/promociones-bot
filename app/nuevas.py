@@ -203,6 +203,18 @@ def ciclo():
         _guardar(e)
 
 
+def conteo_txt():
+    """7-dic: cuántas historias distintas hay para cada cuenta nueva."""
+    try:
+        fbv = _videos_fb(); sh = _shorts_yt(); lg = _largos_yt()
+        import respaldo as R
+        crudo = len(glob.glob(os.path.join(D, 'fb', '*.mp4')))
+        return (f"Facebook/Instagram/TikTok {len(fbv)} (de {crudo} bajados) · YouTube Shorts {len(sh)} · "
+                f"YouTube largos {len(lg)}")
+    except Exception as ex:
+        return 'error ' + str(ex)[:80]
+
+
 def resumen_txt():
     e = _leer()
     return ' · '.join(f"{k} {len(v)}" for k, v in e.get('hechos', {}).items()) or 'sin publicar todavía'
