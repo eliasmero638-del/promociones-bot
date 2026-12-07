@@ -2,7 +2,7 @@
 del más viejo al más nuevo) y los publica solos:
 - Facebook (página nueva) y su Instagram: hasta 5 por día.
 - YouTube (canal nuevo): Shorts (solo videos de 59 s o menos) y videos largos del respaldo.
-Arranca suave (cuentas nuevas): días 1-3 → 2 por día, días 4-7 → 3, después el ritmo completo.
+7-dic: el dueño pidió 5 por día en cada red desde el primer día (sin arranque suave).
 Nada antes de las 14:00. Cada cuenta empieza recién cuando está conectada (/cuentanueva, /ytnuevo).
 """
 import glob, json, os, subprocess, threading, time
@@ -13,6 +13,7 @@ D = os.path.join(C.DATA, 'respaldo')
 EST = os.path.join(D, 'nuevas_estado.json')
 HORAS = ['14:10', '16:10', '18:10', '20:10', '22:10']           # turnos del día (hora de Ecuador)
 TOPE = {'fb': 5, 'ig': 5, 'yt_short': 4, 'yt_largo': 1}
+BITA = os.path.join(D, 'bitacora.md')
 
 
 def log(*a):
@@ -55,14 +56,21 @@ def _largos_yt():
     return out
 
 
-def _cupo(e, red):
-    """Cuántos van permitidos hoy según los días desde que arrancó esa red (arranque suave)."""
-    ini = e['inicio'].setdefault(red, time.strftime('%F'))
-    dias = (time.mktime(time.strptime(time.strftime('%F'), '%Y-%m-%d')) - time.mktime(time.strptime(ini, '%Y-%m-%d'))) / 86400
-    tope = TOPE[red]
-    if red == 'yt_largo':
-        return 1 if dias >= 3 else 0
-    return min(tope, 2 if dias < 3 else 3 if dias < 7 else tope)
+def _cupo(e, red, hay_largo=True):
+    """5 por día en cada red; en YouTube 4 Shorts + 1 largo (si no quedan largos, 5 Shorts)."""
+    e['inicio'].setdefault(red, time.strftime('%F'))
+    if red == 'yt_short':
+        return 4 if hay_largo else 5
+    return TOPE[red]
+
+
+def bitacora(linea):
+    """Diario de todo lo que se publica en las cuentas nuevas (lo lee también el chat de la laptop)."""
+    try:
+        with open(BITA, 'a') as f:
+            f.write(time.strftime('%Y-%m-%d %H:%M') + ' | ' + linea + '\n')
+    except Exception:
+        pass
 
 
 def _turno_actual():
@@ -134,7 +142,8 @@ def ciclo():
     for red in redes:
         hechos = e['hechos'].setdefault(red, {})
         n_hoy = e['hoy'].get(red, 0)
-        cupo = _cupo(e, red)
+        hay_largo = any(v['clave'] not in e['hechos'].get('yt_largo', {}) for v in _largos_yt())
+        cupo = _cupo(e, red, hay_largo)
         # se reparten en los turnos: con cupo 2 → turnos 1 y 3, etc.
         permitidos = min(cupo, -(-turno * cupo // len(HORAS)))
         if n_hoy >= permitidos or e['hoy'].get(red + '_falla', 0) >= 3:
@@ -159,9 +168,11 @@ def ciclo():
             hechos[v['clave']] = {'id': str(rid), 'cuando': time.strftime('%F %T')}
             e['hoy'][red] = n_hoy + 1
             log('publicado', red, v['clave'], rid)
+            bitacora(f"{ {'fb': 'Facebook', 'ig': 'Instagram', 'yt_short': 'YouTube Short', 'yt_largo': 'YouTube largo'}[red] } | {v['clave']} | {(v['titulo'] or v['texto'])[:70]} | OK")
         except Exception as ex:
             e['hoy'][red + '_falla'] = e['hoy'].get(red + '_falla', 0) + 1
             log('falló', red, v['clave'], str(ex)[:200])
+            bitacora(f"{red} | {v['clave']} | FALLÓ: {str(ex)[:120]}")
             if e['hoy'][red + '_falla'] == 3:
                 try:
                     tg.texto(f'⚠️ Cuentas nuevas: {red} falló 3 veces hoy: {str(ex)[:200]}')

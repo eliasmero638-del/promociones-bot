@@ -279,7 +279,7 @@ class H(BaseHTTPRequestHandler):
         Protegido con una clave que solo está en el servidor (el enlace llega por Telegram con /tiktok)."""
         import html as _h, json as _j
         clave = C.get().get('tk_clave')
-        m_ = re.match(r'^/tk/([A-Za-z0-9_-]{16,64})/?(lista\.json|[0-9]{8}_[0-9]{4}_[0-9]+\.mp4)?$', self.path.split('?')[0])
+        m_ = re.match(r'^/tk/([A-Za-z0-9_-]{16,64})/?(lista\.json|bitacora\.md|[0-9]{8}_[0-9]{4}_[0-9]+\.mp4)?$', self.path.split('?')[0])
         if not clave or not m_ or m_.group(1) != clave:
             return self._send(404, 'No encontrado')
         d = os.path.join(C.DATA, 'respaldo', 'fb')
@@ -292,6 +292,9 @@ class H(BaseHTTPRequestHandler):
                     inf = {}
                 vids.append({'archivo': f, 'titulo': inf.get('title') or '', 'texto': inf.get('description') or '',
                              'fecha': inf.get('created_time', '')[:10], 'seg': inf.get('length')})
+        if m_.group(2) == 'bitacora.md':
+            b = os.path.join(C.DATA, 'respaldo', 'bitacora.md')
+            return self._send(200, open(b).read() if os.path.exists(b) else '(vacía)', 'text/plain; charset=utf-8')
         if m_.group(2) == 'lista.json':
             return self._send(200, _j.dumps(vids, ensure_ascii=False), 'application/json; charset=utf-8')
         if m_.group(2):
