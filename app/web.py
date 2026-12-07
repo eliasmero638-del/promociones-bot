@@ -298,6 +298,12 @@ class H(BaseHTTPRequestHandler):
         if m_.group(2) == 'bitacora.md':
             b = os.path.join(C.DATA, 'respaldo', 'bitacora.md')
             return self._send(200, open(b).read() if os.path.exists(b) else '(vacía)', 'text/plain; charset=utf-8')
+        try:                                     # 7-dic: sin repetidos ni copias cortas (lo mismo que usa el servidor)
+            import respaldo as _rs
+            vids = _rs.sin_repetidos([v for v in vids if not v['seg'] or float(v['seg']) >= 40],
+                                     lambda v: v['titulo'] + ' ' + v['texto'][:120])
+        except Exception:
+            pass
         if m_.group(2) == 'lista.json':
             return self._send(200, _j.dumps(vids, ensure_ascii=False), 'application/json; charset=utf-8')
         if m_.group(2):

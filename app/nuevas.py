@@ -41,7 +41,25 @@ def _videos_fb():
             inf = {}
         out.append({'clave': os.path.basename(f), 'ruta': f, 'titulo': inf.get('title') or '',
                     'texto': inf.get('description') or inf.get('title') or '', 'seg': float(inf.get('length') or 0)})
-    return out
+    # 7-dic: fuera los muy cortos (copias de 20 s) y las historias repetidas
+    import respaldo as R
+    out = [v for v in out if v['seg'] == 0 or v['seg'] >= 40]
+    return R.sin_repetidos(out, lambda v: v['titulo'] + ' ' + v['texto'][:120])
+
+
+def _shorts_yt():
+    """Shorts originales del canal viejo (del respaldo); si no hay, los de Facebook de 59 s o menos."""
+    import respaldo as R
+    out = []
+    for f in sorted(glob.glob(os.path.join(D, 'yt', 'short_*.mp4'))):
+        try:
+            inf = json.load(open(f[:-4] + '.json'))
+        except Exception:
+            continue
+        out.append({'clave': os.path.basename(f), 'ruta': f, 'titulo': inf.get('titulo', ''),
+                    'texto': inf.get('descripcion', ''), 'tags': inf.get('tags', []), 'seg': inf.get('seg', 0)})
+    out += [v for v in _videos_fb() if 0 < v['seg'] <= 59]
+    return R.sin_repetidos(out, lambda v: v['titulo'] + ' ' + v['texto'][:120])
 
 
 def _largos_yt():
@@ -151,10 +169,13 @@ def ciclo():
         if red == 'yt_largo':
             lista = _largos_yt()
         elif red == 'yt_short':
-            lista = [v for v in fbv if 0 < v['seg'] <= 59]
+            lista = _shorts_yt()
         else:
             lista = fbv
-        pend = [v for v in lista if v['clave'] not in hechos]
+        import respaldo as R
+        ya = [h.get('titulo', '') for h in hechos.values()]
+        pend = [v for v in lista if v['clave'] not in hechos
+                and not any(R.parecidos(v['titulo'] + ' ' + v['texto'][:120], t) for t in ya)]   # nunca la misma historia 2 veces
         if not pend:
             continue
         v = pend[0]
@@ -165,7 +186,8 @@ def ciclo():
                 rid = _ig(v['ruta'], v['texto'], ig_id, tok)
             else:
                 rid = _yt(v['ruta'], v['titulo'] or v['texto'][:90], v['texto'], v.get('tags'), red == 'yt_short')
-            hechos[v['clave']] = {'id': str(rid), 'cuando': time.strftime('%F %T')}
+            hechos[v['clave']] = {'id': str(rid), 'cuando': time.strftime('%F %T'),
+                                  'titulo': v['titulo'] + ' ' + v['texto'][:120]}
             e['hoy'][red] = n_hoy + 1
             log('publicado', red, v['clave'], rid)
             bitacora(f"{ {'fb': 'Facebook', 'ig': 'Instagram', 'yt_short': 'YouTube Short', 'yt_largo': 'YouTube largo'}[red] } | {v['clave']} | {(v['titulo'] or v['texto'])[:70]} | OK")

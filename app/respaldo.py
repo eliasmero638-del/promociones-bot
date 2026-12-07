@@ -135,24 +135,56 @@ def resumen_txt():
             f"Largos {c('yt/largo_*.mp4')}/{c('yt/largo_*.json')} · del servidor {c('servidor/*.mp4')}")
 
 
+def _palabras(t):
+    t = re.sub(r'#\w+', ' ', (t or '').lower())
+    t = re.sub(r'[^a-záéíóúñü0-9 ]', ' ', t)
+    return {w for w in t.split() if len(w) > 3 and w not in ('este', 'esta', 'como', 'para', 'pero', 'cuando', 'nadie',
+                                                              'todo', 'sigue', 'ridmer', 'historia', 'shorts')}
+
+
+def parecidos(a, b):
+    """7-dic: ¿son la misma historia? (comparando las palabras del título y el comienzo del texto)"""
+    A, B = _palabras(a), _palabras(b)
+    if not A or not B:
+        return False
+    return len(A & B) / min(len(A), len(B)) >= 0.6
+
+
+def sin_repetidos(vids, texto=lambda v: v.get('titulo', '')):
+    """Quita los repetidos (misma historia subida dos veces); se queda con el primero (el más viejo)."""
+    out = []
+    for v in vids:
+        if not any(parecidos(texto(v), texto(o)) for o in out):
+            out.append(v)
+    return out
+
+
 def bucle():
-    marca = os.path.join(D, 'listo_avisado')
+    """7-dic (v2): la 1.ª versión se cerró antes de que el teléfono bajara los de YouTube. Ahora se repite:
+    refresca Facebook (también los videos posteriores al 25-nov) y vuelve a pedir los de YouTube."""
+    marca = os.path.join(D, 'listo_avisado_v2')
     os.makedirs(D, exist_ok=True)
     if os.path.exists(marca):
         return
+    for f in glob.glob(os.path.join(C.DATA, 'videos_listos', 'yr_*.falla')):
+        os.remove(f)
     try:
         log('servidor', servidor())
         log('facebook', facebook())
     except Exception as e:
         log('error', e)
+    vueltas = 0
     while True:
         try:
             total, pend = youtube()
+            vueltas += 1
             log('youtube', total, 'pendientes', pend, '|', resumen_txt())
             if pend == 0 and total:
-                tg.texto('📦 RESPALDO LISTO para las cuentas nuevas: ' + resumen_txt())
+                tg.texto('📦 RESPALDO COMPLETO para las cuentas nuevas: ' + resumen_txt())
                 open(marca, 'w').write(time.strftime('%F %T'))
                 return
+            if vueltas == 72:                               # 6 horas: avisar lo que falte
+                tg.texto('⏳ Respaldo de YouTube: faltan ' + str(pend) + ' videos por bajar (los baja el teléfono). ' + resumen_txt())
         except Exception as e:
             log('error youtube', e)
         time.sleep(300)

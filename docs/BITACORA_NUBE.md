@@ -10,3 +10,6 @@ Cada línea: fecha | qué | estado.
 2026-12-07 00:20 | Origen de los videos: 76 videos 3D de Ridmer TV (13-nov en adelante), del más viejo al más nuevo. YouTube Shorts: solo los de 59 s o menos. | OK
 2026-12-07 00:20 | Pendiente de la nube: los Shorts y largos que estaban solo en YouTube no se han bajado (el teléfono no tomó esos pedidos). Lo reviso. | PENDIENTE
 2026-12-07 00:20 | Pendiente de la laptop: crear app de Meta + token (Facebook/Instagram), conectar YouTube con /ytnuevo, perfiles nuevos, y programar TikTok 5 por día. | PENDIENTE (LAPTOP)
+2026-12-07 00:50 | Respaldo v2: vuelve a bajar los Shorts y largos de YouTube (por el teléfono) y refresca Facebook con los videos posteriores al 25-nov. | EN PROCESO
+2026-12-07 00:50 | Anti-repetidos: no se publica la misma historia 2 veces en una misma red (se compara el título y el texto); fuera las copias de menos de 40 s. lista.json de TikTok ya viene sin repetidos. | HECHO
+2026-12-07 00:50 | YouTube nuevo: Shorts = los Shorts originales del canal viejo; si faltan, los de Facebook de 59 s o menos. Largos = los 18 del respaldo. | HECHO
