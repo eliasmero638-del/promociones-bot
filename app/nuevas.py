@@ -43,7 +43,8 @@ def _videos_fb():
                     'texto': inf.get('description') or inf.get('title') or '', 'seg': float(inf.get('length') or 0)})
     # 7-dic: fuera los muy cortos (copias de 20 s) y las historias repetidas
     import respaldo as R
-    out = [v for v in out if (v['seg'] == 0 or v['seg'] >= 40) and R.es_3d(v['clave'])]   # solo los 3D
+    out = [v for v in out if (v['seg'] == 0 or v['seg'] >= 40) and R.es_3d(v['clave'])           # solo los 3D
+           and not R.es_noticia(v['titulo'] + ' ' + v['texto'][:200])]                            # sin noticias viejas
     return R.sin_repetidos(out, lambda v: v['titulo'] + ' ' + v['texto'][:120])
 
 
@@ -58,6 +59,7 @@ def _shorts_yt():
             continue
         out.append({'clave': os.path.basename(f), 'ruta': f, 'titulo': inf.get('titulo', ''),
                     'texto': inf.get('descripcion', ''), 'tags': inf.get('tags', []), 'seg': inf.get('seg', 0)})
+    out = [v for v in out if not R.es_noticia(v['titulo'] + ' ' + v['texto'][:200])]
     out += [v for v in _videos_fb() if 0 < v['seg'] <= 59]
     return R.sin_repetidos(out, lambda v: v['titulo'] + ' ' + v['texto'][:120])
 

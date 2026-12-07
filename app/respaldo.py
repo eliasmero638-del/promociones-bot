@@ -151,13 +151,46 @@ def no_3d():
         out = subprocess.run(['journalctl', '-u', 'clipero', '--since', '2026-11-13', '--no-pager', '-o', 'cat'],
                              capture_output=True, text=True, timeout=120).stdout
         for l in out.splitlines():
-            m = re.search(r'\[fabrica\] publicar (\S+_auto\S*) True (\d{8,})', l)
+            m = re.search(r'\[ridmer\] publicar (\S*(?:_auto|_urg\d|_not\d)\S*) True (\d{8,})', l)   # auto sin 3D y noticias
             if m:
                 ids.add(m.group(2))
     except Exception as e:
         log('no pude leer el registro', e)
     json.dump({'t': time.time(), 'ids': sorted(ids)}, open(f, 'w'))
     return ids
+
+
+def noticias():
+    """7-dic: textos de las noticias de última hora (urgN / notN) de los planes, para no resubirlas (ya pasaron)."""
+    f = os.path.join(D, 'noticias.json')
+    try:
+        d = json.load(open(f))
+        if time.time() - d.get('t', 0) < 6 * 3600:
+            return d['textos']
+    except Exception:
+        pass
+    textos = []
+    dia = INICIO_3D - 86400
+    while dia < time.time() + 86400:
+        fecha = time.strftime('%Y-%m-%d', time.localtime(dia)); dia += 86400
+        try:
+            p = requests.get('https://raw.githubusercontent.com/eliasmero638-del/promociones-bot/planes/planes/'
+                             f'{fecha}.json', timeout=30).json()
+        except Exception:
+            continue
+        for v in p.get('videos', []):
+            if re.match(r'(urg|not)\d', v.get('eid', '')) or v.get('urgente'):
+                segs = [s.get('texto', '') for s in v.get('segmentos', []) if isinstance(s, dict)]
+                t = ' '.join(x for x in [v.get('titulo_video', ''), v.get('articulo', ''), ' '.join(segs[:2])] if x)
+                t += ' ' + ' '.join(v.get('titulos_opciones') or [])[:300]
+                if t.strip():
+                    textos.append(t[:400])
+    json.dump({'t': time.time(), 'textos': textos}, open(f, 'w'), ensure_ascii=False)
+    return textos
+
+
+def es_noticia(texto):
+    return any(parecidos(texto, n) for n in noticias())
 
 
 def es_3d(archivo):

@@ -15,3 +15,4 @@ Cada línea: fecha | qué | estado.
 2026-12-07 00:50 | YouTube nuevo: Shorts = los Shorts originales del canal viejo; si faltan, los de Facebook de 59 s o menos. Largos = los 18 del respaldo. | HECHO
 2026-12-07 00:55 | TikTok: lista.json = TODAS las historias distintas (videos de Facebook + Shorts de YouTube que no estén en Facebook), sin repetidos, por fecha. Crece sola cuando el teléfono baje los Shorts. Programar todo lo que TikTok deje (10 días = 50) y el resto después. | HECHO
 2026-12-07 01:10 | Solo videos 3D: se excluyen las versiones automáticas del servidor (sin 3D), sacadas del registro del servidor. Aplica a Facebook, Instagram, YouTube Shorts de Facebook y la lista de TikTok. | HECHO
+2026-12-07 01:20 | Sin noticias de última hora (urgN/notN de los planes) en las cuentas nuevas: ya pasaron. También fuera las versiones automáticas sin 3D (registro del servidor). | HECHO
