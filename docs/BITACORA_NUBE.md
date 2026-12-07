@@ -13,3 +13,4 @@ Cada línea: fecha | qué | estado.
 2026-12-07 00:50 | Respaldo v2: vuelve a bajar los Shorts y largos de YouTube (por el teléfono) y refresca Facebook con los videos posteriores al 25-nov. | EN PROCESO
 2026-12-07 00:50 | Anti-repetidos: no se publica la misma historia 2 veces en una misma red (se compara el título y el texto); fuera las copias de menos de 40 s. lista.json de TikTok ya viene sin repetidos. | HECHO
 2026-12-07 00:50 | YouTube nuevo: Shorts = los Shorts originales del canal viejo; si faltan, los de Facebook de 59 s o menos. Largos = los 18 del respaldo. | HECHO
+2026-12-07 00:55 | TikTok: lista.json = TODAS las historias distintas (videos de Facebook + Shorts de YouTube que no estén en Facebook), sin repetidos, por fecha. Crece sola cuando el teléfono baje los Shorts. Programar todo lo que TikTok deje (10 días = 50) y el resto después. | HECHO

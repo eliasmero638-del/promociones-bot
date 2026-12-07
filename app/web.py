@@ -282,7 +282,7 @@ class H(BaseHTTPRequestHandler):
         Protegido con una clave que solo está en el servidor (el enlace llega por Telegram con /tiktok)."""
         import html as _h, json as _j
         clave = C.get().get('tk_clave')
-        m_ = re.match(r'^/tk/([A-Za-z0-9_-]{16,64})/?(lista\.json|bitacora\.md|[0-9]{8}_[0-9]{4}_[0-9]+\.mp4)?$', self.path.split('?')[0])
+        m_ = re.match(r'^/tk/([A-Za-z0-9_-]{16,64})/?(lista\.json|bitacora\.md|[0-9]{8}_[0-9]{4}_[0-9]+\.mp4|short_[0-9-]{10}_[A-Za-z0-9_-]{6,20}\.mp4)?$', self.path.split('?')[0])
         if not clave or not m_ or m_.group(1) != clave:
             return self._send(404, 'No encontrado')
         d = os.path.join(C.DATA, 'respaldo', 'fb')
@@ -295,6 +295,15 @@ class H(BaseHTTPRequestHandler):
                     inf = {}
                 vids.append({'archivo': f, 'titulo': inf.get('title') or '', 'texto': inf.get('description') or '',
                              'fecha': inf.get('created_time', '')[:10], 'seg': inf.get('length')})
+        dy = os.path.join(C.DATA, 'respaldo', 'yt')          # 7-dic: + los Shorts de YouTube (historias que no estén en Facebook)
+        for f in sorted(os.listdir(dy)) if os.path.isdir(dy) else []:
+            if f.startswith('short_') and f.endswith('.mp4'):
+                try:
+                    inf = _j.load(open(os.path.join(dy, f[:-4] + '.json')))
+                except Exception:
+                    continue
+                vids.append({'archivo': f, 'titulo': inf.get('titulo') or '', 'texto': inf.get('descripcion') or '',
+                             'fecha': inf.get('publicado', '')[:10], 'seg': inf.get('seg')})
         if m_.group(2) == 'bitacora.md':
             b = os.path.join(C.DATA, 'respaldo', 'bitacora.md')
             return self._send(200, open(b).read() if os.path.exists(b) else '(vacía)', 'text/plain; charset=utf-8')
@@ -307,7 +316,7 @@ class H(BaseHTTPRequestHandler):
         if m_.group(2) == 'lista.json':
             return self._send(200, _j.dumps(vids, ensure_ascii=False), 'application/json; charset=utf-8')
         if m_.group(2):
-            p_ = os.path.join(d, m_.group(2))
+            p_ = os.path.join(dy if m_.group(2).startswith('short_') else d, m_.group(2))
             if not os.path.exists(p_):
                 return self._send(404, 'No')
             return self._archivo(p_, 'video/mp4', m_.group(2) if 'd=1' in self.path else None)
