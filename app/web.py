@@ -227,6 +227,8 @@ class H(BaseHTTPRequestHandler):
                 try:
                     import respaldo as _rs
                     j += ['--- respaldo --- ' + _rs.resumen_txt()]
+                    import nuevas as _nv
+                    j += ['--- nuevas --- ' + _nv.resumen_txt()]
                 except Exception:
                     pass
                 try:

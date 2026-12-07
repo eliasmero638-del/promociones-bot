@@ -1,0 +1,185 @@
+"""7-dic: RESUBIDA a las CUENTAS NUEVAS (pedido del dueño). Toma los videos del respaldo (los de Ridmer TV en 3D,
+del más viejo al más nuevo) y los publica solos:
+- Facebook (página nueva) y su Instagram: hasta 5 por día.
+- YouTube (canal nuevo): Shorts (solo videos de 59 s o menos) y videos largos del respaldo.
+Arranca suave (cuentas nuevas): días 1-3 → 2 por día, días 4-7 → 3, después el ritmo completo.
+Nada antes de las 14:00. Cada cuenta empieza recién cuando está conectada (/cuentanueva, /ytnuevo).
+"""
+import glob, json, os, subprocess, threading, time
+import requests
+import config as C, fb, tg
+
+D = os.path.join(C.DATA, 'respaldo')
+EST = os.path.join(D, 'nuevas_estado.json')
+HORAS = ['14:10', '16:10', '18:10', '20:10', '22:10']           # turnos del día (hora de Ecuador)
+TOPE = {'fb': 5, 'ig': 5, 'yt_short': 4, 'yt_largo': 1}
+
+
+def log(*a):
+    print(time.strftime('%H:%M:%S'), '[nuevas]', *a, flush=True)
+
+
+def _leer():
+    try:
+        return json.load(open(EST))
+    except Exception:
+        return {'hechos': {}, 'inicio': {}, 'hoy': {}}
+
+
+def _guardar(e):
+    json.dump(e, open(EST + '.tmp', 'w'), ensure_ascii=False, indent=1)
+    os.replace(EST + '.tmp', EST)
+
+
+def _videos_fb():
+    out = []
+    for f in sorted(glob.glob(os.path.join(D, 'fb', '*.mp4'))):
+        try:
+            inf = json.load(open(f[:-4] + '.json'))
+        except Exception:
+            inf = {}
+        out.append({'clave': os.path.basename(f), 'ruta': f, 'titulo': inf.get('title') or '',
+                    'texto': inf.get('description') or inf.get('title') or '', 'seg': float(inf.get('length') or 0)})
+    return out
+
+
+def _largos_yt():
+    out = []
+    for f in sorted(glob.glob(os.path.join(D, 'yt', 'largo_*.mp4'))):
+        try:
+            inf = json.load(open(f[:-4] + '.json'))
+        except Exception:
+            continue
+        out.append({'clave': os.path.basename(f), 'ruta': f, 'titulo': inf.get('titulo', ''),
+                    'texto': inf.get('descripcion', ''), 'tags': inf.get('tags', [])})
+    return out
+
+
+def _cupo(e, red):
+    """Cuántos van permitidos hoy según los días desde que arrancó esa red (arranque suave)."""
+    ini = e['inicio'].setdefault(red, time.strftime('%F'))
+    dias = (time.mktime(time.strptime(time.strftime('%F'), '%Y-%m-%d')) - time.mktime(time.strptime(ini, '%Y-%m-%d'))) / 86400
+    tope = TOPE[red]
+    if red == 'yt_largo':
+        return 1 if dias >= 3 else 0
+    return min(tope, 2 if dias < 3 else 3 if dias < 7 else tope)
+
+
+def _turno_actual():
+    hm = time.strftime('%H:%M')
+    return sum(1 for h in HORAS if hm >= h)        # cuántos turnos ya pasaron hoy
+
+
+# ---------- Instagram (subida reanudable desde el archivo, sin URL pública) ----------
+def _ig(path, texto, ig_id, tok):
+    v = fb._v()
+    r = requests.post(f'https://graph.facebook.com/{v}/{ig_id}/media', data={
+        'media_type': 'REELS', 'upload_type': 'resumable', 'caption': texto[:2100], 'share_to_feed': 'true',
+        'access_token': tok}, timeout=60).json()
+    if 'id' not in r:
+        raise RuntimeError(r.get('error', {}).get('message', str(r)))
+    cid, uri = r['id'], r.get('uri') or f'https://rupload.facebook.com/ig-api-upload/{v}/{r["id"]}'
+    with open(path, 'rb') as f:
+        u = requests.post(uri, data=f, timeout=900, headers={
+            'Authorization': f'OAuth {tok}', 'offset': '0', 'file_size': str(os.path.getsize(path))}).json()
+    if not u.get('success', True) and 'error' in u:
+        raise RuntimeError(str(u['error'])[:200])
+    for _ in range(60):                                   # hasta 10 min procesando
+        s = requests.get(f'https://graph.facebook.com/{v}/{cid}', params={'fields': 'status_code,status',
+                                                                         'access_token': tok}, timeout=30).json()
+        if s.get('status_code') == 'FINISHED':
+            break
+        if s.get('status_code') == 'ERROR':
+            raise RuntimeError('Instagram no procesó el video: ' + str(s.get('status')))
+        time.sleep(10)
+    p = requests.post(f'https://graph.facebook.com/{v}/{ig_id}/media_publish',
+                      data={'creation_id': cid, 'access_token': tok}, timeout=60).json()
+    if 'id' not in p:
+        raise RuntimeError(p.get('error', {}).get('message', str(p)))
+    return p['id']
+
+
+def _fb_nueva(path, texto, titulo, pid, tok):
+    if fb._dur(path) <= 90:
+        return fb._reel(path, texto, pid, tok)
+    return fb._video(path, texto, titulo, pid, tok)
+
+
+def _yt(path, titulo, texto, tags, short):
+    import youtube as YT
+    if short and '#shorts' not in titulo.lower():
+        titulo = (titulo[:90] + ' #shorts').strip()
+    return YT.subir(path, titulo[:100] or 'Ridmer', texto[:4900], tags or ['historias', 'misterio', 'ridmer'],
+                    cuenta='nuevo')
+
+
+def ciclo():
+    c = C.get()
+    e = _leer()
+    hoy = time.strftime('%F')
+    if e.get('dia') != hoy:
+        e['dia'], e['hoy'] = hoy, {}
+    turno = _turno_actual()
+    if not turno:
+        return
+    fbv = _videos_fb()
+    pid, tok, nombre, ig_id = fb.nueva()
+    redes = []
+    if pid:
+        redes.append('fb')
+        if ig_id:
+            redes.append('ig')
+    if c.get('yt_refresh_nuevo'):
+        redes += ['yt_short', 'yt_largo']
+    for red in redes:
+        hechos = e['hechos'].setdefault(red, {})
+        n_hoy = e['hoy'].get(red, 0)
+        cupo = _cupo(e, red)
+        # se reparten en los turnos: con cupo 2 → turnos 1 y 3, etc.
+        permitidos = min(cupo, -(-turno * cupo // len(HORAS)))
+        if n_hoy >= permitidos or e['hoy'].get(red + '_falla', 0) >= 3:
+            continue
+        if red == 'yt_largo':
+            lista = _largos_yt()
+        elif red == 'yt_short':
+            lista = [v for v in fbv if 0 < v['seg'] <= 59]
+        else:
+            lista = fbv
+        pend = [v for v in lista if v['clave'] not in hechos]
+        if not pend:
+            continue
+        v = pend[0]
+        try:
+            if red == 'fb':
+                rid = _fb_nueva(v['ruta'], v['texto'], v['titulo'], pid, tok)
+            elif red == 'ig':
+                rid = _ig(v['ruta'], v['texto'], ig_id, tok)
+            else:
+                rid = _yt(v['ruta'], v['titulo'] or v['texto'][:90], v['texto'], v.get('tags'), red == 'yt_short')
+            hechos[v['clave']] = {'id': str(rid), 'cuando': time.strftime('%F %T')}
+            e['hoy'][red] = n_hoy + 1
+            log('publicado', red, v['clave'], rid)
+        except Exception as ex:
+            e['hoy'][red + '_falla'] = e['hoy'].get(red + '_falla', 0) + 1
+            log('falló', red, v['clave'], str(ex)[:200])
+            if e['hoy'][red + '_falla'] == 3:
+                try:
+                    tg.texto(f'⚠️ Cuentas nuevas: {red} falló 3 veces hoy: {str(ex)[:200]}')
+                except Exception:
+                    pass
+        _guardar(e)
+
+
+def resumen_txt():
+    e = _leer()
+    return ' · '.join(f"{k} {len(v)}" for k, v in e.get('hechos', {}).items()) or 'sin publicar todavía'
+
+
+def bucle():
+    time.sleep(120)
+    while True:
+        try:
+            ciclo()
+        except Exception as ex:
+            log('error', ex)
+        time.sleep(300)
