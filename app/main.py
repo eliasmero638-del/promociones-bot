@@ -882,6 +882,7 @@ def main():
     threading.Thread(target=resumen.bucle, daemon=True).start()
     threading.Thread(target=respaldo.bucle, daemon=True).start()
     import nuevas
+    threading.Thread(target=respaldo.livianos_bucle, daemon=True).start()   # 7-dic: copias livianas para TikTok
     threading.Thread(target=nuevas.bucle, daemon=True).start()      # 7-dic: resubida a las cuentas nuevas
     threading.Thread(target=fb.borrar_una_vez, daemon=True, args=('2026-12-01_cortos', [
         '2569811130154862', '1525599359627441', '2228248874736271', '1856722482131176',      # videos de 20 s

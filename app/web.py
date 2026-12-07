@@ -283,7 +283,7 @@ class H(BaseHTTPRequestHandler):
         Protegido con una clave que solo está en el servidor (el enlace llega por Telegram con /tiktok)."""
         import html as _h, json as _j
         clave = C.get().get('tk_clave')
-        m_ = re.match(r'^/tk/([A-Za-z0-9_-]{16,64})/?(lista\.json|bitacora\.md|[0-9]{8}_[0-9]{4}_[0-9]+\.mp4|short_[0-9-]{10}_[A-Za-z0-9_-]{6,20}\.mp4)?$', self.path.split('?')[0])
+        m_ = re.match(r'^/tk/([A-Za-z0-9_-]{16,64})/?(lista\.json|bitacora\.md|(?:lite_)?[0-9]{8}_[0-9]{4}_[0-9]+\.mp4|(?:lite_)?short_[0-9-]{10}_[A-Za-z0-9_-]{6,20}\.mp4)?$', self.path.split('?')[0])
         if not clave or not m_ or m_.group(1) != clave:
             return self._send(404, 'No encontrado')
         d = os.path.join(C.DATA, 'respaldo', 'fb')
@@ -315,8 +315,16 @@ class H(BaseHTTPRequestHandler):
                                      lambda v: v['titulo'] + ' ' + v['texto'][:120])
         except Exception:
             pass
+        for v in vids:                            # 7-dic: nombre de la copia liviana (si ya está hecha)
+            v['liviano'] = ('lite_' + v['archivo']) if os.path.exists(
+                os.path.join(C.DATA, 'respaldo', 'tk_lite', v['archivo'])) else ''
         if m_.group(2) == 'lista.json':
             return self._send(200, _j.dumps(vids, ensure_ascii=False), 'application/json; charset=utf-8')
+        if m_.group(2) and m_.group(2).startswith('lite_'):     # 7-dic: copia liviana (< 3.6 MB) para TikTok
+            p_ = os.path.join(C.DATA, 'respaldo', 'tk_lite', m_.group(2)[5:])
+            if not os.path.exists(p_):
+                return self._send(404, 'Todavía no está la versión liviana')
+            return self._archivo(p_, 'video/mp4', m_.group(2) if 'd=1' in self.path else None)
         if m_.group(2):
             p_ = os.path.join(dy if m_.group(2).startswith('short_') else d, m_.group(2))
             if not os.path.exists(p_):

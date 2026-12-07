@@ -252,3 +252,47 @@ def bucle():
         except Exception as e:
             log('error youtube', e)
         time.sleep(300)
+
+
+LITE = os.path.join(D, 'tk_lite')
+
+
+def liviano(src, dst, limite=3.6e6):
+    """7-dic: copia liviana (< 3.6 MB) para subir a TikTok desde el navegador de la laptop (límite ~3.8 MB)."""
+    import subprocess
+    try:
+        dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src],
+                                   capture_output=True, text=True, timeout=60).stdout.strip() or 0)
+    except Exception:
+        dur = 0
+    if not dur:
+        return False
+    if os.path.getsize(src) <= limite:
+        shutil.copy2(src, dst); return True
+    for factor in (0.92, 0.75, 0.6):
+        kbps = max(250, int(limite * 8 * factor / dur / 1000) - 64)
+        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', src, '-vf', "scale='min(720,iw)':-2", '-c:v', 'libx264',
+                        '-preset', 'medium', '-b:v', f'{kbps}k', '-maxrate', f'{int(kbps * 1.3)}k', '-bufsize', f'{kbps * 2}k',
+                        '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', dst + '.tmp.mp4'], timeout=900)
+        if os.path.exists(dst + '.tmp.mp4') and os.path.getsize(dst + '.tmp.mp4') <= limite:
+            os.replace(dst + '.tmp.mp4', dst); return True
+    return False
+
+
+def livianos_bucle():
+    """Prepara la copia liviana de cada video de la lista de TikTok (Facebook + Shorts de YouTube)."""
+    time.sleep(60)
+    while True:
+        try:
+            os.makedirs(LITE, exist_ok=True)
+            hechos = 0
+            for carpeta, patron in (('fb', '*.mp4'), ('yt', 'short_*.mp4')):
+                for src in sorted(glob.glob(os.path.join(D, carpeta, patron))):
+                    dst = os.path.join(LITE, os.path.basename(src))
+                    if not os.path.exists(dst) and liviano(src, dst):
+                        hechos += 1
+            if hechos:
+                log('livianos para TikTok', hechos, 'nuevos; total', len(glob.glob(os.path.join(LITE, '*.mp4'))))
+        except Exception as e:
+            log('error livianos', e)
+        time.sleep(1800)
