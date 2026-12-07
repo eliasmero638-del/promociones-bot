@@ -138,7 +138,7 @@ def resumen_txt():
 def no_3d():
     """7-dic: videos de Facebook que NO son 3D (las versiones automáticas del servidor, jid con "_auto").
     Se sacan del registro del servidor (journalctl). Devuelve un set de ids de video de Facebook."""
-    f = os.path.join(D, 'no_3d.json')
+    f = os.path.join(D, 'no_3d_v2.json')
     try:
         d = json.load(open(f))
         if time.time() - d.get('t', 0) < 6 * 3600:
