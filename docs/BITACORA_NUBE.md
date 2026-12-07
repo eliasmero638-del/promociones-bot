@@ -1,0 +1,12 @@
+# Bitácora del chat de la NUBE ("Edición de video")
+
+El chat de la laptop la lee aquí. El chat de la nube lee lo que anota la laptop en la bitácora del servidor (aparece en estado/clipero.json).
+Cada línea: fecha | qué | estado.
+
+2026-12-07 00:20 | Pausados los videos nuevos de Ridmer (editor diario, última hora, avance TikTok; producción automática del servidor apagada). Falta: el dueño apaga a mano "TikTok mejor de la semana" en Programadas. | HECHO
+2026-12-07 00:20 | El Clipero (La Mansión, clips y resumen del día) sigue funcionando igual. | OK
+2026-12-07 00:20 | Servidor listo para resubir a las cuentas NUEVAS: Facebook, Instagram y YouTube, 5 por día cada una (14:10, 16:10, 18:10, 20:10, 22:10). Empieza solo cuando cada cuenta esté conectada. | LISTO, ESPERANDO CONEXIÓN
+2026-12-07 00:20 | Comandos del bot: /ytnuevo (canal nuevo de YouTube), /cuentanueva TOKEN (página nueva de Facebook + su Instagram), /tiktok (enlace privado con los videos). | LISTO
+2026-12-07 00:20 | Origen de los videos: 76 videos 3D de Ridmer TV (13-nov en adelante), del más viejo al más nuevo. YouTube Shorts: solo los de 59 s o menos. | OK
+2026-12-07 00:20 | Pendiente de la nube: los Shorts y largos que estaban solo en YouTube no se han bajado (el teléfono no tomó esos pedidos). Lo reviso. | PENDIENTE
+2026-12-07 00:20 | Pendiente de la laptop: crear app de Meta + token (Facebook/Instagram), conectar YouTube con /ytnuevo, perfiles nuevos, y programar TikTok 5 por día. | PENDIENTE (LAPTOP)

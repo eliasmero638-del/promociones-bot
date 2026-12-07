@@ -229,6 +229,9 @@ class H(BaseHTTPRequestHandler):
                     j += ['--- respaldo --- ' + _rs.resumen_txt()]
                     import nuevas as _nv
                     j += ['--- nuevas --- ' + _nv.resumen_txt()]
+                    _b = os.path.join(C.DATA, 'respaldo', 'bitacora.md')
+                    if os.path.exists(_b):
+                        j += ['--- bitácora ---'] + open(_b).read().splitlines()[-40:]
                 except Exception:
                     pass
                 try:
@@ -356,6 +359,18 @@ class H(BaseHTTPRequestHandler):
     def do_POST(self):
         if self.path.startswith('/r/'):
             return self._ridmer(post=True)
+        m_ = re.match(r'^/tk/([A-Za-z0-9_-]{16,64})/bitacora$', self.path.split('?')[0])
+        if m_:                                   # 7-dic: el chat de la laptop anota en la bitácora compartida
+            if m_.group(1) != C.get().get('tk_clave'):
+                return self._send(404, 'No encontrado')
+            n = int(self.headers.get('Content-Length', 0) or 0)
+            txt = self.rfile.read(min(n, 4000)).decode(errors='ignore').replace('\r', '').strip()
+            if txt:
+                import time as _t
+                with open(os.path.join(C.DATA, 'respaldo', 'bitacora.md'), 'a') as f:
+                    for l in txt.splitlines()[:40]:
+                        f.write(_t.strftime('%Y-%m-%d %H:%M') + ' | LAPTOP | ' + l[:300] + '\n')
+            return self._send(200, 'anotado', 'text/plain; charset=utf-8')
         tipo, token, cid, m = self._clip()
         if not cid or tipo != 'c':
             return self._send(404, 'No encontrado')
