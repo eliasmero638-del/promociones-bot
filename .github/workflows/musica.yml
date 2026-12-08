@@ -23,7 +23,7 @@ jobs:
           if git rev-parse -q --verify origin/musica >/dev/null; then git --work-tree=/tmp/mus checkout origin/musica -- . ; fi
           curl -sfL https://raw.githubusercontent.com/eliasmero638-del/promociones-bot/clipero/tools/musica_libre.py -o /tmp/musica_libre.py
       - name: Bajar musica
-        run: python3 /tmp/musica_libre.py /tmp/mus/musica 12
+        run: python3 /tmp/musica_libre.py /tmp/mus/musica 12 2>&1 | tee /tmp/musica_log.txt; mkdir -p /tmp/mus/musica; cp /tmp/musica_log.txt /tmp/mus/musica/registro.txt
       - name: Guardar
         run: |
           git config user.name "encargos-bot"
