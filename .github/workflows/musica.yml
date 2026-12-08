@@ -1,0 +1,37 @@
+# 8-dic: baja MÚSICA SIN COPYRIGHT (CC0 / dominio público, de Openverse) por categoría y la deja en la rama `musica`.
+# Se activa con pedir/musica.txt (o sola cada domingo, para sumar pistas nuevas).
+name: Musica libre
+on:
+  push:
+    branches: [encargos]
+    paths: ["pedir/musica*.txt"]
+  schedule:
+    - cron: "17 9 * * 0"
+permissions:
+  contents: write
+jobs:
+  musica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          git fetch -q origin musica || true
+          mkdir -p /tmp/mus
+          if git rev-parse -q --verify origin/musica >/dev/null; then git --work-tree=/tmp/mus checkout origin/musica -- . ; fi
+          curl -sfL https://raw.githubusercontent.com/eliasmero638-del/promociones-bot/clipero/tools/musica_libre.py -o /tmp/musica_libre.py
+      - name: Bajar musica
+        run: python3 /tmp/musica_libre.py /tmp/mus/musica 12
+      - name: Guardar
+        run: |
+          git config user.name "encargos-bot"
+          git config user.email "encargos-bot@users.noreply.github.com"
+          git rm -q pedir/musica*.txt 2>/dev/null && git commit -qm "Pedido de música atendido" && git push || true
+          git checkout -q --orphan musica-nueva
+          git rm -rq --cached . && git clean -fdq
+          cp -r /tmp/mus/musica .
+          git add musica
+          git commit -qm "Música sin copyright (CC0)"
+          git push -f origin HEAD:musica
