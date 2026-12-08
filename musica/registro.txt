@@ -1,0 +1,104 @@
+búsqueda {'q': 'mystery', 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': 1} -> 0 resultados
+búsqueda {'q': 'mystery music', 'license': 'cc0,pdm', 'page_size': 20, 'page': 1} -> 80 resultados
+misterio 1 Mystery And Thriller Music
+misterio 2 Curious Ambience.wav
+misterio 3 Suspenseful Strings Music 01
+misterio 4 Mysterious Horror Theme Song
+misterio 5 sigil-mgReel-harmonics.wav
+misterio 6 Street Museum (Dark Ambient BGM)
+búsqueda {'q': 'mystery', 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': 2} -> 0 resultados
+búsqueda {'q': 'mystery music', 'license': 'cc0,pdm', 'page_size': 20, 'page': 2} -> 80 resultados
+misterio 7 music of the otherside
+misterio 8 puzzle.wav
+misterio 9 mysterious electronic music
+misterio 10 Suspense music.mp3
+misterio 11 Mysterious Misty Morning.mp3
+misterio 12 mysterious piano #2.mp3
+búsqueda {'q': 'suspense', 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': 1} -> 0 resultados
+búsqueda {'q': 'suspense music', 'license': 'cc0,pdm', 'page_size': 20, 'page': 1} -> 210 resultados
+suspenso 1 Electronic Minute 415 - Suspense Music VCV-Rack.wav
+suspenso 2 Creepy Classical Vinyl Glitched
+suspenso 3 ambient sounds 13.mp3
+suspenso 4 ambient sounds 14.mp3
+suspenso 5 Atmosphere Entry.wav
+suspenso 6 CINEMATIC BG ATMOSPHERIC #0055H.wav
+suspenso 7 Violin terror Music Creative Commons 2.wav
+suspenso 8 freaky news.mp3
+suspenso 9 Vibraphone Bow F-F.wav
+suspenso 10 ambience 'aftermath' (sfx)
+búsqueda {'q': 'suspense', 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': 2} -> 0 resultados
+búsqueda {'q': 'suspense music', 'license': 'cc0,pdm', 'page_size': 20, 'page': 2} -> 210 resultados
+suspenso 11 Crotales Bow C-C.wav
+suspenso 12 Atmospheric horror music #1
+búsqueda {'q': 'epic cinematic', 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': 1} -> 0 resultados
+búsqueda {'q': 'epic cinematic music', 'license': 'cc0,pdm', 'page_size': 20, 'page': 1} -> 33 resultados
+epico 1 Emotional Spiritual Soundtrack - Respect
+epico 2 Suspense Orchestral Soundtrack - Hurricane
+epico 3 epic score best one ever by kris klavenes 18.08.17.mp3
+epico 4 Sci-fi Evolving Soundtrack - Alien Covenent
+epico 5 The Devils Etude Piano Concerto - NOT mastered.wav
+epico 6 The Devils Etude Piano Concerto - Mastered.wav
+epico 7 Taiko Drums - Mastered WITH Stereo Imaging.wav
+epico 8 Orchestral Score - Cellos.wav
+epico 9 Orchestral Score 1 - Mastered NO Stereo Imaging.wav
+búsqueda {'q': 'epic cinematic', 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': 2} -> 0 resultados
+búsqueda {'q': 'epic cinematic music', 'license': 'cc0,pdm', 'page_size': 20, 'page': 2} -> 33 resultados
+epico 10 Orchestral Score 1 - Mastered WITH Stereo Imaging.wav
+epico 11 Orchestral Score 1 - NOT mastered.wav
+epico 12 Orchestral Score - Violins.wav
+búsqueda {'q': 'sad piano', 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': 1} -> 0 resultados
+búsqueda {'q': 'sad piano music', 'license': 'cc0,pdm', 'page_size': 20, 'page': 1} -> 46 resultados
+triste 1 sad song.mp3
+triste 2 Piano improvisation 2
+triste 3 Road In The Forest
+triste 4 Hope ( Music sad melody )
+triste 5 Drops
+triste 6 Chonology of love
+triste 7 Sad Sorrowful Piano
+triste 8 Dark Night - Piano Sad Mood Drama Slow Chill Thriller Cinematic Experimental Modern Atmo Music Surround.wav
+triste 9 Haymaking on Jupiter
+triste 10 Sad War Music 01
+triste 11 Sad Sorrowful Piano
+búsqueda {'q': 'sad piano', 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': 2} -> 0 resultados
+búsqueda {'q': 'sad piano music', 'license': 'cc0,pdm', 'page_size': 20, 'page': 2} -> 46 resultados
+triste 12 depressing music (cleaned up version)
+búsqueda {'q': 'horror', 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': 1} -> 0 resultados
+búsqueda {'q': 'horror music', 'license': 'cc0,pdm', 'page_size': 20, 'page': 1} -> 240 resultados
+terror 1 Intense horror music 01
+terror 2 Drone horror music #1
+terror 3 Old Roblox Horror Music
+terror 4 Horror music #3.mp3
+terror 5 Thriller Ambient
+terror 6 Dark Ambience - Abandoned Fields
+terror 7 The killer is coming for you.wav
+terror 8 lullaby music box
+terror 9 organic metalic ambience
+terror 10 horror_background_atmosphere.flac
+búsqueda {'q': 'horror', 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': 2} -> 0 resultados
+búsqueda {'q': 'horror music', 'license': 'cc0,pdm', 'page_size': 20, 'page': 2} -> 240 resultados
+terror 11 Space Bar Ambient
+terror 12 Horror theme
+búsqueda {'q': 'action cinematic', 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': 1} -> 0 resultados
+búsqueda {'q': 'action cinematic music', 'license': 'cc0,pdm', 'page_size': 20, 'page': 1} -> 21 resultados
+accion 1 Egypt action - Cinematic soundtrack background music.wav
+accion 2 New York Cyberpunk - Synth Analogue Drums Bass Dance Retro Atmo Ambience Pad Drone Cinematic Action Music Surround.wav
+accion 3 Street action - dark thriller movie drone background.wav
+accion 4 Force Dance - Orchestra Strings Brass Atmo Atmosphere Ambience Music Surround.wav
+accion 5 Action Music Thriller Atmo Dark Horror Beat Noise - EQ Mastered.wav
+accion 6 Dark Dock
+accion 7 Sahara dance - Cinematic deep-house edm music beat.wav
+accion 8 Movie Action Trailer Marimba Female Male Choir Atmo Music Cinematic 120Bpm Mastered.wav
+búsqueda {'q': 'action cinematic', 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': 2} -> 0 resultados
+búsqueda {'q': 'action cinematic music', 'license': 'cc0,pdm', 'page_size': 20, 'page': 2} -> 21 resultados
+búsqueda {'q': 'intense drums', 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': 1} -> 0 resultados
+búsqueda {'q': 'intense drums music', 'license': 'cc0,pdm', 'page_size': 20, 'page': 1} -> 2 resultados
+accion 9 Chiptune Heist Music
+búsqueda {'q': 'intense drums', 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': 2} -> 0 resultados
+búsqueda {'q': 'intense drums music', 'license': 'cc0,pdm', 'page_size': 20, 'page': 2} -> 0 resultados
+búsqueda {'q': 'intense drums', 'license': 'cc0,pdm', 'page_size': 20, 'page': 2} -> 52 resultados
+accion 10 AP Glich Mix bpm201.wav
+accion 11 Electro Beat Bgm Ver. 2
+búsqueda {'q': 'adventure', 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': 1} -> 0 resultados
+búsqueda {'q': 'adventure music', 'license': 'cc0,pdm', 'page_size': 20, 'page': 1} -> 47 resultados
+accion 12 Emotional Original Soundtrack - FORGIVENESS
+listo: {'misterio': 12, 'suspenso': 12, 'epico': 12, 'triste': 12, 'terror': 12, 'accion': 12}
