@@ -82,11 +82,39 @@ def ciclo():
         json.dump(e, open(EST, 'w'), ensure_ascii=False, indent=1)
 
 
+def musica_sync():
+    """Trae al servidor la música sin copyright de la rama `musica` (/var/lib/clipero/musica/<categoría>/)."""
+    base = os.path.join(C.DATA, 'musica')
+    r = requests.get('https://api.github.com/repos/eliasmero638-del/promociones-bot/git/trees/musica?recursive=1', timeout=60)
+    if r.status_code != 200:
+        return
+    nuevos = 0
+    for it in r.json().get('tree', []):
+        p = it.get('path', '')
+        if it.get('type') == 'blob' and p.startswith('musica/') and p.endswith('.mp3'):
+            dst = os.path.join(base, p[len('musica/'):])
+            if os.path.exists(dst):
+                continue
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            v = requests.get('https://raw.githubusercontent.com/eliasmero638-del/promociones-bot/musica/' + p, timeout=300)
+            if v.status_code == 200:
+                open(dst, 'wb').write(v.content); nuevos += 1
+    if nuevos:
+        log('música nueva sin copyright:', nuevos)
+
+
 def bucle():
     time.sleep(90)
+    n = 0
     while True:
         try:
             ciclo()
         except Exception as ex:
             log('error', ex)
+        if n % 36 == 0:                                # cada 6 horas
+            try:
+                musica_sync()
+            except Exception as ex:
+                log('error música', ex)
+        n += 1
         time.sleep(600)

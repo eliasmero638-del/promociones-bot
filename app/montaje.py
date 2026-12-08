@@ -9,12 +9,24 @@ MUSICA = os.path.join(ASSETS, 'musica_suspenso.mp3')
 MUSICAS = os.path.join(ASSETS, 'musica')
 
 
+_EQUIV = {'tension': 'suspenso', 'suspenso': 'suspenso', 'misterio': 'misterio', 'epico': 'epico',
+          'triste': 'triste', 'terror': 'terror', 'accion': 'accion'}
+
+
 def musica_ruta(nombre=None):
-    """'tension' | 'epico' | 'misterio' | 'suspenso' | ruta a un mp3. Sin nombre: tensión."""
+    """'tension' | 'epico' | 'misterio' | 'suspenso' | 'triste' | 'terror' | 'accion' | ruta a un mp3. Sin nombre: tensión.
+    8-dic: elige al azar entre la pista de siempre y la MÚSICA SIN COPYRIGHT (CC0) de la rama `musica`
+    (assets/musica_libre/<categoría>/ en las sesiones del editor, /var/lib/clipero/musica/<categoría>/ en el servidor)."""
+    import glob as _g, random as _r
     if nombre and os.path.isfile(str(nombre)):
         return nombre
-    p = os.path.join(MUSICAS, f'{nombre or "tension"}.mp3')
-    return p if os.path.exists(p) else MUSICA
+    nombre = nombre or 'tension'
+    p = os.path.join(MUSICAS, f'{nombre}.mp3')
+    opciones = [p] if os.path.exists(p) else []
+    cat = _EQUIV.get(nombre, nombre)
+    for base in (os.path.join(ASSETS, 'musica_libre'), '/var/lib/clipero/musica'):
+        opciones += _g.glob(os.path.join(base, cat, '*.mp3'))
+    return _r.choice(opciones) if opciones else MUSICA
 SFX = os.path.join(ASSETS, 'sfx')
 FUENTE = os.path.join(ASSETS, 'InterDisplay-Black.otf')
 FORMATOS = {'vertical': (1080, 1920), 'horizontal': (1920, 1080)}

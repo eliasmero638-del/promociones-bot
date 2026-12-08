@@ -366,3 +366,6 @@ El corte ("¡pum!") después del enganche tiene que caer DESPUÉS de una oració
 
 ## NADA DE INDICACIONES DENTRO DEL GUION (8-dic)
 La voz lee TODO lo que está en "texto". Nunca escribas ahí indicaciones de edición ("[sonido alto]", "(pausa dramática)", "*golpe*", "SFX: ...", "música de suspenso"). Los sonidos y la música van en cambios.json, no en el texto. (El servidor ahora borra esas indicaciones antes de narrar, pero no las pongas.)
+
+## MÚSICA SIN COPYRIGHT (8-dic)
+Hay una biblioteca de música CC0 (sin copyright, sin créditos) en la rama `musica`, por categoría: misterio, suspenso, epico, triste, terror, accion. Antes de editar: `git clone -q --depth 1 -b musica https://github.com/eliasmero638-del/promociones-bot mus && cp -r mus/musica cod/assets/musica_libre` (si la rama no existe todavía, sigue sin ella). Con "musica": "misterio" (o la categoría que vaya con la historia) en cambios.json se elige una pista al azar de esa categoría. Usa categorías distintas según el tono y no repitas siempre la misma.
