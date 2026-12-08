@@ -323,6 +323,10 @@ def producir(fecha, v):
             s['img'] = reales[min(i, len(reales) - 1)] if reales else montaje.tarjeta(v.get('titulo_video', 'Ridmer'),
                                                                                        os.path.join(carpeta, 'tj.jpg'))
     g = max(1, min(int(v.get('gancho', 1)), len(segs) - 1))
+    # 8-dic: el gancho NUNCA termina a media frase ("En 1998 un agricultor… ¡pum!"): si el último segmento
+    # del gancho no cierra la oración, se suman los siguientes hasta el punto.
+    while g < len(segs) - 1 and not re.search(r'[.!?…»"”]\s*$', str(segs[g - 1]['texto']).strip()):
+        g += 1
     estilo_v = v.get('estilo_voz', C.get().get('estilo_voz_ridmer', ''))
     wav, hook = _narrar(segs, carpeta, g, v.get('voz'), estilo_v)                # voz Algenib (sin acelerar)
     palabras = editor.transcribir(wav)

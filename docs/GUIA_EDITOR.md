@@ -359,3 +359,7 @@ la fecha en blanco y el título en NARANJA, palabras clave en naranja).
 - 13-nov (largo de Kevin Mitnick): el segmento 0 (enganche, ~10 s) es `docs/ejemplos/3d_mitnick.js` tal cual (ya lo vio
   el dueño), con "textos": "cabecera". Arma 2–4 escenas 3D más del paso a paso (cómo engañaba por teléfono haciéndose
   pasar por técnico — a nivel de historia, sin instrucciones —, la persecución, la cárcel) reusando el kit.
+
+
+## EL GANCHO NUNCA SE CORTA A MEDIA FRASE (8-dic, el dueño lo pidió)
+El corte ("¡pum!") después del enganche tiene que caer DESPUÉS de una oración completa. Mal: "En 1998 un agricultor… ¡pum!" (la frase sigue en el siguiente segmento). Bien: "En 1998, un agricultor encontró algo que nadie pudo explicar. ¡pum!". Escribe el/los segmento(s) del gancho de modo que el último termine en punto, signo de pregunta o de exclamación. (El servidor ahora alarga el gancho solo hasta el punto si no lo haces, pero escríbelo bien desde el inicio.)
