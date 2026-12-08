@@ -1,0 +1,1667 @@
+{
+ "fecha": "2026-01-17",
+ "modo": "claude",
+ "banco": true,
+ "videos": [
+  {
+   "eid": "b1",
+   "tipo": "fb",
+   "articulo": "Puente de Tacoma Narrows (1940)",
+   "fuente": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)",
+   "titulo_video": " ",
+   "titulo_youtube": "El puente que BAILÓ con el viento… hasta caer al agua 😱",
+   "titulos_opciones": [
+    "El puente que BAILÓ con el viento… hasta caer al agua 😱",
+    "Este puente se retorció como un PAPEL… y todo quedó filmado",
+    "Un carro quedó atrapado en el puente que se partía en dos",
+    "¿Por qué se cayó este puente gigante con un viento normal?",
+    "Lo llamaban «Gertie la galopante»… y nadie lo pudo detener",
+    "Se arrastró de rodillas para salvarse del puente que se caía",
+    "El error de ingeniería más famoso de la historia",
+    "Solo hubo una víctima… y se llamaba Tubby"
+   ],
+   "descripcion_youtube": "Un puente de más de 800 metros se torció con el viento como si fuera de papel… y alguien lo filmó todo 😱 La historia real de Galloping Gertie. #historiasreales #ingenieria #datoscuriosos #desastres #ridmer",
+   "etiquetas": [
+    "Puente de Tacoma Narrows (1940)",
+    "historias reales",
+    "desastres",
+    "Ridmer"
+   ],
+   "texto_facebook": "Un puente de más de 800 metros se torció con el viento como si fuera de papel… y alguien lo filmó todo 😱 La historia real de Galloping Gertie. #historiasreales #ingenieria #datoscuriosos #desastres #ridmer",
+   "musica": "tension",
+   "miniatura": {
+    "texto": "EL PUENTE QUE BAILÓ"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Este puente se retorció como un papel. Y alguien lo filmó todo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1940",
+      "sub": "Tacoma · Washington"
+     }
+    },
+    {
+     "texto": "Estado de Washington, Estados Unidos. Julio de mil novecientos cuarenta.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=vHtiAA__wWw",
+      "desde": 3,
+      "dur": 6,
+      "buscar_video": [
+       "Tacoma Narrows Bridge 1940",
+       "suspension bridge"
+      ]
+     }
+    },
+    {
+     "texto": "Se inaugura el puente de Tacoma Narrows: más de ochocientos metros de tramo central, colgando sobre el agua.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tacoma Narrows Bridge 1940",
+       "Galloping Gertie bridge"
+      ]
+     }
+    },
+    {
+     "texto": "Era el tercer puente colgante más largo del mundo. Y también uno de los más delgados.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "853 M",
+      "sub": "de tramo central"
+     }
+    },
+    {
+     "texto": "Desde el primer día pasó algo raro: con un poco de viento, la carretera subía y bajaba como una ola.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tacoma Narrows Bridge oscillation",
+       "Galloping Gertie"
+      ]
+     }
+    },
+    {
+     "texto": "Los conductores sentían que iban en una montaña rusa. Algunos cruzaban solo para vivir la experiencia.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=XggxeuFDaDU",
+      "desde": 8,
+      "dur": 6,
+      "buscar_video": [
+       "Tacoma Narrows Bridge collapse",
+       "bridge oscillation"
+      ]
+     }
+    },
+    {
+     "texto": "La gente le puso un apodo: Galloping Gertie, Gertie la galopante.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Galloping Gertie Tacoma 1940",
+       "Tacoma Narrows Bridge opening 1940"
+      ]
+     }
+    },
+    {
+     "texto": "Los ingenieros le pusieron cables y amortiguadores para calmarlo. Nada funcionó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tacoma Narrows Bridge cables 1940",
+       "Tacoma Narrows Bridge tower"
+      ]
+     }
+    },
+    {
+     "texto": "Durante cuatro meses, miles de autos cruzaron ese puente que no dejaba de moverse.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tacoma Narrows Bridge traffic 1940",
+       "Tacoma Narrows Bridge cars"
+      ]
+     }
+    },
+    {
+     "texto": "Siete de noviembre de mil novecientos cuarenta. Esa mañana soplaba un viento de casi setenta kilómetros por hora.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "7 NOV 1940",
+      "sub": "viento de casi 70 km/h"
+     }
+    },
+    {
+     "texto": "Nada extraordinario. Pero a las diez de la mañana, el puente cambió de movimiento.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "10:00 AM",
+      "sub": "el puente cambia"
+     }
+    },
+    {
+     "texto": "Ya no subía y bajaba. Ahora se torcía: un lado se levantaba mientras el otro se hundía.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=y0xohjV7Avo",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Tacoma Narrows Bridge collapse",
+       "bridge twisting"
+      ]
+     }
+    },
+    {
+     "texto": "La carretera se inclinaba hasta cuarenta y cinco grados, una y otra vez, cada pocos segundos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tacoma Narrows Bridge twisting 1940",
+       "Tacoma Narrows torsion"
+      ]
+     }
+    },
+    {
+     "texto": "En medio del puente quedó un carro. Adentro estaban Leonard Coatsworth, editor de un periódico… y su perro Tubby.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Leonard Coatsworth car Tacoma Narrows",
+       "Tubby dog Tacoma Narrows"
+      ]
+     }
+    },
+    {
+     "texto": "Coatsworth salió del carro y no podía mantenerse de pie. Se arrastró de rodillas cientos de metros hasta la orilla.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Leonard Coatsworth",
+       "Tacoma Narrows Bridge car 1940"
+      ]
+     }
+    },
+    {
+     "texto": "Detrás de él, el puente crujía y el concreto se rompía en pedazos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tacoma Narrows Bridge cracks 1940",
+       "Tacoma Narrows Bridge deck"
+      ]
+     }
+    },
+    {
+     "texto": "Un profesor de ingeniería, Frederick Farquharson, estaba ahí estudiando el puente. Corrió a sacar al perro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Frederick Burt Farquharson",
+       "F. B. Farquharson Tacoma Narrows"
+      ]
+     }
+    },
+    {
+     "texto": "Pero Tubby estaba tan asustado que lo mordió. El profesor tuvo que retirarse.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tacoma Narrows Bridge 1940 car abandoned",
+       "Tacoma Narrows Bridge collapse photo"
+      ]
+     }
+    },
+    {
+     "texto": "A pocos metros, dos dueños de una tienda de cámaras lo filmaban todo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=KVc7oBKzq9U",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "Tacoma Narrows Bridge collapse",
+       "bridge collapse film"
+      ]
+     }
+    },
+    {
+     "texto": "A las once y dos minutos, un pedazo de casi doscientos metros se partió… y cayó al agua.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=vHtiAA__wWw",
+      "desde": 120,
+      "dur": 7,
+      "buscar_video": [
+       "Tacoma Narrows Bridge collapse",
+       "bridge collapse"
+      ]
+     }
+    },
+    {
+     "texto": "Los cables se aflojaron, las torres se doblaron, y el resto de la carretera se desplomó pedazo a pedazo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=y0xohjV7Avo",
+      "desde": 90,
+      "dur": 6,
+      "buscar_video": [
+       "bridge collapse",
+       "suspension bridge"
+      ]
+     }
+    },
+    {
+     "texto": "El carro de Coatsworth se fue con él.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tacoma Narrows Bridge collapse 1940",
+       "Tacoma Narrows collapsed span"
+      ]
+     }
+    },
+    {
+     "texto": "Ninguna persona murió ese día. La única víctima fue Tubby.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "0 PERSONAS",
+      "sub": "murieron · solo Tubby"
+     }
+    },
+    {
+     "texto": "Los restos del puente siguen en el fondo del agua. Hoy son un arrecife lleno de pulpos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "giant pacific octopus",
+       "Tacoma Narrows bridge wreckage underwater"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué lo destruyó? No fue un viento enorme. Fue el diseño: el viento lo hacía vibrar, y la vibración se alimentaba sola, cada vez más fuerte.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tacoma Narrows Bridge collapse aftermath",
+       "Tacoma Narrows Bridge wreckage"
+      ]
+     }
+    },
+    {
+     "texto": "Desde entonces, todo gran puente se prueba antes en un túnel de viento.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "bridge wind tunnel model test",
+       "wind tunnel bridge model"
+      ]
+     }
+    },
+    {
+     "texto": "En mil novecientos cincuenta se abrió un puente nuevo, más ancho y más rígido. Todavía sigue en pie.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tacoma Narrows Bridge 1950",
+       "Tacoma Narrows Bridge"
+      ]
+     }
+    },
+    {
+     "texto": "Y el video de aquel día se volvió una de las grabaciones más famosas de la historia de la ingeniería.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=XggxeuFDaDU",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Tacoma Narrows Bridge collapse",
+       "bridge collapse"
+      ]
+     }
+    },
+    {
+     "texto": "¿Te habrías atrevido a cruzarlo? Sigue a Ridmer para más historias reales como esta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tacoma Narrows Bridge sunset",
+       "Tacoma Narrows Bridges"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "b2",
+   "tipo": "fb",
+   "articulo": "Rescate de Jessica McClure (1987)",
+   "fuente": "https://en.wikipedia.org/wiki/Rescue_of_Jessica_McClure",
+   "titulo_video": " ",
+   "titulo_youtube": "Cayó a un pozo de 20 CENTÍMETROS… y el mundo entero miró el rescate 😱",
+   "titulos_opciones": [
+    "Cayó a un pozo de 20 CENTÍMETROS… y el mundo entero miró el rescate 😱",
+    "58 HORAS atrapada bajo tierra con solo un año y medio",
+    "Cantaba Winnie the Pooh desde el fondo del pozo",
+    "¿Cómo sacaron a una bebé de un hueco donde no cabía nadie?",
+    "Cavaron día y noche a través de la roca para salvarla",
+    "Solo un hombre delgado podía llegar hasta ella",
+    "El rescate que paralizó a Estados Unidos",
+    "Esta foto ganó el Pulitzer… y así se tomó"
+   ],
+   "descripcion_youtube": "Tenía un año y medio y cayó a un pozo de 20 centímetros. Durante 58 horas, el mundo entero siguió su rescate 😱 #historiasreales #rescate #supervivencia #datoscuriosos #ridmer",
+   "etiquetas": [
+    "Rescate de Jessica McClure (1987)",
+    "historias reales",
+    "desastres",
+    "Ridmer"
+   ],
+   "texto_facebook": "Tenía un año y medio y cayó a un pozo de 20 centímetros. Durante 58 horas, el mundo entero siguió su rescate 😱 #historiasreales #rescate #supervivencia #datoscuriosos #ridmer",
+   "musica": "epico",
+   "miniatura": {
+    "texto": "58 HORAS BAJO TIERRA"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Cayó por un hueco de veinte centímetros. Y el mundo entero se detuvo a mirar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1987",
+      "sub": "Midland · Texas"
+     }
+    },
+    {
+     "texto": "Midland, Texas. Catorce de octubre de mil novecientos ochenta y siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=drw7gRHhJ2k",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "Midland Texas",
+       "oil field Texas"
+      ]
+     }
+    },
+    {
+     "texto": "Jessica McClure, de un año y medio, jugaba en el patio de la casa de su tía con otros niños.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Jessica McClure baby 1987",
+       "Baby Jessica McClure"
+      ]
+     }
+    },
+    {
+     "texto": "En ese patio había un viejo pozo de agua. Su boca medía apenas veinte centímetros.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "20 CM",
+      "sub": "la boca del pozo"
+     }
+    },
+    {
+     "texto": "En un segundo, Jessica desapareció adentro. Quedó atorada a unos siete metros bajo tierra.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "7 METROS",
+      "sub": "bajo tierra"
+     }
+    },
+    {
+     "texto": "Su mamá corrió al patio y llamó a emergencias. Desde arriba solo se escuchaba su llanto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Midland Texas 1987 house",
+       "Baby Jessica backyard"
+      ]
+     }
+    },
+    {
+     "texto": "Llegaron bomberos, policías y paramédicos… pero ningún adulto cabía en un hueco tan estrecho.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=421zRASfIsM",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "rescue workers well",
+       "firefighters rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Desde abajo se oía algo increíble: Jessica cantaba una canción de Winnie the Pooh.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Baby Jessica well Midland",
+       "Jessica McClure well"
+      ]
+     }
+    },
+    {
+     "texto": "El plan fue cavar un pozo paralelo, más ancho, y después un túnel de lado hasta llegar a ella.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Baby Jessica rescue shaft",
+       "Jessica McClure rescue drilling"
+      ]
+     }
+    },
+    {
+     "texto": "Cada hora contaba: el pozo estaba frío, y nadie sabía cuánto podría aguantar una bebé ahí abajo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "CADA HORA",
+      "sub": "contaba"
+     }
+    },
+    {
+     "texto": "Pero debajo del patio había roca dura. Las máquinas avanzaban apenas unos centímetros por hora.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=IPyoP7podZk",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "drilling rig",
+       "drill rock"
+      ]
+     }
+    },
+    {
+     "texto": "Cada metro costaba horas de trabajo contra la piedra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "drilling rock hard",
+       "rock drill"
+      ]
+     }
+    },
+    {
+     "texto": "Llegaron mineros, obreros petroleros y voluntarios de todo Texas. Trabajaban por turnos, de día y de noche.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Baby Jessica rescue workers",
+       "Midland well rescue 1987"
+      ]
+     }
+    },
+    {
+     "texto": "Las cámaras transmitían en vivo. Millones de personas en todo el mundo seguían el rescate minuto a minuto.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=421zRASfIsM",
+      "desde": 90,
+      "dur": 6,
+      "buscar_video": [
+       "news broadcast 1987",
+       "television news"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó el primer día. Pasó el segundo. Y ella seguía allá abajo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "48 HORAS",
+      "sub": "bajo tierra"
+     }
+    },
+    {
+     "texto": "Afuera, su mamá y su papá, de apenas diecisiete y dieciocho años, esperaban sin dormir.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chip and Cissy McClure 1987",
+       "Baby Jessica parents"
+      ]
+     }
+    },
+    {
+     "texto": "Para atravesar la roca usaron un chorro de agua a altísima presión, una técnica que casi nadie conocía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "water jet cutting rock",
+       "waterjet drilling"
+      ]
+     }
+    },
+    {
+     "texto": "Unas cuarenta y cinco horas después de la caída, el pozo y el túnel por fin estuvieron listos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "45 HORAS",
+      "sub": "para llegar a ella"
+     }
+    },
+    {
+     "texto": "Pero el último tramo era tan estrecho que solo un hombre delgado podía pasar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Robert O'Donnell paramedic Midland",
+       "Baby Jessica rescuers"
+      ]
+     }
+    },
+    {
+     "texto": "Ese hombre fue Robert O'Donnell, un paramédico. Bajó y se arrastró por el túnel, casi a oscuras, hasta tocarla.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Robert O'Donnell Baby Jessica",
+       "Midland paramedic 1987"
+      ]
+     }
+    },
+    {
+     "texto": "Jessica estaba encajada con una pierna doblada hacia arriba. Había que sacarla sin lastimarla más.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "58 HORAS",
+      "sub": "atrapada"
+     }
+    },
+    {
+     "texto": "Dieciséis de octubre, de noche. Después de cincuenta y ocho horas, O'Donnell la sacó.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=NjuQrum2EeE",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "rescue night lights",
+       "ambulance night"
+      ]
+     }
+    },
+    {
+     "texto": "Se la pasó a otro paramédico, Steve Forbes. Cuando salió con ella en brazos, la multitud estalló en aplausos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=drw7gRHhJ2k",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "crowd applause",
+       "rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Esa foto ganó el premio Pulitzer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Scott Shaw Pulitzer Baby Jessica photo",
+       "Baby Jessica rescue photo"
+      ]
+     }
+    },
+    {
+     "texto": "Llegaron cartas, regalos y donaciones de todo el mundo para la niña que todos llamaban Baby Jessica.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Baby Jessica letters 1987",
+       "Baby Jessica McClure 1987"
+      ]
+     }
+    },
+    {
+     "texto": "Tenía heridas en la frente y en un pie. Los médicos temían que lo perdiera, pero solo perdió un dedo. Sobrevivió.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Jessica McClure hospital 1987",
+       "Baby Jessica hospital"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy es adulta, está casada y tiene dos hijos. Y de aquel pozo no recuerda nada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Jessica McClure Morales",
+       "Jessica McClure today"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú habrías bajado por ese túnel? Sigue a Ridmer para más historias reales como esta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Midland Texas",
+       "Baby Jessica well memorial"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "b3",
+   "tipo": "fb",
+   "articulo": "Desastre del Hindenburg (1937)",
+   "fuente": "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+   "titulo_video": " ",
+   "titulo_youtube": "En 34 SEGUNDOS ardió la nave más grande que jamás voló 😱",
+   "titulos_opciones": [
+    "En 34 SEGUNDOS ardió la nave más grande que jamás voló 😱",
+    "Era un hotel de lujo que volaba… y estaba lleno de HIDRÓGENO",
+    "«¡Oh, la humanidad!»: el reportero que lo grabó todo",
+    "Un tanque de agua le salvó la vida a este chico de 14 años",
+    "¿Qué incendió al Hindenburg?",
+    "El desastre que acabó con los dirigibles para siempre",
+    "97 personas a bordo… así se salvaron 62",
+    "Más largo que tres aviones jumbo… y cayó en llamas"
+   ],
+   "descripcion_youtube": "Era más largo que tres aviones jumbo y estaba lleno de hidrógeno. En 34 segundos, el Hindenburg ardió frente a las cámaras 😱 #historiasreales #desastres #datoscuriosos #aviacion #ridmer",
+   "etiquetas": [
+    "Desastre del Hindenburg (1937)",
+    "historias reales",
+    "desastres",
+    "Ridmer"
+   ],
+   "texto_facebook": "Era más largo que tres aviones jumbo y estaba lleno de hidrógeno. En 34 segundos, el Hindenburg ardió frente a las cámaras 😱 #historiasreales #desastres #datoscuriosos #aviacion #ridmer",
+   "musica": "tension",
+   "miniatura": {
+    "texto": "34 SEGUNDOS"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "En treinta y cuatro segundos, todo ardió. Era la nave más grande que jamás había volado.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1937",
+      "sub": "Lakehurst · Nueva Jersey"
+     }
+    },
+    {
+     "texto": "Lakehurst, Nueva Jersey. Seis de mayo de mil novecientos treinta y siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=erJLG06IWGw",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "Hindenburg airship",
+       "zeppelin"
+      ]
+     }
+    },
+    {
+     "texto": "El Hindenburg, un dirigible alemán de doscientos cuarenta y cinco metros, más largo que tres aviones jumbo en fila, llegaba desde Frankfurt.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hindenburg airship LZ 129",
+       "Hindenburg zeppelin"
+      ]
+     }
+    },
+    {
+     "texto": "Había cruzado el océano Atlántico en unos tres días.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hindenburg over Atlantic",
+       "Hindenburg 1936 flight"
+      ]
+     }
+    },
+    {
+     "texto": "Adentro viajaban noventa y siete personas: treinta y seis pasajeros y sesenta y uno de tripulación.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "97",
+      "sub": "personas a bordo"
+     }
+    },
+    {
+     "texto": "Tenía comedor, salón y cabinas para dormir. Era un hotel de lujo que volaba.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hindenburg airship interior dining room",
+       "Hindenburg lounge"
+      ]
+     }
+    },
+    {
+     "texto": "Pero no estaba lleno de helio. Su gas era hidrógeno: liviano… y muy inflamable.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "HIDRÓGENO",
+      "sub": "muy inflamable"
+     }
+    },
+    {
+     "texto": "Estados Unidos tenía helio, un gas que no se quema, pero no se lo vendía a Alemania.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "helium tank 1930s",
+       "Hindenburg hydrogen cells"
+      ]
+     }
+    },
+    {
+     "texto": "Ese día, unas tormentas retrasaron el aterrizaje. El dirigible dio vueltas sobre Nueva York y la costa durante horas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=erJLG06IWGw",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Hindenburg over New York",
+       "zeppelin over city"
+      ]
+     }
+    },
+    {
+     "texto": "Pasadas las siete de la tarde, por fin empezó a bajar hacia la torre de amarre. Abajo esperaban cientos de personas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hindenburg Lakehurst mooring mast",
+       "Lakehurst 1937"
+      ]
+     }
+    },
+    {
+     "texto": "Lanzaron los cables de amarre al suelo mojado. Un reportero de radio, Herbert Morrison, grababa todo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Herbert Morrison reporter Hindenburg",
+       "Herbert Morrison WLS"
+      ]
+     }
+    },
+    {
+     "texto": "Siete y veinticinco. Una llama apareció cerca de la cola.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "7:25 PM",
+      "sub": "una llama en la cola"
+     }
+    },
+    {
+     "texto": "En segundos, el fuego recorrió la nave de atrás hacia adelante.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=rWeO1q0gHJE",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "Hindenburg disaster",
+       "fire"
+      ]
+     }
+    },
+    {
+     "texto": "La cola cayó primero. La nariz quedó apuntando al cielo, envuelta en llamas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=K2E23RfObRM",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Hindenburg disaster",
+       "fire"
+      ]
+     }
+    },
+    {
+     "texto": "Los equipos de tierra corrieron para salvar sus vidas mientras la nave caía sobre ellos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=rWeO1q0gHJE",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Hindenburg ground crew running",
+       "fire"
+      ]
+     }
+    },
+    {
+     "texto": "Morrison no pudo contenerse y gritó al micrófono: «¡Oh, la humanidad!».",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Herbert Morrison Hindenburg microphone",
+       "Hindenburg disaster"
+      ]
+     }
+    },
+    {
+     "texto": "Adentro, la gente buscaba salidas. Muchos saltaron por las ventanas cuando la nave estaba cerca del suelo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hindenburg disaster survivors running",
+       "Hindenburg crash 1937"
+      ]
+     }
+    },
+    {
+     "texto": "Algunos marineros de tierra volvieron corriendo hacia el fuego para ayudar a sacar sobrevivientes.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hindenburg ground crew rescue",
+       "Lakehurst sailors 1937"
+      ]
+     }
+    },
+    {
+     "texto": "Werner Franz, un grumete de catorce años, quedó atrapado en el fuego… y justo entonces un tanque de agua se rompió sobre él.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Werner Franz Hindenburg",
+       "Werner Franz cabin boy"
+      ]
+     }
+    },
+    {
+     "texto": "Empapado, pateó una escotilla, saltó y corrió. Salió sin una sola quemadura.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Werner Franz Hindenburg survivor",
+       "Hindenburg survivors"
+      ]
+     }
+    },
+    {
+     "texto": "El acróbata Joseph Späh se colgó de una ventana y se dejó caer. Solo se lastimó un tobillo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Joseph Spah Hindenburg",
+       "Hindenburg survivor acrobat"
+      ]
+     }
+    },
+    {
+     "texto": "Su madre lanzó por una ventana a un niño de ocho años, Werner Doehner. El niño sobrevivió.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Werner Doehner",
+       "Werner Doehner Hindenburg"
+      ]
+     }
+    },
+    {
+     "texto": "En menos de un minuto, el Hindenburg era un esqueleto de metal en el suelo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=CgWHbpMVQ1U",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Hindenburg wreckage",
+       "Hindenburg disaster"
+      ]
+     }
+    },
+    {
+     "texto": "Murieron treinta y seis personas. Pero sesenta y dos lograron salvarse.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "62",
+      "sub": "sobrevivientes"
+     }
+    },
+    {
+     "texto": "¿Qué lo encendió? Las investigaciones concluyeron que probablemente una chispa de electricidad estática prendió hidrógeno que se estaba escapando.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hindenburg wreckage 1937",
+       "Hindenburg investigation"
+      ]
+     }
+    },
+    {
+     "texto": "Todavía hoy hay quienes discuten otras teorías: la pintura de la tela, un rayo, hasta un sabotaje.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hindenburg fabric skin",
+       "Hindenburg theories"
+      ]
+     }
+    },
+    {
+     "texto": "Las imágenes dieron la vuelta al mundo en los noticieros de cine. Nadie quiso volver a subir a un gran dirigible de pasajeros.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=K2E23RfObRM",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Hindenburg newsreel",
+       "airship"
+      ]
+     }
+    },
+    {
+     "texto": "Así, en treinta y cuatro segundos, terminó la era de los gigantes del aire.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hindenburg Lakehurst memorial",
+       "Hindenburg crash site"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú te habrías subido? Sigue a Ridmer para más historias reales como esta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hindenburg airship flight",
+       "zeppelin 1936"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "b4",
+   "tipo": "fb",
+   "articulo": "Erupción del monte Santa Helena (1980)",
+   "fuente": "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens",
+   "titulo_video": " ",
+   "titulo_youtube": "La montaña EXPLOTÓ de costado… y borró un bosque entero 😱",
+   "titulos_opciones": [
+    "La montaña EXPLOTÓ de costado… y borró un bosque entero 😱",
+    "«¡Vancouver! ¡Esto es!»: lo último que dijo antes de la explosión",
+    "Se negó a abandonar su casa junto al volcán… y nunca lo encontraron",
+    "La montaña se INFLABA metro y medio por día",
+    "¿Por qué este volcán perdió 400 metros de altura en un día?",
+    "Millones de árboles cayeron como fósforos en minutos",
+    "El deslizamiento de tierra más grande jamás registrado",
+    "Helicópteros entre la ceniza: el rescate del Santa Helena"
+   ],
+   "descripcion_youtube": "El volcán no explotó hacia arriba… explotó de costado. En minutos tumbó millones de árboles 😱 La historia real del monte Santa Helena. #historiasreales #volcanes #desastres #datoscuriosos #ridmer",
+   "etiquetas": [
+    "Erupción del monte Santa Helena (1980)",
+    "historias reales",
+    "desastres",
+    "Ridmer"
+   ],
+   "texto_facebook": "El volcán no explotó hacia arriba… explotó de costado. En minutos tumbó millones de árboles 😱 La historia real del monte Santa Helena. #historiasreales #volcanes #desastres #datoscuriosos #ridmer",
+   "musica": "epico",
+   "miniatura": {
+    "texto": "EXPLOTÓ DE COSTADO"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "La montaña explotó de costado. Y en minutos borró un bosque entero.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1980",
+      "sub": "Monte Santa Helena · EE. UU."
+     }
+    },
+    {
+     "texto": "Estado de Washington, Estados Unidos. Primavera de mil novecientos ochenta.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=4eNnqfLwCcw",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "Mount St Helens",
+       "volcano"
+      ]
+     }
+    },
+    {
+     "texto": "El monte Santa Helena despertó después de más de cien años dormido. Empezaron los temblores.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St. Helens before 1980 eruption",
+       "Mount St Helens Spirit Lake 1980"
+      ]
+     }
+    },
+    {
+     "texto": "En marzo, una pequeña explosión de vapor abrió un cráter en la cumbre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens March 1980 steam explosion",
+       "Mount St Helens crater March 1980"
+      ]
+     }
+    },
+    {
+     "texto": "Y apareció algo aterrador: el lado norte de la montaña empezó a inflarse como un globo, hasta metro y medio por día.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens bulge 1980",
+       "Mount St Helens north flank bulge"
+      ]
+     }
+    },
+    {
+     "texto": "Los científicos cerraron la zona. Pero no todos quisieron irse.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens 1980 roadblock",
+       "Mount St Helens April 1980"
+      ]
+     }
+    },
+    {
+     "texto": "Harry Truman, de ochenta y tres años, vivía en su hostería junto al lago Spirit con sus dieciséis gatos. Dijo que no se iba.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Harry R. Truman Mount St Helens",
+       "Harry Truman Spirit Lake lodge"
+      ]
+     }
+    },
+    {
+     "texto": "Se volvió famoso en todo el país por desafiar al volcán. Los niños le escribían cartas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Harry Truman Mount St Helens letters",
+       "Harry R. Truman lodge"
+      ]
+     }
+    },
+    {
+     "texto": "A diez kilómetros, en un puesto de vigilancia, estaba el vulcanólogo David Johnston, de treinta años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "David A. Johnston volcanologist",
+       "David Johnston Coldwater"
+      ]
+     }
+    },
+    {
+     "texto": "Domingo dieciocho de mayo. Ocho y treinta y dos de la mañana. Un terremoto de magnitud cinco coma uno sacudió la montaña.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "8:32 AM",
+      "sub": "sismo de magnitud 5,1"
+     }
+    },
+    {
+     "texto": "Y todo el lado norte se desprendió. Fue el deslizamiento de tierra más grande jamás registrado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens landslide May 18 1980",
+       "Mount St Helens eruption sequence"
+      ]
+     }
+    },
+    {
+     "texto": "Al caer, liberó de golpe la presión de adentro, como cuando se destapa una botella agitada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens lateral blast",
+       "Mount St Helens eruption"
+      ]
+     }
+    },
+    {
+     "texto": "La explosión salió de lado, no hacia arriba. Una nube de roca, gas y ceniza avanzó a cientos de kilómetros por hora.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=4eNnqfLwCcw",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Mount St Helens eruption",
+       "volcano eruption"
+      ]
+     }
+    },
+    {
+     "texto": "Johnston alcanzó a gritar por la radio: «¡Vancouver! ¡Vancouver! ¡Esto es!». Fue lo último que se escuchó de él.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "David Johnston Mount St Helens 1980",
+       "Coldwater ridge"
+      ]
+     }
+    },
+    {
+     "texto": "A esa misma hora, un fotógrafo aficionado, Gary Rosenquist, tomaba la secuencia de fotos más famosa de la explosión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gary Rosenquist Mount St Helens",
+       "Mount St Helens eruption sequence photos"
+      ]
+     }
+    },
+    {
+     "texto": "La nube arrasó unos seiscientos kilómetros cuadrados. Millones de árboles quedaron tumbados como fósforos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=UQL8LjkKN84",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Mount St Helens blown down trees",
+       "volcano devastation"
+      ]
+     }
+    },
+    {
+     "texto": "La columna de ceniza subió a más de veinticuatro kilómetros de altura.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=cNY26BWPaLI",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Mount St Helens ash column",
+       "volcano ash"
+      ]
+     }
+    },
+    {
+     "texto": "En pleno día, ciudades a cientos de kilómetros quedaron a oscuras bajo la ceniza.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Yakima ash 1980 Mount St Helens",
+       "ash fall 1980 Washington"
+      ]
+     }
+    },
+    {
+     "texto": "Las luces de la calle se encendieron solas al mediodía. La ceniza cayó en once estados.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens ash fall map",
+       "Yakima ash cloud 1980"
+      ]
+     }
+    },
+    {
+     "texto": "La hostería de Harry Truman quedó enterrada bajo decenas de metros de escombros. Nunca lo encontraron.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Spirit Lake after eruption 1980",
+       "Mount St Helens Spirit Lake logs"
+      ]
+     }
+    },
+    {
+     "texto": "Su historia se volvió leyenda: el hombre que no quiso dejar su montaña.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Harry R. Truman",
+       "Spirit Lake Lodge"
+      ]
+     }
+    },
+    {
+     "texto": "Murieron cincuenta y siete personas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "57",
+      "sub": "víctimas"
+     }
+    },
+    {
+     "texto": "Pero empezó un rescate enorme: helicópteros militares volaron entre la ceniza buscando sobrevivientes.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=dOXB6BtZ8EE",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "rescue helicopter volcano",
+       "helicopter ash"
+      ]
+     }
+    },
+    {
+     "texto": "Sacaron a casi doscientas personas atrapadas en la zona.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens 1980 rescue helicopter",
+       "Mount St Helens rescue survivors"
+      ]
+     }
+    },
+    {
+     "texto": "Los pilotos volaban casi a ciegas entre nubes de ceniza que dañaban los motores.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "helicopter ash Mount St Helens",
+       "Mount St Helens rescue"
+      ]
+     }
+    },
+    {
+     "texto": "La montaña perdió unos cuatrocientos metros de altura. Donde estaba su cumbre, hoy hay un enorme cráter en forma de herradura.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=UQL8LjkKN84",
+      "desde": 90,
+      "dur": 6,
+      "buscar_video": [
+       "Mount St Helens crater",
+       "volcano crater"
+      ]
+     }
+    },
+    {
+     "texto": "Y en la loma desde donde Johnston vigilaba, hoy hay un observatorio con su nombre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Johnston Ridge Observatory",
+       "Mount St Helens today"
+      ]
+     }
+    },
+    {
+     "texto": "Y la naturaleza volvió: hoy el bosque crece de nuevo sobre la ceniza.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens forest recovery",
+       "Mount St Helens wildflowers"
+      ]
+     }
+    },
+    {
+     "texto": "¿Te habrías quedado como Harry Truman, o habrías huido? Sigue a Ridmer para más historias reales como esta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens crater today",
+       "Mount St Helens"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "b5",
+   "tipo": "fb",
+   "articulo": "Ataque de WannaCry y Marcus Hutchins (2017)",
+   "fuente": "https://en.wikipedia.org/wiki/WannaCry_ransomware_attack",
+   "titulo_video": " ",
+   "titulo_youtube": "Un virus SECUESTRÓ hospitales… y lo detuvo un chico de 22 años con 10 dólares 😱",
+   "titulos_opciones": [
+    "Un virus SECUESTRÓ hospitales… y lo detuvo un chico de 22 años con 10 dólares 😱",
+    "Paró un ataque mundial desde su CUARTO… casi por accidente",
+    "150 países atacados en horas: la historia de WannaCry",
+    "¿Cómo frenó este muchacho el peor virus de 2017?",
+    "Estaba de vacaciones… y salvó a miles de computadoras",
+    "«No soy un héroe»: el joven que apagó WannaCry",
+    "Lo llamaron héroe… y meses después lo detuvo el FBI",
+    "El interruptor secreto escondido dentro del virus"
+   ],
+   "descripcion_youtube": "Un virus bloqueó hospitales en más de 150 países… y lo frenó un muchacho de 22 años desde su cuarto con 10 dólares 😱 #historiasreales #hackers #ciberseguridad #datoscuriosos #ridmer",
+   "etiquetas": [
+    "Ataque de WannaCry y Marcus Hutchins (2017)",
+    "historias reales",
+    "desastres",
+    "Ridmer"
+   ],
+   "texto_facebook": "Un virus bloqueó hospitales en más de 150 países… y lo frenó un muchacho de 22 años desde su cuarto con 10 dólares 😱 #historiasreales #hackers #ciberseguridad #datoscuriosos #ridmer",
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "10 DÓLARES"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Un virus secuestró hospitales enteros. Y lo detuvo un muchacho desde su cuarto.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2017",
+      "sub": "Reino Unido"
+     }
+    },
+    {
+     "texto": "Doce de mayo de dos mil diecisiete. Viernes.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=pY_5OJaJqOA",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "hospital NHS",
+       "hospital corridor"
+      ]
+     }
+    },
+    {
+     "texto": "Era un día normal de trabajo. Hasta que, en minutos, todo se congeló.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hospital computer office",
+       "office computers"
+      ]
+     }
+    },
+    {
+     "texto": "En hospitales de Inglaterra, las pantallas de las computadoras se pusieron rojas, una tras otra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "WannaCry ransom screen",
+       "WannaCry ransomware screenshot"
+      ]
+     }
+    },
+    {
+     "texto": "Un mensaje decía: tus archivos están bloqueados. Paga trescientos dólares en bitcoin para recuperarlos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "300 DÓLARES",
+      "sub": "en bitcoin"
+     }
+    },
+    {
+     "texto": "Si no pagabas en tres días, el precio subía. Si no pagabas en una semana, los archivos se perdían para siempre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "WannaCry countdown screen",
+       "WannaCry ransom note"
+      ]
+     }
+    },
+    {
+     "texto": "Era WannaCry, un virus que no necesitaba que nadie hiciera clic: saltaba solo de una computadora a otra.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=IEAtGCkbq5Y",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "world map network",
+       "computer network"
+      ]
+     }
+    },
+    {
+     "texto": "En pocas horas llegó a más de ciento cincuenta países. Fábricas, trenes, empresas de teléfono.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=pY_5OJaJqOA",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "computer screens office",
+       "server room"
+      ]
+     }
+    },
+    {
+     "texto": "En el Reino Unido, hospitales tuvieron que cancelar operaciones y desviar ambulancias.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "NHS hospital WannaCry 2017",
+       "ambulance NHS"
+      ]
+     }
+    },
+    {
+     "texto": "En algunos hospitales, los médicos volvieron a escribir a mano, con papel y lápiz.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "doctor writing paper notes",
+       "NHS hospital ward"
+      ]
+     }
+    },
+    {
+     "texto": "Mientras tanto, en un pueblo junto al mar, en Inglaterra, un joven de veintidós años volvía de almorzar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ilfracombe Devon",
+       "Ilfracombe harbour"
+      ]
+     }
+    },
+    {
+     "texto": "Se llamaba Marcus Hutchins. Investigaba virus desde su habitación, en casa de sus padres. Esa semana estaba de vacaciones.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Marcus Hutchins",
+       "MalwareTech Marcus Hutchins"
+      ]
+     }
+    },
+    {
+     "texto": "Le avisaron del ataque. Se sentó frente a sus pantallas y consiguió una copia del virus para estudiarlo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=a2mVDSRInFc",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "computer screens",
+       "computer desk"
+      ]
+     }
+    },
+    {
+     "texto": "El virus seguía avanzando. Cada minuto, miles de computadoras nuevas caían.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "WannaCry spread map",
+       "computer virus map"
+      ]
+     }
+    },
+    {
+     "texto": "Dentro del programa encontró algo extraño: una dirección de internet larguísima, sin sentido… que nadie había registrado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "WannaCry kill switch domain",
+       "computer code screen"
+      ]
+     }
+    },
+    {
+     "texto": "La compró por unos diez dólares. Solo quería medir cuántas computadoras estaban infectadas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "10 DÓLARES",
+      "sub": "una dirección de internet"
+     }
+    },
+    {
+     "texto": "Pero pasó algo inesperado: en cuanto esa dirección empezó a funcionar, el virus dejó de propagarse.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "WannaCry infection map",
+       "WannaCry map 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Sin saberlo, había activado un interruptor de apagado que los creadores del virus habían dejado adentro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "INTERRUPTOR",
+      "sub": "de apagado"
+     }
+    },
+    {
+     "texto": "Los nuevos contagios empezaron a desplomarse.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "0",
+      "sub": "nuevos contagios"
+     }
+    },
+    {
+     "texto": "Cuando se dio cuenta, no lo podía creer. Había frenado un ataque mundial casi por accidente.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=a2mVDSRInFc",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "computer",
+       "laptop"
+      ]
+     }
+    },
+    {
+     "texto": "Los periódicos lo buscaron por todas partes. Él solo dijo: «No soy un héroe».",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=z-MaQgo21Ec",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "computer",
+       "newspaper"
+      ]
+     }
+    },
+    {
+     "texto": "Lo llamaron el héroe accidental de internet.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Marcus Hutchins hero",
+       "Marcus Hutchins 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Aun así, más de doscientas mil computadoras ya habían sido infectadas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "200.000",
+      "sub": "computadoras infectadas"
+     }
+    },
+    {
+     "texto": "Las pérdidas en el mundo se calcularon en miles de millones de dólares.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MILES DE MILLONES",
+      "sub": "en pérdidas"
+     }
+    },
+    {
+     "texto": "Meses después, Estados Unidos y el Reino Unido acusaron a Corea del Norte de estar detrás del ataque.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "WannaCry North Korea attribution",
+       "Lazarus Group"
+      ]
+     }
+    },
+    {
+     "texto": "Y la historia de Hutchins dio otro giro: en Las Vegas, el FBI lo detuvo por un programa malicioso que había hecho de adolescente.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Marcus Hutchins Las Vegas 2017",
+       "Marcus Hutchins court"
+      ]
+     }
+    },
+    {
+     "texto": "Se declaró culpable. Y el juez lo dejó libre, sin cárcel: dijo que había hecho mucho más bien que mal.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Marcus Hutchins Milwaukee court 2019",
+       "Marcus Hutchins"
+      ]
+     }
+    },
+    {
+     "texto": "Desde entonces dedica su vida a explicar cómo protegerse de ataques como este.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Marcus Hutchins",
+       "cybersecurity expert"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy es uno de los expertos en seguridad informática más conocidos del mundo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=z-MaQgo21Ec",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "cybersecurity",
+       "computer"
+      ]
+     }
+    },
+    {
+     "texto": "Diez dólares frenaron uno de los peores ataques de la historia. Sigue a Ridmer para más historias reales como esta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Marcus Hutchins MalwareTech",
+       "WannaCry"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
