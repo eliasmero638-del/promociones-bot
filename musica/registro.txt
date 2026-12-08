@@ -1,0 +1,37 @@
+búsqueda mystery 1 -> 0 resultados
+búsqueda mystery 2 -> 0 resultados
+búsqueda dark ambient 1 -> 0 resultados
+búsqueda dark ambient 2 -> 0 resultados
+búsqueda mysterious 1 -> 0 resultados
+búsqueda mysterious 2 -> 0 resultados
+búsqueda suspense 1 -> 0 resultados
+búsqueda suspense 2 -> 0 resultados
+búsqueda tension 1 -> 0 resultados
+búsqueda tension 2 -> 0 resultados
+búsqueda thriller 1 -> 0 resultados
+búsqueda thriller 2 -> 0 resultados
+búsqueda epic cinematic 1 -> 0 resultados
+búsqueda epic cinematic 2 -> 0 resultados
+búsqueda epic orchestral 1 -> 0 resultados
+búsqueda epic orchestral 2 -> 0 resultados
+búsqueda heroic 1 -> 0 resultados
+búsqueda heroic 2 -> 0 resultados
+búsqueda sad piano 1 -> 0 resultados
+búsqueda sad piano 2 -> 0 resultados
+búsqueda emotional 1 -> 0 resultados
+búsqueda emotional 2 -> 0 resultados
+búsqueda melancholic 1 -> 0 resultados
+búsqueda melancholic 2 -> 0 resultados
+búsqueda horror 1 -> 0 resultados
+búsqueda horror 2 -> 0 resultados
+búsqueda creepy 1 -> 0 resultados
+búsqueda creepy 2 -> 0 resultados
+búsqueda scary ambient 1 -> 0 resultados
+búsqueda scary ambient 2 -> 0 resultados
+búsqueda action cinematic 1 -> 0 resultados
+búsqueda action cinematic 2 -> 0 resultados
+búsqueda intense drums 1 -> 0 resultados
+búsqueda intense drums 2 -> 0 resultados
+búsqueda adventure 1 -> 0 resultados
+búsqueda adventure 2 -> 0 resultados
+listo: {'misterio': 0, 'suspenso': 0, 'epico': 0, 'triste': 0, 'terror': 0, 'accion': 0}
