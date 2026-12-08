@@ -106,11 +106,11 @@
      }
     },
     {
-     "texto": "En tierra, otro instructor, el teniente Robert Cox, lo escuchó y le pidió que volara con el sol a su izquierda para encontrar la costa.",
+     "texto": "Otro instructor que volaba cerca, el teniente Robert Cox, lo escuchó por radio y le pidió que volara con el sol a su izquierda para encontrar la costa.",
      "escena": {
       "tipo": "fecha",
       "texto": "RADIO",
-      "sub": "Fort Lauderdale"
+      "sub": "Teniente Robert Cox"
      }
     },
     {
