@@ -127,9 +127,25 @@ def _narrar(segs, carpeta, g, voz=None, estilo=''):
     return _narrar1(segs, carpeta, g, voz, estilo, solo_edge=True)
 
 
+_DIRECTIVA = r'(sonido|efecto|sfx|pausa|silencio|tono|voz|m[uú]sica|susurr|grit|lento|r[aá]pido|[eé]nfasis|enfatiz|alto|bajo|' \
+             r'lee |leer|narra|dram[aá]tic|suspenso|redoble|golpe|whoosh|impacto|risa|aplauso)'
+
+
+def limpiar_para_voz(t):
+    """8-dic: quita del guion las indicaciones de edición para que la voz NO las lea en voz alta
+    ("[sonido alto]", "(pausa dramática)", "*golpe*", "SFX: ...", "Efecto de sonido: ...")."""
+    t = str(t or '')
+    t = re.sub(r'\[[^\]]*\]|\{[^}]*\}|\*[^*]{1,80}\*', ' ', t)
+    t = re.sub(r'\(([^)]{1,80})\)', lambda m: ' ' if re.search(_DIRECTIVA, m.group(1), re.I) else m.group(0), t)
+    t = re.sub(r'(?i)\b(sfx|efecto(s)? de sonido|sonido|m[uú]sica|nota|indicaci[oó]n|acotaci[oó]n)\s*:[^.!?\n]*[.!?]?', ' ', t)
+    t = re.sub(r'\s{2,}', ' ', t).strip()
+    t = re.sub(r'(?i)(^|[.!?]\s+)(pausa|silencio)( dram[aá]tica| larga| corta)?[.!?]', r'\1', t)
+    return re.sub(r'\s{2,}', ' ', t).strip()
+
+
 def _narrar1(segs, carpeta, g, voz=None, estilo='', forzar=None, solo_edge=False):
     """El gancho se narra aparte: así sabemos al milisegundo dónde termina y la intro nunca corta una palabra."""
-    textos = [s['texto'].strip() for s in segs]
+    textos = [limpiar_para_voz(s['texto']) for s in segs]
     bloques, actual = [' '.join(textos[:g])], ''
     for t in textos[g:]:
         if actual and len(actual) + len(t) > 1800:     # 11-nov: partes más grandes = menos uniones de voz
