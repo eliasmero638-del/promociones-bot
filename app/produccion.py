@@ -1032,6 +1032,26 @@ def bucle():
             est = F._leer(ESTADO, {})
             hoy = time.strftime('%Y-%m-%d')
             hora = time.localtime().tm_hour
+            # 8-dic: BANCO de videos (el dueño pidió hacer videos de 3 min para después): solo se prepara el
+            # MATERIAL de esos planes (fechas de enero 2026 que no existen), nunca se arman ni se publican solos.
+            for fb_ in ('2026-01-15', '2026-01-16', '2026-01-17'):
+                try:
+                    plan_b = _bajar_plan(fb_)
+                    if plan_b:
+                        hechos = F._leer(HECHOS, [])
+                        for v in plan_b.get('videos', []):
+                            clave = f"{fb_}:{v.get('eid')}:mat"
+                            if clave in hechos:
+                                continue
+                            with _lock:
+                                try:
+                                    preparar_material(fb_, v)
+                                except Exception as e:
+                                    log('error material banco', clave, e)
+                            hechos = F._leer(HECHOS, []); hechos.append(clave); F._guardar(HECHOS, hechos)
+                        _lista_material(fb_, plan_b)
+                except Exception as e:
+                    log('banco', fb_, e)
             if C.get().get('produccion_activa', True):
                 if hora >= C.get().get('radar_hora', 2) and est.get('radar') != hoy:
                     est['radar'] = hoy; F._guardar(ESTADO, est)
