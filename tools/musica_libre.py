@@ -23,14 +23,19 @@ def _get(url, timeout=60):
 
 
 def buscar(q, pagina=1):
-    p = {'q': q, 'license': 'cc0,pdm', 'category': 'music', 'page_size': 20, 'page': pagina, 'mature': 'false'}
-    try:
-        d = json.loads(_get(API + '?' + urllib.parse.urlencode(p)))
-        print('búsqueda', q, pagina, '->', d.get('result_count'), 'resultados', flush=True)
-        return d.get('results', [])
-    except Exception as e:
-        print('búsqueda falló', q, e, flush=True)
-        return []
+    """Prueba varias combinaciones de filtros (Openverse a veces no devuelve nada con 'category')."""
+    for p in ({'q': q, 'license': 'cc0,pdm', 'category': 'music'},
+              {'q': q + ' music', 'license': 'cc0,pdm'},
+              {'q': q, 'license': 'cc0,pdm'}):
+        p.update({'page_size': 20, 'page': pagina})
+        try:
+            d = json.loads(_get(API + '?' + urllib.parse.urlencode(p)))
+            print('búsqueda', p, '->', d.get('result_count'), 'resultados', flush=True)
+            if d.get('results'):
+                return d['results']
+        except Exception as e:
+            print('búsqueda falló', p, str(e)[:200], flush=True)
+    return []
 
 
 def main(dest, por_cat=12):
