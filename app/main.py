@@ -881,7 +881,8 @@ def main():
     threading.Thread(target=analizar_bucle, daemon=True).start()
     threading.Thread(target=resumen.bucle, daemon=True).start()
     threading.Thread(target=respaldo.bucle, daemon=True).start()
-    import nuevas
+    import nuevas, banco
+    threading.Thread(target=banco.bucle, daemon=True).start()        # 8-dic: banco de videos de 3 min → Telegram (#BANCO)
     threading.Thread(target=respaldo.livianos_bucle, daemon=True).start()   # 7-dic: copias livianas para TikTok
     threading.Thread(target=nuevas.bucle, daemon=True).start()      # 7-dic: resubida a las cuentas nuevas
     threading.Thread(target=fb.borrar_una_vez, daemon=True, args=('2026-12-01_cortos', [

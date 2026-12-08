@@ -21,3 +21,4 @@ Cada línea: fecha | qué | estado.
 2026-12-08 12:50 | BANCO DE VIDEOS: el dueño pidió ~15 videos de 3 min HOY (para usar después). 3 sesiones del editor, planes con fechas falsas 2026-01-15/16/17 (el servidor solo prepara el material, nunca arma ni publica). Videos terminados van a la rama "banco" (banco/<fecha>_<eid>/). | EN PROCESO
 2026-12-08 12:45 | Gancho: el corte después del enganche ya no cae a media frase (el servidor alarga el gancho hasta el punto) + regla en la guía. | HECHO
 2026-12-08 12:55 | Voz: se borran del guion las indicaciones de edición ([sonido], (pausa), *golpe*, SFX:) antes de narrar, para que la voz no las lea + regla en la guía. | HECHO
+2026-12-08 13:00 | Banco → Telegram: el servidor revisa la rama banco cada 10 min y manda cada video al dueño con #BANCO (no publica). Al llegar a 15, mensaje fijado con la lista. | HECHO
