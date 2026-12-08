@@ -1,0 +1,1390 @@
+{
+ "fecha": "2026-01-15",
+ "modo": "claude",
+ "banco": true,
+ "videos": [
+  {
+   "eid": "b1",
+   "tipo": "fb",
+   "articulo": "Operación Esperanza: los cuatro niños perdidos en la selva de Colombia (2023)",
+   "fuente": "https://es.wikipedia.org/wiki/Operaci%C3%B3n_Esperanza_(2023)",
+   "titulo_video": " ",
+   "titulo_youtube": "4 niños SOLOS en la selva… durante 40 días 😱",
+   "titulos_opciones": [
+    "4 niños SOLOS en la selva… durante 40 días 😱",
+    "Su avioneta cayó en la selva… y una niña de 13 años salvó a sus hermanos",
+    "40 DÍAS perdidos en el Amazonas con una bebé de 11 meses",
+    "¿Cómo sobrevivieron 4 hermanos a la selva más peligrosa del mundo?",
+    "Nadie creía que seguían vivos… hasta el día 40",
+    "La niña que mantuvo vivos a sus 3 hermanos en la JUNGLA",
+    "Sobrevivieron a un accidente aéreo… y luego a la selva",
+    "Lo que sabía esta niña de 13 años les salvó la vida"
+   ],
+   "descripcion_youtube": "Su avioneta cayó en plena selva de Colombia… y cuatro hermanos, el mayor de 13 años y la menor de 11 meses, sobrevivieron solos 40 días 😱 Así lo lograron, paso a paso. #HistoriasReales #Supervivencia #Colombia #Amazonas #DatosCuriosos",
+   "etiquetas": [
+    "supervivencia",
+    "historias reales",
+    "Ridmer"
+   ],
+   "texto_facebook": "Su avioneta cayó en plena selva de Colombia… y cuatro hermanos, el mayor de 13 años y la menor de 11 meses, sobrevivieron solos 40 días 😱 Así lo lograron, paso a paso. #HistoriasReales #Supervivencia #Colombia #Amazonas #DatosCuriosos",
+   "musica": "tension",
+   "miniatura": {
+    "texto": "4 niños SOLOS en la selv"
+   },
+   "gancho": 1,
+   "intro": false,
+   "segmentos": [
+    {
+     "texto": "Cuarenta días solos en la selva.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Cuatro hermanos indígenas, perdidos en el Amazonas colombiano. La mayor tenía apenas trece años. Y la menor, once meses.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Primero de mayo de dos mil veintitrés. Una avioneta despega de Araracuara, en el sur de Colombia.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=wwGJldsiLKo",
+      "desde": 25,
+      "dur": 6,
+      "buscar_video": [
+       "Amazon rainforest aerial",
+       "Cessna 206 flight"
+      ]
+     }
+    },
+    {
+     "texto": "Lleva siete personas hacia San José del Guaviare: el piloto, dos adultos y cuatro niños.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cessna 206 Avianline",
+       "Cessna 206 Colombia avioneta"
+      ]
+     }
+    },
+    {
+     "texto": "Lesly, de trece años. Soleiny, de nueve. Tien, de cuatro. Y Cristin, una bebé.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "4 HERMANOS",
+      "sub": "13 · 9 · 4 años · 11 meses"
+     }
+    },
+    {
+     "texto": "Sobre la selva, el piloto reporta una falla en el motor. Minutos después, la avioneta desaparece del radar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Cae entre árboles gigantes, en una de las selvas más espesas del planeta.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=XNDFis6VELs",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "Amazon jungle canopy aerial",
+       "dense rainforest"
+      ]
+     }
+    },
+    {
+     "texto": "Los tres adultos no sobrevivieron. Pero los cuatro niños salieron vivos de entre los restos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y aquí empieza lo increíble. Lesly había crecido en una comunidad uitoto y estaba acostumbrada a cuidar a sus hermanos. Tomó el mando. Del avión sacaron un poco de fariña, una harina de yuca, y la racionaron.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Cuando se acabó, Lesly buscó frutas y semillas que su abuela le había enseñado a reconocer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lesly Mucutuy",
+       "niños Mucutuy selva rescate"
+      ]
+     }
+    },
+    {
+     "texto": "Armaban refugios con palos y hojas para dormir y protegerse de la lluvia, que caía casi todos los días. Bebían agua de los arroyos y nunca se separaban.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Mientras tanto, Colombia entera los buscaba. Lo llamaron Operación Esperanza.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=rsTCadqPALE",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Colombian army jungle search",
+       "soldiers rainforest"
+      ]
+     }
+    },
+    {
+     "texto": "Más de cien soldados de fuerzas especiales y casi cien indígenas entraron a la selva.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Operación Esperanza indígenas militares",
+       "Operación Esperanza Guaviare búsqueda"
+      ]
+     }
+    },
+    {
+     "texto": "Dos semanas después encontraron la avioneta, casi de punta entre los árboles. Adentro no estaban los niños.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "avioneta Cessna Guaviare restos selva",
+       "accidente avioneta Caquetá niños"
+      ]
+     }
+    },
+    {
+     "texto": "Pero hallaron pistas: un refugio de ramas, frutas mordidas, un pañal, la tapa de un tetero.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Operación Esperanza pistas niños selva",
+       "huellas niños selva Guaviare"
+      ]
+     }
+    },
+    {
+     "texto": "Desde helicópteros lanzaban comida y ponían un mensaje grabado por su abuela, en su propia lengua: que se quedaran quietos, que los estaban buscando.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Los rescatistas veían apenas a veinte metros. La selva se tragaba los gritos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "selva Guaviare búsqueda niños",
+       "Operación Esperanza selva lluvia"
+      ]
+     }
+    },
+    {
+     "texto": "Un perro rescatista, Wilson, siguió su rastro… y se perdió en la selva.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "perro Wilson Operación Esperanza",
+       "Wilson perro rescatista Colombia"
+      ]
+     }
+    },
+    {
+     "texto": "Pasaron treinta días. Treinta y cinco. Muchos pensaban que ya era tarde.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DÍA 35",
+      "sub": "sin rastro de los niños"
+     }
+    },
+    {
+     "texto": "El nueve de junio, el día cuarenta, un grupo de indígenas escuchó algo entre los árboles.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Eran ellos. Los cuatro. Flacos, débiles… pero vivos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=5T51QLVWTTA",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "rainforest rescue",
+       "jungle helicopter rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Lesly cargaba a su hermanita en brazos. Lo primero que dijeron fue que tenían hambre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "niños rescatados selva Guaviare",
+       "niños Mucutuy rescate"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche, un helicóptero los sacó de la selva con una cuerda, uno por uno, entre árboles gigantes.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=wwGJldsiLKo",
+      "desde": 120,
+      "dur": 6,
+      "buscar_video": [
+       "helicopter hoist jungle",
+       "military helicopter rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Llegaron a un hospital de Bogotá. Después de semanas de cuidados, se recuperaron.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "niños rescatados hospital Bogotá",
+       "Hospital Militar Central Bogotá"
+      ]
+     }
+    },
+    {
+     "texto": "Los salvó lo que aprendieron de su pueblo: saber qué se puede comer en la selva y nunca rendirse.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lesly Mucutuy abuela",
+       "pueblo uitoto Amazonas"
+      ]
+     }
+    },
+    {
+     "texto": "Al perro Wilson nunca lo volvieron a encontrar. Sigue a Ridmer para más historias reales como esta.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "40 DÍAS",
+      "sub": "Operación Esperanza · Colombia"
+     }
+    }
+   ]
+  },
+  {
+   "eid": "b2",
+   "tipo": "fb",
+   "articulo": "Aron Ralston (Bluejohn Canyon, Utah, 2003)",
+   "fuente": "https://es.wikipedia.org/wiki/Aron_Ralston",
+   "titulo_video": " ",
+   "titulo_youtube": "Una roca lo atrapó 127 HORAS… y nadie sabía dónde estaba",
+   "titulos_opciones": [
+    "Una roca lo atrapó 127 HORAS… y nadie sabía dónde estaba",
+    "Atrapado 5 días en un cañón con solo 350 ml de agua 😱",
+    "La decisión más difícil de su vida… para seguir vivo",
+    "No le dijo a nadie a dónde iba… y una roca de 360 KILOS lo atrapó",
+    "¿Qué harías tú si una roca te atrapa el brazo en medio del desierto?",
+    "La historia REAL detrás de la película 127 horas",
+    "Talló su nombre en la roca… pensando que era el final",
+    "Bajó una pared de 20 metros con UNA sola mano"
+   ],
+   "descripcion_youtube": "Una roca de 360 kilos le atrapó el brazo en un cañón de Utah… y nadie sabía dónde estaba 😱 La historia real de 127 horas, paso a paso. #HistoriasReales #Supervivencia #127Horas #DatosCuriosos #Utah",
+   "etiquetas": [
+    "supervivencia",
+    "historias reales",
+    "Ridmer"
+   ],
+   "texto_facebook": "Una roca de 360 kilos le atrapó el brazo en un cañón de Utah… y nadie sabía dónde estaba 😱 La historia real de 127 horas, paso a paso. #HistoriasReales #Supervivencia #127Horas #DatosCuriosos #Utah",
+   "musica": "tension",
+   "miniatura": {
+    "texto": "Una roca lo atrapó 127 H"
+   },
+   "gancho": 1,
+   "intro": false,
+   "segmentos": [
+    {
+     "texto": "Una roca le atrapó el brazo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y nadie en el mundo sabía dónde estaba. Esta es la historia real de ciento veintisiete horas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Utah, Estados Unidos. Veintiséis de abril de dos mil tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=NmHa1xfcKIY",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Utah canyon desert",
+       "slot canyon Utah"
+      ]
+     }
+    },
+    {
+     "texto": "Aron Ralston, un ingeniero y escalador de veintisiete años, entra solo al cañón Blue John, en una zona desértica y casi sin gente.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Aron Ralston 2003",
+       "Aron Ralston climber"
+      ]
+     }
+    },
+    {
+     "texto": "Un detalle que casi le cuesta la vida: no le dijo a nadie a dónde iba. Así que nadie lo iba a buscar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SOLO",
+      "sub": "y sin avisar a nadie"
+     }
+    },
+    {
+     "texto": "Es un cañón estrecho, con paredes altísimas, donde apenas cabe una persona.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=mBPkrCz2FIY",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "slot canyon narrow walls",
+       "Bluejohn Canyon"
+      ]
+     }
+    },
+    {
+     "texto": "Al bajar por un tramo, se apoya en una roca encajada. La roca, de unos trescientos sesenta kilos, se mueve…",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "…y le aplasta la mano derecha contra la pared. Empuja. Tira. Grita. La roca no se mueve ni un centímetro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Solo tenía trescientos cincuenta mililitros de agua, dos burritos y una navaja barata.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "350 ML",
+      "sub": "de agua para sobrevivir"
+     }
+    },
+    {
+     "texto": "Paso uno: racionar. Tomaba sorbos mínimos para que el agua durara lo más posible.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Aron Ralston water bottle canyon",
+       "Bluejohn Canyon boulder"
+      ]
+     }
+    },
+    {
+     "texto": "Paso dos: romper la roca. Durante horas la picó con su navaja. Apenas le sacó polvo, y la hoja se quedó sin filo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Paso tres: levantarla. Armó un sistema de cuerdas y poleas con su equipo de escalada. Tiró con todas sus fuerzas. La roca apenas tembló.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "De noche el cañón se volvía helado. Se envolvía en la cuerda para no temblar tanto. De día, el calor lo secaba por dentro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=DWyPofsrWA4",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "canyon night stars",
+       "desert night"
+      ]
+     }
+    },
+    {
+     "texto": "Al tercer día se le acabó el agua. Empezó a delirar por la sed y el cansancio.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DÍA 3",
+      "sub": "sin agua"
+     }
+    },
+    {
+     "texto": "Con su cámara de video empezó a grabar mensajes de despedida para su familia. Pensaba que nadie lo encontraría a tiempo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y talló en la pared del cañón su nombre y su fecha de nacimiento.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Bluejohn Canyon Ralston boulder",
+       "Aron Ralston carving canyon"
+      ]
+     }
+    },
+    {
+     "texto": "Al quinto día entendió algo terrible: lo único que lo retenía era su propio brazo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Usando la roca como palanca, logró liberarse con su navaja. Fue la decisión más difícil de su vida.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "127 HORAS",
+      "sub": "atrapado en el cañón"
+     }
+    },
+    {
+     "texto": "Estaba libre. Pero seguía en el fondo del cañón, deshidratado y herido.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Bluejohn Canyon",
+       "Horseshoe Canyon Utah"
+      ]
+     }
+    },
+    {
+     "texto": "Bajó con una sola mano por una pared de veinte metros. Y caminó más de diez kilómetros bajo el sol, débil y sin agua.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Entonces vio a una familia holandesa de excursión. Le dieron agua y corrieron a pedir ayuda.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Canyonlands National Park hikers",
+       "Horseshoe Canyon trail"
+      ]
+     }
+    },
+    {
+     "texto": "Su familia ya había avisado a la policía. Un helicóptero que lo buscaba lo encontró poco después.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=W_jtqeYiqqM",
+      "desde": 50,
+      "dur": 6,
+      "buscar_video": [
+       "rescue helicopter desert Utah",
+       "helicopter canyon"
+      ]
+     }
+    },
+    {
+     "texto": "Su historia se convirtió en la película Ciento veintisiete horas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "127 Hours film James Franco",
+       "127 Hours 2010 poster"
+      ]
+     }
+    },
+    {
+     "texto": "Y Aron volvió a escalar montañas, con una prótesis.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Aron Ralston prosthetic climbing",
+       "Aron Ralston mountain"
+      ]
+     }
+    },
+    {
+     "texto": "Desde entonces repite una lección: avisa siempre a dónde vas. Sigue a Ridmer para más historias reales como esta.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "AVISA SIEMPRE",
+      "sub": "a dónde vas"
+     }
+    }
+   ]
+  },
+  {
+   "eid": "b3",
+   "tipo": "fb",
+   "articulo": "Maurice y Maralyn Bailey (117 días a la deriva, 1973)",
+   "fuente": "https://en.wikipedia.org/wiki/Maurice_and_Maralyn_Bailey",
+   "titulo_video": " ",
+   "titulo_youtube": "Una BALLENA hundió su barco… y sobrevivieron 117 días en el mar",
+   "titulos_opciones": [
+    "Una BALLENA hundió su barco… y sobrevivieron 117 días en el mar",
+    "Vendieron su casa para navegar… y una ballena lo cambió todo 🐋",
+    "117 DÍAS en una balsa en medio del Pacífico",
+    "Pescaban con alfileres para no morir de hambre",
+    "Pasaron 7 barcos… y NINGUNO los vio",
+    "¿Cómo sobrevive una pareja 4 meses perdida en el océano?",
+    "El barco que los salvó primero pasó de largo…",
+    "Perdieron 18 kilos cada uno… pero volvieron juntos"
+   ],
+   "descripcion_youtube": "Una ballena chocó contra su velero en pleno Pacífico… y este matrimonio sobrevivió 117 días en una balsa 🐋 Cómo lo lograron, paso a paso. #HistoriasReales #Supervivencia #Naufragio #Oceano #DatosCuriosos",
+   "etiquetas": [
+    "supervivencia",
+    "historias reales",
+    "Ridmer"
+   ],
+   "texto_facebook": "Una ballena chocó contra su velero en pleno Pacífico… y este matrimonio sobrevivió 117 días en una balsa 🐋 Cómo lo lograron, paso a paso. #HistoriasReales #Supervivencia #Naufragio #Oceano #DatosCuriosos",
+   "musica": "epico",
+   "miniatura": {
+    "texto": "Una BALLENA hundió su ba"
+   },
+   "gancho": 1,
+   "intro": false,
+   "segmentos": [
+    {
+     "texto": "Una ballena hundió su barco.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y lo que vino después duró ciento diecisiete días.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Inglaterra, mil novecientos setenta y dos. Maurice y Maralyn Bailey, un matrimonio, venden su casa. Tienen un sueño: dar la vuelta al mundo en velero.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Maurice and Maralyn Bailey",
+       "Maurice Maralyn Bailey 1973"
+      ]
+     }
+    },
+    {
+     "texto": "Con ese dinero compran un velero de nueve metros, el Auralyn, para navegar hasta Nueva Zelanda.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Auralyn yacht Bailey",
+       "1970s sailing yacht"
+      ]
+     }
+    },
+    {
+     "texto": "Cruzan el Atlántico y el Canal de Panamá. Llevan meses navegando y todo va según el plan.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Q3pi-HrNIuA",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Panama Canal ship 1970s",
+       "sailing yacht ocean"
+      ]
+     }
+    },
+    {
+     "texto": "Cuatro de marzo de mil novecientos setenta y tres. Océano Pacífico, rumbo a las islas Galápagos. Lejos de cualquier costa.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "4 DE MARZO DE 1973",
+      "sub": "Océano Pacífico"
+     }
+    },
+    {
+     "texto": "Al amanecer, un golpe brutal sacude el barco. Una ballena había chocado contra el casco.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "El agua empieza a entrar por un hueco y no para. Paso uno: salvar lo que puedan.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Inflan una balsa salvavidas y sacan un bote pequeño. Meten latas de comida, agua, una brújula y algunos libros.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Desde la balsa, ven cómo el Auralyn se hunde para siempre.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Quedan flotando en medio del océano más grande del mundo. Sin motor y sin forma de avisar a nadie.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=VYO7HJRfP5Q",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "Pacific ocean waves",
+       "open ocean"
+      ]
+     }
+    },
+    {
+     "texto": "Paso dos: el agua. Recogen la lluvia con lonas y la guardan como un tesoro. El agua de mar no se puede beber.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "AGUA DE LLUVIA",
+      "sub": "su única forma de beber"
+     }
+    },
+    {
+     "texto": "Paso tres: la comida. Cuando se acaban las latas, tienen que cazar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "life raft ocean survival",
+       "liferaft 1970s"
+      ]
+     }
+    },
+    {
+     "texto": "Con alfileres de gancho doblados fabrican anzuelos para pescar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ALFILERES",
+      "sub": "convertidos en anzuelos"
+     }
+    },
+    {
+     "texto": "Atrapan tortugas y aves marinas con las manos. Así consiguen comer.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Q3pi-HrNIuA",
+      "desde": 90,
+      "dur": 6,
+      "buscar_video": [
+       "sea turtle swimming ocean",
+       "seabird ocean"
+      ]
+     }
+    },
+    {
+     "texto": "Pescan con las manos los peces que se esconden bajo la balsa. Nada se desperdicia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "fish under life raft ocean",
+       "triggerfish ocean"
+      ]
+     }
+    },
+    {
+     "texto": "Para no perder la cabeza, juegan cartas y leen los pocos libros que salvaron.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Maralyn Bailey raft",
+       "117 Days Adrift book"
+      ]
+     }
+    },
+    {
+     "texto": "Un día ven un barco. Encienden bengalas. Gritan. Agitan los brazos. El barco sigue de largo. Sus bengalas no servían.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Pasan siete barcos en total. Ninguno los ve.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "7 BARCOS",
+      "sub": "pasaron sin verlos"
+     }
+    },
+    {
+     "texto": "Los tiburones rondan la balsa. Las tormentas casi los voltean. Hay noches en que piensan que no llegarán al amanecer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "shark ocean surface fin",
+       "storm ocean waves"
+      ]
+     }
+    },
+    {
+     "texto": "La balsa se desinfla y tienen que soplarla a cada rato. Tienen llagas por todo el cuerpo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "inflatable life raft sea",
+       "life raft drifting"
+      ]
+     }
+    },
+    {
+     "texto": "Derivan más de dos mil kilómetros. Ya casi no pueden ni pararse. Pero se prometen no rendirse.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2.400 KM",
+      "sub": "a la deriva"
+     }
+    },
+    {
+     "texto": "Treinta de junio. Un pesquero coreano, el Weolmi trescientos seis, pasa cerca… y sigue de largo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Pero da la vuelta. Los habían visto.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=VYO7HJRfP5Q",
+      "desde": 25,
+      "dur": 6,
+      "buscar_video": [
+       "fishing boat ocean 1970s",
+       "Korean fishing vessel"
+      ]
+     }
+    },
+    {
+     "texto": "El barco los llevó hasta Honolulu, en Hawái. Apenas podían caminar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Honolulu harbor 1970s",
+       "Honolulu 1973"
+      ]
+     }
+    },
+    {
+     "texto": "Ciento diecisiete días después, estaban vivos. Juntos. Cada uno había perdido unos dieciocho kilos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "117 DÍAS",
+      "sub": "en una balsa salvavidas"
+     }
+    },
+    {
+     "texto": "Escribieron un libro sobre lo que vivieron. Y desde entonces nunca más comieron carne: se hicieron vegetarianos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=VYO7HJRfP5Q",
+      "desde": 45,
+      "dur": 6,
+      "buscar_video": [
+       "1970s couple press",
+       "airport arrival 1970s"
+      ]
+     }
+    },
+    {
+     "texto": "Y dos años después, volvieron a navegar en un nuevo velero. Sigue a Ridmer para más historias reales como esta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Auralyn II Bailey",
+       "Maurice and Maralyn Bailey sailing"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "b4",
+   "tipo": "fb",
+   "articulo": "James Scott (43 días perdido en el Himalaya, 1991-1992)",
+   "fuente": "https://prensamercosur.org/2024/08/11/sobrevivio-43-dias-perdido-en-el-himalaya-el-error-que-pudo-ser-fatal-y-los-metodos-que-llego-a-pensar-para-dejarse-morir/",
+   "titulo_video": " ",
+   "titulo_youtube": "43 días en el Himalaya con DOS barras de chocolate 😱",
+   "titulos_opciones": [
+    "43 días en el Himalaya con DOS barras de chocolate 😱",
+    "Se perdió en una tormenta de nieve… y lo dieron por muerto",
+    "Sobrevivió 43 DÍAS bajo una roca en la montaña",
+    "Su hermana no se rindió… y eso le salvó la vida",
+    "¿Cómo sobrevive alguien 6 semanas sin comida en la nieve?",
+    "Lo único que comió en 43 días: dos chocolates y una oruga",
+    "Agitó su saco de dormir… y el helicóptero lo vio",
+    "El estudiante que el Himalaya no pudo vencer"
+   ],
+   "descripcion_youtube": "Se perdió en una tormenta de nieve en el Himalaya con solo dos barras de chocolate… y sobrevivió 43 días 😱 Así lo logró. #HistoriasReales #Supervivencia #Himalaya #Nepal #DatosCuriosos",
+   "etiquetas": [
+    "supervivencia",
+    "historias reales",
+    "Ridmer"
+   ],
+   "texto_facebook": "Se perdió en una tormenta de nieve en el Himalaya con solo dos barras de chocolate… y sobrevivió 43 días 😱 Así lo logró. #HistoriasReales #Supervivencia #Himalaya #Nepal #DatosCuriosos",
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "43 días en el Himalaya c"
+   },
+   "gancho": 1,
+   "intro": false,
+   "segmentos": [
+    {
+     "texto": "Dos barras de chocolate.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Eso fue todo lo que tuvo para sobrevivir cuarenta y tres días en el Himalaya.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Nepal, diciembre de mil novecientos noventa y uno. Pleno invierno, con nieve en todas las montañas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=orz3fQbBJbk",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Himalaya snow mountains",
+       "Langtang Nepal snow"
+      ]
+     }
+    },
+    {
+     "texto": "James Scott, un estudiante de medicina australiano de veintidós años, sale de excursión con un amigo. Iba a hacer prácticas en un hospital de Katmandú.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "James Scott Himalaya 1991",
+       "James Scott lost Himalayas"
+      ]
+     }
+    },
+    {
+     "texto": "Toman la ruta de Gosainkunda, un paso de montaña a más de cuatro mil metros de altura.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=YTbLhzfEKS4",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Gosaikunda lake",
+       "Himalaya trail snow"
+      ]
+     }
+    },
+    {
+     "texto": "De pronto, una tormenta de nieve borra el sendero. Todo se vuelve blanco. No se ve el camino ni las montañas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "James se separa de su amigo y pierde sus huellas. Ahora está solo, a miles de metros de altura, sin mapa ni comida.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "En su mochila: dos barras de chocolate, un libro y un saco de dormir.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2 CHOCOLATES",
+      "sub": "1 libro · 1 saco de dormir"
+     }
+    },
+    {
+     "texto": "Paso uno: refugio. Encuentra una gran roca que forma una pequeña cueva, protegida del viento por unos árboles. Se mete debajo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Paso dos: el agua. Junta nieve y hielo para beber. Una vez, el hielo se le pegó a la boca.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Himalaya snow rock overhang",
+       "snow ice mountain"
+      ]
+     }
+    },
+    {
+     "texto": "Por las noches el frío era brutal. Pasaba casi todo el tiempo metido en su saco de dormir.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Himalaya night snow",
+       "sleeping bag snow mountain"
+      ]
+     }
+    },
+    {
+     "texto": "Paso tres: la comida. Las barras de chocolate se acaban en los dos primeros días.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "48 HORAS",
+      "sub": "y se acabó la comida"
+     }
+    },
+    {
+     "texto": "Después solo encuentra una oruga. Prueba hojas de pino y bambú, pero no las puede comer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "caterpillar snow",
+       "bamboo leaves Himalaya"
+      ]
+     }
+    },
+    {
+     "texto": "Para no perder la cabeza, lee una y otra vez el libro que llevaba: Grandes Esperanzas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Great Expectations Dickens book old",
+       "Great Expectations novel"
+      ]
+     }
+    },
+    {
+     "texto": "Los días pasan. Su cuerpo se consume. Cada vez le cuesta más moverse. Duerme casi todo el día para gastar menos energía.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Cada mañana mira el cielo, esperando escuchar un helicóptero.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=WsIeTuEbGYA",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Himalaya mountains aerial",
+       "Nepal helicopter mountains"
+      ]
+     }
+    },
+    {
+     "texto": "Mientras tanto, su amigo logró bajar de la montaña y dio la alarma. Y su familia en Australia no se rinde.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "James Scott family Brisbane",
+       "Brisbane 1990s"
+      ]
+     }
+    },
+    {
+     "texto": "Su hermana Joanne viaja a Nepal y presiona a todos para que sigan buscando.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Joanne Robertson James Scott",
+       "Kathmandu 1990s"
+      ]
+     }
+    },
+    {
+     "texto": "Muchos ya lo daban por muerto. Nadie sobrevive tanto tiempo ahí arriba, decían.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DÍA 40",
+      "sub": "sin rastro de James"
+     }
+    },
+    {
+     "texto": "Día cuarenta y tres. James escucha un ruido sobre las montañas. Un helicóptero.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Saca su saco de dormir azul y lo agita con las pocas fuerzas que le quedan. Es su única oportunidad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "El piloto lo ve. Al anochecer, dos hombres del pueblo de Talu llegan hasta él a pie.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=WsIeTuEbGYA",
+      "desde": 90,
+      "dur": 6,
+      "buscar_video": [
+       "helicopter Himalaya",
+       "Nepal mountain village"
+      ]
+     }
+    },
+    {
+     "texto": "Estaba en los huesos, pero vivo. Lo llevaron a un hospital en Katmandú.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "James Scott rescued 1992",
+       "Kathmandu hospital"
+      ]
+     }
+    },
+    {
+     "texto": "Se recuperó, terminó sus estudios y se convirtió en médico. Su historia quedó en un libro: Perdido en el Himalaya.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "James Scott doctor Himalaya survivor",
+       "Lost in the Himalayas book James Scott"
+      ]
+     }
+    },
+    {
+     "texto": "Cuarenta y tres días en el invierno del Himalaya. Sigue a Ridmer para más historias reales como esta.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "43 DÍAS",
+      "sub": "Himalaya · Nepal"
+     }
+    }
+   ]
+  },
+  {
+   "eid": "b5",
+   "tipo": "fb",
+   "articulo": "Tyson Steele (23 días en Alaska tras el incendio de su cabaña, 2019-2020)",
+   "fuente": "https://alaskapublic.org/2020/01/19/he-survived-for-weeks-after-his-cabin-burned-outside-skwentna-then-made-national-news-heres-how-his-story-began",
+   "titulo_video": " ",
+   "titulo_youtube": "Su cabaña se QUEMÓ en pleno invierno de Alaska… y escribió SOS en la nieve",
+   "titulos_opciones": [
+    "Su cabaña se QUEMÓ en pleno invierno de Alaska… y escribió SOS en la nieve",
+    "23 DÍAS solo bajo cero después de perderlo todo 😱",
+    "Una chispa le quitó TODO… a 30 km del pueblo más cercano",
+    "¿Cómo sobrevivió 3 semanas en la nieve sin casa?",
+    "Escribió tres letras en la nieve… y un helicóptero las vio",
+    "Sobrevivió con latas ahumadas y una estufa vieja",
+    "Nadie sabía que su casa se había quemado",
+    "Lo salvó su familia… sin saber que estaba en peligro"
+   ],
+   "descripcion_youtube": "Su cabaña se quemó en pleno invierno de Alaska, a 30 km del pueblo más cercano… y sobrevivió 23 días bajo cero 😱 Así lo logró, paso a paso. #HistoriasReales #Supervivencia #Alaska #SOS #DatosCuriosos",
+   "etiquetas": [
+    "supervivencia",
+    "historias reales",
+    "Ridmer"
+   ],
+   "texto_facebook": "Su cabaña se quemó en pleno invierno de Alaska, a 30 km del pueblo más cercano… y sobrevivió 23 días bajo cero 😱 Así lo logró, paso a paso. #HistoriasReales #Supervivencia #Alaska #SOS #DatosCuriosos",
+   "musica": "tension",
+   "miniatura": {
+    "texto": "Su cabaña se QUEMÓ en pl"
+   },
+   "gancho": 1,
+   "intro": false,
+   "segmentos": [
+    {
+     "texto": "Su casa se quemó en minutos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y estaba solo, en medio del invierno de Alaska, sin teléfono y sin vecinos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Diciembre de dos mil diecinueve. Bosques nevados cerca de Skwentna, Alaska.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=h-LOBKtpDNA",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "Alaska winter forest snow aerial",
+       "Alaska wilderness winter"
+      ]
+     }
+    },
+    {
+     "texto": "Tyson Steele, de treinta años, vive solo en una cabaña lejos de todo, con su perro Phil, un labrador de seis años. Le gusta la vida lejos de la ciudad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tyson Steele Alaska",
+       "Tyson Steele Skwentna"
+      ]
+     }
+    },
+    {
+     "texto": "Su cabaña está a treinta kilómetros del pueblo más cercano.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "30 KM",
+      "sub": "del pueblo más cercano"
+     }
+    },
+    {
+     "texto": "Una noche helada, reaviva la estufa de leña con un pedazo de cartón, para que el fuego prenda más rápido.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Una brasa sale por la chimenea y cae sobre el techo, cubierto de plástico. En segundos, todo arde.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Tyson logra salir a la nieve. Pero su perro Phil no lo logra.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "En el fuego se quedan su teléfono, su radio y casi toda su comida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tyson Steele cabin burned",
+       "burned cabin Alaska snow"
+      ]
+     }
+    },
+    {
+     "texto": "Afuera hace muchos grados bajo cero. No tiene cómo pedir ayuda. Y nadie sabe lo que pasó.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "BAJO CERO",
+      "sub": "y sin forma de pedir ayuda"
+     }
+    },
+    {
+     "texto": "Sabe que en Alaska, sin refugio, el frío puede matar en pocas horas. Paso uno: no congelarse. Las primeras noches duerme en una cueva cavada en la nieve, abrazado a lo poco que salvó.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Paso dos: un refugio. Durante seis días, con guantes de jardín, arma una carpa con lonas y madera que no se quemó.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "En el centro pone la estufa de leña, que sobrevivió al incendio. Ahí se calienta, seca su ropa y descongela la comida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "wood stove snow tarp shelter",
+       "woodstove winter camp"
+      ]
+     }
+    },
+    {
+     "texto": "Paso tres: la comida. Rescata latas de frijoles y de mantequilla de maní, ahumadas por el fuego. Calcula que, racionando, le alcanzan para un mes.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "35 DÍAS",
+      "sub": "de comida, si la racionaba"
+     }
+    },
+    {
+     "texto": "Paso cuatro: que lo vean. Con lo que tiene, escribe en la nieve tres letras gigantes: S O S.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Los días pasan. El frío no da tregua. Nadie llega. Ya piensa en caminar hasta el pueblo, aunque podría morir en el intento.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Alaska winter snow forest",
+       "Skwentna Alaska winter"
+      ]
+     }
+    },
+    {
+     "texto": "Pero su familia, en Utah, lleva semanas sin saber de él. Y pide a la policía que vaya a verlo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Alaska State Troopers",
+       "Alaska State Troopers helicopter"
+      ]
+     }
+    },
+    {
+     "texto": "Un helicóptero de la policía estatal de Alaska sobrevuela la zona.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=h-LOBKtpDNA",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "helicopter snow Alaska",
+       "Alaska rescue helicopter"
+      ]
+     }
+    },
+    {
+     "texto": "Y ve las letras en la nieve. Tyson sale de su refugio corriendo y agitando los brazos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Habían pasado veintitrés días desde el incendio. Veintitrés días solo, bajo cero.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=mE-7Ni97wz4",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "helicopter landing snow",
+       "Alaska snow rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Subió al helicóptero por su propio pie. Estaba vivo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=w8BQSzrBWQY",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Alaska helicopter rescue",
+       "snow helicopter"
+      ]
+     }
+    },
+    {
+     "texto": "La policía publicó el video del rescate y su historia dio la vuelta al mundo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tyson Steele rescue SOS snow",
+       "SOS snow Alaska troopers"
+      ]
+     }
+    },
+    {
+     "texto": "Después contó que lo más duro no fue el frío, sino perder a su perro. Y aun así, dijo que quería volver a vivir en Alaska.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tyson Steele interview Alaska",
+       "chocolate labrador snow"
+      ]
+     }
+    },
+    {
+     "texto": "Veintitrés días bajo cero. Sigue a Ridmer para más historias reales como esta.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "23 DÍAS",
+      "sub": "Alaska · bajo cero"
+     }
+    }
+   ]
+  }
+ ]
+}
