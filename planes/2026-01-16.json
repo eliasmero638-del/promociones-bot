@@ -1,0 +1,1432 @@
+{
+ "fecha": "2026-01-16",
+ "modo": "claude",
+ "banco": true,
+ "videos": [
+  {
+   "eid": "b1",
+   "tipo": "fb",
+   "articulo": "Vuelo 19 (Triángulo de las Bermudas, 1945)",
+   "fuente": "https://en.wikipedia.org/wiki/Flight_19",
+   "titulo_video": " ",
+   "titulo_youtube": "Cinco aviones despegaron juntos… y NINGUNO volvió 😱",
+   "titulos_opciones": [
+    "Cinco aviones despegaron juntos… y NINGUNO volvió 😱",
+    "«Mis dos brújulas no funcionan»: el último vuelo del escuadrón 19",
+    "Fueron a buscarlos… y el avión de rescate TAMBIÉN desapareció",
+    "27 hombres desaparecieron en una sola noche sobre el mar",
+    "La Marina lo cerró con dos palabras: «causa desconocida»",
+    "¿Qué pasó con el Vuelo 19 en el Triángulo de las Bermudas?",
+    "El misterio que creó la leyenda del Triángulo de las Bermudas",
+    "Nunca encontraron ni un avión, ni un chaleco, ni un cuerpo"
+   ],
+   "descripcion_youtube": "5 de diciembre de 1945: cinco bombarderos Avenger despegan de Florida para un vuelo de práctica. Dos horas después, el líder dice que sus brújulas no funcionan.\n#misterio #triangulodelasbermudas #historiasreales #ridmer",
+   "etiquetas": [
+    "Vuelo 19",
+    "Triángulo de las Bermudas",
+    "Avenger",
+    "misterio",
+    "1945",
+    "Ridmer"
+   ],
+   "texto_facebook": "Cinco aviones despegaron juntos… y ninguno volvió 😱 Y el avión que fue a buscarlos también desapareció. #Misterio #TrianguloDeLasBermudas #HistoriasReales",
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "NINGUNO VOLVIÓ"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Cinco aviones despegaron juntos… y ninguno volvió.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1945",
+      "sub": "Fort Lauderdale · Florida"
+     }
+    },
+    {
+     "texto": "Fue el cinco de diciembre de mil novecientos cuarenta y cinco, en una base de la Marina en Fort Lauderdale, Florida.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=sDwYs4mUQHk",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "TBM Avenger",
+       "Avenger torpedo bomber flight"
+      ]
+     }
+    },
+    {
+     "texto": "Cinco bombarderos Avenger despegaron a las dos y diez de la tarde para un vuelo de práctica.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Flight 19 TBM Avenger formation",
+       "TBM Avenger formation 1945"
+      ]
+     }
+    },
+    {
+     "texto": "Los guiaba el teniente Charles Taylor, un instructor que había peleado en la guerra. En total eran catorce hombres.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Charles Carroll Taylor Flight 19",
+       "Lt Charles Taylor navy pilot"
+      ]
+     }
+    },
+    {
+     "texto": "Cada avión llevaba combustible para unas cinco horas y media de vuelo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "TBM Avenger 1945 navy",
+       "Avenger squadron"
+      ]
+     }
+    },
+    {
+     "texto": "El plan era sencillo: volar al este, practicar bombardeo sobre las Bahamas, girar y volver a la base.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 25.9,
+      "lon": -78.5,
+      "lugar": "Bahamas",
+      "km": 200
+     }
+    },
+    {
+     "texto": "Pero algo salió mal. Por la radio, Taylor dijo una frase que nadie esperaba: mis dos brújulas no funcionan.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "15:45",
+      "sub": "Mensaje por radio"
+     }
+    },
+    {
+     "texto": "En tierra, otro instructor, el teniente Robert Cox, lo escuchó y le pidió que volara con el sol a su izquierda para encontrar la costa.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "RADIO",
+      "sub": "Fort Lauderdale"
+     }
+    },
+    {
+     "texto": "Taylor creía que estaba sobre los cayos de Florida. En realidad estaba sobre las Bahamas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Florida Keys aerial",
+       "Bahamas islands aerial"
+      ]
+     }
+    },
+    {
+     "texto": "Y tomó una decisión fatal: giró hacia el noreste, y se alejó cada vez más de tierra firme.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=uT_lZ2Vr_yo",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "TBM Avenger flying",
+       "Avenger warbird"
+      ]
+     }
+    },
+    {
+     "texto": "Uno de los alumnos dijo por radio: no sé dónde estamos. Debimos perdernos después del último giro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "TBM Avenger cockpit",
+       "Grumman Avenger cockpit"
+      ]
+     }
+    },
+    {
+     "texto": "El sol se ocultaba. El tiempo empeoraba, el mar se agitaba y la radio fallaba cada vez más.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ATARDECER",
+      "sub": "Océano Atlántico"
+     }
+    },
+    {
+     "texto": "Desde tierra intentaron ubicarlos por radio. A las cinco y cincuenta los situaron frente a la costa norte de Florida, sobre mar abierto.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 29.0,
+      "lon": -79.0,
+      "lugar": "Frente a Florida",
+      "km": 250
+     }
+    },
+    {
+     "texto": "Cerca de las seis y veinte, Taylor dio su última orden: cuando el primer avión baje de diez galones de combustible, amerizamos todos juntos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "18:20",
+      "sub": "Último mensaje"
+     }
+    },
+    {
+     "texto": "Después, silencio. Nunca más se supo de ellos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Atlantic ocean night",
+       "stormy sea"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche salió a buscarlos un hidroavión Mariner con trece hombres. A las siete y media mandó un mensaje normal.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=UibBocmFjLE",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "PBM Mariner flying boat",
+       "Martin Mariner"
+      ]
+     }
+    },
+    {
+     "texto": "Y desapareció también. Horas después, el tanquero Gaines Mills vio llamas enormes sobre el mar, que ardieron diez minutos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "21:15",
+      "sub": "SS Gaines Mills"
+     }
+    },
+    {
+     "texto": "Esos hidroaviones tenían fama de acumular gases de combustible. Una chispa bastaba para provocar una explosión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "PBM Mariner",
+       "Martin PBM-5 Mariner"
+      ]
+     }
+    },
+    {
+     "texto": "Al día siguiente empezó una búsqueda gigantesca. Barcos y aviones peinaron miles de kilómetros de océano.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Flight 19 search 1945",
+       "navy search planes 1945"
+      ]
+     }
+    },
+    {
+     "texto": "No encontraron ni un avión. Ni un chaleco. Ni un cuerpo. Veintisiete hombres desaparecieron en una sola noche.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Flight 19 crew",
+       "Flight 19 memorial"
+      ]
+     }
+    },
+    {
+     "texto": "La Marina escribió un informe de quinientas páginas. Culpó a Taylor por perderse, pero su madre no lo aceptó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Flight 19 navy report",
+       "Flight 19 board of investigation"
+      ]
+     }
+    },
+    {
+     "texto": "Y al final la Marina cambió la conclusión por dos palabras: causa desconocida.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "CAUSA DESCONOCIDA",
+      "sub": "Informe de la Marina"
+     }
+    },
+    {
+     "texto": "Desde entonces, el vuelo diecinueve es la leyenda más famosa del Triángulo de las Bermudas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Bermuda Triangle map",
+       "Bermuda Triangle"
+      ]
+     }
+    },
+    {
+     "texto": "Lo más probable es que se quedaran sin combustible y cayeran al mar de noche. Pero sus restos nunca se han encontrado.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=sDwYs4mUQHk",
+      "desde": 90,
+      "dur": 6,
+      "buscar_video": [
+       "Avenger torpedo bomber",
+       "navy planes ocean"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú qué crees que les pasó? Sigue a Ridmer para más misterios reales como este.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "TBM Avenger",
+       "Grumman TBF Avenger"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "b2",
+   "tipo": "fb",
+   "articulo": "Incidente del Nimitz / ovni Tic Tac (2004)",
+   "fuente": "https://en.wikipedia.org/wiki/USS_Nimitz_UFO_incident",
+   "titulo_video": " ",
+   "titulo_youtube": "Algo IMPOSIBLE flotaba sobre el océano… y la Marina lo grabó 😱",
+   "titulos_opciones": [
+    "Algo IMPOSIBLE flotaba sobre el océano… y la Marina lo grabó 😱",
+    "El ovni «Tic Tac»: lo que vio este piloto de combate en 2004",
+    "Lo persiguió un caza F-18… y el objeto COPIÓ sus movimientos",
+    "Sin alas, sin hélices, sin humo: el video que publicó el Pentágono",
+    "El Pentágono confirmó el video: «fenómeno no identificado»",
+    "Estuvo 13 años en secreto… hasta que salió en el New York Times",
+    "¿Qué era el Tic Tac que vieron 4 pilotos de la Marina?",
+    "El piloto lo contó ante el Congreso de Estados Unidos"
+   ],
+   "descripcion_youtube": "14 de noviembre de 2004, frente a California: dos cazas F-18 del portaaviones Nimitz se encuentran con un objeto blanco y liso sobre el mar. El video lo publicó el Pentágono en 2020.\n#ovni #tictac #misterio #historiasreales #ridmer",
+   "etiquetas": [
+    "ovni",
+    "Tic Tac",
+    "USS Nimitz",
+    "David Fravor",
+    "Pentágono",
+    "Ridmer"
+   ],
+   "texto_facebook": "Algo imposible flotaba sobre el océano… y la Marina de Estados Unidos lo grabó 😱 El Pentágono confirmó el video. #Ovni #Misterio #HistoriasReales",
+   "musica": "tension",
+   "miniatura": {
+    "texto": "LO GRABÓ LA MARINA"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Algo imposible flotaba sobre el océano.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2004",
+      "sub": "Costa de California"
+     }
+    },
+    {
+     "texto": "Catorce de noviembre de dos mil cuatro. Frente a la costa de California navegaba el portaaviones Nimitz, junto a su grupo de combate.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=lvvNd3htWd0",
+      "desde": 2,
+      "dur": 5,
+      "buscar_video": [
+       "USS Nimitz",
+       "aircraft carrier Nimitz"
+      ]
+     }
+    },
+    {
+     "texto": "Su grupo hacía ejercicios de entrenamiento en el mar antes de salir a una misión real.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "USS Nimitz 2004",
+       "USS Nimitz CVN-68"
+      ]
+     }
+    },
+    {
+     "texto": "Desde hacía días, el radar del crucero Princeton veía objetos extraños. Aparecían a gran altura y bajaban en segundos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "RADAR",
+      "sub": "Crucero USS Princeton"
+     }
+    },
+    {
+     "texto": "Ese día, el operador del radar pidió ayuda. Dos cazas F dieciocho estaban cerca.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "USS Princeton CG-59",
+       "Ticonderoga class cruiser"
+      ]
+     }
+    },
+    {
+     "texto": "En uno iba el comandante David Fravor, jefe de un escuadrón de cazas. En el otro, la piloto Alex Dietrich.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "David Fravor",
+       "Commander David Fravor"
+      ]
+     }
+    },
+    {
+     "texto": "Llegaron al punto. Abajo, el mar estaba revuelto, como si algo se moviera debajo del agua.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=gOE0Ty8glQI",
+      "desde": 5,
+      "dur": 5,
+      "buscar_video": [
+       "F/A-18 Super Hornet flight ocean",
+       "F-18 Hornet"
+      ]
+     }
+    },
+    {
+     "texto": "Y encima, cerca de las olas, se movía algo blanco y ovalado. De unos doce metros. Sin alas. Sin hélices. Sin humo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "12 METROS",
+      "sub": "Sin alas"
+     }
+    },
+    {
+     "texto": "Fravor dijo que parecía una pastilla Tic Tac gigante, que se movía de un lado a otro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tic Tac UFO",
+       "Nimitz UFO Tic Tac"
+      ]
+     }
+    },
+    {
+     "texto": "Bajó en espiral para acercarse. Y el objeto empezó a subir, copiando el movimiento de su avión.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ESPIRAL",
+      "sub": "F-18"
+     }
+    },
+    {
+     "texto": "Cuando estaba a punto de alcanzarlo, el objeto aceleró de golpe y desapareció.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DESAPARECIÓ",
+      "sub": "en segundos"
+     }
+    },
+    {
+     "texto": "Fravor volvió hacia el portaaviones sin entender lo que acababa de ver.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "F/A-18 landing aircraft carrier",
+       "F/A-18 carrier landing"
+      ]
+     }
+    },
+    {
+     "texto": "Cuatro personas lo vieron con sus propios ojos, durante unos cinco minutos. Ninguno pudo decir qué era.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "5 MINUTOS",
+      "sub": "4 testigos"
+     }
+    },
+    {
+     "texto": "Según Fravor, poco después el radar lo volvió a encontrar, a unos cien kilómetros de ahí.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "USS Nimitz carrier strike group",
+       "USS Nimitz 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Horas más tarde despegó otro piloto, Chad Underwood, con una cámara infrarroja especial.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "CÁMARA INFRARROJA",
+      "sub": "Segundo vuelo"
+     }
+    },
+    {
+     "texto": "Él no vio el objeto con sus propios ojos. Solo lo vio la cámara infrarroja.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "F/A-18 ATFLIR pod",
+       "ATFLIR targeting pod"
+      ]
+     }
+    },
+    {
+     "texto": "Y grabó esto: un objeto que la cámara sigue, hasta que de repente se sale de la imagen.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=lvvNd3htWd0",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "infrared camera aircraft",
+       "FLIR camera"
+      ]
+     }
+    },
+    {
+     "texto": "Fue él quien le puso el nombre: el Tic Tac.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=jEY-9gBzLQ8",
+      "desde": 60,
+      "dur": 5,
+      "buscar_video": [
+       "infrared camera aircraft",
+       "FLIR"
+      ]
+     }
+    },
+    {
+     "texto": "Durante trece años, ese video quedó guardado. Casi nadie fuera de la Marina lo conocía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "FLIR1 video still",
+       "Pentagon UFO video"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta diciembre de dos mil diecisiete, cuando el New York Times lo publicó junto a otros dos videos de la Marina.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "New York Times building",
+       "New York Times UFO 2017"
+      ]
+     }
+    },
+    {
+     "texto": "El periódico reveló además que el Pentágono tenía un programa secreto para estudiar estos casos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Advanced Aerospace Threat Identification Program",
+       "Pentagon UFO program"
+      ]
+     }
+    },
+    {
+     "texto": "Y en abril de dos mil veinte, el Pentágono los publicó de forma oficial y dijo que esos fenómenos seguían sin identificar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "The Pentagon",
+       "Pentagon building aerial"
+      ]
+     }
+    },
+    {
+     "texto": "En dos mil veintitrés, Fravor habló ante el Congreso. Dijo que lo que vio era muy superior a cualquier tecnología que tenían.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "David Fravor congress hearing 2023",
+       "UAP hearing 2023"
+      ]
+     }
+    },
+    {
+     "texto": "Los escépticos dicen que el video podría mostrar un avión lejano. Pero nadie ha explicado lo que vieron los pilotos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=OzxUoErZ4LE",
+      "desde": 40,
+      "dur": 5,
+      "buscar_video": [
+       "infrared camera aircraft",
+       "FLIR"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta hoy, el Tic Tac no tiene explicación oficial. ¿Tú qué crees que era? Sigue a Ridmer para más misterios reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "F/A-18 Super Hornet",
+       "F/A-18F Super Hornet carrier"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "b3",
+   "tipo": "fb",
+   "articulo": "MV Lyubov Orlova (barco fantasma, 2013)",
+   "fuente": "https://en.wikipedia.org/wiki/MV_Lyubov_Orlova",
+   "titulo_video": " ",
+   "titulo_youtube": "Un crucero VACÍO se perdió en el océano… y nadie lo ha encontrado 😱",
+   "titulos_opciones": [
+    "Un crucero VACÍO se perdió en el océano… y nadie lo ha encontrado 😱",
+    "Se rompió el cable… y el barco cruzó el Atlántico SIN NADIE a bordo",
+    "El barco fantasma que, según la prensa, estaba lleno de ratas",
+    "Canadá lo soltó en el mar… y desapareció",
+    "Un barco de 90 metros desapareció y nadie sabe dónde terminó",
+    "Sus botes salvavidas mandaron señales… frente a Irlanda",
+    "¿Sigue flotando el Lyubov Orlova?",
+    "Lo vendieron como chatarra… y se perdió camino al desguace"
+   ],
+   "descripcion_youtube": "Enero de 2013: un viejo crucero soviético vendido como chatarra es remolcado desde Canadá. El cable se rompe y el barco se va solo al Atlántico.\n#misterio #barcofantasma #historiasreales #ridmer",
+   "etiquetas": [
+    "Lyubov Orlova",
+    "barco fantasma",
+    "Atlántico",
+    "misterio",
+    "Terranova",
+    "Ridmer"
+   ],
+   "texto_facebook": "Un crucero vacío se perdió en el océano… y nadie lo ha encontrado 😱 Sus botes salvavidas mandaron señales frente a Irlanda. #Misterio #BarcoFantasma #HistoriasReales",
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "BARCO FANTASMA"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Un crucero vacío se perdió en el océano.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2013",
+      "sub": "Océano Atlántico"
+     }
+    },
+    {
+     "texto": "Se llamaba Lyubov Orlova. Lo construyeron en mil novecientos setenta y seis, en Yugoslavia, para la Unión Soviética.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lyubov Orlova ship",
+       "MV Lyubov Orlova"
+      ]
+     }
+    },
+    {
+     "texto": "Llevaba el nombre de una famosa actriz soviética, y durante años llevó turistas a la Antártida, entre hielo y pingüinos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=9oQt3VikP7s",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "expedition ship Antarctica",
+       "Antarctica cruise ship ice"
+      ]
+     }
+    },
+    {
+     "texto": "Era un barco de expedición, con el casco reforzado para navegar entre el hielo, y llevaba a unos cien pasajeros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lyubov Orlova Antarctica",
+       "expedition ship ice Antarctica"
+      ]
+     }
+    },
+    {
+     "texto": "Pero en dos mil diez, en el puerto de San Juan de Terranova, en Canadá, lo retuvieron por deudas de su dueño.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "St. John's harbour Newfoundland",
+       "St. John's Newfoundland harbour"
+      ]
+     }
+    },
+    {
+     "texto": "Su tripulación quedó varada a bordo, sin recibir sueldo, hasta que por fin pudo volver a casa.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SIN SUELDO",
+      "sub": "San Juan de Terranova"
+     }
+    },
+    {
+     "texto": "El barco se quedó amarrado dos años, oxidándose en el muelle. Al final lo vendieron como chatarra.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=xSyqcUR_-oQ",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "rusty ship harbour",
+       "abandoned ship"
+      ]
+     }
+    },
+    {
+     "texto": "En enero de dos mil trece, un remolcador empezó a arrastrarlo hacia República Dominicana, donde lo iban a desarmar.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 47.56,
+      "lon": -52.71,
+      "lugar": "San Juan de Terranova",
+      "km": 300
+     }
+    },
+    {
+     "texto": "Pero un día después de salir, en medio del mal tiempo, el cable de remolque se rompió.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "CABLE ROTO",
+      "sub": "Enero de 2013"
+     }
+    },
+    {
+     "texto": "El remolcador se llamaba Charlene Hunt. Intentó volver a engancharlo, pero las olas no lo dejaron.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tugboat rough sea",
+       "tug boat storm"
+      ]
+     }
+    },
+    {
+     "texto": "Y el enorme barco, de noventa metros, se fue a la deriva, sin una sola persona a bordo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "90 METROS",
+      "sub": "sin nadie a bordo"
+     }
+    },
+    {
+     "texto": "Flotó cerca de las plataformas petroleras de Terranova, hasta que otro barco logró engancharlo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hibernia platform",
+       "offshore oil platform Newfoundland"
+      ]
+     }
+    },
+    {
+     "texto": "Pero Canadá lo soltó en aguas internacionales. Dijo que ya no era una amenaza.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lyubov Orlova adrift",
+       "Transport Canada"
+      ]
+     }
+    },
+    {
+     "texto": "Nadie lo vigilaba. Un barco fantasma navegaba solo por el Atlántico, sin luces y sin tripulación.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ship adrift Atlantic",
+       "abandoned ship ocean"
+      ]
+     }
+    },
+    {
+     "texto": "En febrero lo ubicaron por última vez, a unos cuatrocientos kilómetros de la costa, rumbo al este.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "FEBRERO 2013",
+      "sub": "400 km al este de Canadá"
+     }
+    },
+    {
+     "texto": "Y en marzo pasó algo extraño: se encendieron las balizas de emergencia de sus botes salvavidas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SEÑAL",
+      "sub": "Marzo de 2013"
+     }
+    },
+    {
+     "texto": "Estaban a más de mil kilómetros de Irlanda. Esas balizas se encienden cuando tocan el agua.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 52.0,
+      "lon": -25.0,
+      "lugar": "Atlántico Norte",
+      "km": 900
+     }
+    },
+    {
+     "texto": "Buscaron con aviones. No encontraron nada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "maritime patrol aircraft ocean",
+       "search plane Atlantic"
+      ]
+     }
+    },
+    {
+     "texto": "Un año después, en enero de dos mil catorce, la historia volvió: periódicos de todo el mundo decían que el barco seguía flotando, lleno de ratas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=IrQCtP96wUE",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "ghost ship ocean",
+       "abandoned ship sea"
+      ]
+     }
+    },
+    {
+     "texto": "Algunos titulares hablaban de ratas caníbales que podían llegar a las costas de Irlanda o Inglaterra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Irish coast cliffs",
+       "rat ship"
+      ]
+     }
+    },
+    {
+     "texto": "Decían que, sin comida, las ratas se habían comido unas a otras durante meses.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rats ship",
+       "ship rats"
+      ]
+     }
+    },
+    {
+     "texto": "Los expertos dijeron que era una exageración. Lo más probable es que se hundiera en el Atlántico Norte.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "North Atlantic stormy sea",
+       "Atlantic ocean waves"
+      ]
+     }
+    },
+    {
+     "texto": "Pero nadie lo ha confirmado. Nunca se encontró el casco, ni un pedazo, ni una mancha.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lyubov Orlova",
+       "Lyubov Orlova Antarctica"
+      ]
+     }
+    },
+    {
+     "texto": "Un barco de noventa metros desapareció en el océano, y nadie sabe dónde terminó.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=xSyqcUR_-oQ",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "ship at sea",
+       "cruise ship ocean"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta hoy, es uno de los barcos fantasma más famosos de este siglo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lyubov Orlova St. John's",
+       "Lyubov Orlova 2012"
+      ]
+     }
+    },
+    {
+     "texto": "¿Crees que todavía sigue flotando? Sigue a Ridmer para más misterios reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lyubov Orlova ship 2008",
+       "expedition ship Lyubov Orlova"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "b4",
+   "tipo": "fb",
+   "articulo": "Luces de Hessdalen (Noruega)",
+   "fuente": "https://en.wikipedia.org/wiki/Hessdalen_lights",
+   "titulo_video": " ",
+   "titulo_youtube": "En este valle aparecen LUCES que nadie puede explicar 😱",
+   "titulos_opciones": [
+    "En este valle aparecen LUCES que nadie puede explicar 😱",
+    "Las luces de Hessdalen: 40 años y la ciencia no sabe qué son",
+    "Aparecían casi TODAS las noches… durante tres años",
+    "El radar midió una luz a 8.500 metros por segundo",
+    "Científicos vigilan este valle día y noche… por estas luces",
+    "Se quedan quietas una hora… y de pronto salen disparadas",
+    "¿Pasarías una noche en el valle de las luces?",
+    "El misterio de Noruega que ningún científico ha resuelto"
+   ],
+   "descripcion_youtube": "Hessdalen, Noruega: desde 1981 un pequeño valle ve esferas de luz que flotan, se dividen y salen disparadas. Hay una estación científica vigilándolas.\n#misterio #hessdalen #noruega #historiasreales #ridmer",
+   "etiquetas": [
+    "Hessdalen",
+    "luces misteriosas",
+    "Noruega",
+    "fenómeno",
+    "misterio",
+    "Ridmer"
+   ],
+   "texto_facebook": "En este valle aparecen luces que nadie puede explicar 😱 El radar midió una a 8.500 metros por segundo. #Misterio #DatosCuriosos #HistoriasReales",
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "LUCES SIN EXPLICACIÓN"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Luces extrañas aparecen en este valle.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1981",
+      "sub": "Hessdalen · Noruega"
+     }
+    },
+    {
+     "texto": "Esto es Hessdalen, un valle de doce kilómetros en el centro de Noruega, donde viven unas doscientas personas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=udmMDhu0xmY",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "Hessdalen",
+       "Norway valley winter"
+      ]
+     }
+    },
+    {
+     "texto": "Es un lugar tranquilo, de granjas, bosques y montañas, a unos ochenta kilómetros de la ciudad de Trondheim.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 62.79,
+      "lon": 11.19,
+      "lugar": "Hessdalen",
+      "km": 40
+     }
+    },
+    {
+     "texto": "Desde hace décadas, sus habitantes ven en el cielo algo que nadie ha podido explicar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hessdalen valley",
+       "Hessdalen Norway"
+      ]
+     }
+    },
+    {
+     "texto": "A finales de mil novecientos ochenta y uno, las luces empezaron a aparecer casi todas las noches.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DIC. 1981",
+      "sub": "Hessdalen"
+     }
+    },
+    {
+     "texto": "Se veían entre quince y veinte veces por semana. Y así siguió hasta el verano de mil novecientos ochenta y cuatro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "15 A 20",
+      "sub": "luces por semana"
+     }
+    },
+    {
+     "texto": "Hubo cientos de reportes en esos años, y muchas fotografías.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hessdalen 1980s",
+       "Hessdalen lights photo 1980s"
+      ]
+     }
+    },
+    {
+     "texto": "Son esferas de luz blanca o amarilla, a veces azules. Algunas se quedan quietas en el aire más de una hora.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=LhcbQmkR-XI",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Hessdalen lights",
+       "night sky light"
+      ]
+     }
+    },
+    {
+     "texto": "Otras se mueven despacio, y de pronto salen disparadas. Hay luces que se dividen en dos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SE DIVIDEN",
+      "sub": "en dos"
+     }
+    },
+    {
+     "texto": "Los vecinos avisaron a la prensa, al ejército y a los científicos. Y empezaron a llegar curiosos de todo el mundo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hessdalen light photo",
+       "Hessdalen phenomenon"
+      ]
+     }
+    },
+    {
+     "texto": "En mil novecientos ochenta y tres nació el Proyecto Hessdalen, dirigido por el ingeniero Erling Strand.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Erling Strand Hessdalen",
+       "Project Hessdalen"
+      ]
+     }
+    },
+    {
+     "texto": "Llevaron cámaras, radares y aparatos de medición, y montaron guardia en la nieve, en pleno invierno noruego.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1984",
+      "sub": "Guardia en la nieve"
+     }
+    },
+    {
+     "texto": "Una vez, el radar registró algo increíble: una luz que se movía a ocho mil quinientos metros por segundo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "8.500 M/S",
+      "sub": "medido por radar"
+     }
+    },
+    {
+     "texto": "A veces las luces aparecían en el radar, pero no se veían a simple vista. Y otras veces era al revés.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "radar antenna",
+       "Hessdalen radar"
+      ]
+     }
+    },
+    {
+     "texto": "Ningún avión de la Tierra vuela tan rápido. Y lo hacía sin ningún ruido.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=7hBUk13yE8s",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "lights over Norway",
+       "night sky light moving"
+      ]
+     }
+    },
+    {
+     "texto": "En mil novecientos noventa y ocho instalaron una estación automática que vigila el valle día y noche, con cámaras y sensores.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hessdalen automatic measurement station",
+       "Hessdalen blue box"
+      ]
+     }
+    },
+    {
+     "texto": "Y las luces siguen apareciendo. Hoy se ven entre diez y veinte veces al año.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=udmMDhu0xmY",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Hessdalen",
+       "Norway night sky"
+      ]
+     }
+    },
+    {
+     "texto": "Cada año viajan al valle estudiantes y científicos de una universidad noruega, para intentar atraparlas con sus instrumentos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ostfold University College",
+       "Hessdalen science camp"
+      ]
+     }
+    },
+    {
+     "texto": "Científicos de Noruega e Italia han propuesto muchas explicaciones: gases que arden, polvo de minerales, electricidad que sale de las rocas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hessdalen research",
+       "Hessdalen mountains"
+      ]
+     }
+    },
+    {
+     "texto": "Una teoría dice que el valle funciona como una batería gigante, por los minerales de sus montañas y el río que lo cruza.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hesja river Hessdalen",
+       "Norway river valley"
+      ]
+     }
+    },
+    {
+     "texto": "Pero ninguna teoría lo explica todo: ni la velocidad, ni cómo se dividen, ni por qué pasa justo aquí.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hessdalen night",
+       "Norway mountains night"
+      ]
+     }
+    },
+    {
+     "texto": "Las luces nunca le han hecho daño a nadie. Y la gente del valle ya se acostumbró a vivir con ellas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "HESSDALEN",
+      "sub": "200 habitantes"
+     }
+    },
+    {
+     "texto": "Más de cuarenta años después, con cámaras vigilando cada noche, el misterio de Hessdalen sigue sin resolverse.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hessdalen lights",
+       "Holtålen"
+      ]
+     }
+    },
+    {
+     "texto": "¿Te atreverías a pasar una noche en este valle? Sigue a Ridmer para más misterios reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hessdalen Norway winter",
+       "Hessdalen valley Norway"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "b5",
+   "tipo": "fb",
+   "articulo": "ʻOumuamua (2017)",
+   "fuente": "https://science.nasa.gov/solar-system/comets/oumuamua/",
+   "titulo_video": " ",
+   "titulos_opciones": [
+    "Algo llegó desde OTRA ESTRELLA… y nadie sabe qué era 😱",
+    "El primer visitante de otra estrella: Oumuamua",
+    "Se alejaba del Sol… y de repente ACELERÓ",
+    "Dos científicos de Harvard dijeron que podía ser una nave",
+    "No era asteroide ni cometa: el misterio de Oumuamua",
+    "Pasó junto a nosotros a 88 km por segundo… y nunca volverá",
+    "¿Qué era el objeto que llegó desde fuera del sistema solar?",
+    "Lo vieron solo unas semanas… y se fue para siempre"
+   ],
+   "titulo_youtube": "Algo llegó desde OTRA ESTRELLA… y nadie sabe qué era 😱",
+   "descripcion_youtube": "19 de octubre de 2017: un telescopio de Hawái descubre el primer objeto que llega desde fuera del sistema solar. Era alargado, no tenía cola… y aceleró.\n#misterio #espacio #oumuamua #datoscuriosos #ridmer",
+   "etiquetas": [
+    "Oumuamua",
+    "espacio",
+    "interestelar",
+    "misterio",
+    "astronomía",
+    "Ridmer"
+   ],
+   "texto_facebook": "Algo llegó desde otra estrella… y nadie sabe qué era 😱 Se alejaba del Sol y de repente aceleró. #Misterio #Espacio #DatosCuriosos",
+   "musica": "epico",
+   "miniatura": {
+    "texto": "DE OTRA ESTRELLA"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Algo llegó desde otra estrella.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2017",
+      "sub": "Haleakala · Hawái"
+     }
+    },
+    {
+     "texto": "El diecinueve de octubre de dos mil diecisiete, un telescopio en Hawái detectó un punto de luz que se movía demasiado rápido.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "19 OCT 2017",
+      "sub": "Hawái"
+     }
+    },
+    {
+     "texto": "El telescopio se llama Pan STARRS, y vigila el cielo buscando asteroides que puedan acercarse a la Tierra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pan-STARRS telescope Haleakala",
+       "Pan-STARRS1"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche apareció en las imágenes como un punto débil que cruzaba el cielo a gran velocidad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pan-STARRS dome",
+       "Haleakala observatory night"
+      ]
+     }
+    },
+    {
+     "texto": "El astrónomo Robert Weryk revisó los datos y vio algo raro: ese objeto no daba vueltas alrededor del Sol.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Oumuamua discovery image",
+       "Robert Weryk"
+      ]
+     }
+    },
+    {
+     "texto": "Venía de fuera, de mucho más allá de nuestro sistema solar. Era el primer visitante de otra estrella jamás visto.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=7HBmsmi4tDw",
+      "desde": 3,
+      "dur": 6,
+      "buscar_video": [
+       "Oumuamua",
+       "solar system animation"
+      ]
+     }
+    },
+    {
+     "texto": "Le pusieron un nombre en hawaiano: Oumuamua. Significa: un mensajero de lejos que llega primero.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Oumuamua",
+       "ʻOumuamua artist impression"
+      ]
+     }
+    },
+    {
+     "texto": "Recibió también un código nuevo: uno I, por la letra I de interestelar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "1I/2017 U1",
+       "Oumuamua Hubble"
+      ]
+     }
+    },
+    {
+     "texto": "Ya había pasado cerca del Sol en septiembre, a casi noventa kilómetros por segundo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=iwv1RxtsmA0",
+      "desde": 8,
+      "dur": 6,
+      "buscar_video": [
+       "Oumuamua trajectory",
+       "solar system orbit animation"
+      ]
+     }
+    },
+    {
+     "texto": "Cuando los científicos lo estudiaron, se llevaron otra sorpresa: su forma.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Os1jdkawM9k",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "Oumuamua",
+       "asteroid rotating"
+      ]
+     }
+    },
+    {
+     "texto": "Era alargado, como un cigarro: hasta diez veces más largo que ancho. Nunca se había visto algo así.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "10 VECES",
+      "sub": "más largo que ancho"
+     }
+    },
+    {
+     "texto": "Su brillo cambiaba muchísimo cada pocas horas. Por eso supieron que era tan alargado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Oumuamua light curve",
+       "Oumuamua brightness"
+      ]
+     }
+    },
+    {
+     "texto": "Medía hasta cuatrocientos metros de largo, y giraba dando tumbos en el espacio.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "400 METROS",
+      "sub": "de largo"
+     }
+    },
+    {
+     "texto": "Al principio pensaron que era un cometa. Pero no tenía cola. Ni polvo. Ni gas visible.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Oumuamua Very Large Telescope image",
+       "Oumuamua telescope image"
+      ]
+     }
+    },
+    {
+     "texto": "Y en dos mil dieciocho descubrieron lo más extraño: al alejarse del Sol, se aceleró un poco. Algo lo empujaba.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2018",
+      "sub": "aceleró"
+     }
+    },
+    {
+     "texto": "Era un empujón muy pequeño, pero real. Lo midieron con el telescopio espacial Hubble y con telescopios en tierra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hubble Space Telescope",
+       "Hubble telescope orbit"
+      ]
+     }
+    },
+    {
+     "texto": "Los cometas pueden hacer eso cuando sueltan gas. Pero en Oumuamua no se vio ningún gas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=waDbyli5bYg",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "comet outgassing",
+       "comet animation"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces dos científicos de Harvard, Shmuel Bialy y Avi Loeb, publicaron una idea que dio la vuelta al mundo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Avi Loeb",
+       "Harvard University"
+      ]
+     }
+    },
+    {
+     "texto": "Avi Loeb era nada menos que el jefe del departamento de astronomía de Harvard.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Avi Loeb Harvard",
+       "Harvard College Observatory"
+      ]
+     }
+    },
+    {
+     "texto": "Dijeron que tal vez era una vela de luz: una nave muy delgada, empujada por la luz del Sol, quizá fabricada por otra civilización.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "VELA DE LUZ",
+      "sub": "la hipótesis de Harvard"
+     }
+    },
+    {
+     "texto": "La mayoría de los astrónomos no está de acuerdo. Creen que es un trozo natural de hielo o de roca, con una explicación que aún no entendemos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Very Large Telescope",
+       "astronomers observatory"
+      ]
+     }
+    },
+    {
+     "texto": "Pero nadie pudo comprobarlo. Cuando lo descubrieron, ya se estaba yendo. Solo lo pudieron ver durante unas semanas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Oumuamua orbit diagram",
+       "Oumuamua trajectory"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy está lejísimos, saliendo de nuestro sistema solar. Ningún telescopio puede verlo, y nunca volverá.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=7HBmsmi4tDw",
+      "desde": 25,
+      "dur": 6,
+      "buscar_video": [
+       "Oumuamua",
+       "space stars"
+      ]
+     }
+    },
+    {
+     "texto": "Después se encontraron otros visitantes de otras estrellas, pero ninguno tan extraño como este.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2I/Borisov comet",
+       "interstellar comet Borisov"
+      ]
+     }
+    },
+    {
+     "texto": "Algo de otra estrella pasó junto a nosotros, y nunca sabremos qué era. ¿Tú qué crees? Sigue a Ridmer para más misterios reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Oumuamua artist concept",
+       "interstellar object"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
