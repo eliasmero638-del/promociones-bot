@@ -1,0 +1,58 @@
+{
+ "titulo_video": " ",
+ "musica": "misterio",
+ "intro": false,
+ "dibujo": {
+  "0": {
+   "tres_d": "esc_gancho.js",
+   "textos": "cabecera"
+  },
+  "1": {
+   "tres_d": "esc_solo.js",
+   "textos": "cabecera"
+  },
+  "6": {
+   "tres_d": "esc_roca.js",
+   "textos": "cabecera"
+  },
+  "7": {
+   "tres_d": "esc_aplasta.js",
+   "textos": "cabecera"
+  },
+  "10": {
+   "tres_d": "esc_navaja.js",
+   "textos": "cabecera"
+  },
+  "11": {
+   "tres_d": "esc_poleas.js",
+   "textos": "cabecera"
+  },
+  "14": {
+   "tres_d": "esc_camara.js",
+   "textos": "cabecera"
+  },
+  "16": {
+   "tres_d": "esc_dia5.js",
+   "textos": "cabecera"
+  },
+  "19": {
+   "tres_d": "esc_bajada.js",
+   "textos": "cabecera"
+  }
+ },
+ "sfx": {
+  "0": "impacto",
+  "6": "riser",
+  "7": "golpe",
+  "13": "reloj",
+  "14": "susurro",
+  "16": "corazon",
+  "17": "drama",
+  "19": "viento"
+ },
+ "corregir": {
+  "Rhythmert": "Ridmer",
+  "Ritmer": "Ridmer",
+  "Rimer": "Ridmer"
+ }
+}

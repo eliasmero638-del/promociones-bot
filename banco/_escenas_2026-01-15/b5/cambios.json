@@ -1,0 +1,57 @@
+{
+ "titulo_video": " ",
+ "musica": "suspenso",
+ "intro": false,
+ "dibujo": {
+  "0": {
+   "tres_d": "esc_gancho.js",
+   "textos": "cabecera"
+  },
+  "1": {
+   "tres_d": "esc_solo.js",
+   "textos": "cabecera"
+  },
+  "5": {
+   "tres_d": "esc_estufa.js",
+   "textos": "cabecera"
+  },
+  "6": {
+   "tres_d": "esc_brasa.js",
+   "textos": "cabecera"
+  },
+  "7": {
+   "tres_d": "esc_sale.js",
+   "textos": "cabecera"
+  },
+  "10": {
+   "tres_d": "esc_cueva.js",
+   "textos": "cabecera"
+  },
+  "11": {
+   "tres_d": "esc_carpa.js",
+   "textos": "cabecera"
+  },
+  "14": {
+   "tres_d": "esc_sos.js",
+   "textos": "cabecera"
+  },
+  "18": {
+   "tres_d": "esc_helicoptero.js",
+   "textos": "cabecera"
+  }
+ },
+ "sfx": {
+  "0": "fuego",
+  "6": "fuego",
+  "7": "drama",
+  "10": "viento",
+  "13": "reloj",
+  "17": "riser",
+  "18": "drama"
+ },
+ "corregir": {
+  "Rhythmert": "Ridmer",
+  "Ritmer": "Ridmer",
+  "Rimer": "Ridmer"
+ }
+}
