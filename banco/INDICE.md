@@ -9,3 +9,8 @@ carpeta | título | duración
 2026-01-16_b2 | Algo IMPOSIBLE flotaba sobre el océano… y la Marina lo grabó 😱 | 2:53
 2026-01-15_b2 | Una roca lo atrapó 127 HORAS… y nadie sabía dónde estaba | 2:49
 2026-01-15_b3 | Una BALLENA hundió su barco… y sobrevivieron 117 días en el mar | 2:55
+2026-01-17_b1 | El puente que BAILÓ con el viento… hasta caer al agua 😱 | 2:56
+2026-01-17_b2 | Cayó a un pozo de 20 CENTÍMETROS… y el mundo entero miró el rescate 😱 | 2:56
+2026-01-17_b3 | En 34 SEGUNDOS ardió la nave más grande que jamás voló 😱 | 2:56
+2026-01-17_b4 | La montaña EXPLOTÓ de costado… y borró un bosque entero 😱 | 2:55
+2026-01-17_b5 | Un virus SECUESTRÓ hospitales… y lo detuvo un chico de 22 años con 10 dólares 😱 | 2:53
