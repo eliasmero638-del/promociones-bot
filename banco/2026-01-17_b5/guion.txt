@@ -1,0 +1,26 @@
+Un virus secuestró hospitales enteros. Y lo detuvo un muchacho desde su cuarto.
+Doce de mayo de dos mil diecisiete. Viernes.
+En hospitales de Inglaterra, las pantallas de las computadoras se pusieron rojas, una tras otra.
+Un mensaje decía: tus archivos están bloqueados. Paga trescientos dólares en bitcoin para recuperarlos.
+Si no pagabas en tres días, el precio subía. Si no pagabas en una semana, los archivos se perdían para siempre.
+Era WannaCry, un virus que no necesitaba que nadie hiciera clic: saltaba solo de una computadora a otra.
+En pocas horas llegó a más de ciento cincuenta países. Fábricas, trenes, empresas de teléfono.
+En el Reino Unido, hospitales tuvieron que cancelar operaciones y desviar ambulancias.
+En algunos hospitales, los médicos volvieron a escribir a mano, con papel y lápiz.
+Mientras tanto, en un pueblo junto al mar, en Inglaterra, un joven de veintidós años volvía de almorzar.
+Se llamaba Marcus Hutchins. Investigaba virus desde su habitación, en casa de sus padres. Esa semana estaba de vacaciones.
+Le avisaron del ataque. Se sentó frente a sus pantallas y consiguió una copia del virus para estudiarlo.
+Dentro del programa encontró algo extraño: una dirección de internet larguísima, sin sentido… que nadie había registrado.
+La compró por unos diez dólares. Solo quería medir cuántas computadoras estaban infectadas.
+Pero pasó algo inesperado: en cuanto esa dirección empezó a funcionar, el virus dejó de propagarse.
+Sin saberlo, había activado un interruptor de apagado que los creadores del virus habían dejado adentro.
+Los nuevos contagios empezaron a desplomarse.
+Cuando se dio cuenta, no lo podía creer. Había frenado un ataque mundial.
+Los periódicos lo buscaron por todas partes. Él solo dijo: «No soy un héroe».
+Aun así, más de doscientas mil computadoras ya habían sido infectadas.
+Las pérdidas en el mundo se calcularon en miles de millones de dólares.
+Meses después, Estados Unidos y el Reino Unido acusaron a Corea del Norte de estar detrás del ataque.
+Y la historia de Hutchins dio otro giro: en Las Vegas, el FBI lo detuvo por un programa malicioso que había hecho de adolescente.
+Se declaró culpable. Y el juez lo dejó libre, sin cárcel: dijo que había hecho mucho más bien que mal.
+Hoy es uno de los expertos en seguridad informática más conocidos del mundo.
+Diez dólares frenaron uno de los peores ataques de la historia. Sigue a Ridmer para más historias reales como esta.
