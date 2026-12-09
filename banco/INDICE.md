@@ -15,3 +15,4 @@ carpeta | título | duración
 2026-01-17_b4 | La montaña EXPLOTÓ de costado… y borró un bosque entero 😱 | 2:55
 2026-01-17_b5 | Un virus SECUESTRÓ hospitales… y lo detuvo un chico de 22 años con 10 dólares 😱 | 2:53
 2026-01-15_b4 | 43 días en el Himalaya con DOS barras de chocolate 😱 | 2:55
+2026-01-15_b5 | Su cabaña se QUEMÓ en pleno invierno de Alaska… y escribió SOS en la nieve | 2:55
