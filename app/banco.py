@@ -59,9 +59,16 @@ def ciclo():
                f"<b>{meta.get('titulo', '')}</b>\n⏱ {dur} s · {meta.get('tema', '')}\n\n{(meta.get('texto') or '')[:600]}")
         ok = False
         for c in C.get()['chat_ids']:
+            try:                                  # 9-dic: sin medidas, Telegram lo mostraba cuadrado/chico
+                w_, h_, d_ = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
+                                             'stream=width,height:format=duration', '-of', 'csv=p=0:s=,', envio],
+                                            capture_output=True, text=True).stdout.replace('\n', ',').strip(',').split(',')[:3]
+                medidas = {'width': int(w_), 'height': int(h_), 'duration': int(float(d_))}
+            except Exception:
+                medidas = {'width': 1080, 'height': 1920}
             with open(envio, 'rb') as f:
                 res = tg._api('sendVideo', files={'video': f}, chat_id=c, caption=cap[:1000], parse_mode='HTML',
-                              supports_streaming='true')
+                              supports_streaming='true', **medidas)
             ok = ok or bool(res and res.get('ok'))
         if ok:
             e['enviados'].append(nom)
