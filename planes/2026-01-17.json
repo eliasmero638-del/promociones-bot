@@ -1662,6 +1662,903 @@
      }
     }
    ]
+  },
+  {
+   "eid": "b2r",
+   "tipo": "fb",
+   "articulo": "Rescate de Jessica McClure (1987)",
+   "fuente": "https://en.wikipedia.org/wiki/Rescue_of_Jessica_McClure",
+   "titulo_video": " ",
+   "titulo_youtube": "Cayó a un pozo de 20 CENTÍMETROS… y el mundo entero miró el rescate 😱",
+   "titulos_opciones": [
+    "Cayó a un pozo de 20 CENTÍMETROS… y el mundo entero miró el rescate 😱",
+    "58 HORAS atrapada bajo tierra con solo un año y medio",
+    "Cantaba Winnie the Pooh desde el fondo del pozo",
+    "¿Cómo sacaron a una bebé de un hueco donde no cabía nadie?",
+    "Cavaron día y noche a través de la roca para salvarla",
+    "Solo un hombre delgado podía llegar hasta ella",
+    "El rescate que paralizó a Estados Unidos",
+    "Esta foto ganó el Pulitzer… y así se tomó"
+   ],
+   "descripcion_youtube": "Tenía un año y medio y cayó a un pozo de 20 centímetros. Durante 58 horas, el mundo entero siguió su rescate 😱 #historiasreales #rescate #supervivencia #datoscuriosos #ridmer",
+   "etiquetas": [
+    "Rescate de Jessica McClure (1987)",
+    "historias reales",
+    "desastres",
+    "Ridmer"
+   ],
+   "texto_facebook": "Tenía un año y medio y cayó a un pozo de 20 centímetros. Durante 58 horas, el mundo entero siguió su rescate 😱 #historiasreales #rescate #supervivencia #datoscuriosos #ridmer",
+   "musica": "epico",
+   "miniatura": {
+    "texto": "58 HORAS BAJO TIERRA"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Cayó por un hueco de veinte centímetros. Y el mundo entero se detuvo a mirar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1987",
+      "sub": "Midland · Texas"
+     }
+    },
+    {
+     "texto": "Midland, Texas. Catorce de octubre de mil novecientos ochenta y siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=drw7gRHhJ2k",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "Midland Texas",
+       "oil field Texas"
+      ]
+     }
+    },
+    {
+     "texto": "Jessica McClure, de un año y medio, jugaba en el patio de la casa de su tía con otros niños.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Jessica McClure baby 1987",
+       "Baby Jessica McClure"
+      ]
+     }
+    },
+    {
+     "texto": "En ese patio había un viejo pozo de agua. Su boca medía apenas veinte centímetros.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "20 CM",
+      "sub": "la boca del pozo"
+     }
+    },
+    {
+     "texto": "En un segundo, Jessica desapareció adentro. Quedó atorada a unos siete metros bajo tierra.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "7 METROS",
+      "sub": "bajo tierra"
+     }
+    },
+    {
+     "texto": "Su mamá corrió al patio y llamó a emergencias. Desde arriba solo se escuchaba su llanto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Midland Texas 1987 house",
+       "Baby Jessica backyard"
+      ]
+     }
+    },
+    {
+     "texto": "Llegaron bomberos, policías y paramédicos… pero ningún adulto cabía en un hueco tan estrecho.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=LPkU-3TXBjk",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "rescue workers well",
+       "firefighters rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Desde abajo se oía algo increíble: Jessica cantaba una canción de Winnie the Pooh.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Baby Jessica well Midland",
+       "Jessica McClure well"
+      ]
+     }
+    },
+    {
+     "texto": "El plan fue cavar un pozo paralelo, más ancho, y después un túnel de lado hasta llegar a ella.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Baby Jessica rescue shaft",
+       "Jessica McClure rescue drilling"
+      ]
+     }
+    },
+    {
+     "texto": "Pero debajo del patio había roca dura. Las máquinas avanzaban apenas unos centímetros por hora.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=IPyoP7podZk",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "drilling rig",
+       "drill rock"
+      ]
+     }
+    },
+    {
+     "texto": "Llegaron mineros, obreros petroleros y voluntarios de todo Texas. Trabajaban por turnos, de día y de noche.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Baby Jessica rescue workers",
+       "Midland well rescue 1987"
+      ]
+     }
+    },
+    {
+     "texto": "Las cámaras transmitían en vivo. Millones de personas en todo el mundo seguían el rescate minuto a minuto.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=NqyJkIwaJb4",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "news broadcast 1987",
+       "television news"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó el primer día. Pasó el segundo. Y ella seguía allá abajo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "48 HORAS",
+      "sub": "bajo tierra"
+     }
+    },
+    {
+     "texto": "Afuera, su mamá y su papá, de apenas diecisiete y dieciocho años, esperaban sin dormir.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chip and Cissy McClure 1987",
+       "Baby Jessica parents"
+      ]
+     }
+    },
+    {
+     "texto": "Para atravesar la roca usaron un chorro de agua a altísima presión, una técnica que casi nadie conocía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "water jet cutting rock",
+       "waterjet drilling"
+      ]
+     }
+    },
+    {
+     "texto": "Unas cuarenta y cinco horas después de la caída, el pozo y el túnel por fin estuvieron listos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "45 HORAS",
+      "sub": "para llegar a ella"
+     }
+    },
+    {
+     "texto": "Pero el último tramo era tan estrecho que solo un hombre delgado podía pasar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Robert O'Donnell paramedic Midland",
+       "Baby Jessica rescuers"
+      ]
+     }
+    },
+    {
+     "texto": "Ese hombre fue Robert O'Donnell, un paramédico. Bajó y se arrastró por el túnel, casi a oscuras, hasta tocarla.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Robert O'Donnell Baby Jessica",
+       "Midland paramedic 1987"
+      ]
+     }
+    },
+    {
+     "texto": "Jessica estaba encajada con una pierna doblada hacia arriba. Había que sacarla sin lastimarla más.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "58 HORAS",
+      "sub": "atrapada"
+     }
+    },
+    {
+     "texto": "Dieciséis de octubre, de noche. Después de cincuenta y ocho horas, O'Donnell la sacó.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=LPkU-3TXBjk",
+      "desde": 90,
+      "dur": 6,
+      "buscar_video": [
+       "rescue night lights",
+       "ambulance night"
+      ]
+     }
+    },
+    {
+     "texto": "Se la pasó a otro paramédico, Steve Forbes. Cuando salió con ella en brazos, la multitud estalló en aplausos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=drw7gRHhJ2k",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "crowd applause",
+       "rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Esa foto ganó el premio Pulitzer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Scott Shaw Pulitzer Baby Jessica photo",
+       "Baby Jessica rescue photo"
+      ]
+     }
+    },
+    {
+     "texto": "Tenía heridas en la frente y en un pie. Los médicos temían que lo perdiera, pero solo perdió un dedo. Sobrevivió.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Jessica McClure hospital 1987",
+       "Baby Jessica hospital"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy es adulta, está casada y tiene dos hijos. Y de aquel pozo no recuerda nada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Jessica McClure Morales",
+       "Jessica McClure today"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú habrías bajado por ese túnel? Sigue a Ridmer para más historias reales como esta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Midland Texas",
+       "Baby Jessica well memorial"
+      ]
+     }
+    }
+   ],
+   "encargo": "b2"
+  },
+  {
+   "eid": "b4r",
+   "tipo": "fb",
+   "articulo": "Erupción del monte Santa Helena (1980)",
+   "fuente": "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens",
+   "titulo_video": " ",
+   "titulo_youtube": "La montaña EXPLOTÓ de costado… y borró un bosque entero 😱",
+   "titulos_opciones": [
+    "La montaña EXPLOTÓ de costado… y borró un bosque entero 😱",
+    "«¡Vancouver! ¡Esto es!»: lo último que dijo antes de la explosión",
+    "Se negó a abandonar su casa junto al volcán… y nunca lo encontraron",
+    "La montaña se INFLABA metro y medio por día",
+    "¿Por qué este volcán perdió 400 metros de altura en un día?",
+    "Millones de árboles cayeron como fósforos en minutos",
+    "El deslizamiento de tierra más grande jamás registrado",
+    "Helicópteros entre la ceniza: el rescate del Santa Helena"
+   ],
+   "descripcion_youtube": "El volcán no explotó hacia arriba… explotó de costado. En minutos tumbó millones de árboles 😱 La historia real del monte Santa Helena. #historiasreales #volcanes #desastres #datoscuriosos #ridmer",
+   "etiquetas": [
+    "Erupción del monte Santa Helena (1980)",
+    "historias reales",
+    "desastres",
+    "Ridmer"
+   ],
+   "texto_facebook": "El volcán no explotó hacia arriba… explotó de costado. En minutos tumbó millones de árboles 😱 La historia real del monte Santa Helena. #historiasreales #volcanes #desastres #datoscuriosos #ridmer",
+   "musica": "epico",
+   "miniatura": {
+    "texto": "EXPLOTÓ DE COSTADO"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "La montaña explotó de costado. Y en minutos borró un bosque entero.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1980",
+      "sub": "Monte Santa Helena · EE. UU."
+     }
+    },
+    {
+     "texto": "Estado de Washington, Estados Unidos. Primavera de mil novecientos ochenta.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ZhvkITCGqK4",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "Mount St Helens",
+       "volcano"
+      ]
+     }
+    },
+    {
+     "texto": "El monte Santa Helena despertó después de más de cien años dormido. Empezaron los temblores.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St. Helens before 1980 eruption",
+       "Mount St Helens Spirit Lake 1980"
+      ]
+     }
+    },
+    {
+     "texto": "En marzo, una pequeña explosión de vapor abrió un cráter en la cumbre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens March 1980 steam explosion",
+       "Mount St Helens crater March 1980"
+      ]
+     }
+    },
+    {
+     "texto": "Y apareció algo aterrador: el lado norte de la montaña empezó a inflarse como un globo, hasta metro y medio por día.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens bulge 1980",
+       "Mount St Helens north flank bulge"
+      ]
+     }
+    },
+    {
+     "texto": "Los científicos cerraron la zona. Pero no todos quisieron irse.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens 1980 roadblock",
+       "Mount St Helens April 1980"
+      ]
+     }
+    },
+    {
+     "texto": "Harry Truman, de ochenta y tres años, vivía en su hostería junto al lago Spirit con sus dieciséis gatos. Dijo que no se iba.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Harry R. Truman Mount St Helens",
+       "Harry Truman Spirit Lake lodge"
+      ]
+     }
+    },
+    {
+     "texto": "Se volvió famoso en todo el país por desafiar al volcán. Los niños le escribían cartas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Harry Truman Mount St Helens letters",
+       "Harry R. Truman lodge"
+      ]
+     }
+    },
+    {
+     "texto": "A diez kilómetros, en un puesto de vigilancia, estaba el vulcanólogo David Johnston, de treinta años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "David A. Johnston volcanologist",
+       "David Johnston Coldwater"
+      ]
+     }
+    },
+    {
+     "texto": "Domingo dieciocho de mayo. Ocho y treinta y dos de la mañana. Un terremoto de magnitud cinco coma uno sacudió la montaña.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "8:32 AM",
+      "sub": "sismo de magnitud 5,1"
+     }
+    },
+    {
+     "texto": "Y todo el lado norte se desprendió. Fue el deslizamiento de tierra más grande jamás registrado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens landslide May 18 1980",
+       "Mount St Helens eruption sequence"
+      ]
+     }
+    },
+    {
+     "texto": "La explosión salió de lado, no hacia arriba. Una nube de roca, gas y ceniza avanzó a cientos de kilómetros por hora.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ZhvkITCGqK4",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Mount St Helens eruption",
+       "volcano eruption"
+      ]
+     }
+    },
+    {
+     "texto": "Johnston alcanzó a gritar por la radio: «¡Vancouver! ¡Vancouver! ¡Esto es!». Fue lo último que se escuchó de él.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "David Johnston Mount St Helens 1980",
+       "Coldwater ridge"
+      ]
+     }
+    },
+    {
+     "texto": "A esa misma hora, un fotógrafo aficionado, Gary Rosenquist, tomaba la secuencia de fotos más famosa de la explosión.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PIl0gxUj3Ak",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": []
+     }
+    },
+    {
+     "texto": "La nube arrasó unos seiscientos kilómetros cuadrados. Millones de árboles quedaron tumbados como fósforos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=UQL8LjkKN84",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Mount St Helens blown down trees",
+       "volcano devastation"
+      ]
+     }
+    },
+    {
+     "texto": "La columna de ceniza subió a más de veinticuatro kilómetros de altura.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=8H5nPNkKZFs",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Mount St Helens ash column",
+       "volcano ash"
+      ]
+     }
+    },
+    {
+     "texto": "En pleno día, ciudades a cientos de kilómetros quedaron a oscuras bajo la ceniza.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Yakima ash 1980 Mount St Helens",
+       "ash fall 1980 Washington"
+      ]
+     }
+    },
+    {
+     "texto": "Las luces de la calle se encendieron solas al mediodía. La ceniza cayó en once estados.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens ash fall map",
+       "Yakima ash cloud 1980"
+      ]
+     }
+    },
+    {
+     "texto": "La hostería de Harry Truman quedó enterrada bajo decenas de metros de escombros. Nunca lo encontraron.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Spirit Lake after eruption 1980",
+       "Mount St Helens Spirit Lake logs"
+      ]
+     }
+    },
+    {
+     "texto": "Murieron cincuenta y siete personas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "57",
+      "sub": "víctimas"
+     }
+    },
+    {
+     "texto": "Pero empezó un rescate enorme: helicópteros militares volaron entre la ceniza buscando sobrevivientes.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=UQL8LjkKN84",
+      "desde": 150,
+      "dur": 6,
+      "buscar_video": [
+       "rescue helicopter volcano",
+       "helicopter ash"
+      ]
+     }
+    },
+    {
+     "texto": "Sacaron a casi doscientas personas atrapadas en la zona.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens 1980 rescue helicopter",
+       "Mount St Helens rescue survivors"
+      ]
+     }
+    },
+    {
+     "texto": "Los pilotos volaban casi a ciegas entre nubes de ceniza que dañaban los motores.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "helicopter ash Mount St Helens",
+       "Mount St Helens rescue"
+      ]
+     }
+    },
+    {
+     "texto": "La montaña perdió unos cuatrocientos metros de altura. Donde estaba su cumbre, hoy hay un enorme cráter en forma de herradura.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=UQL8LjkKN84",
+      "desde": 90,
+      "dur": 6,
+      "buscar_video": [
+       "Mount St Helens crater",
+       "volcano crater"
+      ]
+     }
+    },
+    {
+     "texto": "Y en la loma desde donde Johnston vigilaba, hoy hay un observatorio con su nombre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Johnston Ridge Observatory",
+       "Mount St Helens today"
+      ]
+     }
+    },
+    {
+     "texto": "¿Te habrías quedado como Harry Truman, o habrías huido? Sigue a Ridmer para más historias reales como esta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mount St Helens crater today",
+       "Mount St Helens"
+      ]
+     }
+    }
+   ],
+   "encargo": "b4"
+  },
+  {
+   "eid": "b5r",
+   "tipo": "fb",
+   "articulo": "Ataque de WannaCry y Marcus Hutchins (2017)",
+   "fuente": "https://en.wikipedia.org/wiki/WannaCry_ransomware_attack",
+   "titulo_video": " ",
+   "titulo_youtube": "Un virus SECUESTRÓ hospitales… y lo detuvo un chico de 22 años con 10 dólares 😱",
+   "titulos_opciones": [
+    "Un virus SECUESTRÓ hospitales… y lo detuvo un chico de 22 años con 10 dólares 😱",
+    "Paró un ataque mundial desde su CUARTO… casi por accidente",
+    "150 países atacados en horas: la historia de WannaCry",
+    "¿Cómo frenó este muchacho el peor virus de 2017?",
+    "Estaba de vacaciones… y salvó a miles de computadoras",
+    "«No soy un héroe»: el joven que apagó WannaCry",
+    "Lo llamaron héroe… y meses después lo detuvo el FBI",
+    "El interruptor secreto escondido dentro del virus"
+   ],
+   "descripcion_youtube": "Un virus bloqueó hospitales en más de 150 países… y lo frenó un muchacho de 22 años desde su cuarto con 10 dólares 😱 #historiasreales #hackers #ciberseguridad #datoscuriosos #ridmer",
+   "etiquetas": [
+    "Ataque de WannaCry y Marcus Hutchins (2017)",
+    "historias reales",
+    "desastres",
+    "Ridmer"
+   ],
+   "texto_facebook": "Un virus bloqueó hospitales en más de 150 países… y lo frenó un muchacho de 22 años desde su cuarto con 10 dólares 😱 #historiasreales #hackers #ciberseguridad #datoscuriosos #ridmer",
+   "musica": "misterio",
+   "miniatura": {
+    "texto": "10 DÓLARES"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Un virus secuestró hospitales enteros. Y lo detuvo un muchacho desde su cuarto.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2017",
+      "sub": "Reino Unido"
+     }
+    },
+    {
+     "texto": "Doce de mayo de dos mil diecisiete. Viernes.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=pY_5OJaJqOA",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "hospital NHS",
+       "hospital corridor"
+      ]
+     }
+    },
+    {
+     "texto": "En hospitales de Inglaterra, las pantallas de las computadoras se pusieron rojas, una tras otra.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=pY_5OJaJqOA",
+      "desde": 25,
+      "dur": 6,
+      "buscar_video": []
+     }
+    },
+    {
+     "texto": "Un mensaje decía: tus archivos están bloqueados. Paga trescientos dólares en bitcoin para recuperarlos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "300 DÓLARES",
+      "sub": "en bitcoin"
+     }
+    },
+    {
+     "texto": "Si no pagabas en tres días, el precio subía. Si no pagabas en una semana, los archivos se perdían para siempre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "WannaCry countdown screen",
+       "WannaCry ransom note"
+      ]
+     }
+    },
+    {
+     "texto": "Era WannaCry, un virus que no necesitaba que nadie hiciera clic: saltaba solo de una computadora a otra.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=IEAtGCkbq5Y",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "world map network",
+       "computer network"
+      ]
+     }
+    },
+    {
+     "texto": "En pocas horas llegó a más de ciento cincuenta países. Fábricas, trenes, empresas de teléfono.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=pY_5OJaJqOA",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "computer screens office",
+       "server room"
+      ]
+     }
+    },
+    {
+     "texto": "En el Reino Unido, hospitales tuvieron que cancelar operaciones y desviar ambulancias.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "NHS hospital WannaCry 2017",
+       "ambulance NHS"
+      ]
+     }
+    },
+    {
+     "texto": "En algunos hospitales, los médicos volvieron a escribir a mano, con papel y lápiz.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "doctor writing paper notes",
+       "NHS hospital ward"
+      ]
+     }
+    },
+    {
+     "texto": "Mientras tanto, en un pueblo junto al mar, en Inglaterra, un joven de veintidós años volvía de almorzar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ilfracombe Devon",
+       "Ilfracombe harbour"
+      ]
+     }
+    },
+    {
+     "texto": "Se llamaba Marcus Hutchins. Investigaba virus desde su habitación, en casa de sus padres. Esa semana estaba de vacaciones.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Marcus Hutchins",
+       "MalwareTech Marcus Hutchins"
+      ]
+     }
+    },
+    {
+     "texto": "Le avisaron del ataque. Se sentó frente a sus pantallas y consiguió una copia del virus para estudiarlo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ekzoogyCrI8",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "computer screens",
+       "computer desk"
+      ]
+     }
+    },
+    {
+     "texto": "Dentro del programa encontró algo extraño: una dirección de internet larguísima, sin sentido… que nadie había registrado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "WannaCry kill switch domain",
+       "computer code screen"
+      ]
+     }
+    },
+    {
+     "texto": "La compró por unos diez dólares. Solo quería medir cuántas computadoras estaban infectadas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "10 DÓLARES",
+      "sub": "una dirección de internet"
+     }
+    },
+    {
+     "texto": "Pero pasó algo inesperado: en cuanto esa dirección empezó a funcionar, el virus dejó de propagarse.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "WannaCry infection map",
+       "WannaCry map 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Sin saberlo, había activado un interruptor de apagado que los creadores del virus habían dejado adentro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "INTERRUPTOR",
+      "sub": "de apagado"
+     }
+    },
+    {
+     "texto": "Los nuevos contagios empezaron a desplomarse.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "0",
+      "sub": "nuevos contagios"
+     }
+    },
+    {
+     "texto": "Cuando se dio cuenta, no lo podía creer. Había frenado un ataque mundial casi por accidente.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ekzoogyCrI8",
+      "desde": 90,
+      "dur": 6,
+      "buscar_video": [
+       "computer",
+       "laptop"
+      ]
+     }
+    },
+    {
+     "texto": "Los periódicos lo buscaron por todas partes. Él solo dijo: «No soy un héroe».",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ogkaqcID7fE",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "computer",
+       "newspaper"
+      ]
+     }
+    },
+    {
+     "texto": "Aun así, más de doscientas mil computadoras ya habían sido infectadas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "200.000",
+      "sub": "computadoras infectadas"
+     }
+    },
+    {
+     "texto": "Las pérdidas en el mundo se calcularon en miles de millones de dólares.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MILES DE MILLONES",
+      "sub": "en pérdidas"
+     }
+    },
+    {
+     "texto": "Meses después, Estados Unidos y el Reino Unido acusaron a Corea del Norte de estar detrás del ataque.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "WannaCry North Korea attribution",
+       "Lazarus Group"
+      ]
+     }
+    },
+    {
+     "texto": "Y la historia de Hutchins dio otro giro: en Las Vegas, el FBI lo detuvo por un programa malicioso que había hecho de adolescente.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Marcus Hutchins Las Vegas 2017",
+       "Marcus Hutchins court"
+      ]
+     }
+    },
+    {
+     "texto": "Se declaró culpable. Y el juez lo dejó libre, sin cárcel: dijo que había hecho mucho más bien que mal.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Marcus Hutchins Milwaukee court 2019",
+       "Marcus Hutchins"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy es uno de los expertos en seguridad informática más conocidos del mundo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ekzoogyCrI8",
+      "desde": 150,
+      "dur": 6,
+      "buscar_video": [
+       "cybersecurity",
+       "computer"
+      ]
+     }
+    },
+    {
+     "texto": "Diez dólares frenaron uno de los peores ataques de la historia. Sigue a Ridmer para más historias reales como esta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Marcus Hutchins MalwareTech",
+       "WannaCry"
+      ]
+     }
+    }
+   ],
+   "encargo": "b5"
   }
  ]
 }
