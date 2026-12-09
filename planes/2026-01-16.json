@@ -1427,6 +1427,256 @@
      }
     }
    ]
+  },
+  {
+   "eid": "b5r",
+   "tipo": "fb",
+   "articulo": "ʻOumuamua (2017)",
+   "fuente": "https://science.nasa.gov/solar-system/comets/oumuamua/",
+   "titulo_video": " ",
+   "titulos_opciones": [
+    "Algo llegó desde OTRA ESTRELLA… y nadie sabe qué era 😱",
+    "El primer visitante de otra estrella: Oumuamua",
+    "Se alejaba del Sol… y de repente ACELERÓ",
+    "Dos científicos de Harvard dijeron que podía ser una nave",
+    "No era asteroide ni cometa: el misterio de Oumuamua",
+    "Pasó junto a nosotros a 88 km por segundo… y nunca volverá",
+    "¿Qué era el objeto que llegó desde fuera del sistema solar?",
+    "Lo vieron solo unas semanas… y se fue para siempre"
+   ],
+   "titulo_youtube": "Algo llegó desde OTRA ESTRELLA… y nadie sabe qué era 😱",
+   "descripcion_youtube": "19 de octubre de 2017: un telescopio de Hawái descubre el primer objeto que llega desde fuera del sistema solar. Era alargado, no tenía cola… y aceleró.\n#misterio #espacio #oumuamua #datoscuriosos #ridmer",
+   "etiquetas": [
+    "Oumuamua",
+    "espacio",
+    "interestelar",
+    "misterio",
+    "astronomía",
+    "Ridmer"
+   ],
+   "texto_facebook": "Algo llegó desde otra estrella… y nadie sabe qué era 😱 Se alejaba del Sol y de repente aceleró. #Misterio #Espacio #DatosCuriosos",
+   "musica": "epico",
+   "miniatura": {
+    "texto": "DE OTRA ESTRELLA"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Algo llegó desde otra estrella.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2017",
+      "sub": "Haleakala · Hawái"
+     }
+    },
+    {
+     "texto": "El diecinueve de octubre de dos mil diecisiete, un telescopio en Hawái detectó un punto de luz que se movía demasiado rápido.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "19 OCT 2017",
+      "sub": "Hawái"
+     }
+    },
+    {
+     "texto": "El telescopio se llama Pan STARRS, y vigila el cielo buscando asteroides que puedan acercarse a la Tierra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pan-STARRS telescope Haleakala",
+       "Pan-STARRS1"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche apareció en las imágenes como un punto débil que cruzaba el cielo a gran velocidad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pan-STARRS dome",
+       "Haleakala observatory night"
+      ]
+     }
+    },
+    {
+     "texto": "El astrónomo Robert Weryk revisó los datos y vio algo raro: ese objeto no daba vueltas alrededor del Sol.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Oumuamua discovery image",
+       "Robert Weryk"
+      ]
+     }
+    },
+    {
+     "texto": "Venía de fuera, de mucho más allá de nuestro sistema solar. Era el primer visitante de otra estrella jamás visto.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=7HBmsmi4tDw",
+      "desde": 3,
+      "dur": 6,
+      "buscar_video": [
+       "Oumuamua",
+       "solar system animation"
+      ]
+     }
+    },
+    {
+     "texto": "Le pusieron un nombre en hawaiano: Oumuamua. Significa: un mensajero de lejos que llega primero.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Oumuamua",
+       "ʻOumuamua artist impression"
+      ]
+     }
+    },
+    {
+     "texto": "Ya había pasado cerca del Sol en septiembre, a casi noventa kilómetros por segundo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=iwv1RxtsmA0",
+      "desde": 8,
+      "dur": 6,
+      "buscar_video": [
+       "Oumuamua trajectory",
+       "solar system orbit animation"
+      ]
+     }
+    },
+    {
+     "texto": "Cuando los científicos lo estudiaron, se llevaron otra sorpresa: su forma.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Os1jdkawM9k",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "Oumuamua",
+       "asteroid rotating"
+      ]
+     }
+    },
+    {
+     "texto": "Era alargado, como un cigarro: hasta diez veces más largo que ancho. Nunca se había visto algo así.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "10 VECES",
+      "sub": "más largo que ancho"
+     }
+    },
+    {
+     "texto": "Medía hasta cuatrocientos metros de largo, y giraba dando tumbos en el espacio.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "400 METROS",
+      "sub": "de largo"
+     }
+    },
+    {
+     "texto": "Al principio pensaron que era un cometa. Pero no tenía cola. Ni polvo. Ni gas visible.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Oumuamua Very Large Telescope image",
+       "Oumuamua telescope image"
+      ]
+     }
+    },
+    {
+     "texto": "Y en dos mil dieciocho descubrieron lo más extraño: al alejarse del Sol, se aceleró un poco. Algo lo empujaba.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2018",
+      "sub": "aceleró"
+     }
+    },
+    {
+     "texto": "Era un empujón muy pequeño, pero real. Lo midieron con el telescopio espacial Hubble y con telescopios en tierra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hubble Space Telescope",
+       "Hubble telescope orbit"
+      ]
+     }
+    },
+    {
+     "texto": "Los cometas pueden hacer eso cuando sueltan gas. Pero en Oumuamua no se vio ningún gas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=waDbyli5bYg",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "comet outgassing",
+       "comet animation"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces dos científicos de Harvard, Shmuel Bialy y Avi Loeb, publicaron una idea que dio la vuelta al mundo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Avi Loeb",
+       "Harvard University"
+      ]
+     }
+    },
+    {
+     "texto": "Dijeron que tal vez era una vela de luz: una nave muy delgada, empujada por la luz del Sol, quizá fabricada por otra civilización.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "VELA DE LUZ",
+      "sub": "la hipótesis de Harvard"
+     }
+    },
+    {
+     "texto": "La mayoría de los astrónomos no está de acuerdo. Creen que es un trozo natural de hielo o de roca, con una explicación que aún no entendemos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Very Large Telescope",
+       "astronomers observatory"
+      ]
+     }
+    },
+    {
+     "texto": "Pero nadie pudo comprobarlo. Cuando lo descubrieron, ya se estaba yendo. Solo lo pudieron ver durante unas semanas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Oumuamua orbit diagram",
+       "Oumuamua trajectory"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy está lejísimos, saliendo de nuestro sistema solar. Ningún telescopio puede verlo, y nunca volverá.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=7HBmsmi4tDw",
+      "desde": 25,
+      "dur": 6,
+      "buscar_video": [
+       "Oumuamua",
+       "space stars"
+      ]
+     }
+    },
+    {
+     "texto": "Algo de otra estrella pasó junto a nosotros, y nunca sabremos qué era. ¿Tú qué crees? Sigue a Ridmer para más misterios reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Oumuamua artist concept",
+       "interstellar object"
+      ]
+     }
+    }
+   ],
+   "encargo": "b5",
+   "nota": "Repetición de b5: la voz de b5 salió dañada (692 s, se cortó a la mitad). Guion recortado para que dure menos de 3 min."
   }
  ]
 }
