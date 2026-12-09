@@ -8,3 +8,4 @@ carpeta | título | duración
 2026-01-16_b5 | Algo llegó desde OTRA ESTRELLA… y nadie sabe qué era 😱 | 2:39
 2026-01-16_b2 | Algo IMPOSIBLE flotaba sobre el océano… y la Marina lo grabó 😱 | 2:53
 2026-01-15_b2 | Una roca lo atrapó 127 HORAS… y nadie sabía dónde estaba | 2:49
+2026-01-15_b3 | Una BALLENA hundió su barco… y sobrevivieron 117 días en el mar | 2:55
