@@ -31,13 +31,15 @@ def ciclo():
         return
     carpetas = sorted(x['name'] for x in r.json() if x.get('type') == 'dir' and re.match(r'\d{4}-\d{2}-\d{2}_b\d+$', x['name']))
     for nom in carpetas:
-        if nom in e['enviados']:
-            continue
         try:
             meta = requests.get(RAW + nom + '/meta.json', timeout=30).json()
         except Exception:
             continue                                   # todavía subiendo
-        dst = os.path.join(D, nom + '.mp4')
+        ver = int(meta.get('version') or 1)            # 9-dic: versión corregida → se vuelve a mandar
+        clave = nom if ver == 1 else f'{nom}_v{ver}'
+        if clave in e['enviados'] or (ver == 1 and nom in e['enviados']):
+            continue
+        dst = os.path.join(D, clave + '.mp4')
         if not os.path.exists(dst):
             with requests.get(RAW + nom + '/video.mp4', stream=True, timeout=600) as v:
                 if v.status_code != 200:
@@ -53,9 +55,10 @@ def ciclo():
                 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', dst, '-vf', 'scale=-2:1280', '-c:v', 'libx264',
                                 '-preset', 'veryfast', '-b:v', '1600k', '-maxrate', '2M', '-bufsize', '4M', '-c:a', 'aac',
                                 '-b:a', '128k', '-movflags', '+faststart', envio], timeout=1200)
-        n = len(e['enviados']) + 1
+        n = len([x for x in e['enviados'] if '_v' not in x]) + (1 if ver == 1 else 0)
         dur = meta.get('duracion') or ''
-        cap = (f"📁 <b>#BANCO</b> · video {n} de {TOTAL} · guardado, NO publicado\n"
+        cap = ((f"📁 <b>#BANCO</b> · video {n} de {TOTAL} · guardado, NO publicado\n" if ver == 1 else
+                f"📁 <b>#BANCO</b> · ✅ VERSIÓN CORREGIDA (reemplaza a la anterior) · NO publicado\n") +"
                f"<b>{meta.get('titulo', '')}</b>\n⏱ {dur} s · {meta.get('tema', '')}\n\n{(meta.get('texto') or '')[:600]}")
         ok = False
         for c in C.get()['chat_ids']:
@@ -71,12 +74,12 @@ def ciclo():
                               supports_streaming='true', **medidas)
             ok = ok or bool(res and res.get('ok'))
         if ok:
-            e['enviados'].append(nom)
+            e['enviados'].append(clave)
             e.setdefault('titulos', {})[nom] = meta.get('titulo', '')
             json.dump(e, open(EST, 'w'), ensure_ascii=False, indent=1)
             log('enviado a Telegram', nom)
-    if len(e['enviados']) >= TOTAL and not e.get('resumen'):
-        lista = '\n'.join(f"{i + 1}. {e.get('titulos', {}).get(n_, n_)}" for i, n_ in enumerate(e['enviados']))
+    if len([x for x in e['enviados'] if '_v' not in x]) >= TOTAL and not e.get('resumen'):
+        lista = '\n'.join(f"{i + 1}. {e.get('titulos', {}).get(n_, n_)}" for i, n_ in enumerate(x for x in e['enviados'] if '_v' not in x))
         for c in C.get()['chat_ids']:
             res = tg._api('sendMessage', chat_id=c, parse_mode='HTML',
                           text=f"📁 <b>BANCO COMPLETO: {len(e['enviados'])} videos de 3 min</b> (guardados, sin publicar). "
