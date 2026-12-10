@@ -58,7 +58,7 @@ def ciclo():
         n = len([x for x in e['enviados'] if '_v' not in x]) + (1 if ver == 1 else 0)
         dur = meta.get('duracion') or ''
         cap = ((f"📁 <b>#BANCO</b> · video {n} de {TOTAL} · guardado, NO publicado\n" if ver == 1 else
-                f"📁 <b>#BANCO</b> · ✅ VERSIÓN CORREGIDA (reemplaza a la anterior) · NO publicado\n") +"
+                f"📁 <b>#BANCO</b> · ✅ VERSIÓN CORREGIDA (reemplaza a la anterior) · NO publicado\n") +
                f"<b>{meta.get('titulo', '')}</b>\n⏱ {dur} s · {meta.get('tema', '')}\n\n{(meta.get('texto') or '')[:600]}")
         ok = False
         for c in C.get()['chat_ids']:
