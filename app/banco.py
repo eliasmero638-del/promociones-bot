@@ -23,6 +23,36 @@ def _leer():
         return {'enviados': [], 'resumen': False}
 
 
+def _reemplazar_publicado(nom, meta, nuevo):
+    """11-dic: si llega una versión corregida de un video del banco que YA se publicó, las copias que esperan para
+    Instagram y TikTok (laptop) se cambian por la corregida."""
+    try:
+        pub = json.load(open(PUB))
+    except Exception:
+        return
+    if nom not in pub.get('usados', []):
+        return
+    import shutil, nuevas, respaldo as R
+    tit = (meta.get('titulo') or '').strip()
+    if not tit:
+        return
+    for archivo_lista in (nuevas.COLA_IG, nuevas.TK_NUEVOS):
+        try:
+            lista = json.load(open(archivo_lista))
+        except Exception:
+            continue
+        for v in lista:
+            if (v.get('titulo') or '').strip() == tit:
+                ruta = v.get('ruta') or os.path.join(nuevas.DIR_TK, v.get('archivo', ''))
+                if os.path.exists(ruta):
+                    shutil.copy(nuevo, ruta)
+                    lite = os.path.join(R.LITE, os.path.basename(ruta))
+                    if os.path.exists(lite):
+                        os.remove(lite)
+                        R.liviano(ruta, lite)
+                    log('cambiado por la versión corregida', os.path.basename(ruta))
+
+
 def ciclo():
     os.makedirs(D, exist_ok=True)
     e = _leer()
@@ -48,6 +78,8 @@ def ciclo():
                     for ch in v.iter_content(1 << 20):
                         f.write(ch)
             os.replace(dst + '.part', dst)
+        if ver > 1:
+            _reemplazar_publicado(nom, meta, dst)
         envio = dst
         if os.path.getsize(dst) >= 48 * 1024 * 1024:  # Telegram: máximo 50 MB para bots
             envio = dst[:-4] + '_tg.mp4'

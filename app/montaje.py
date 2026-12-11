@@ -25,8 +25,12 @@ def musica_ruta(nombre=None):
     opciones = [p] if os.path.exists(p) else []
     cat = _EQUIV.get(nombre, nombre)
     for base in (os.path.join(ASSETS, 'musica_libre'), '/var/lib/clipero/musica'):
-        opciones += _g.glob(os.path.join(base, cat, '*.mp3'))
+        opciones += [f for f in _g.glob(os.path.join(base, cat, '*.mp3')) if os.path.basename(f)[:8] not in MALAS]
     return _r.choice(opciones) if opciones else MUSICA
+
+
+# 11-dic: pistas que NO son música (campanas/metales con pitido que molestó al dueño): nunca se usan
+MALAS = {'ded7bab5', 'dbe31fad', '5701f437'}
 SFX = os.path.join(ASSETS, 'sfx')
 FUENTE = os.path.join(ASSETS, 'InterDisplay-Black.otf')
 FORMATOS = {'vertical': (1080, 1920), 'horizontal': (1920, 1080)}

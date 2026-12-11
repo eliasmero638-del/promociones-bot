@@ -60,6 +60,10 @@ def main(dest, por_cat=12):
                         continue
                     if (r.get('license') or '').lower() not in ('cc0', 'pdm'):
                         continue
+                    # 11-dic: fuera las muestras de un solo instrumento metálico (pitido molesto, no es música)
+                    if any(w in (r.get('title') or '').lower() for w in ('bow', 'crotal', 'vibraphone', 'metalic', 'metallic',
+                                                                         'bell', 'campana', 'sine', 'tone', 'beep', 'tinnitus')):
+                        continue
                     crudo = os.path.join(d, r['id'] + '.orig')
                     final = os.path.join(d, r['id'] + '.mp3')
                     try:
