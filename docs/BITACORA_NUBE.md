@@ -23,3 +23,10 @@ Cada línea: fecha | qué | estado.
 2026-12-08 12:55 | Voz: se borran del guion las indicaciones de edición ([sonido], (pausa), *golpe*, SFX:) antes de narrar, para que la voz no las lea + regla en la guía. | HECHO
 2026-12-08 13:00 | Banco → Telegram: el servidor revisa la rama banco cada 10 min y manda cada video al dueño con #BANCO (no publica). Al llegar a 15, mensaje fijado con la lista. | HECHO
 2026-12-09 12:30 | Revisión del banco: subtítulos chocaban con letras de videos verticales y rótulos de escenas. Arreglo: recuadro de video real más chico y arriba (no baja a los subtítulos) + regla en la guía (textos solo en la mitad de arriba; revisar cuadros finales). | HECHO
+
+## 11-dic — VUELTA A LAS CUENTAS VIEJAS (pedido del dueño)
+- Las cuentas nuevas no arrancaron (Facebook 5 vistas, YouTube 35 vistas en la semana). Se vuelve a Facebook Ridmer TV, canal de YouTube viejo y TikTok.
+- Instagram nuevo SÍ sigue: resubida (máx. 5/día en total) + cada video nuevo que sale en Ridmer TV (cola `ig_cola.json`, va primero).
+- Facebook nuevo y YouTube nuevo: apagados (`nuevas_redes: ['ig']`, FORZAR 12). `produccion_activa` vuelve a True.
+- Banco: el servidor publica 3 videos por día (14:00, 18:30, 21:00) en Ridmer TV + el mismo como Short de 3 min en el canal viejo, del 11 al 15-dic (`banco.publicar_dia`).
+- Editor diario reactivado desde el 16-dic con videos de ~3 min (fb1–fb3, el mismo archivo como Short). Última hora y Avance TikTok reactivados.
