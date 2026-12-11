@@ -599,6 +599,8 @@ def publicar(jid, motivo='tú'):
                 import nuevas
                 nuevas.encolar_ig(os.path.join(carpeta, m['archivos']['video']), m.get('titulo_youtube', ''),
                                   m.get('texto_facebook') or m.get('titulo_youtube', ''))
+                nuevas.encolar_tiktok(os.path.join(carpeta, m['archivos']['video']), m.get('titulo_youtube', ''),
+                                      m.get('texto_tiktok', ''), m.get('texto_facebook', ''))
             except Exception as e:
                 log('instagram cola', e)
     _guardar(os.path.join(carpeta, 'meta.json'), m)

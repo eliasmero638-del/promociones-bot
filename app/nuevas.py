@@ -71,6 +71,38 @@ def encolar_ig(path, titulo, texto):
         log('no pude encolar para Instagram', ex)
 
 
+TK_NUEVOS = os.path.join(D, 'tk_nuevos.json')
+DIR_TK = os.path.join(D, 'tk_nuevos')
+
+
+def encolar_tiktok(path, titulo, texto_tiktok, texto_fb=''):
+    """11-dic: cada video nuevo YA publicado en Facebook Ridmer TV queda listo para que el Claude de la laptop lo suba a
+    TikTok (lista /tk/<clave>/nuevos.json + copia liviana + línea en la bitácora)."""
+    def _hacer():
+        try:
+            import shutil, respaldo as R
+            os.makedirs(DIR_TK, exist_ok=True)
+            arch = 'tknuevo_' + time.strftime('%Y%m%d_%H%M') + '.mp4'
+            dst = os.path.join(DIR_TK, arch)
+            shutil.copy(path, dst)
+            os.makedirs(R.LITE, exist_ok=True)
+            lite = R.liviano(dst, os.path.join(R.LITE, arch))
+            try:
+                lista = json.load(open(TK_NUEVOS))
+            except Exception:
+                lista = []
+            txt = texto_tiktok or texto_fb or titulo
+            lista.append({'archivo': arch, 'liviano': ('lite_' + arch) if lite else '', 'titulo': titulo,
+                          'texto_tiktok': txt, 'publicado_facebook': time.strftime('%F %H:%M'),
+                          'seg': round(fb._dur(dst))})
+            json.dump(lista, open(TK_NUEVOS, 'w'), ensure_ascii=False, indent=1)
+            bitacora(f"TIKTOK PENDIENTE | {arch} | {titulo[:90]} | texto: {' '.join(txt.split())[:400]}")
+            log('listo para TikTok (laptop)', arch)
+        except Exception as ex:
+            log('no pude preparar TikTok', ex)
+    threading.Thread(target=_hacer, daemon=True).start()
+
+
 def _cola_ig():
     try:
         return [v for v in json.load(open(COLA_IG)) if os.path.exists(v['ruta'])]
@@ -257,7 +289,35 @@ def resumen_txt():
     return ' · '.join(f"{k} {len(v)}" for k, v in e.get('hechos', {}).items()) or 'sin publicar todavía'
 
 
+INSTR_LAPTOP = """
+==================== INSTRUCCIONES PARA CLAUDE DE LA LAPTOP (11-dic, pedido de Ricardo) ====================
+CAMBIO: las cuentas nuevas no arrancaron. Desde el 11-dic se volvió a Facebook Ridmer TV y al canal de YouTube viejo.
+De las cuentas nuevas SOLO sigue el Instagram (lo maneja el servidor solo). Facebook nuevo y YouTube nuevo: apagados.
+
+TU TRABAJO: subir a TikTok, desde esta computadora, los videos NUEVOS de Ridmer TV, con título y texto completos.
+- Lista: <link /tk de Ricardo>/nuevos.json  -> cada video: archivo, liviano, titulo, texto_tiktok, publicado_facebook, seg.
+  Solo aparecen videos que YA se publicaron en Facebook (regla de Ricardo: TikTok siempre después de Facebook).
+- Archivo completo: <link>/<archivo>?d=1   ·   Copia liviana (< 3.6 MB, para el límite del navegador): <link>/<liviano>?d=1
+  Usa el archivo completo si puedes subirlo desde el disco; si solo funciona la subida del navegador, usa la liviana.
+- En TikTok: descripción = texto_tiktok COMPLETO (título clickbait + gancho + hashtags), público para todos,
+  sin música automática. Si TikTok pide un título aparte, usa "titulo".
+- Ritmo: 3 por día (llegan a las 14:00, 18:30 y 21:00). Puedes subirlos apenas aparezcan o programarlos 30-60 min después.
+- Nunca subas dos veces el mismo archivo: revisa esta bitácora (líneas "LAPTOP | TikTok subido").
+- Al terminar cada uno, anótalo con POST a <link>/bitacora : "LAPTOP | TikTok subido | <archivo> | <hora programada>".
+- Las líneas "TIKTOK PENDIENTE | ..." de abajo son los videos que esperan subida.
+- La resubida vieja de las cuentas nuevas (lista.json) ya NO es prioridad: primero los nuevos.
+- No inicies sesión tú: si TikTok pide contraseña o código, avísale a Ricardo y espera.
+=============================================================================================================
+"""
+
+
 def bucle():
+    try:
+        if 'INSTRUCCIONES PARA CLAUDE DE LA LAPTOP (11-dic' not in (open(BITA).read() if os.path.exists(BITA) else ''):
+            with open(BITA, 'a') as f:
+                f.write(INSTR_LAPTOP)
+    except Exception as ex:
+        log('instrucciones bitácora', ex)
     time.sleep(120)
     while True:
         try:

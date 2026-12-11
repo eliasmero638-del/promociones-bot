@@ -269,11 +269,14 @@ def liviano(src, dst, limite=3.6e6):
         return False
     if os.path.getsize(src) <= limite:
         shutil.copy2(src, dst); return True
-    for factor in (0.92, 0.75, 0.6):
-        kbps = max(250, int(limite * 8 * factor / dur / 1000) - 64)
-        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', src, '-vf', "scale='min(720,iw)':-2", '-c:v', 'libx264',
-                        '-preset', 'medium', '-b:v', f'{kbps}k', '-maxrate', f'{int(kbps * 1.3)}k', '-bufsize', f'{kbps * 2}k',
-                        '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', dst + '.tmp.mp4'], timeout=900)
+    largo = dur > 90                       # 11-dic: los de 3 min necesitan menos resolución y audio para caber
+    aud = 48 if largo else 64
+    for factor in (0.92, 0.8, 0.68):
+        kbps = max(60 if largo else 250, int(limite * 8 * factor / dur / 1000) - aud)
+        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', src, '-vf', "scale='min(%d,iw)':-2" % (540 if largo else 720),
+                        '-c:v', 'libx264', '-preset', 'slow' if largo else 'medium', '-b:v', f'{kbps}k',
+                        '-maxrate', f'{int(kbps * 1.3)}k', '-bufsize', f'{kbps * 2}k',
+                        '-c:a', 'aac', '-b:a', f'{aud}k', '-movflags', '+faststart', dst + '.tmp.mp4'], timeout=1800)
         if os.path.exists(dst + '.tmp.mp4') and os.path.getsize(dst + '.tmp.mp4') <= limite:
             os.replace(dst + '.tmp.mp4', dst); return True
     return False

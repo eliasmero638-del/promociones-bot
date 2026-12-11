@@ -30,3 +30,4 @@ Cada línea: fecha | qué | estado.
 - Facebook nuevo y YouTube nuevo: apagados (`nuevas_redes: ['ig']`, FORZAR 12). `produccion_activa` vuelve a True.
 - Banco: el servidor publica 3 videos por día (14:00, 18:30, 21:00) en Ridmer TV + el mismo como Short de 3 min en el canal viejo, del 11 al 15-dic (`banco.publicar_dia`).
 - Editor diario reactivado desde el 16-dic con videos de ~3 min (fb1–fb3, el mismo archivo como Short). Última hora y Avance TikTok reactivados.
+- 11-dic 12:00: TikTok desde la laptop. Cada video nuevo YA publicado en Ridmer TV queda en /tk/<clave>/nuevos.json (archivo completo + liviano) y como línea "TIKTOK PENDIENTE" en la bitácora del servidor, que también tiene un bloque de INSTRUCCIONES PARA CLAUDE DE LA LAPTOP. El Claude de la laptop los sube con texto_tiktok completo y anota "LAPTOP | TikTok subido".
