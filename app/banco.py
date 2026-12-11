@@ -92,6 +92,78 @@ def ciclo():
         json.dump(e, open(EST, 'w'), ensure_ascii=False, indent=1)
 
 
+HORAS_PUB = ['14:00', '18:30', '21:00']      # 11-dic: 3 videos del banco por día en Ridmer TV + Short en el canal viejo
+PUB = os.path.join(D, 'publicados.json')
+
+
+def publicar_dia():
+    """11-dic: el dueño volvió a Ridmer TV y al canal viejo. Mientras queden videos en el banco, cada día salen 3
+    (Facebook Ridmer TV a su hora + el mismo video como Short de 3 min en YouTube + texto para TikTok + Instagram nuevo)."""
+    if not (C.get().get('banco_publicar') and C.get().get('produccion_activa', True)):
+        return
+    hoy = time.strftime('%F')
+    try:
+        pub = json.load(open(PUB))
+    except Exception:
+        pub = {'usados': [], 'dias': {}}
+    if hoy in pub['dias'] or time.strftime('%H:%M') >= '20:30':
+        return
+    r = requests.get(API, timeout=30)
+    if r.status_code != 200:
+        return
+    carpetas = sorted(x['name'] for x in r.json() if x.get('type') == 'dir' and re.match(r'\d{4}-\d{2}-\d{2}_b\d+$', x['name']))
+    libres = [n for n in carpetas if n not in pub['usados']]
+    if not libres:
+        return
+    import produccion as P
+    planes = {}
+    hechos = []
+    ahora = time.strftime('%H:%M')
+    horas = [h for h in HORAS_PUB if h > ahora] or HORAS_PUB[-1:]
+    for hora, nom in zip(horas, libres):
+        fecha_b, eid = nom.split('_')
+        if fecha_b not in planes:
+            planes[fecha_b] = requests.get('https://raw.githubusercontent.com/eliasmero638-del/promociones-bot/planes/planes/'
+                                           f'{fecha_b}.json', timeout=30).json()
+        v = next((dict(x) for x in planes[fecha_b].get('videos', []) if x.get('eid') == eid), None)
+        meta = requests.get(RAW + nom + '/meta.json', timeout=30).json()
+        if not v:
+            v = {'titulo_youtube': meta.get('titulo', ''), 'texto_facebook': meta.get('texto', '')}
+        guion = requests.get(RAW + nom + '/guion.txt', timeout=30).text
+        ver = int(meta.get('version') or 1)
+        src = os.path.join(D, (nom if ver == 1 else f'{nom}_v{ver}') + '.mp4')
+        if not os.path.exists(src):
+            with requests.get(RAW + nom + '/video.mp4', stream=True, timeout=600) as rv:
+                if rv.status_code != 200:
+                    continue
+                with open(src + '.part', 'wb') as f:
+                    for ch in rv.iter_content(1 << 20):
+                        f.write(ch)
+            os.replace(src + '.part', src)
+        tmp = os.path.join(D, 'pub_' + nom)
+        os.makedirs(tmp, exist_ok=True)
+        import shutil
+        fbp, shp, mini = os.path.join(tmp, 'fb.mp4'), os.path.join(tmp, 'short.mp4'), os.path.join(tmp, 'miniatura.jpg')
+        shutil.copy(src, fbp); shutil.copy(src, shp)
+        subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', '3', '-i', src, '-frames:v', '1', mini], timeout=120)
+        tit = v.get('titulo_youtube') or meta.get('titulo', '')
+        v.update({'tipo': 'fb', 'eid': 'banco' + str(len(pub['usados']) + 1), 'titulo_video': tit,
+                  'hora_fb': hora, 'hora_short': hora})
+        if not v.get('texto_tiktok'):
+            v['texto_tiktok'] = (v.get('texto_facebook') or tit)[:300]
+        jid = time.strftime('%Y%m%d') + '_' + v['eid']
+        P._programar(hoy, v, jid, [('fb', fbp), ('short', shp)], mini, guion)
+        shutil.rmtree(tmp, ignore_errors=True)
+        pub['usados'].append(nom); hechos.append(f"{hora} · {tit}")
+        log('banco programado', nom, hora)
+    if hechos:
+        pub['dias'][hoy] = hechos
+        json.dump(pub, open(PUB, 'w'), ensure_ascii=False, indent=1)
+        quedan = len(libres) - len(hechos)
+        tg.texto("📁 <b>BANCO → PUBLICACIÓN DE HOY</b> (Facebook Ridmer TV + Short de 3 min en YouTube + Instagram nuevo):\n"
+                 + '\n'.join('• ' + h for h in hechos) + f"\n\nQuedan {quedan} en el banco.")
+
+
 def musica_sync():
     """Trae al servidor la música sin copyright de la rama `musica` (/var/lib/clipero/musica/<categoría>/)."""
     base = os.path.join(C.DATA, 'musica')
@@ -121,6 +193,10 @@ def bucle():
             ciclo()
         except Exception as ex:
             log('error', ex)
+        try:
+            publicar_dia()
+        except Exception as ex:
+            log('error publicar', ex)
         if n % 36 == 0:                                # cada 6 horas
             try:
                 musica_sync()

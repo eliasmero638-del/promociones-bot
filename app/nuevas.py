@@ -48,6 +48,36 @@ def _videos_fb():
     return R.sin_repetidos(out, lambda v: v['titulo'] + ' ' + v['texto'][:120])
 
 
+COLA_IG = os.path.join(D, 'ig_cola.json')
+DIR_IG = os.path.join(D, 'ig_nuevos')
+
+
+def encolar_ig(path, titulo, texto):
+    """11-dic: cada video nuevo que sale en Facebook Ridmer TV también va al Instagram nuevo (dentro de sus 5 por día)."""
+    try:
+        import shutil
+        os.makedirs(DIR_IG, exist_ok=True)
+        clave = 'nuevo_' + time.strftime('%Y%m%d_%H%M%S') + '.mp4'
+        dst = os.path.join(DIR_IG, clave)
+        shutil.copy(path, dst)
+        try:
+            cola = json.load(open(COLA_IG))
+        except Exception:
+            cola = []
+        cola.append({'clave': clave, 'ruta': dst, 'titulo': titulo or '', 'texto': texto or titulo or '', 'seg': fb._dur(dst)})
+        json.dump(cola, open(COLA_IG, 'w'), ensure_ascii=False, indent=1)
+        log('a la cola de Instagram', clave, (titulo or '')[:60])
+    except Exception as ex:
+        log('no pude encolar para Instagram', ex)
+
+
+def _cola_ig():
+    try:
+        return [v for v in json.load(open(COLA_IG)) if os.path.exists(v['ruta'])]
+    except Exception:
+        return []
+
+
 def _shorts_yt():
     """Shorts originales del canal viejo (del respaldo); si no hay, los de Facebook de 59 s o menos."""
     import respaldo as R
@@ -159,6 +189,9 @@ def ciclo():
             redes.append('ig')
     if c.get('yt_refresh_nuevo'):
         redes += ['yt_short', 'yt_largo']
+    solo = c.get('nuevas_redes')                 # 11-dic: el dueño volvió a las cuentas viejas; de las nuevas solo Instagram
+    if solo is not None:
+        redes = [r for r in redes if r in solo]
     for red in redes:
         hechos = e['hechos'].setdefault(red, {})
         n_hoy = e['hoy'].get(red, 0)
@@ -172,6 +205,8 @@ def ciclo():
             lista = _largos_yt()
         elif red == 'yt_short':
             lista = _shorts_yt()
+        elif red == 'ig':
+            lista = _cola_ig() + fbv                  # 11-dic: primero los videos NUEVOS de Ridmer TV, después la resubida
         else:
             lista = fbv
         import respaldo as R

@@ -290,7 +290,7 @@ def main():
     print('gancho termina en', info['hook_fin'], 's · intro', round(intro, 2), 's')
     for tipo, mp4 in salidas:
         d = montaje.dur(mp4)
-        aviso = '  ⚠️ SHORT DE 60 s O MÁS' if tipo == 'short' and d >= 59.5 else ''
+        aviso = '  ⚠️ SHORT DE 3 MIN O MÁS' if tipo == 'short' and d >= 179.5 else ''
         print(f'{tipo}: {mp4}  {int(d // 60)}:{d % 60:04.1f}{aviso}')
         hoja_revision(mp4, os.path.join(out, f'revision_{tipo}.jpg'))
     for f_ in os.listdir(out):

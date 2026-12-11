@@ -159,7 +159,7 @@ _lock = threading.Lock()
 _cfg = None
 _propio = {}            # solo lo que se guardó a propósito (no los valores por defecto)
 
-VERSION_CFG = 11
+VERSION_CFG = 12
 # claves que versiones viejas guardaban sin querer: se borran para que mande el valor por defecto
 MIGRAR = {2: ['clip_min', 'clip_max', 'ventana_antes', 'ventana_despues', 'antes_seg', 'despues_seg',
               'umbral_ia', 'max_por_hora', 'separacion_min', 'segmento_seg', 'guardar_horas', 'whisper_modelo',
@@ -171,7 +171,9 @@ FORZAR = {2: {'ia_minimo': 80}, 3: {'ia_minimo': 85}, 4: {'ridmer_urgencia': 90}
           8: {'servidor_graba': False},
           9: {'servidor_graba': True},
           10: {'ia_minimo': 75, 'auto_minimo': 75, 'max_publicaciones_dia': 30, 'separacion_pub_min': 25},
-          11: {'produccion_activa': False}}   # 7-dic: pausa de videos nuevos de Ridmer hasta terminar la resubida   # 26-nov: el dueño quiere TODO lo bueno, cada hora       # 24-nov tarde: vuelve a ser solo La Mansión (el servidor de respaldo otra vez)      # 24-nov: solo Alofoke 3 (el servidor ya no graba La Mansión de respaldo)     # 18-nov: el dueño pidió publicar memes y fotos con chisme solos
+          11: {'produccion_activa': False},
+          12: {'produccion_activa': True, 'nuevas_redes': ['ig'], 'banco_publicar': True}}   # 11-dic: vuelve Ridmer TV + canal viejo; de las cuentas nuevas solo sigue Instagram
+# (historial)   # 7-dic: pausa de videos nuevos de Ridmer hasta terminar la resubida   # 26-nov: el dueño quiere TODO lo bueno, cada hora       # 24-nov tarde: vuelve a ser solo La Mansión (el servidor de respaldo otra vez)      # 24-nov: solo Alofoke 3 (el servidor ya no graba La Mansión de respaldo)     # 18-nov: el dueño pidió publicar memes y fotos con chisme solos
 
 
 def _escribir():

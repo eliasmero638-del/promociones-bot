@@ -594,6 +594,13 @@ def publicar(jid, motivo='tú'):
         m['auto_fallo'] = True
     else:
         m['publicado'] = time.time()
+        if 'video' in m['archivos'] and C.get().get('nuevas_redes') is not None:   # 11-dic: también al Instagram nuevo
+            try:
+                import nuevas
+                nuevas.encolar_ig(os.path.join(carpeta, m['archivos']['video']), m.get('titulo_youtube', ''),
+                                  m.get('texto_facebook') or m.get('titulo_youtube', ''))
+            except Exception as e:
+                log('instagram cola', e)
     _guardar(os.path.join(carpeta, 'meta.json'), m)
     _nota(m, (f"📤 Publicado en Facebook Ridmer TV ({'automático' if motivo == 'auto' else 'por ti'}) · "
               f"{time.strftime('%H:%M')}") if ok else f'⚠️ No se pudo publicar en Facebook: {res}')
