@@ -1,0 +1,29 @@
+{
+ "fecha": "2026-12-12",
+ "completo": true,
+ "listos": [
+  "urg1"
+ ],
+ "archivos": [
+  "urg1/b_02.jpg",
+  "urg1/b_05.jpg",
+  "urg1/b_06.jpg",
+  "urg1/b_09.jpg",
+  "urg1/b_10.jpg",
+  "urg1/b_12.jpg",
+  "urg1/b_13.jpg",
+  "urg1/esc_01.jpg",
+  "urg1/esc_02.jpg",
+  "urg1/esc_03.jpg",
+  "urg1/esc_05.jpg",
+  "urg1/esc_06.jpg",
+  "urg1/esc_09.jpg",
+  "urg1/esc_10.jpg",
+  "urg1/esc_11.jpg",
+  "urg1/esc_12.jpg",
+  "urg1/esc_13.jpg",
+  "urg1/info.json",
+  "urg1/sat_01.jpg",
+  "urg1/voz.flac"
+ ]
+}

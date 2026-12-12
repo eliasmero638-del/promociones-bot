@@ -1,0 +1,1175 @@
+{
+ "eid": "urg1",
+ "hook_fin": 7.08,
+ "duracion_voz": 85.12,
+ "segmentos": [
+  {
+   "texto": "Una explosión gigantesca sacudió Serbia esta madrugada.",
+   "t0": 0.0,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "buscar_video": [
+     "Explosion",
+     "Large explosion"
+    ]
+   },
+   "short": true,
+   "rotulo": ""
+  },
+  {
+   "texto": "Ocurrió este sábado, cerca de las tres de la mañana, en una fábrica de explosivos en Barich, a unos veinte kilómetros de Belgrado.",
+   "t0": 7.08,
+   "img": "esc_01.jpg",
+   "escena": {
+    "tipo": "mapa",
+    "lat": 44.651,
+    "lon": 20.258,
+    "lugar": "Barič · Serbia",
+    "km": 15
+   },
+   "short": true,
+   "rotulo": ""
+  },
+  {
+   "texto": "Es la planta Prva Iskra, una empresa estatal de defensa y productos químicos.",
+   "t0": 17.65,
+   "img": "esc_02.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Barič Serbia",
+     "Barič Obrenovac",
+     "Prva Iskra Barič"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Según su director, todo empezó en una unidad de secado de explosivos, y provocó una reacción en cadena.",
+   "t0": 22.69,
+   "img": "esc_03.jpg",
+   "escena": {
+    "tipo": "fecha",
+    "texto": "REACCIÓN EN CADENA",
+    "sub": "Unidad de secado de explosivos"
+   },
+   "short": true,
+   "rotulo": ""
+  },
+  {
+   "texto": "Tras la primera explosión vinieron varias más. Se escucharon a kilómetros de distancia.",
+   "t0": 29.83,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "buscar_video": [
+     "Fire at night",
+     "Explosion fire"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Fue tan fuerte que los sismógrafos la registraron como un pequeño temblor.",
+   "t0": 33.27,
+   "img": "esc_05.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Seismograph",
+     "Seismogram"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El fuego alcanzó otra fábrica cercana y varias casas del pueblo.",
+   "t0": 41.01,
+   "img": "esc_06.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "House fire firefighters",
+     "Firefighters house fire night"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "La policía de Belgrado confirmó siete muertos, entre ellos un bombero.",
+   "t0": 45.31,
+   "img": null,
+   "escena": {
+    "tipo": "contador",
+    "n": 7,
+    "texto": "MUERTOS",
+    "sub": "entre ellos un bombero"
+   },
+   "short": true,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y los heridos ya superan los mil. Solo los hospitales de Belgrado recibieron a unas setecientas personas.",
+   "t0": 48.33,
+   "img": null,
+   "escena": {
+    "tipo": "contador",
+    "n": 1000,
+    "texto": "HERIDOS",
+    "sub": "más de mil, según los reportes"
+   },
+   "short": true,
+   "rotulo": ""
+  },
+  {
+   "texto": "Entre los atendidos hay al menos sesenta niños.",
+   "t0": 57.29,
+   "img": "esc_09.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "University Clinical Centre of Serbia",
+     "Belgrade hospital ambulance"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Parte de Barich fue evacuada, y las autoridades pidieron no beber el agua de la llave.",
+   "t0": 60.97,
+   "img": "esc_10.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Barič",
+     "Obrenovac Serbia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El ministro de Defensa dijo que no descartan ninguna posibilidad, incluido un sabotaje.",
+   "t0": 66.95,
+   "img": "esc_11.jpg",
+   "escena": {
+    "tipo": "cita",
+    "texto": "No descartamos ninguna posibilidad, incluida la de un sabotaje.",
+    "autor": "Bratislav Gašić, ministro de Defensa de Serbia"
+   },
+   "short": true,
+   "rotulo": ""
+  },
+  {
+   "texto": "Líderes europeos, como Ursula von der Leyen, enviaron su solidaridad a Serbia.",
+   "t0": 73.31,
+   "img": "esc_12.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Berlaymont building",
+     "Flags of the European Union Brussels"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "La causa exacta todavía se investiga. Comparte esta noticia y sigue a Ridmer para más.",
+   "t0": 78.53,
+   "img": "esc_13.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Belgrade skyline",
+     "Belgrade panorama"
+    ]
+   },
+   "short": true,
+   "rotulo": ""
+  }
+ ],
+ "palabras": [
+  [
+   0.08,
+   0.78,
+   "Vos"
+  ],
+  [
+   0.78,
+   1.06,
+   "baja"
+  ],
+  [
+   1.06,
+   1.22,
+   "y"
+  ],
+  [
+   1.22,
+   1.62,
+   "pausada."
+  ],
+  [
+   3.33,
+   3.91,
+   "Una"
+  ],
+  [
+   3.91,
+   4.59,
+   "explosión"
+  ],
+  [
+   4.59,
+   5.47,
+   "gigantesca"
+  ],
+  [
+   5.47,
+   6.41,
+   "sacudió"
+  ],
+  [
+   6.41,
+   6.81,
+   "Serbia"
+  ],
+  [
+   6.81,
+   7.08,
+   "esta"
+  ],
+  [
+   7.16,
+   7.36,
+   "Vos"
+  ],
+  [
+   7.36,
+   7.66,
+   "baja"
+  ],
+  [
+   7.66,
+   7.78,
+   "y"
+  ],
+  [
+   7.78,
+   8.2,
+   "pausada."
+  ],
+  [
+   9.0,
+   9.68,
+   "Ocurrió"
+  ],
+  [
+   9.68,
+   9.9,
+   "este"
+  ],
+  [
+   9.9,
+   10.3,
+   "sábado,"
+  ],
+  [
+   10.64,
+   10.92,
+   "cerca"
+  ],
+  [
+   10.92,
+   11.14,
+   "de"
+  ],
+  [
+   11.14,
+   11.26,
+   "las"
+  ],
+  [
+   11.26,
+   11.48,
+   "3"
+  ],
+  [
+   11.48,
+   11.62,
+   "de"
+  ],
+  [
+   11.62,
+   11.7,
+   "la"
+  ],
+  [
+   11.7,
+   12.0,
+   "mañana,"
+  ],
+  [
+   12.5,
+   12.6,
+   "en"
+  ],
+  [
+   12.6,
+   12.76,
+   "una"
+  ],
+  [
+   12.76,
+   13.2,
+   "fábrica"
+  ],
+  [
+   13.2,
+   13.32,
+   "de"
+  ],
+  [
+   13.32,
+   13.88,
+   "explosivos"
+  ],
+  [
+   13.88,
+   14.2,
+   "en"
+  ],
+  [
+   14.2,
+   14.64,
+   "Barich,"
+  ],
+  [
+   15.08,
+   15.44,
+   "a"
+  ],
+  [
+   15.44,
+   15.6,
+   "unos"
+  ],
+  [
+   15.6,
+   15.94,
+   "20"
+  ],
+  [
+   15.94,
+   16.4,
+   "kilómetros"
+  ],
+  [
+   16.4,
+   16.62,
+   "de"
+  ],
+  [
+   16.62,
+   17.0,
+   "Belgrado."
+  ],
+  [
+   17.9,
+   18.12,
+   "Es"
+  ],
+  [
+   18.12,
+   18.26,
+   "la"
+  ],
+  [
+   18.26,
+   18.64,
+   "planta"
+  ],
+  [
+   18.64,
+   18.98,
+   "Prva"
+  ],
+  [
+   18.98,
+   19.42,
+   "Iskra,"
+  ],
+  [
+   19.88,
+   20.02,
+   "una"
+  ],
+  [
+   20.02,
+   20.28,
+   "empresa"
+  ],
+  [
+   20.28,
+   20.78,
+   "estatal"
+  ],
+  [
+   20.78,
+   20.88,
+   "de"
+  ],
+  [
+   20.88,
+   21.32,
+   "defensa"
+  ],
+  [
+   21.32,
+   21.44,
+   "y"
+  ],
+  [
+   21.44,
+   21.74,
+   "productos"
+  ],
+  [
+   21.74,
+   22.28,
+   "químicos."
+  ],
+  [
+   22.94,
+   23.54,
+   "Según"
+  ],
+  [
+   23.54,
+   23.66,
+   "su"
+  ],
+  [
+   23.66,
+   24.0,
+   "director,"
+  ],
+  [
+   24.64,
+   24.7,
+   "todo"
+  ],
+  [
+   24.7,
+   25.1,
+   "empezó"
+  ],
+  [
+   25.1,
+   25.18,
+   "en"
+  ],
+  [
+   25.18,
+   25.34,
+   "una"
+  ],
+  [
+   25.34,
+   25.64,
+   "unidad"
+  ],
+  [
+   25.64,
+   25.8,
+   "de"
+  ],
+  [
+   25.8,
+   26.24,
+   "secado"
+  ],
+  [
+   26.24,
+   26.38,
+   "de"
+  ],
+  [
+   26.38,
+   26.92,
+   "explosivos"
+  ],
+  [
+   26.92,
+   27.52,
+   "y"
+  ],
+  [
+   27.52,
+   27.88,
+   "provocó"
+  ],
+  [
+   27.88,
+   28.02,
+   "una"
+  ],
+  [
+   28.02,
+   28.46,
+   "reacción"
+  ],
+  [
+   28.46,
+   28.64,
+   "en"
+  ],
+  [
+   28.64,
+   28.96,
+   "cadena."
+  ],
+  [
+   30.08,
+   30.36,
+   "Tras"
+  ],
+  [
+   30.36,
+   30.48,
+   "la"
+  ],
+  [
+   30.48,
+   30.7,
+   "primera"
+  ],
+  [
+   30.7,
+   31.22,
+   "explosión"
+  ],
+  [
+   31.22,
+   32.0,
+   "vinieron"
+  ],
+  [
+   32.0,
+   32.26,
+   "varias"
+  ],
+  [
+   32.26,
+   32.54,
+   "más."
+  ],
+  [
+   33.52,
+   33.68,
+   "Se"
+  ],
+  [
+   33.68,
+   34.14,
+   "escucharon"
+  ],
+  [
+   34.14,
+   34.28,
+   "a"
+  ],
+  [
+   34.28,
+   34.72,
+   "kilómetros"
+  ],
+  [
+   34.72,
+   34.9,
+   "de"
+  ],
+  [
+   34.9,
+   35.34,
+   "distancia."
+  ],
+  [
+   36.16,
+   36.4,
+   "Fue"
+  ],
+  [
+   36.4,
+   36.54,
+   "tan"
+  ],
+  [
+   36.54,
+   36.8,
+   "fuerte"
+  ],
+  [
+   36.8,
+   37.04,
+   "que"
+  ],
+  [
+   37.04,
+   37.18,
+   "los"
+  ],
+  [
+   37.18,
+   37.82,
+   "hismógrafos"
+  ],
+  [
+   37.82,
+   37.98,
+   "la"
+  ],
+  [
+   37.98,
+   38.58,
+   "registraron"
+  ],
+  [
+   38.58,
+   38.78,
+   "como"
+  ],
+  [
+   38.78,
+   39.0,
+   "un"
+  ],
+  [
+   39.0,
+   39.4,
+   "pequeño"
+  ],
+  [
+   39.4,
+   39.94,
+   "temblor."
+  ],
+  [
+   41.26,
+   41.44,
+   "El"
+  ],
+  [
+   41.44,
+   41.62,
+   "fuego"
+  ],
+  [
+   41.62,
+   42.1,
+   "alcanzó"
+  ],
+  [
+   42.1,
+   42.26,
+   "otra"
+  ],
+  [
+   42.26,
+   42.56,
+   "fábrica"
+  ],
+  [
+   42.56,
+   43.08,
+   "cercana"
+  ],
+  [
+   43.08,
+   43.42,
+   "y"
+  ],
+  [
+   43.42,
+   43.66,
+   "varias"
+  ],
+  [
+   43.66,
+   44.08,
+   "casas"
+  ],
+  [
+   44.08,
+   44.24,
+   "del"
+  ],
+  [
+   44.24,
+   44.54,
+   "pueblo."
+  ],
+  [
+   45.56,
+   45.82,
+   "La"
+  ],
+  [
+   45.82,
+   46.22,
+   "policía"
+  ],
+  [
+   46.22,
+   46.34,
+   "de"
+  ],
+  [
+   46.34,
+   46.74,
+   "Belgrado"
+  ],
+  [
+   46.74,
+   47.36,
+   "confirmó"
+  ],
+  [
+   47.36,
+   47.66,
+   "siete"
+  ],
+  [
+   47.66,
+   48.06,
+   "muertos,"
+  ],
+  [
+   48.58,
+   48.88,
+   "entre"
+  ],
+  [
+   48.88,
+   49.18,
+   "ellos"
+  ],
+  [
+   49.18,
+   49.46,
+   "un"
+  ],
+  [
+   49.46,
+   49.94,
+   "bombero,"
+  ],
+  [
+   49.94,
+   50.82,
+   "y"
+  ],
+  [
+   50.82,
+   50.96,
+   "los"
+  ],
+  [
+   50.96,
+   51.26,
+   "heridos"
+  ],
+  [
+   51.26,
+   51.5,
+   "ya"
+  ],
+  [
+   51.5,
+   51.9,
+   "superan"
+  ],
+  [
+   51.9,
+   52.02,
+   "los"
+  ],
+  [
+   52.02,
+   52.2,
+   "mil."
+  ],
+  [
+   53.06,
+   53.46,
+   "Sólo"
+  ],
+  [
+   53.46,
+   53.62,
+   "los"
+  ],
+  [
+   53.62,
+   54.16,
+   "hospitales"
+  ],
+  [
+   54.16,
+   54.24,
+   "de"
+  ],
+  [
+   54.24,
+   54.62,
+   "Belgrado"
+  ],
+  [
+   54.62,
+   55.16,
+   "recibieron"
+  ],
+  [
+   55.16,
+   55.38,
+   "a"
+  ],
+  [
+   55.38,
+   55.54,
+   "unas"
+  ],
+  [
+   55.54,
+   55.94,
+   "700"
+  ],
+  [
+   55.94,
+   56.72,
+   "personas."
+  ],
+  [
+   57.54,
+   57.9,
+   "Entre"
+  ],
+  [
+   57.9,
+   58.08,
+   "los"
+  ],
+  [
+   58.08,
+   58.56,
+   "atendidos"
+  ],
+  [
+   58.56,
+   58.92,
+   "hay"
+  ],
+  [
+   58.92,
+   59.04,
+   "al"
+  ],
+  [
+   59.04,
+   59.2,
+   "menos"
+  ],
+  [
+   59.2,
+   59.7,
+   "60"
+  ],
+  [
+   59.7,
+   60.14,
+   "niños."
+  ],
+  [
+   61.22,
+   61.72,
+   "Parte"
+  ],
+  [
+   61.72,
+   61.88,
+   "de"
+  ],
+  [
+   61.88,
+   62.2,
+   "Barich"
+  ],
+  [
+   62.2,
+   62.52,
+   "fue"
+  ],
+  [
+   62.52,
+   62.94,
+   "evacuada"
+  ],
+  [
+   62.94,
+   63.58,
+   "y"
+  ],
+  [
+   63.58,
+   63.72,
+   "las"
+  ],
+  [
+   63.72,
+   64.2,
+   "autoridades"
+  ],
+  [
+   64.2,
+   64.7,
+   "pidieron"
+  ],
+  [
+   64.7,
+   65.12,
+   "no"
+  ],
+  [
+   65.12,
+   65.34,
+   "beber"
+  ],
+  [
+   65.34,
+   65.56,
+   "el"
+  ],
+  [
+   65.56,
+   65.74,
+   "agua"
+  ],
+  [
+   65.74,
+   65.86,
+   "de"
+  ],
+  [
+   65.86,
+   65.96,
+   "la"
+  ],
+  [
+   65.96,
+   66.2,
+   "llave."
+  ],
+  [
+   67.2,
+   67.6,
+   "El"
+  ],
+  [
+   67.6,
+   67.96,
+   "ministro"
+  ],
+  [
+   67.96,
+   68.1,
+   "de"
+  ],
+  [
+   68.1,
+   68.52,
+   "defensa"
+  ],
+  [
+   68.52,
+   69.02,
+   "dijo"
+  ],
+  [
+   69.02,
+   69.16,
+   "que"
+  ],
+  [
+   69.16,
+   69.26,
+   "no"
+  ],
+  [
+   69.26,
+   69.64,
+   "descarta"
+  ],
+  [
+   69.64,
+   70.04,
+   "ninguna"
+  ],
+  [
+   70.04,
+   70.66,
+   "posibilidad,"
+  ],
+  [
+   71.22,
+   71.82,
+   "incluido"
+  ],
+  [
+   71.82,
+   71.94,
+   "un"
+  ],
+  [
+   71.94,
+   72.4,
+   "sabotaje."
+  ],
+  [
+   73.56,
+   73.98,
+   "Líderes"
+  ],
+  [
+   73.98,
+   74.6,
+   "europeos"
+  ],
+  [
+   74.6,
+   74.94,
+   "como"
+  ],
+  [
+   74.94,
+   75.4,
+   "Úrsula"
+  ],
+  [
+   75.4,
+   75.66,
+   "von"
+  ],
+  [
+   75.66,
+   75.86,
+   "der"
+  ],
+  [
+   75.86,
+   76.2,
+   "Leyen"
+  ],
+  [
+   76.2,
+   76.88,
+   "enviaron"
+  ],
+  [
+   76.88,
+   77.08,
+   "su"
+  ],
+  [
+   77.08,
+   77.68,
+   "solidaridad"
+  ],
+  [
+   77.68,
+   77.84,
+   "a"
+  ],
+  [
+   77.84,
+   78.06,
+   "Serbia."
+  ],
+  [
+   78.78,
+   79.16,
+   "La"
+  ],
+  [
+   79.16,
+   79.3,
+   "causa"
+  ],
+  [
+   79.3,
+   79.96,
+   "exacta"
+  ],
+  [
+   79.96,
+   80.3,
+   "todavía"
+  ],
+  [
+   80.3,
+   80.52,
+   "se"
+  ],
+  [
+   80.52,
+   81.36,
+   "investiga."
+  ],
+  [
+   81.78,
+   82.26,
+   "Comparte"
+  ],
+  [
+   82.26,
+   82.44,
+   "esta"
+  ],
+  [
+   82.44,
+   82.84,
+   "noticia"
+  ],
+  [
+   82.84,
+   83.36,
+   "y"
+  ],
+  [
+   83.36,
+   83.56,
+   "sigue"
+  ],
+  [
+   83.56,
+   84.0,
+   "Riedmer"
+  ],
+  [
+   84.0,
+   84.36,
+   "para"
+  ],
+  [
+   84.36,
+   84.54,
+   "más."
+  ]
+ ]
+}
