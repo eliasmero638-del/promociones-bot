@@ -1,0 +1,186 @@
+{
+ "fecha": "2026-12-12",
+ "modo": "claude",
+ "videos": [
+  {
+   "eid": "urg1",
+   "tipo": "fb",
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "urgente": true,
+   "articulo": "Explosión en la fábrica Prva Iskra de Barič, Serbia",
+   "fuente": "https://www.rferl.org/a/explosions-baric-serbia-factory/33918339.html",
+   "titulo_video": "EXPLOTÓ UNA FÁBRICA",
+   "titulo_youtube": "Explota una fábrica de explosivos en Serbia: 7 muertos y más de mil heridos",
+   "descripcion_youtube": "Este sábado, cerca de las 3 de la mañana, una cadena de explosiones destruyó la fábrica Prva Iskra en Barič, a unos 20 km de Belgrado. Hay siete muertos, entre ellos un bombero, y más de mil heridos. Las autoridades no descartan un sabotaje.\n#noticias #serbia #ultimahora #ridmer",
+   "etiquetas": [
+    "noticias",
+    "última hora",
+    "Serbia",
+    "explosión",
+    "Barič",
+    "Belgrado",
+    "Prva Iskra",
+    "ridmer"
+   ],
+   "texto_facebook": "Última hora: una fábrica de explosivos estalló esta madrugada cerca de Belgrado, Serbia. 7 muertos y más de mil heridos 😔 #Serbia #Noticias #UltimaHora",
+   "titulos_opciones": [
+    "Explota una fábrica de explosivos en Serbia: 7 muertos y más de mil heridos",
+    "Una explosión tan fuerte que la registraron los sismógrafos",
+    "Estalló una fábrica de explosivos de madrugada… más de mil heridos",
+    "¿Accidente o sabotaje? La gran explosión que sacudió Serbia",
+    "Serbia: una cadena de explosiones destruyó un pueblo entero de noche",
+    "Más de MIL heridos tras la explosión de una fábrica cerca de Belgrado"
+   ],
+   "miniatura": {
+    "seg": 0,
+    "texto": "7 MUERTOS"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Una explosión gigantesca sacudió Serbia esta madrugada.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Explosion",
+       "Large explosion"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Ocurrió este sábado, cerca de las tres de la mañana, en una fábrica de explosivos en Barich, a unos veinte kilómetros de Belgrado.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 44.651,
+      "lon": 20.258,
+      "lugar": "Barič · Serbia",
+      "km": 15
+     },
+     "short": true
+    },
+    {
+     "texto": "Es la planta Prva Iskra, una empresa estatal de defensa y productos químicos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Barič Serbia",
+       "Barič Obrenovac",
+       "Prva Iskra Barič"
+      ]
+     }
+    },
+    {
+     "texto": "Según su director, todo empezó en una unidad de secado de explosivos, y provocó una reacción en cadena.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "REACCIÓN EN CADENA",
+      "sub": "Unidad de secado de explosivos"
+     },
+     "short": true
+    },
+    {
+     "texto": "Tras la primera explosión vinieron varias más. Se escucharon a kilómetros de distancia.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Fire at night",
+       "Explosion fire"
+      ]
+     }
+    },
+    {
+     "texto": "Fue tan fuerte que los sismógrafos la registraron como un pequeño temblor.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Seismograph",
+       "Seismogram"
+      ]
+     }
+    },
+    {
+     "texto": "El fuego alcanzó otra fábrica cercana y varias casas del pueblo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "House fire firefighters",
+       "Firefighters house fire night"
+      ]
+     }
+    },
+    {
+     "texto": "La policía de Belgrado confirmó siete muertos, entre ellos un bombero.",
+     "escena": {
+      "tipo": "contador",
+      "n": 7,
+      "texto": "MUERTOS",
+      "sub": "entre ellos un bombero"
+     },
+     "short": true
+    },
+    {
+     "texto": "Y los heridos ya superan los mil. Solo los hospitales de Belgrado recibieron a unas setecientas personas.",
+     "escena": {
+      "tipo": "contador",
+      "n": 1000,
+      "texto": "HERIDOS",
+      "sub": "más de mil, según los reportes"
+     },
+     "short": true
+    },
+    {
+     "texto": "Entre los atendidos hay al menos sesenta niños.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "University Clinical Centre of Serbia",
+       "Belgrade hospital ambulance"
+      ]
+     }
+    },
+    {
+     "texto": "Parte de Barich fue evacuada, y las autoridades pidieron no beber el agua de la llave.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Barič",
+       "Obrenovac Serbia"
+      ]
+     }
+    },
+    {
+     "texto": "El ministro de Defensa dijo que no descartan ninguna posibilidad, incluido un sabotaje.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "No descartamos ninguna posibilidad, incluida la de un sabotaje.",
+      "autor": "Bratislav Gašić, ministro de Defensa de Serbia"
+     },
+     "short": true
+    },
+    {
+     "texto": "Líderes europeos, como Ursula von der Leyen, enviaron su solidaridad a Serbia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Berlaymont building",
+       "Flags of the European Union Brussels"
+      ]
+     }
+    },
+    {
+     "texto": "La causa exacta todavía se investiga. Comparte esta noticia y sigue a Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Belgrade skyline",
+       "Belgrade panorama"
+      ]
+     },
+     "short": true
+    }
+   ]
+  }
+ ]
+}
