@@ -1,0 +1,196 @@
+{
+ "fecha": "2026-12-14",
+ "modo": "claude",
+ "videos": [
+  {
+   "eid": "urg1",
+   "tipo": "fb",
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "urgente": true,
+   "articulo": "Terremoto de magnitud 5,8 en Huining, Gansu (China)",
+   "fuente": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39",
+   "titulo_video": "TERREMOTO EN CHINA",
+   "titulo_youtube": "Terremoto de 5,8 en China mientras dormían: al menos 62 muertos",
+   "descripcion_youtube": "Este lunes, a las 5:13 de la mañana (hora de China), un terremoto de magnitud 5,8 sacudió el condado de Huining, en Gansu. Hay al menos 62 muertos y 128 heridos; más de mil rescatistas buscan sobrevivientes bajo la nieve.\n#noticias #china #terremoto #ultimahora #ridmer",
+   "etiquetas": [
+    "noticias",
+    "última hora",
+    "terremoto",
+    "China",
+    "Gansu",
+    "Huining",
+    "sismo",
+    "ridmer"
+   ],
+   "texto_facebook": "Última hora: un terremoto de 5,8 sacudió el noroeste de China de madrugada. Al menos 62 muertos y más de 100 heridos, y el rescate sigue bajo la nieve 😔 #China #Terremoto #UltimaHora",
+   "titulos_opciones": [
+    "Terremoto de 5,8 en China mientras dormían: al menos 62 muertos",
+    "Un TERREMOTO sacudió China de madrugada… hay al menos 62 muertos",
+    "62 muertos y 128 heridos: lo que se sabe del terremoto en Gansu",
+    "Terremoto en China: buscan sobrevivientes bajo la nieve",
+    "China: casas derrumbadas y gente atrapada tras un fuerte sismo",
+    "Más de mil rescatistas contra el frío tras el terremoto en China"
+   ],
+   "miniatura": {
+    "seg": 4,
+    "texto": "62 MUERTOS"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Un terremoto sacudió China mientras todos dormían.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Earthquake damage",
+       "Collapsed building earthquake"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Pasó este lunes, a las cinco y trece de la madrugada, hora de China.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "5:13 A. M.",
+      "sub": "Lunes 14 de diciembre · hora de China"
+     },
+     "short": true
+    },
+    {
+     "texto": "El epicentro fue el condado de Huining, en la provincia de Gansu, en el noroeste del país.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 35.69,
+      "lon": 105.05,
+      "lugar": "Huining · Gansu, China",
+      "km": 30
+     }
+    },
+    {
+     "texto": "Tuvo una magnitud de cinco punto ocho, a solo diez kilómetros de profundidad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MAGNITUD 5,8",
+      "sub": "10 km de profundidad"
+     }
+    },
+    {
+     "texto": "Casas enteras se vinieron abajo. Techos y paredes quedaron convertidos en escombros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Earthquake rubble houses",
+       "Collapsed house earthquake China"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Las autoridades confirman al menos sesenta y dos muertos.",
+     "escena": {
+      "tipo": "contador",
+      "n": 62,
+      "texto": "MUERTOS",
+      "sub": "cifra preliminar oficial"
+     },
+     "short": true
+    },
+    {
+     "texto": "Sesenta en Gansu, y dos en la vecina región de Ningxia.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "60 GANSU · 2 NINGXIA",
+      "sub": "víctimas confirmadas"
+     }
+    },
+    {
+     "texto": "Además, hay ciento veintiocho heridos.",
+     "escena": {
+      "tipo": "contador",
+      "n": 128,
+      "texto": "HERIDOS",
+      "sub": "según las autoridades locales"
+     },
+     "short": true
+    },
+    {
+     "texto": "En las primeras horas, la televisión estatal informó que cuarenta y una personas podrían haber quedado atrapadas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Earthquake rescue rubble",
+       "Rescue workers debris"
+      ]
+     }
+    },
+    {
+     "texto": "Más de mil rescatistas buscan sobrevivientes entre los escombros, con perros y vehículos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Search and rescue rubble",
+       "Rescue dog earthquake"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Pero el frío complica todo: nieva sin parar y las carreteras están congeladas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gansu snow",
+       "Snow village winter China"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "China elevó su alerta de emergencia, y envía carpas, estufas y casas temporales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Disaster relief tents",
+       "Emergency tents snow"
+      ]
+     }
+    },
+    {
+     "texto": "El presidente Xi Jinping ordenó un esfuerzo total de rescate.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rescue team earthquake China",
+       "Emergency rescue workers"
+      ]
+     }
+    },
+    {
+     "texto": "La búsqueda de sobrevivientes continúa. Comparte esta noticia y sigue a Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Baiyin Gansu",
+       "Gansu landscape"
+      ]
+     },
+     "short": true
+    }
+   ]
+  },
+  {
+   "eid": "urg2",
+   "tipo": "fb",
+   "omitir": true,
+   "nota": "duplicado de urg1 (mismo terremoto de Gansu)"
+  },
+  {
+   "eid": "urg3",
+   "tipo": "fb",
+   "omitir": true,
+   "nota": "duplicado de urg1 (mismo terremoto de Gansu)"
+  }
+ ]
+}
