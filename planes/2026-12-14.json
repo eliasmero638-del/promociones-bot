@@ -209,6 +209,12 @@
       "tipo": "fb",
       "omitir": true,
       "nota": "duplicado de urg1 (mismo terremoto de Gansu)"
+    },
+    {
+      "eid": "urg7",
+      "tipo": "fb",
+      "omitir": true,
+      "nota": "duplicado de urg1 (mismo terremoto de Gansu)"
     }
   ]
 }
