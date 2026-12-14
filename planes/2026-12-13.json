@@ -1,0 +1,165 @@
+{
+ "fecha": "2026-12-13",
+ "modo": "claude",
+ "videos": [
+  {
+   "eid": "urg4",
+   "tipo": "fb",
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "urgente": true,
+   "articulo": "Terremoto de magnitud 5,8 en Huining, Gansu (China)",
+   "fuente": "https://www.eltiempo.com/mundo/asia/tterremoto-de-magnitud-5-8-en-china-deja-al-menos-39-muertos-temperaturas-de-hasta-20-c-podrian-dificultar-los-rescates-3609095",
+   "titulo_video": "TERREMOTO EN CHINA",
+   "titulo_youtube": "Terremoto de 5,8 en China mientras dormían: al menos 39 muertos",
+   "descripcion_youtube": "A las 5:13 de la mañana (hora de China) un terremoto de magnitud 5,8 sacudió el condado de Huining, en Gansu. Hay al menos 39 muertos y 66 heridos; cerca de 900 rescatistas buscan sobrevivientes con temperaturas de hasta -20 °C.\n#noticias #china #terremoto #ultimahora #ridmer",
+   "etiquetas": [
+    "noticias",
+    "última hora",
+    "terremoto",
+    "China",
+    "Gansu",
+    "Huining",
+    "sismo",
+    "ridmer"
+   ],
+   "texto_facebook": "Última hora: un terremoto de 5,8 sacudió el noroeste de China de madrugada. Al menos 39 muertos y personas atrapadas 😔 #China #Terremoto #UltimaHora",
+   "titulos_opciones": [
+    "Terremoto de 5,8 en China mientras dormían: al menos 39 muertos",
+    "Un TERREMOTO sacudió China de madrugada… hay al menos 39 muertos",
+    "China: casas derrumbadas y gente atrapada tras un fuerte sismo",
+    "39 muertos y 66 heridos: lo que se sabe del terremoto en Gansu",
+    "Rescatan a una mujer de los escombros tras el terremoto en China",
+    "Terremoto en China: buscan sobrevivientes a 20 grados bajo cero"
+   ],
+   "miniatura": {
+    "seg": 0,
+    "texto": "39 MUERTOS"
+   },
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Un terremoto sacudió China mientras todos dormían.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Earthquake damage",
+       "Collapsed building earthquake"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Pasó hace unas horas, a las cinco y trece de la mañana, hora de China.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "5:13 A. M.",
+      "sub": "Hora local · Gansu, China"
+     },
+     "short": true
+    },
+    {
+     "texto": "El epicentro fue el condado de Huining, en la provincia de Gansu, en el noroeste del país.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 35.69,
+      "lon": 105.05,
+      "lugar": "Huining · Gansu, China",
+      "km": 30
+     }
+    },
+    {
+     "texto": "Tuvo una magnitud de cinco punto ocho, a solo diez kilómetros de profundidad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MAGNITUD 5,8",
+      "sub": "10 km de profundidad"
+     }
+    },
+    {
+     "texto": "Varias viviendas se derrumbaron, y hubo personas atrapadas bajo los escombros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Earthquake rubble houses",
+       "Collapsed house earthquake China"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Las autoridades confirman al menos treinta y nueve muertos.",
+     "escena": {
+      "tipo": "contador",
+      "n": 39,
+      "texto": "MUERTOS",
+      "sub": "según las autoridades locales"
+     },
+     "short": true
+    },
+    {
+     "texto": "Y sesenta y seis heridos, según la Comisión de Salud de Gansu.",
+     "escena": {
+      "tipo": "contador",
+      "n": 66,
+      "texto": "HERIDOS",
+      "sub": "Comisión de Salud de Gansu"
+     }
+    },
+    {
+     "texto": "También hubo daños en aldeas de la vecina región de Ningxia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ningxia village",
+       "Ningxia countryside"
+      ]
+     }
+    },
+    {
+     "texto": "China activó una respuesta de emergencia, y cerca de novecientos rescatistas fueron enviados en las primeras horas, con perros y maquinaria.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Search and rescue rubble",
+       "Rescue dog earthquake"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "En la aldea de Hongzhuang, una mujer de cincuenta y seis años fue rescatada de los escombros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Earthquake rescue rubble",
+       "Rescue workers debris"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el frío complica todo: se esperan nevadas y temperaturas de hasta veinte grados bajo cero.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gansu snow",
+       "Snow village winter China"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "La búsqueda de sobrevivientes continúa. Comparte esta noticia y sigue a Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Baiyin Gansu",
+       "Gansu landscape"
+      ]
+     },
+     "short": true
+    }
+   ]
+  }
+ ]
+}
