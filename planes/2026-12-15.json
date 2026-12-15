@@ -983,6 +983,849 @@
      }
     }
    ]
+  },
+  {
+   "eid": "largo1b",
+   "tipo": "largo",
+   "hora_youtube": "ya",
+   "articulo": "Terremoto de Ecuador de 2016: Pablo Córdova, hotel El Gato",
+   "fuente": "https://es.wikipedia.org/wiki/Terremoto_de_Ecuador_de_2016",
+   "titulo_video": " ",
+   "titulo_youtube": "Su esposa ya había comprado el ATAÚD… y entonces sonó el teléfono 😱",
+   "titulos_opciones": [
+    "Su esposa ya había comprado el ATAÚD… y entonces sonó el teléfono 😱",
+    "Enterrado vivo casi 48 HORAS bajo un hotel… y solo tenía 2 rayitas de batería",
+    "Lo daban por MUERTO… y llamó desde los escombros: “¡Estoy vivo, mija!”",
+    "APAGÓ su celular bajo los escombros… y eso le salvó la vida",
+    "Un hotel de 5 PISOS le cayó encima… y así logró salir vivo",
+    "El mensaje que le llegó bajo los escombros: “Apártate que vamos a perforar”",
+    "¿Cómo sobrevivió casi 2 DÍAS enterrado sin agua? La historia de Pablo Córdova",
+    "El hombre que se salvó de su propio FUNERAL (Ecuador, 2016)"
+   ],
+   "musica": "suspenso",
+   "miniatura": {
+    "texto": "YA TENÍA SU ATAÚD"
+   },
+   "gancho": 1,
+   "etiquetas": [
+    "terremoto Ecuador 2016",
+    "Pablo Córdova",
+    "Portoviejo",
+    "hotel El Gato",
+    "16 de abril",
+    "supervivencia",
+    "rescate",
+    "Manabí",
+    "historias reales",
+    "Ridmer"
+   ],
+   "subtitulos": false,
+   "descripcion_youtube": "16 de abril de 2016: un terremoto de magnitud 7,8 derrumba el hotel El Gato, en Portoviejo, Ecuador. Debajo queda el recepcionista, Pablo Córdova, con una linterna y un celular viejo con dos rayitas de batería. Su esposa ya le había conseguido un ataúd… hasta que sonó el teléfono. Su historia, paso a paso.\n\nLas escenas 3D son recreaciones.\nFuentes: AP, AFP, El Comercio, El Universo, NBC News.\n#historiasreales #supervivencia #ecuador #terremoto #ridmer",
+   "segmentos": [
+    {
+     "texto": "Su esposa ya le había conseguido el ataúd. Y entonces… sonó el teléfono. Era él.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://i.ytimg.com/vi/8Y6YXHMUmjw/maxresdefault.jpg",
+      "buscar": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Llevaba casi dos días enterrado bajo un hotel de cinco pisos. Esta es la historia de Pablo Córdova, paso a paso.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=XSXh_C9IQDg",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Portoviejo, Ecuador. Una ciudad calurosa, a pocos kilómetros de la costa del Pacífico.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -1.0546,
+      "lon": -80.4545,
+      "lugar": "Portoviejo · Manabí",
+      "km": 4
+     }
+    },
+    {
+     "texto": "Pablo tenía cincuenta y un años. Entre semana era carpintero, y tenía su propio taller.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://i.ytimg.com/vi/xDIVZuiu2Fg/maxresdefault.jpg",
+      "buscar": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Pero los fines de semana trabajaba como recepcionista en el hotel El Gato, en pleno centro de la ciudad.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=rMR1liIX61k",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Era un edificio de cinco pisos y treinta y seis habitaciones.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=I84XkKbptwc",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche, según la prensa, había cinco huéspedes. Pablo, como cada fin de semana, cuida la recepción.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://i.ytimg.com/vi/NYTdVEdNACA/maxresdefault.jpg",
+      "buscar": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Sábado dieciséis de abril de dos mil dieciséis. Empieza a caer la noche.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "16 DE ABRIL DE 2016",
+      "sub": "Sábado · Portoviejo"
+     }
+    },
+    {
+     "texto": "Cerca de las seis y cuarenta y siete, la tierra avisa. Un temblor de magnitud cuatro punto ocho.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=EDGDz9oXzcY",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Pero en esa costa los temblores son frecuentes. Nadie sabe que ese era solo el aviso.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=btsIdcR9T80",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Once minutos después, a las seis y cincuenta y ocho, todo cambia.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "18:58",
+      "sub": "11 minutos después"
+     }
+    },
+    {
+     "texto": "Un terremoto de magnitud siete punto ocho golpea la costa de Ecuador.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=btsIdcR9T80",
+      "desde": 14,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Bajo el mar, la placa de Nazca empuja contra Sudamérica desde hace millones de años. Esa tarde, se soltó de golpe.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 0.37,
+      "lon": -79.94,
+      "lugar": "Epicentro · Pedernales",
+      "km": 90
+     }
+    },
+    {
+     "texto": "Las cámaras de seguridad grabaron el momento. Primero se mueven las cosas. Después, nadie puede mantenerse en pie.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=EDGDz9oXzcY",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Se va la luz. La gente corre a la calle, a oscuras.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=NYTdVEdNACA",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "En los pueblos de la costa, casas, iglesias y hoteles se desploman casi al mismo tiempo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=YbeTeosYauY",
+      "desde": 40,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "En ese momento, Pablo está en el segundo piso del hotel.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=NYTdVEdNACA",
+      "desde": 12,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Siente, según contó después, un remolino muy fuerte. Y pierde el conocimiento.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=EDGDz9oXzcY",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "El edificio completo se viene abajo. Cinco pisos de concreto, uno encima del otro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=EDGDz9oXzcY",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Cuando abre los ojos, no ve nada. Solo polvo y oscuridad.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=8Y6YXHMUmjw",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Está acostado, atrapado debajo del mueble de la recepción. Ese pequeño hueco es lo único que no se aplastó.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=8Y6YXHMUmjw",
+      "desde": 40,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Tiene muy poco espacio para moverse. Pero está vivo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=w0pxp1NHtYU",
+      "desde": 12,
+      "dur": 6,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Busca con las manos en la oscuridad. Y encuentra dos cosas: una linterna… y su celular.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=XSXh_C9IQDg",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Era un teléfono viejo, que le había regalado su hija Eliana, de veintidós años. Le quedaban dos rayitas de batería.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2 RAYITAS",
+      "sub": "De batería"
+     }
+    },
+    {
+     "texto": "Pablo marca. No hay señal. La red de la ciudad se había caído.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SIN SEÑAL",
+      "sub": "Portoviejo, sin luz y sin red"
+     }
+    },
+    {
+     "texto": "Entonces toma la decisión que le va a salvar la vida. Apaga el teléfono.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://i.ytimg.com/vi/XSXh_C9IQDg/maxresdefault.jpg",
+      "buscar": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Su plan era simple: prenderlo solo unos momentos, buscar señal, y volver a apagarlo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ENCENDER… Y APAGAR",
+      "sub": "Para ahorrar batería"
+     }
+    },
+    {
+     "texto": "Así pasa las primeras horas. Un momento de luz, una búsqueda rápida, y otra vez la oscuridad total.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://i.ytimg.com/vi/E3yz8OB5-Hs/maxresdefault.jpg",
+      "buscar": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Afuera, el país despierta con las primeras imágenes. Pueblos enteros en el suelo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=YbeTeosYauY",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "En Pedernales, cerca del epicentro, se calcula que quedó destruido más del setenta por ciento del pueblo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=YbeTeosYauY",
+      "desde": 25,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "En Manta cayeron edificios enteros, y hasta la torre de control del aeropuerto.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=d42pxKLO95M",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "El gobierno declara el estado de excepción. Y por unas horas, hubo hasta alerta de tsunami en el Pacífico.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=OthGBTsDIa8",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Rescatistas de varios países viajan hacia Ecuador. Más de seiscientos especialistas extranjeros llegan para buscar sobrevivientes.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://i.ytimg.com/vi/d42pxKLO95M/maxresdefault.jpg",
+      "buscar": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Y en Portoviejo, el centro de la ciudad quedó irreconocible.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=I84XkKbptwc",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Pasa el domingo entero, sin una sola señal de Pablo. El hotel ya no es más que un nombre en una lista de edificios caídos.",
+     "escena": {
+      "tipo": "foto",
+      "img": 5
+     }
+    },
+    {
+     "texto": "El hotel es una montaña de concreto. Nadie cree que alguien pueda seguir vivo ahí abajo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=E3yz8OB5-Hs",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Su esposa, Sonia Zambrano, pierde la esperanza. Ya lo hacía muerto, contó después.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Ya lo hacía muerto",
+      "autor": "Sonia Zambrano, esposa de Pablo"
+     }
+    },
+    {
+     "texto": "Solo quiere encontrar su cuerpo, y darle una despedida digna. Así que le pide un ataúd al dueño del hotel.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL ATAÚD",
+      "sub": "Su familia ya organizaba el velorio"
+     }
+    },
+    {
+     "texto": "En una ciudad donde los ataúdes empezaban a faltar, Sonia consigue uno. Y la familia prepara el velorio.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    },
+    {
+     "texto": "Los expertos dicen que una persona sin heridas graves puede resistir hasta una semana bajo los escombros. El problema es encontrarla a tiempo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=E3yz8OB5-Hs",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Mientras tanto, ahí abajo, Pablo suda sin parar. Hace mucho calor, y no tiene ni una gota de agua.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=rMR1liIX61k",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Sabe que la sed lo puede matar antes que los escombros. Así que hace lo único que puede: bebe su propia orina.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SIN AGUA",
+      "sub": "Casi dos días"
+     }
+    },
+    {
+     "texto": "Para no entrar en pánico, recuerda algo que aprendió a los diecisiete años, en un curso de yoga.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=I84XkKbptwc",
+      "desde": 40,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Respirar lento. No gastar fuerzas. Mantener la mente en calma. Y rezar.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=d42pxKLO95M",
+      "desde": 50,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Dijo que entró en un estado en el que lo único que funcionaba era su cerebro.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://i.ytimg.com/vi/8Y6YXHMUmjw/hqdefault.jpg",
+      "buscar": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Pero afuera empieza otro peligro. Las máquinas pesadas llegan para mover los escombros.",
+     "escena": {
+      "tipo": "foto",
+      "img": 6
+     }
+    },
+    {
+     "texto": "Pablo las teme más que a la sed. Si una máquina mueve la losa equivocada, todo le cae encima.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=E3yz8OB5-Hs",
+      "desde": 35,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Él mismo lo contó: creyó que la remoción de escombros lo iba a matar.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=XSXh_C9IQDg",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Llega el lunes. Pablo prende otra vez el celular. Y esta vez… hay señal.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LUNES 18 DE ABRIL",
+      "sub": "Hay señal"
+     }
+    },
+    {
+     "texto": "Empieza a llamar a todos sus contactos, uno por uno. Nadie contesta.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LLAMANDO…",
+      "sub": "Nadie contesta"
+     }
+    },
+    {
+     "texto": "Hasta que contesta una mujer llamada Verónica. Pablo le pide una sola cosa.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "CONTESTAN",
+      "sub": "Verónica"
+     }
+    },
+    {
+     "texto": "Que avise a los rescatistas que está vivo. Y que no muevan los escombros con máquinas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=D_-oyz-bhFI",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Después llama a su esposa. Sonia escucha la voz, y piensa que es una broma.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://i.ytimg.com/vi/I84XkKbptwc/maxresdefault.jpg",
+      "buscar": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta que él le dice: ¡Estoy vivo, mija!",
+     "escena": {
+      "tipo": "cita",
+      "texto": "¡Estoy vivo, mija!",
+      "autor": "Pablo Córdova, desde los escombros"
+     }
+    },
+    {
+     "texto": "La familia corre a avisar. Al principio, ni los rescatistas lo podían creer.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=xDIVZuiu2Fg",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta el hotel llegan bomberos de Bogotá, Colombia, rescatistas de Cuenca, y la Comisión de Tránsito de Ecuador.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=xDIVZuiu2Fg",
+      "desde": 15,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Abren tres frentes al mismo tiempo. Pero el trabajo es muy peligroso, porque la tierra sigue temblando.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=xDIVZuiu2Fg",
+      "desde": 25,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Primero aseguran el suelo, para que nada se derrumbe. Ese mismo día, cerca de la una de la tarde, una réplica de magnitud cuatro vuelve a sacudir la ciudad.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=xDIVZuiu2Fg",
+      "desde": 35,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "De pronto, a Pablo le llega un mensaje al celular: Apártate, que vamos a perforar.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Apártate que vamos a perforar",
+      "autor": "Mensaje al celular de Pablo"
+     }
+    },
+    {
+     "texto": "Los rescatistas piden silencio. Y la multitud, en la calle, deja de hablar.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=w0pxp1NHtYU",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "La herramienta atraviesa el concreto. Y por primera vez en casi dos días, entra un rayo de luz.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=w0pxp1NHtYU",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Pablo grita: ¡Aquí estoy! Y les hace señas con su linterna.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=w0pxp1NHtYU",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Por ese hueco le pasan una botella de agua. La primera en casi cuarenta y ocho horas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=xDIVZuiu2Fg",
+      "desde": 45,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Agrandan el túnel poco a poco. Lo toman de los brazos… y lo sacan.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=w0pxp1NHtYU",
+      "desde": 40,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Son cerca de las cuatro y media de la tarde. Pablo sale en una camilla, levanta la mano, y la calle entera explota en aplausos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=w0pxp1NHtYU",
+      "desde": 50,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "En medio de tanta tragedia, Ecuador por fin tenía una buena noticia.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=w0pxp1NHtYU",
+      "desde": 58,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Según el servicio de emergencias, fue el primer rescatado con vida en Portoviejo.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://news.images.itv.com/image/file/957862/image_update_img.jpg",
+      "buscar": [
+       "2016 Ecuador earthquake rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Según Pablo, en el hotel había ocho personas esa noche. Solo tres salieron con vida.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=XSXh_C9IQDg",
+      "desde": 45,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "En el hospital, con su bigote y una sonrisa enorme, dijo: He vuelto a nacer. Y ahora amo más a mi mujercita y a mis hijos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=xDIVZuiu2Fg",
+      "desde": 60,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Había perdido el hotel donde trabajaba, y también su taller de carpintería. Pero eso ya no le importaba tanto.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=8Y6YXHMUmjw",
+      "desde": 60,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "El terremoto dejó más de seiscientos sesenta muertos en Ecuador, y miles de familias sin casa.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=rMR1liIX61k",
+      "desde": 70,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Cuatro días después del terremoto, solo cincuenta y cuatro personas habían sido rescatadas con vida. Pablo era una de ellas.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://i.ytimg.com/vi/YbeTeosYauY/maxresdefault.jpg",
+      "buscar": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y el ataúd? Nunca lo usó. La familia lo regaló, para que otro hombre pudiera tener un entierro digno.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL ATAÚD",
+      "sub": "Lo donaron a otra familia"
+     }
+    },
+    {
+     "texto": "Dos rayitas de batería, una linterna y mucha calma. Eso fue lo que separó a Pablo Córdova de su propio funeral.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://i.ytimg.com/vi/rMR1liIX61k/maxresdefault.jpg",
+      "buscar": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú habrías tenido la sangre fría de apagar el teléfono? Cuéntame en los comentarios. Y suscríbete a Ridmer para más historias como esta.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=8Y6YXHMUmjw",
+      "desde": 80,
+      "dur": 7,
+      "buscar_video": [
+       "2016 Ecuador earthquake"
+      ]
+     }
+    }
+   ]
   }
  ]
 }
