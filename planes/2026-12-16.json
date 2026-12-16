@@ -2275,7 +2275,7 @@
    "encargo": "fb1",
    "nota": "copia solo para material (voz y videos); se marca omitir",
    "solo_material": true,
-   "omitir": false
+   "omitir": true
   },
   {
    "eid": "vv1",
@@ -2442,7 +2442,8 @@
       ]
      }
     }
-   ]
+   ],
+   "omitir": true
   },
   {
    "eid": "vv2",
@@ -2670,7 +2671,8 @@
       ]
      }
     }
-   ]
+   ],
+   "omitir": true
   },
   {
    "eid": "vv3",
@@ -2761,6 +2763,102 @@
       "url": "https://www.youtube.com/watch?v=ADMcelTgWYo",
       "desde": 20,
       "dur": 7
+     }
+    }
+   ],
+   "omitir": true
+  },
+  {
+   "eid": "vv4",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "nota": "solo para bajar fragmentos; se marca omitir",
+   "solo_material": true,
+   "titulo_video": " ",
+   "titulo_youtube": "solo material",
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Video uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 5.0,
+      "dur": 7,
+      "buscar_video": [
+       "FLIR1 Official UAP Footage"
+      ]
+     }
+    },
+    {
+     "texto": "Video dos.",
+     "escena": {
+      "tipo": "video",
+      "desde": 10.0,
+      "dur": 7,
+      "buscar_video": [
+       "Gimbal The First Official UAP Footage"
+      ]
+     }
+    },
+    {
+     "texto": "Video tres.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0.0,
+      "dur": 7,
+      "buscar_video": [
+       "Negativer Covid Schelltest"
+      ]
+     }
+    },
+    {
+     "texto": "Video cuatro.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2.0,
+      "dur": 7,
+      "buscar_video": [
+       "B-52 Stratofortress"
+      ]
+     }
+    },
+    {
+     "texto": "Video cinco.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0.0,
+      "dur": 7,
+      "buscar_video": [
+       "southern right whale"
+      ]
+     }
+    },
+    {
+     "texto": "Video seis.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "UAP Gimbal video still",
+       "USS Nimitz UFO"
+      ]
+     }
+    },
+    {
+     "texto": "Video siete.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Minot Air Force Base B-52"
+      ]
+     }
+    },
+    {
+     "texto": "Video ocho.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pentagon building aerial"
+      ]
      }
     }
    ]
