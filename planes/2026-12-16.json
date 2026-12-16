@@ -1,0 +1,943 @@
+{
+ "fecha": "2026-12-16",
+ "modo": "claude",
+ "videos": [
+  {
+   "eid": "fb1",
+   "tipo": "fb",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "intro": false,
+   "titulo_video": " ",
+   "gancho": 1,
+   "musica": "misterio",
+   "articulo": "Archivos ovni del Pentágono: correo de Robert Biby (base de Minot)",
+   "fuente": "https://en.wikipedia.org/wiki/United_States_UFO_files",
+   "titulos_opciones": [
+    "El Pentágono publicó un correo sobre un CUERPO EXTRATERRESTRE 😱",
+    "Archivos OVNI del Pentágono: “Lo vio. Lo estaba vigilando”",
+    "¿Qué pasó en la BASE DE MINOT? El correo que dio la vuelta al mundo",
+    "Un agente dice que vigiló el cuerpo de un EXTRATERRESTRE",
+    "Un platillo volador caído… y llegaron ANTES que los canadienses",
+    "El archivo OVNI más extraño que ha publicado el Pentágono",
+    "¿Cuento o secreto? El correo del cuerpo extraterrestre de 2006"
+   ],
+   "descripcion_youtube": "El 11 de diciembre de 2026 el Pentágono publicó 81 nuevos archivos OVNI. Uno de ellos es un correo de 2006 que habla de un platillo volador caído y de un cuerpo llevado a la base aérea de Minot. ¿Qué dice exactamente… y qué NO prueba?\n\nLas escenas 3D son recreaciones. El relato es de segunda mano y no está verificado.\nFuentes: Valley News Live, LADbible, archivo del Departamento de Guerra de EE. UU., minotb52ufo.com.\n#ovni #extraterrestre #misterio #pentagono #ridmer",
+   "etiquetas": [
+    "archivos ovni pentágono",
+    "cuerpo extraterrestre",
+    "base minot",
+    "ovni 2026",
+    "platillo volador",
+    "extraterrestres",
+    "misterio",
+    "Ridmer"
+   ],
+   "texto_facebook": "El Pentágono acaba de publicar un correo que habla del cuerpo de un extraterrestre en una base militar 😱 Esto es lo que dice… y lo que no prueba. #ovni #misterio #extraterrestre",
+   "texto_tiktok": "El Pentágono publicó un correo sobre un CUERPO EXTRATERRESTRE 😱 Dice que un agente lo vigiló de cerca en la base de Minot. ¿Cuento o secreto? #ovni #extraterrestre #pentagono #ufo #misterio #uap",
+   "miniatura": {
+    "texto": "LO ESTABA VIGILANDO"
+   },
+   "titulo_youtube": "El Pentágono publicó un correo sobre un CUERPO EXTRATERRESTRE 😱",
+   "segmentos": [
+    {
+     "texto": "Un correo que publicó el Pentágono asegura que un agente federal vigiló el cuerpo de un extraterrestre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Minot Air Force Base hangar"
+      ]
+     }
+    },
+    {
+     "texto": "Salió a la luz este viernes, once de diciembre. Estados Unidos abrió otros ochenta y un archivos sobre ovnis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=etdBwFTPsNQ",
+      "desde": 8,
+      "dur": 7,
+      "buscar_video": [
+       "Pentagon aerial"
+      ]
+     }
+    },
+    {
+     "texto": "Es la novena entrega desde mayo. Hay reportes de pilotos, audios y documentos viejos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ADMcelTgWYo",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "UAP infrared video"
+      ]
+     }
+    },
+    {
+     "texto": "Pero uno de esos archivos le dio la vuelta al mundo. Y no es un informe militar. Es un correo personal.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "declassified document UFO"
+      ],
+      "url": "https://resizer.ladbiblegroup.com/unsafe/rs:fit:3840:0:0:0/g:sm/q:70/aHR0cHM6Ly9ldS1pbWFnZXMuY29udGVudHN0YWNrLmNvbS92My9hc3NldHMvYmx0Y2Q3NGFjYzFkMGE5OWYzYS9ibHQzMTAxNTMwMTE1Mzk1NjgyLzZiMWVhNmM0ZDk2MjhkMmM4M2FlOGY4Yi9DYXB0dXJlLlBORw.webp"
+     }
+    },
+    {
+     "texto": "Se escribió en marzo de dos mil seis, y estaba guardado en la biblioteca presidencial de George W. Bush.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "George W. Bush Presidential Library",
+       "George W. Bush Presidential Center"
+      ]
+     }
+    },
+    {
+     "texto": "Lo firma Robert Biby, un investigador retirado de la policía de Illinois. Le cuenta a un excompañero el secreto de un amigo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "office computer 2006 night"
+      ]
+     }
+    },
+    {
+     "texto": "Según ese amigo, un exempleado federal, a mediados de los años sesenta algo cayó cerca de la frontera con Canadá.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "North Dakota prairie night"
+      ]
+     }
+    },
+    {
+     "texto": "No habla de un avión. El correo dice, textual: un platillo volador.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Un platillo volador caído, en la frontera con Canadá",
+      "autor": "Correo de Robert Biby, 2006"
+     }
+    },
+    {
+     "texto": "Y dice que fue una carrera. Los estadounidenses recuperaron la nave antes de que pudieran llegar los canadienses.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "US Army truck convoy night 1960s"
+      ]
+     }
+    },
+    {
+     "texto": "Después, el cuerpo, o los cuerpos, fueron llevados a la base aérea de Minot, en Dakota del Norte.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 48.4156,
+      "lon": -101.358,
+      "lugar": "Base aérea de Minot",
+      "km": 90
+     }
+    },
+    {
+     "texto": "Y ahí estaba su amigo, de guardia. Lo vio. Era claro. Estaba cerca. Lo estaba vigilando.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "military hangar interior night"
+      ]
+     }
+    },
+    {
+     "texto": "¿Quién es ese hombre? No lo dice. Biby escribió que revelar su nombre podía terminar en una prisión federal.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "federal prison United States"
+      ]
+     }
+    },
+    {
+     "texto": "Ahora, ¿por qué Minot? Porque no es una base cualquiera. Ahí hay bombarderos B-52 y misiles nucleares.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=qKPMZ_t765I",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "B-52 takeoff Minot"
+      ]
+     }
+    },
+    {
+     "texto": "Y porque ya tenía su propia historia. Veinticuatro de octubre de mil novecientos sesenta y ocho, de madrugada.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "24 DE OCTUBRE DE 1968",
+      "sub": "Base de Minot · 3:52 a. m."
+     }
+    },
+    {
+     "texto": "Los soldados que cuidaban los misiles reportan una luz enorme. Arriba, un B-52 vuelve de entrenar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "B-52 Stratofortress night"
+      ]
+     }
+    },
+    {
+     "texto": "Su radar capta algo a casi cinco kilómetros. Y en menos de tres segundos, ya está a kilómetro y medio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "radar screen 1960s"
+      ]
+     }
+    },
+    {
+     "texto": "En ese instante, la radio del avión deja de transmitir. Después, los pilotos ven un brillo, como un pequeño sol, pegado al suelo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=KnZ_pD7qK1w",
+      "desde": 15,
+      "dur": 7,
+      "buscar_video": [
+       "B-52 flying"
+      ]
+     }
+    },
+    {
+     "texto": "La Fuerza Aérea dijo que fue un fenómeno natural. Pero ese caso tiene radar, testigos con nombre y expediente oficial.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Project Blue Book",
+       "Project Blue Book Air Force UFO"
+      ]
+     }
+    },
+    {
+     "texto": "El correo, en cambio, no tiene nada de eso. Ni fotos, ni fecha exacta, ni el nombre del testigo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=7e1vobEnW2g",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "UAP infrared video"
+      ]
+     }
+    },
+    {
+     "texto": "El propio archivo lo advierte: que el papel esté guardado ahí no demuestra que lo que cuenta sea verdad.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "No establece, por sí solo, que lo que dice sea cierto",
+      "autor": "Nota del archivo oficial"
+     }
+    },
+    {
+     "texto": "Y el gobierno insiste: estos archivos no confirman que exista vida extraterrestre.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=kDFsdgQDqg4",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Pentagon aerial"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces, ¿es solo un cuento entre dos viejos policías… o alguien de verdad hizo guardia frente a ese cuerpo?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Minot Air Force Base"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú qué crees? Escríbelo en los comentarios, y sigue a Ridmer para más historias como esta.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=J1BPcL5CBc0",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "UAP infrared video"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2",
+   "tipo": "fb",
+   "hora_fb": "18:30",
+   "hora_short": "18:30",
+   "intro": false,
+   "titulo_video": " ",
+   "gancho": 1,
+   "musica": "suspenso",
+   "articulo": "El 'virus misterioso' de diciembre de 2026",
+   "fuente": "https://es.wikipedia.org/wiki/Resfriado_com%C3%BAn",
+   "titulos_opciones": [
+    "VIRUS MISTERIOSO: por qué tu prueba sale NEGATIVA y sigues enfermo 🤒",
+    "¿Qué es el VIRUS MISTERIOSO? Esto encontraron los médicos",
+    "Negativo a COVID, negativo a influenza… ¿entonces qué tienes?",
+    "Virus misterioso en México: lo que dijo la Secretaría de Salud",
+    "Se va dos días… y REGRESA: la verdad del virus misterioso",
+    "Todos están enfermos y nadie sabe de qué: la explicación",
+    "La señal que NO debes ignorar si tienes el “virus misterioso”"
+   ],
+   "descripcion_youtube": "Pruebas de COVID e influenza negativas y semanas de tos y fiebre: en redes lo llaman el \"virus misterioso\". ¿Qué es en realidad? Esto dicen la Secretaría de Salud de México y los médicos.\n\nVideo informativo: no reemplaza una consulta médica. Las escenas 3D son recreaciones.\nFuentes: Secretaría de Salud de México (semana 48), El Mañana, Yahoo Life (Dr. Zachary Rubin), CDC.\n#virusmisterioso #salud #mexico #gripe #ridmer",
+   "etiquetas": [
+    "virus misterioso",
+    "virus misterioso síntomas",
+    "adenovirus",
+    "VSR",
+    "rinovirus",
+    "influenza 2026",
+    "prueba negativa",
+    "Ridmer"
+   ],
+   "texto_facebook": "Prueba de COVID negativa, influenza negativa… y sigues enfermo 🤒 Esto es lo que los médicos encontraron detrás del “virus misterioso”. #virusmisterioso #salud #datoscuriosos",
+   "texto_tiktok": "VIRUS MISTERIOSO: por qué tu prueba sale NEGATIVA y sigues enfermo 🤒 Los médicos ya saben qué hay detrás. ¿Cuántos días te duró a ti? #virusmisterioso #gripe #salud #mexico #adenovirus #datoscuriosos",
+   "miniatura": {
+    "texto": "NEGATIVO… Y ENFERMO"
+   },
+   "titulo_youtube": "VIRUS MISTERIOSO: por qué tu prueba sale NEGATIVA y sigues enfermo 🤒",
+   "segmentos": [
+    {
+     "texto": "Prueba de COVID: negativa. Prueba de influenza: negativa. Y lleva dos semanas enfermo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "COVID rapid test negative"
+      ]
+     }
+    },
+    {
+     "texto": "Le está pasando a mucha gente en Estados Unidos y en México. En redes ya le pusieron nombre: el virus misterioso.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=jR7keWu6SCI",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "people coughing",
+       "hospital waiting room"
+      ]
+     }
+    },
+    {
+     "texto": "Los videos se repiten. Mocos, tos, fiebre, escalofríos, dolor de cuerpo. Y a algunos, los ojos rojos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=wsbZh-X4tqk",
+      "desde": 8,
+      "dur": 7,
+      "buscar_video": [
+       "person sick in bed"
+      ]
+     }
+    },
+    {
+     "texto": "Y hay algo que desespera más. Parece que se va uno o dos días… y después regresa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "person sick in bed flu"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces, ¿hay un virus nuevo del que nadie está hablando? Esto es lo que encontraron los médicos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=fj2W0UHVXzU",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "doctor hospital"
+      ]
+     }
+    },
+    {
+     "texto": "En México, la Secretaría de Salud revisó los datos de la primera semana de diciembre.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PQLx4wrHwss",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "laboratory virus test"
+      ]
+     }
+    },
+    {
+     "texto": "¿El resultado? No hay ningún virus nuevo. Lo que hay son varios virus viejos, circulando todos al mismo tiempo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "virus particles illustration"
+      ]
+     }
+    },
+    {
+     "texto": "De mil novecientos sesenta y nueve casos confirmados esta temporada, más de la mitad eran virus sincitial respiratorio. El famoso VSR.",
+     "escena": {
+      "tipo": "contador",
+      "n": 1969,
+      "texto": "CASOS CONFIRMADOS",
+      "sub": "México · temporada 2026-2027"
+     }
+    },
+    {
+     "texto": "Casi uno de cada tres era rinovirus o enterovirus, los del resfriado común.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=8kmkWxFvK1o",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "rhinovirus"
+      ]
+     }
+    },
+    {
+     "texto": "Y también apareció el adenovirus, que además de tos y fiebre, puede irritar los ojos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=vG3ZOSfDIgU",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "adenovirus"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y por qué la prueba sale negativa? Aquí está la clave de todo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rapid antigen test"
+      ]
+     }
+    },
+    {
+     "texto": "La prueba rápida funciona como una cerradura. Solo se abre con una llave: la de COVID, o la de la influenza.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "COVID antigen rapid test kit"
+      ]
+     }
+    },
+    {
+     "texto": "Si lo que tienes es un rinovirus, pasa de largo. La prueba no se equivocó. Simplemente, no lo estaba buscando.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rapid antigen test line"
+      ]
+     }
+    },
+    {
+     "texto": "El alergólogo pediatra Zachary Rubin explica que la mayoría de estos virus ni se buscan, porque saberlo no cambia el tratamiento.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=7eUex78Hknw",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "doctor office patient"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y por qué dura tanto? Un resfriado suele irse en menos de una semana.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MENOS DE 1 SEMANA",
+      "sub": "dura un resfriado común"
+     }
+    },
+    {
+     "texto": "Pero las vías respiratorias quedan irritadas. Por eso la tos puede seguir varias semanas, aunque el virus ya no esté.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "lungs airway illustration"
+      ]
+     }
+    },
+    {
+     "texto": "Y como hay varios virus a la vez, puedes salir de uno… y contagiarte de otro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=BQj_5v_P2S4",
+      "desde": 15,
+      "dur": 7,
+      "buscar_video": [
+       "crowded subway"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué recomiendan los médicos? Descansar y tomar líquidos. Los antibióticos no sirven contra estos virus.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=YndGBVrXVOs",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "doctor patient"
+      ]
+     }
+    },
+    {
+     "texto": "Pero ojo con esta señal: si ya estabas mejor y la fiebre regresa, ve al médico. Puede ser otra infección, como una neumonía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "thermometer fever"
+      ]
+     }
+    },
+    {
+     "texto": "También si te falta el aire, o si el enfermo es un bebé o un adulto mayor. En ellos, el VSR puede ser serio.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=sjHGNXzoGW0",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "hospital emergency"
+      ]
+     }
+    },
+    {
+     "texto": "Así que el virus misterioso no es uno. Son muchos. Y los médicos los conocen desde hace décadas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "respiratory viruses electron microscope"
+      ]
+     }
+    },
+    {
+     "texto": "El misterio no era el virus. Era que nadie te había dicho cuál tenías.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rhinovirus electron micrograph",
+       "adenovirus electron micrograph"
+      ]
+     }
+    },
+    {
+     "texto": "¿Te enfermaste este mes? Cuéntanos cuántos días te duró, y sigue a Ridmer para más historias.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=OMSHC-gJYuw",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "people street winter"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb3",
+   "tipo": "fb",
+   "hora_fb": "21:00",
+   "hora_short": "21:00",
+   "intro": false,
+   "titulo_video": " ",
+   "gancho": 1,
+   "encargo": "fb1",
+   "musica": "triste",
+   "articulo": "Ballena franca austral: mortandad de 2026 en Chubut",
+   "fuente": "https://es.wikipedia.org/wiki/Eubalaena_australis",
+   "titulos_opciones": [
+    "Apareció una BALLENA MUERTA… y al día siguiente DESAPARECIÓ 😱",
+    "BALLENAS MUERTAS en Chubut: 161 crías y nadie entiende por qué este año",
+    "Volvieron a buscar a la ballena… y la playa estaba VACÍA",
+    "¿Qué está matando a las ballenas en la Patagonia argentina?",
+    "Una bacteria y un VENENO invisible: el peor año de las ballenas",
+    "La ballena que se esfumó en Comodoro Rivadavia",
+    "161 ballenas bebé MUERTAS en 50 kilómetros de playa"
+   ],
+   "descripcion_youtube": "El 13 de diciembre de 2026 una ballena franca joven apareció muerta al norte de Comodoro Rivadavia, en Chubut. Cuando los guardafaunas volvieron, ya no estaba. Y en Península Valdés, este año murieron 161 crías: el peor registro que existe.\n\nLas escenas 3D son recreaciones.\nFuentes: LM Neuquén, ADNSUR, El Chubut, Infobae.\n#ballenas #patagonia #chubut #argentina #ridmer",
+   "etiquetas": [
+    "ballena muerta Comodoro Rivadavia",
+    "ballenas muertas Chubut",
+    "ballena franca austral",
+    "Península Valdés",
+    "marea roja",
+    "Patagonia",
+    "misterio",
+    "Ridmer"
+   ],
+   "texto_facebook": "Una ballena apareció muerta en la playa… y cuando volvieron a buscarla ya no estaba 😱 Lo que está pasando más al norte es peor. #ballenas #patagonia #historiasreales",
+   "texto_tiktok": "Apareció una BALLENA MUERTA… y al día siguiente DESAPARECIÓ 😱 Y este año ya murieron 161 crías en la Patagonia. ¿Qué las está matando? #ballenas #argentina #patagonia #chubut #misterio #oceano",
+   "miniatura": {
+    "texto": "YA NO ESTABA"
+   },
+   "titulo_youtube": "Apareció una BALLENA MUERTA… y al día siguiente DESAPARECIÓ 😱",
+   "segmentos": [
+    {
+     "texto": "Una ballena apareció muerta en esta playa. Al día siguiente volvieron a buscarla… y ya no estaba.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "southern right whale stranded beach"
+      ],
+      "url": "https://media.lmneuquen.com/p/7598196f33cba830012a7039f23c383f/adjuntos/195/imagenes/008/466/0008466471/1200x675/smart/ballena-muerta-costa-comodoro-rivadavia-chubut.jpg"
+     }
+    },
+    {
+     "texto": "Domingo trece de diciembre, seis y media de la mañana. Costa de Chubut, en la Patagonia argentina.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -45.7,
+      "lon": -67.3,
+      "lugar": "Norte de Comodoro Rivadavia",
+      "km": 60
+     }
+    },
+    {
+     "texto": "El mar arrastra un cuerpo enorme hasta Rancho Los Nonos, una playa a la que solo se llega en cuatro por cuatro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "southern right whale stranded beach"
+      ],
+      "url": "https://media.lmneuquen.com/p/6dfc04ecf2168017d35428844b6544bb/adjuntos/195/imagenes/008/466/0008466471/770x0/smart/ballena-muerta-costa-comodoro-rivadavia-chubut.jpg"
+     },
+     "rotulo": "FOTO REAL"
+    },
+    {
+     "texto": "Los que estaban ahí notaron algo raro: marcas cerca de la cola. Algunos hablaron de tiburones. Nadie lo ha confirmado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "whale carcass tail"
+      ],
+      "url": "https://media.lmneuquen.com/p/870c2d0469b286891249e920d529c2d5/adjuntos/195/imagenes/008/466/0008466468/770x0/smart/ballena-muerta-marcfas.jpg"
+     }
+    },
+    {
+     "texto": "Una bióloga vio las imágenes. Parecía una ballena franca austral. Y era joven.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Wv4g_UqxXSw",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "southern right whale"
+      ]
+     }
+    },
+    {
+     "texto": "Al día siguiente, los guardafaunas llegaron con un plan: medirla, tomar muestras y averiguar de qué murió.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rocas Coloradas Chubut",
+       "Patagonia coast Chubut beach"
+      ]
+     }
+    },
+    {
+     "texto": "Pero la playa estaba vacía. El cuerpo ya no estaba.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Comodoro Rivadavia beach",
+       "Patagonia beach empty"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué pasó? Lo más probable, según la bióloga, es que la marea subió, la levantó, y se la llevó de vuelta al mar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "high tide Patagonia coast"
+      ]
+     }
+    },
+    {
+     "texto": "Y con ella se fue la respuesta. Porque esa ballena no es un caso aislado.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=cfKmvL3pZVM",
+      "desde": 8,
+      "dur": 6,
+      "buscar_video": [
+       "southern right whale Argentina"
+      ]
+     }
+    },
+    {
+     "texto": "Más al norte está Península Valdés. Cada año, cientos de ballenas francas llegan ahí para tener a sus crías.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=9jBo3gFasW4",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "Peninsula Valdes whale"
+      ]
+     }
+    },
+    {
+     "texto": "Son gigantes de hasta diecisiete metros y cuarenta toneladas, que se salvaron por poco de la extinción.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=EV8V0xH3oF8",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "southern right whale"
+      ]
+     }
+    },
+    {
+     "texto": "Pero este año, entre julio y octubre, las crías empezaron a aparecer muertas. Una tras otra.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=tuOUEodb9DQ",
+      "desde": 6,
+      "dur": 7,
+      "buscar_video": [
+       "southern right whale calf"
+      ]
+     }
+    },
+    {
+     "texto": "Ciento sesenta y una, en solo cincuenta kilómetros de costa.",
+     "escena": {
+      "tipo": "contador",
+      "n": 161,
+      "texto": "CRÍAS MUERTAS",
+      "sub": "Golfo Nuevo · 2026"
+     }
+    },
+    {
+     "texto": "Los expertos calculan que es casi la mitad de todas las que nacieron esta temporada.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=kXUKPI_Nftw",
+      "desde": 8,
+      "dur": 6,
+      "buscar_video": [
+       "southern right whale calf"
+      ]
+     }
+    },
+    {
+     "texto": "Es el peor registro que existe. El anterior era de dos mil doce, con ciento trece.",
+     "escena": {
+      "tipo": "linea_tiempo",
+      "hitos": [
+       [
+        "2012",
+        "113 crías"
+       ],
+       [
+        "2026",
+        "161 crías"
+       ]
+      ]
+     }
+    },
+    {
+     "texto": "Y en una sola semana de octubre, murieron también siete adultas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ZBdZLHSmeG0",
+      "desde": 8,
+      "dur": 6,
+      "buscar_video": [
+       "whale carcass beach"
+      ]
+     }
+    },
+    {
+     "texto": "Los científicos llevaron muestras a varios laboratorios. Y en diciembre llegaron las respuestas. Eran dos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "laboratory samples microscope"
+      ]
+     }
+    },
+    {
+     "texto": "En las crías encontraron una bacteria. Pasa a la sangre, y puede apagar un órgano tras otro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Erysipelothrix rhusiopathiae",
+       "bacteria microscope"
+      ]
+     }
+    },
+    {
+     "texto": "¿Por dónde entra? Sospechan de las gaviotas, que les picotean el lomo y les dejan heridas abiertas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "kelp gull whale attack",
+       "kelp gull Larus dominicanus"
+      ]
+     }
+    },
+    {
+     "texto": "En las adultas encontraron veneno. Toxinas de la marea roja: algas microscópicas que contaminan lo que la ballena come.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=d4KylAeS4Z0",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "red tide ocean"
+      ]
+     }
+    },
+    {
+     "texto": "Lo que nadie ha podido explicar es por qué justo este año fue tan mortal.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=TM5vkv8hQAw",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "Puerto Madryn coast"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y la ballena de la playa? ¿Murió por lo mismo? Sin el cuerpo, nadie lo puede saber.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "southern right whale breach"
+      ]
+     }
+    },
+    {
+     "texto": "Solo queda esperar. Los expertos dicen que una marea se la llevó… y otra marea podría devolverla.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=7uq3jFJC7qI",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "Patagonia sea waves"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú qué crees que la mató? Escríbelo en los comentarios, y sigue a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=bCLQBtXCdy0",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "southern right whale"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "15:30",
+   "titulo_youtube": "Un correo publicado por el Pentágono habla de un cuerpo extraterrestre",
+   "texto_foto": "“Lo vio. Era claro. Estaba cerca. Lo estaba vigilando.” 👽\n\nLa frase sale de un correo que el Pentágono publicó el 11 de diciembre, dentro de 81 nuevos archivos sobre ovnis.\n\nLo escribió en marzo de 2006 Robert Biby, un investigador retirado de la policía de Illinois. Le cuenta a un excompañero lo que, según él, le confesó un amigo que trabajó para el gobierno: que a mediados de los años 60 un platillo volador cayó cerca de la frontera con Canadá, que Estados Unidos lo recuperó antes de que llegaran los canadienses, y que el cuerpo, o los cuerpos, fueron llevados a la base aérea de Minot, en Dakota del Norte. Su amigo estaba de guardia.\n\nEl correo no da el nombre del testigo. Biby escribió que revelarlo podía terminar en una prisión federal.\n\nOJO: no hay fotos, ni fecha exacta, ni pruebas. El propio archivo aclara que guardar un documento no demuestra que lo que dice sea cierto, y el gobierno insiste en que nada de esto confirma vida extraterrestre.\n\n¿Tú qué crees: cuento o secreto?\n#Ovni #Misterio #DatosCuriosos"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "20:00",
+   "titulo_youtube": "La ballena apareció muerta… y al día siguiente ya no estaba",
+   "texto_foto": "Apareció muerta en la playa. Al día siguiente volvieron a buscarla… y ya no estaba 🐋\n\nEl domingo 13 de diciembre, a las 6:30 de la mañana, el mar dejó el cuerpo de una ballena en Rancho Los Nonos, una playa al norte de Comodoro Rivadavia, Argentina, a la que solo se llega en 4x4. Una bióloga que vio las imágenes dijo que parecía una ballena franca austral joven.\n\nCuando los guardafaunas llegaron para medirla y tomar muestras, la playa estaba vacía. Lo más probable es que se la llevara la marea. Y con ella, la respuesta de por qué murió.\n\nNo es un caso aislado. Más al norte, en el Golfo Nuevo, este año murieron 161 crías en apenas 50 kilómetros de costa. El peor registro anterior era de 113, en 2012. En las crías encontraron una bacteria; en las adultas, toxinas de la marea roja. Lo que nadie ha podido explicar es por qué justo este año fue tan mortal.\n\n¿Tú qué crees que está pasando en el mar?\n#Ballenas #Patagonia #HistoriasReales"
+  }
+ ],
+ "radar": [
+  {
+   "tema": "Correo del Pentágono sobre un cuerpo extraterrestre en la base de Minot",
+   "por_que": "9.º paquete de archivos ovni (11-dic), medios de EE. UU., Reino Unido, Chile, Colombia, Bolivia y El Salvador",
+   "paises": "mundial",
+   "claves": "archivos OVNI Pentágono, cuerpo extraterrestre, base Minot",
+   "elegido": "fb1"
+  },
+  {
+   "tema": "El 'virus misterioso'",
+   "por_que": "mucha gente enferma con pruebas negativas; viral en TikTok y noticieros; la Secretaría de Salud lo aclaró",
+   "paises": "EE. UU., México, Reino Unido",
+   "claves": "virus misterioso, síntomas, qué es, prueba negativa",
+   "elegido": "fb2"
+  },
+  {
+   "tema": "Ballena que desapareció en Chubut y mortandad récord en Península Valdés",
+   "por_que": "hallazgo del 13-dic y 161 crías muertas en 2026",
+   "paises": "Argentina, Chile, medios ambientales",
+   "claves": "ballena muerta Comodoro Rivadavia, ballenas muertas Chubut 2026, marea roja",
+   "elegido": "fb3"
+  },
+  {
+   "tema": "Aviso viral de un 'apagón de internet' en X",
+   "por_que": "millones de vistas al rumor",
+   "paises": "mundial",
+   "claves": "apagón de internet 2026",
+   "elegido": "no: rumor sin hecho real"
+  },
+  {
+   "tema": "Estreno de Avengers: Doomsday",
+   "por_que": "lo más buscado el 15-dic según Telemundo",
+   "paises": "mundial",
+   "claves": "Avengers Doomsday estreno",
+   "elegido": "no: cine, no es historia real"
+  },
+  {
+   "tema": "Objeto rojizo del James Webb a 450 millones de años del Big Bang",
+   "por_que": "notas de ciencia de diciembre en varios países",
+   "paises": "Colombia, EE. UU., España",
+   "claves": "James Webb objeto misterioso",
+   "elegido": "reserva"
+  },
+  {
+   "tema": "Hongo negro de Chernóbyl que crece con radiación",
+   "por_que": "vuelve a circular esta semana",
+   "paises": "Argentina y Latinoamérica",
+   "claves": "hongo negro Chernóbyl radiación",
+   "elegido": "reserva"
+  },
+  {
+   "tema": "Intercambio de prisioneros Rusia-Ucrania",
+   "por_que": "titular mundial del 16-dic",
+   "paises": "mundial",
+   "claves": "intercambio de prisioneros",
+   "elegido": "no: guerra y política"
+  },
+  {
+   "tema": "Las mejores imágenes de ciencia de 2026 (Nature)",
+   "por_que": "lista anual muy compartida",
+   "paises": "mundial",
+   "claves": "mejores fotos de ciencia 2026",
+   "elegido": "reserva"
+  }
+ ]
+}
