@@ -59,7 +59,8 @@ def ciclo():
     r = requests.get(API, timeout=30)
     if r.status_code != 200:
         return
-    carpetas = sorted(x['name'] for x in r.json() if x.get('type') == 'dir' and re.match(r'\d{4}-\d{2}-\d{2}_b\d+$', x['name']))
+    # 16-dic: también los VIDEOS LARGOS del banco (_L1.._L5). Solo se mandan a Telegram; publicar_dia sigue solo con _bN.
+    carpetas = sorted(x['name'] for x in r.json() if x.get('type') == 'dir' and re.match(r'\d{4}-\d{2}-\d{2}_[bL]\d+$', x['name']))
     for nom in carpetas:
         try:
             meta = requests.get(RAW + nom + '/meta.json', timeout=30).json()
@@ -84,14 +85,29 @@ def ciclo():
         if os.path.getsize(dst) >= 48 * 1024 * 1024:  # Telegram: máximo 50 MB para bots
             envio = dst[:-4] + '_tg.mp4'
             if not os.path.exists(envio):
-                subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', dst, '-vf', 'scale=-2:1280', '-c:v', 'libx264',
-                                '-preset', 'veryfast', '-b:v', '1600k', '-maxrate', '2M', '-bufsize', '4M', '-c:a', 'aac',
-                                '-b:a', '128k', '-movflags', '+faststart', envio], timeout=1200)
-        n = len([x for x in e['enviados'] if '_v' not in x]) + (1 if ver == 1 else 0)
+                try:
+                    w0, h0, d0 = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
+                                                 'stream=width,height:format=duration', '-of', 'csv=p=0:s=,', dst],
+                                                capture_output=True, text=True).stdout.replace('\n', ',').strip(',').split(',')[:3]
+                    horiz, dur0 = int(w0) > int(h0), float(d0)
+                except Exception:
+                    horiz, dur0 = False, 180.0
+                kb = max(450, min(1600, int(46 * 8 * 1024 / dur0) - 128))     # que quepa en 46 MB
+                subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', dst, '-vf', 'scale=-2:720' if horiz else 'scale=-2:1280',
+                                '-c:v', 'libx264', '-preset', 'veryfast', '-b:v', f'{kb}k', '-maxrate', f'{int(kb * 1.2)}k',
+                                '-bufsize', f'{kb * 2}k', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', envio],
+                               timeout=2400)
+        if '_L' in nom:
+            cap = ((f"📁 <b>#BANCO</b> · 🎬 VIDEO LARGO {nom.split('_')[-1]} · guardado, NO publicado\n" if ver == 1 else
+                    f"📁 <b>#BANCO</b> · 🎬 VIDEO LARGO · ✅ VERSIÓN CORREGIDA · NO publicado\n") +
+                   f"<b>{meta.get('titulo', '')}</b>\n⏱ {meta.get('duracion') or ''} s · {meta.get('tema', '')}\n\n"
+                   f"{(meta.get('texto') or '')[:600]}")
+        n = len([x for x in e['enviados'] if '_v' not in x and '_L' not in x]) + (1 if ver == 1 else 0)
         dur = meta.get('duracion') or ''
-        cap = ((f"📁 <b>#BANCO</b> · video {n} de {TOTAL} · guardado, NO publicado\n" if ver == 1 else
+        if '_L' not in nom:
+          cap = ((f"📁 <b>#BANCO</b> · video {n} de {TOTAL} · guardado, NO publicado\n" if ver == 1 else
                 f"📁 <b>#BANCO</b> · ✅ VERSIÓN CORREGIDA (reemplaza a la anterior) · NO publicado\n") +
-               f"<b>{meta.get('titulo', '')}</b>\n⏱ {dur} s · {meta.get('tema', '')}\n\n{(meta.get('texto') or '')[:600]}")
+                 f"<b>{meta.get('titulo', '')}</b>\n⏱ {dur} s · {meta.get('tema', '')}\n\n{(meta.get('texto') or '')[:600]}")
         ok = False
         for c in C.get()['chat_ids']:
             try:                                  # 9-dic: sin medidas, Telegram lo mostraba cuadrado/chico
@@ -110,7 +126,7 @@ def ciclo():
             e.setdefault('titulos', {})[nom] = meta.get('titulo', '')
             json.dump(e, open(EST, 'w'), ensure_ascii=False, indent=1)
             log('enviado a Telegram', nom)
-    if len([x for x in e['enviados'] if '_v' not in x]) >= TOTAL and not e.get('resumen'):
+    if len([x for x in e['enviados'] if '_v' not in x and '_L' not in x]) >= TOTAL and not e.get('resumen'):
         lista = '\n'.join(f"{i + 1}. {e.get('titulos', {}).get(n_, n_)}" for i, n_ in enumerate(x for x in e['enviados'] if '_v' not in x))
         for c in C.get()['chat_ids']:
             res = tg._api('sendMessage', chat_id=c, parse_mode='HTML',
