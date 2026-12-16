@@ -2861,6 +2861,322 @@
       ]
      }
     }
+   ],
+   "omitir": true
+  },
+  {
+   "eid": "vv5",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "nota": "solo para bajar fragmentos; se marca omitir",
+   "solo_material": true,
+   "titulo_video": " ",
+   "titulo_youtube": "solo material",
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Video uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/xbyjt8i",
+      "desde": 6,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/xbyjt8i",
+      "desde": 22,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/xbb8whm",
+      "desde": 20,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/xbb8whm",
+      "desde": 60,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://x.com/CBSNews/status/2131675423801012453",
+      "desde": 4,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://x.com/UnoNoticias/status/2075735731708760456",
+      "desde": 6,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.facebook.com/minotaf/videos/pov-flying-a-b-52h-stratofortress/1625065624624137/",
+      "desde": 6,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video ocho.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.facebook.com/minotaf/videos/369844494917907/",
+      "desde": 4,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video nueve.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.tiktok.com/@combat_aviationist/video/7376488886756773163",
+      "desde": 3,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video diez.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.tiktok.com/@usairforce113/video/7312299095358491946",
+      "desde": 3,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video once.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/xa8urs2",
+      "desde": 10,
+      "dur": 7
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vv6",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "nota": "solo para bajar fragmentos; se marca omitir",
+   "solo_material": true,
+   "titulo_video": " ",
+   "titulo_youtube": "solo material",
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Video uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/x84eqxv",
+      "desde": 4,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/x84eqxv",
+      "desde": 20,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/x84eqxj",
+      "desde": 15,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/xud03",
+      "desde": 5,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/xud03",
+      "desde": 25,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://x.com/lanacionmas/status/2129526632046035302",
+      "desde": 5,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://x.com/lanacionmas/status/2129526632046035302",
+      "desde": 25,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video ocho.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://x.com/AlertaNews24/status/2110721086161576152",
+      "desde": 3,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video nueve.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.tiktok.com/@hoyvamosair/video/7531956326872730887",
+      "desde": 4,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video diez.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.tiktok.com/@recomiendoviajar/video/7365669585460219142",
+      "desde": 4,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video once.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://vimeo.com/141809012",
+      "desde": 40,
+      "dur": 7
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vv7",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "nota": "solo para bajar fragmentos; se marca omitir",
+   "solo_material": true,
+   "titulo_video": " ",
+   "titulo_youtube": "solo material",
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Video uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/x97jgxs",
+      "desde": 8,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/x97jgxs",
+      "desde": 30,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/x9vvqvg",
+      "desde": 8,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/x9vvqvg",
+      "desde": 35,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/x8j0zpb",
+      "desde": 10,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://x.com/minuto60com/status/2131217346534482427",
+      "desde": 4,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://x.com/monitorexpresso/status/2131509307015319707",
+      "desde": 4,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video ocho.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.tiktok.com/@dailymail/video/7455781693689957675",
+      "desde": 4,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video nueve.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/x859oof",
+      "desde": 10,
+      "dur": 7
+     }
+    }
    ]
   }
  ],
