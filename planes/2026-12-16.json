@@ -2973,7 +2973,8 @@
       "dur": 7
      }
     }
-   ]
+   ],
+   "omitir": true
   },
   {
    "eid": "vv6",
@@ -3084,7 +3085,8 @@
       "dur": 7
      }
     }
-   ]
+   ],
+   "omitir": true
   },
   {
    "eid": "vv7",
@@ -3175,6 +3177,118 @@
       "url": "https://www.dailymotion.com/video/x859oof",
       "desde": 10,
       "dur": 7
+     }
+    }
+   ],
+   "omitir": true
+  },
+  {
+   "eid": "vv8",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "nota": "solo para bajar fragmentos; se marca omitir",
+   "solo_material": true,
+   "titulo_video": " ",
+   "titulo_youtube": "solo material",
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Video uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 5.0,
+      "dur": 7,
+      "buscar_video": [
+       "FLIR1 UAP"
+      ]
+     }
+    },
+    {
+     "texto": "Video dos.",
+     "escena": {
+      "tipo": "video",
+      "desde": 8.0,
+      "dur": 7,
+      "buscar_video": [
+       "Gimbal UFO"
+      ]
+     }
+    },
+    {
+     "texto": "Video tres.",
+     "escena": {
+      "tipo": "video",
+      "desde": 5.0,
+      "dur": 7,
+      "buscar_video": [
+       "Go Fast UFO"
+      ]
+     }
+    },
+    {
+     "texto": "Video cuatro.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2.0,
+      "dur": 7,
+      "buscar_video": [
+       "B-52 bomber"
+      ]
+     }
+    },
+    {
+     "texto": "Video cinco.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0.0,
+      "dur": 7,
+      "buscar_video": [
+       "Covid Schnelltest"
+      ]
+     }
+    },
+    {
+     "texto": "Video seis.",
+     "escena": {
+      "tipo": "video",
+      "desde": 5.0,
+      "dur": 7,
+      "buscar_video": [
+       "influenza virus"
+      ]
+     }
+    },
+    {
+     "texto": "Video siete.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0.0,
+      "dur": 7,
+      "buscar_video": [
+       "sneeze"
+      ]
+     }
+    },
+    {
+     "texto": "Video ocho.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3.0,
+      "dur": 7,
+      "buscar_video": [
+       "hospital nurse"
+      ]
+     }
+    },
+    {
+     "texto": "Video nueve.",
+     "escena": {
+      "tipo": "video",
+      "desde": 1.0,
+      "dur": 7,
+      "buscar_video": [
+       "cough"
+      ]
      }
     }
    ]
