@@ -296,7 +296,7 @@
    "encargo": "fb1",
    "nota": "copia solo para material (voz y videos); se marca omitir",
    "solo_material": true,
-   "omitir": false
+   "omitir": true
   },
   {
    "eid": "fb2b",
@@ -630,7 +630,7 @@
    "encargo": "fb2",
    "nota": "copia solo para material (voz y videos); se marca omitir",
    "solo_material": true,
-   "omitir": false
+   "omitir": true
   },
   {
    "eid": "fb3b",
@@ -987,7 +987,7 @@
    ],
    "nota": "copia solo para material (voz y videos); se marca omitir",
    "solo_material": true,
-   "omitir": false
+   "omitir": true
   },
   {
    "eid": "fb1",
@@ -2276,6 +2276,494 @@
    "nota": "copia solo para material (voz y videos); se marca omitir",
    "solo_material": true,
    "omitir": false
+  },
+  {
+   "eid": "vv1",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "nota": "solo para bajar fragmentos de video; se marca omitir",
+   "solo_material": true,
+   "titulo_video": " ",
+   "titulo_youtube": "solo material",
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Video uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:FLIR1_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+      "desde": 5,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:FLIR1_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+      "desde": 40,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:Go_Fast_Official_USG_Footage_of_UAP_for_Public_Release.webm",
+      "desde": 8,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm",
+      "desde": 12,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:DOW-UAP-PR122,_Unresolved_UAP_Report,_Gulf_of_Oman,_2021_(1017803).webm",
+      "desde": 4,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:SouthAsia_1_UAP_20230115_Official_Footage_from_the_USG_for_Public_Release.webm",
+      "desde": 8,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:Negativer_Covid_Schelltest.webm",
+      "desde": 1,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video ocho.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:Positive_Covid_Schnelltests.webm",
+      "desde": 1,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video nueve.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:SARS-CoV-2_video_illustration.webm",
+      "desde": 3,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video diez.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:Influenza.webm",
+      "desde": 3,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video once.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:Qualitative-Real-Time-Schlieren-and-Shadowgraph-Imaging-of-Human-Exhaled-Airflows-An-Aid-to-Aerosol-pone.0021392.s001.ogv",
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video doce.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:CHU_Rouen_-_La_r%C3%A9animation_m%C3%A9dicale.webm",
+      "desde": 15,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video trece.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:CHU_Rouen_-_La_r%C3%A9animation_m%C3%A9dicale.webm",
+      "desde": 45,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video catorce.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:Protect_your_family_from_the_potentially_serious_danger_of_flu.webm",
+      "desde": 6,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video quince.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:COVID-19-_Stay_Home_When_You_are_Sick.webm",
+      "desde": 5,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video dieciséis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:Avenida_16_de_septiembre_-_Centro_Hist%C3%B3rico_-_Ciudad_de_M%C3%A9xico.webm",
+      "desde": 4,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video diecisiete.",
+     "escena": {
+      "tipo": "video",
+      "desde": 1,
+      "dur": 7,
+      "buscar_video": [
+       "Fred Ott's Sneeze"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vv2",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "nota": "solo para bajar fragmentos de video; se marca omitir",
+   "solo_material": true,
+   "titulo_video": " ",
+   "titulo_youtube": "solo material",
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Video uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "southern right whale"
+      ]
+     }
+    },
+    {
+     "texto": "Video dos.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Eubalaena"
+      ]
+     }
+    },
+    {
+     "texto": "Video tres.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "right whale NOAA"
+      ]
+     }
+    },
+    {
+     "texto": "Video cuatro.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "ballena franca"
+      ]
+     }
+    },
+    {
+     "texto": "Video cinco.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "whale Argentina"
+      ]
+     }
+    },
+    {
+     "texto": "Video seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:Overhead_view_of_waves_on_the_shore.webm",
+      "desde": 3,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/File:Seal_and_seagulls_in_Elliott_Bay.webm",
+      "desde": 4,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video ocho.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Larus dominicanus"
+      ]
+     }
+    },
+    {
+     "texto": "Video nueve.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "kelp gull"
+      ]
+     }
+    },
+    {
+     "texto": "Video diez.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "algal bloom"
+      ]
+     }
+    },
+    {
+     "texto": "Video once.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Puerto Madryn"
+      ]
+     }
+    },
+    {
+     "texto": "Video doce.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Comodoro Rivadavia"
+      ]
+     }
+    },
+    {
+     "texto": "Video trece.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Península Valdés"
+      ]
+     }
+    },
+    {
+     "texto": "Video catorce.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "beached whale"
+      ]
+     }
+    },
+    {
+     "texto": "Video quince.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "B-52 Stratofortress"
+      ]
+     }
+    },
+    {
+     "texto": "Video dieciséis.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "B-52 takeoff"
+      ]
+     }
+    },
+    {
+     "texto": "Video diecisiete.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "Minot Air Force Base"
+      ]
+     }
+    },
+    {
+     "texto": "Video dieciocho.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "Pentagon aerial"
+      ]
+     }
+    },
+    {
+     "texto": "Video diecinueve.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "Whale drone"
+      ]
+     }
+    },
+    {
+     "texto": "Video veinte.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Patagonia beach"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vv3",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "nota": "solo para bajar fragmentos de video; se marca omitir",
+   "solo_material": true,
+   "titulo_video": " ",
+   "titulo_youtube": "solo material",
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Video uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=eA2T_gRsIIE",
+      "desde": 20,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=tuOUEodb9DQ",
+      "desde": 8,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ZBdZLHSmeG0",
+      "desde": 8,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=TM5vkv8hQAw",
+      "desde": 10,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=OMSHC-gJYuw",
+      "desde": 15,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=BQj_5v_P2S4",
+      "desde": 15,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=jR7keWu6SCI",
+      "desde": 8,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video ocho.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=9jBo3gFasW4",
+      "desde": 20,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video nueve.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ADMcelTgWYo",
+      "desde": 20,
+      "dur": 7
+     }
+    }
+   ]
   }
  ],
  "radar": [
