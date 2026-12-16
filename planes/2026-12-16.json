@@ -3292,6 +3292,72 @@
      }
     }
    ]
+  },
+  {
+   "eid": "vv9",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "nota": "solo para bajar fragmentos; se marca omitir",
+   "solo_material": true,
+   "titulo_video": " ",
+   "titulo_youtube": "solo material",
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Video uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ADMcelTgWYo",
+      "desde": 20,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=qKPMZ_t765I",
+      "desde": 30,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=OMSHC-gJYuw",
+      "desde": 15,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=jR7keWu6SCI",
+      "desde": 8,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ZPx626xOAmQ",
+      "desde": 30,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Video seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=BQj_5v_P2S4",
+      "desde": 15,
+      "dur": 7
+     }
+    }
+   ]
   }
  ],
  "radar": [
