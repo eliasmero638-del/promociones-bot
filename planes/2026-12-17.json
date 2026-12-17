@@ -2680,6 +2680,146 @@
      }
     }
    ]
+  },
+  {
+   "eid": "vv5",
+   "tipo": "fb",
+   "encargo": "res1",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "intro": false,
+   "titulo_video": " ",
+   "gancho": 1,
+   "articulo": "sondeo",
+   "fuente": "x",
+   "titulos_opciones": [
+    "x"
+   ],
+   "descripcion_youtube": "x",
+   "etiquetas": [
+    "x"
+   ],
+   "texto_facebook": "x",
+   "titulo_youtube": "x",
+   "miniatura": {
+    "texto": "X"
+   },
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 60,
+      "dur": 7,
+      "buscar_video": [
+       "Hells Bells Sampling Zapote 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "Hurricane Harvey's Devastating Flooding in La Grange"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "Street Vendors of Cairo"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 80,
+      "dur": 7,
+      "buscar_video": [
+       "El Niño WMO animated explainer video"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vv6",
+   "tipo": "fb",
+   "encargo": "res1",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "intro": false,
+   "titulo_video": " ",
+   "gancho": 1,
+   "articulo": "sondeo",
+   "fuente": "x",
+   "titulos_opciones": [
+    "x"
+   ],
+   "descripcion_youtube": "x",
+   "etiquetas": [
+    "x"
+   ],
+   "texto_facebook": "x",
+   "titulo_youtube": "x",
+   "miniatura": {
+    "texto": "X"
+   },
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 100,
+      "dur": 7,
+      "buscar_video": [
+       "Hells Bells Sampling Zapote 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "Nile river Egypt"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "Chernobyl"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "sea lion"
+      ]
+     }
+    }
+   ]
   }
  ],
  "radar": [
