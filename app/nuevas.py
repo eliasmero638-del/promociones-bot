@@ -244,6 +244,8 @@ def ciclo():
         import respaldo as R
         ya = [h.get('titulo', '') for h in hechos.values()]
         malos = e.setdefault('fallos', {}).setdefault(red, {})      # 16-dic: un video que falla 2 veces se salta
+        if red == 'ig':
+            malos.setdefault('nuevo_20261211_140113.mp4', 2)       # el que trabó Instagram del 11 al 16-dic
         pend = [v for v in lista if v['clave'] not in hechos and malos.get(v['clave'], 0) < 2
                 and not any(R.parecidos(v['titulo'] + ' ' + v['texto'][:120], t) for t in ya)]   # nunca la misma historia 2 veces
         if not pend:
