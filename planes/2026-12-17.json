@@ -2979,6 +2979,207 @@
      }
     }
    ]
+  },
+  {
+   "eid": "vv8",
+   "tipo": "fb",
+   "encargo": "res1",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "intro": false,
+   "titulo_video": " ",
+   "gancho": 1,
+   "articulo": "sondeo",
+   "fuente": "x",
+   "titulos_opciones": [
+    "x"
+   ],
+   "descripcion_youtube": "x",
+   "etiquetas": [
+    "x"
+   ],
+   "texto_facebook": "x",
+   "titulo_youtube": "x",
+   "miniatura": {
+    "texto": "X"
+   },
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Hells_Bells_-_Sampling_Zapote_2017.webm/Hells_Bells_-_Sampling_Zapote_2017.webm.1080p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Hells_Bells_-_Sampling_Zapote_2017.webm/Hells_Bells_-_Sampling_Zapote_2017.webm.360p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Hells_Bells_-_Sampling_Zapote_2017.webm/Hells_Bells_-_Sampling_Zapote_2017.webm.240p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Hells_Bells_-_Sampling_Zapote_2017.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Nile-River-Cruise.ogv"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/04/Nile-River-Cruise.ogv/Nile-River-Cruise.ogv.240p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/49/Street_Vendors_of_Cairo.webm/Street_Vendors_of_Cairo.webm.360p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/49/Street_Vendors_of_Cairo.webm/Street_Vendors_of_Cairo.webm.720p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/49/Street_Vendors_of_Cairo.webm/Street_Vendors_of_Cairo.webm.240p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7f/Ancient_Bosra%2C_Syria_%28October_2009%29.webm/Ancient_Bosra%2C_Syria_%28October_2009%29.webm.360p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7f/Ancient_Bosra%2C_Syria_%28October_2009%29.webm/Ancient_Bosra%2C_Syria_%28October_2009%29.webm.240p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7f/Ancient_Bosra%2C_Syria_%28October_2009%29.webm/Ancient_Bosra%2C_Syria_%28October_2009%29.webm.720p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/92/Piazza_San_Marco_MVI_0628.webm/Piazza_San_Marco_MVI_0628.webm.720p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/92/Piazza_San_Marco_MVI_0628.webm/Piazza_San_Marco_MVI_0628.webm.360p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a1/Banks_of_the_Nile_%281911%29.webm/Banks_of_the_Nile_%281911%29.webm.360p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a1/Banks_of_the_Nile_%281911%29.webm/Banks_of_the_Nile_%281911%29.webm.720p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ee/Earth_at_night_seen_from_space_video.ogv/Earth_at_night_seen_from_space_video.ogv.360p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b9/Ocean_Moon_Glint_and_City_Night_Lights_in_4K.webm/Ocean_Moon_Glint_and_City_Night_Lights_in_4K.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b9/Ocean_Moon_Glint_and_City_Night_Lights_in_4K.webm/Ocean_Moon_Glint_and_City_Night_Lights_in_4K.webm.1080p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/13/DELPHI_ARCHAEOLOGICAL_SITE_%2C_Greece.webm/DELPHI_ARCHAEOLOGICAL_SITE_%2C_Greece.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c9/Indusketa_arkeologikoa.webm/Indusketa_arkeologikoa.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c9/Indusketa_arkeologikoa.webm/Indusketa_arkeologikoa.webm.720p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/34/Kilwinning_Abbey_Dig_2011_part_2.webm/Kilwinning_Abbey_Dig_2011_part_2.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/34/Kilwinning_Abbey_Dig_2011_part_2.webm/Kilwinning_Abbey_Dig_2011_part_2.webm.360p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/03/The_Giza_Plateau.webm/The_Giza_Plateau.webm.480p.vp9.webm"
+     }
+    }
+   ]
   }
  ],
  "radar": [
