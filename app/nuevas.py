@@ -172,9 +172,11 @@ def _ig(path, texto, ig_id, tok):
     with open(path, 'rb') as f:
         u = requests.post(uri, data=f, timeout=900, headers={
             'Authorization': f'OAuth {tok}', 'offset': '0', 'file_size': str(os.path.getsize(path))}).json()
+    log('ig subida', os.path.basename(path), round(os.path.getsize(path) / 1e6, 1), 'MB', str(u)[:200])
     if not u.get('success', True) and 'error' in u:
         raise RuntimeError(str(u['error'])[:200])
-    for _ in range(60):                                   # hasta 10 min procesando
+    s = {}
+    for _ in range(150):                                  # 17-dic: hasta 25 min procesando (los de 3 min tardan más)
         s = requests.get(f'https://graph.facebook.com/{v}/{cid}', params={'fields': 'status_code,status',
                                                                          'access_token': tok}, timeout=30).json()
         if s.get('status_code') == 'FINISHED':
@@ -182,6 +184,8 @@ def _ig(path, texto, ig_id, tok):
         if s.get('status_code') == 'ERROR':
             raise RuntimeError('Instagram no procesó el video: ' + str(s.get('status')))
         time.sleep(10)
+    else:
+        raise RuntimeError('Instagram sigue procesando tras 25 min: ' + str(s)[:200])
     p = requests.post(f'https://graph.facebook.com/{v}/{ig_id}/media_publish',
                       data={'creation_id': cid, 'access_token': tok}, timeout=60).json()
     if 'id' not in p:
@@ -231,7 +235,7 @@ def ciclo():
         cupo = _cupo(e, red, hay_largo)
         # se reparten en los turnos: con cupo 2 → turnos 1 y 3, etc.
         permitidos = min(cupo, -(-turno * cupo // len(HORAS)))
-        if n_hoy >= permitidos or e['hoy'].get(red + '_falla', 0) >= 3:
+        if n_hoy >= permitidos or e['hoy'].get(red + '_falla', 0) >= 6:
             continue
         if red == 'yt_largo':
             lista = _largos_yt()
