@@ -243,7 +243,8 @@ def ciclo():
             lista = fbv
         import respaldo as R
         ya = [h.get('titulo', '') for h in hechos.values()]
-        pend = [v for v in lista if v['clave'] not in hechos
+        malos = e.setdefault('fallos', {}).setdefault(red, {})      # 16-dic: un video que falla 2 veces se salta
+        pend = [v for v in lista if v['clave'] not in hechos and malos.get(v['clave'], 0) < 2
                 and not any(R.parecidos(v['titulo'] + ' ' + v['texto'][:120], t) for t in ya)]   # nunca la misma historia 2 veces
         if not pend:
             continue
@@ -262,6 +263,7 @@ def ciclo():
             bitacora(f"{ {'fb': 'Facebook', 'ig': 'Instagram', 'yt_short': 'YouTube Short', 'yt_largo': 'YouTube largo'}[red] } | {v['clave']} | {(v['titulo'] or v['texto'])[:70]} | OK")
         except Exception as ex:
             e['hoy'][red + '_falla'] = e['hoy'].get(red + '_falla', 0) + 1
+            malos[v['clave']] = malos.get(v['clave'], 0) + 1   # 16-dic: Instagram se trabó 5 días en el mismo video
             log('falló', red, v['clave'], str(ex)[:200])
             bitacora(f"{red} | {v['clave']} | FALLÓ: {str(ex)[:120]}")
             if e['hoy'][red + '_falla'] == 3:
