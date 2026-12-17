@@ -2682,7 +2682,7 @@
    ]
   },
   {
-   "eid": "vv5",
+   "eid": "vv7",
    "tipo": "fb",
    "encargo": "res1",
    "hora_fb": "14:00",
@@ -2708,115 +2708,274 @@
     {
      "texto": "Uno.",
      "escena": {
-      "tipo": "video",
-      "desde": 60,
-      "dur": 7,
-      "buscar_video": [
-       "Hells Bells Sampling Zapote 2017"
-      ]
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Hells_Bells_-_Sampling_Zapote_2017.webm/Hells_Bells_-_Sampling_Zapote_2017.webm.720p.vp9.webm"
      }
     },
     {
      "texto": "Uno.",
      "escena": {
-      "tipo": "video",
-      "desde": 20,
-      "dur": 7,
-      "buscar_video": [
-       "Hurricane Harvey's Devastating Flooding in La Grange"
-      ]
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9b/Hells_Bells_-_Sampling_Zapote_2017.webm/Hells_Bells_-_Sampling_Zapote_2017.webm.480p.vp9.webm"
      }
     },
     {
      "texto": "Uno.",
      "escena": {
-      "tipo": "video",
-      "desde": 5,
-      "dur": 7,
-      "buscar_video": [
-       "Street Vendors of Cairo"
-      ]
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7f/Hurricane_Harvey%27s_Devastating_Flooding_in_La_Grange%2C_Texas.webm/Hurricane_Harvey%27s_Devastating_Flooding_in_La_Grange%2C_Texas.webm.720p.vp9.webm"
      }
     },
     {
      "texto": "Uno.",
      "escena": {
-      "tipo": "video",
-      "desde": 80,
-      "dur": 7,
-      "buscar_video": [
-       "El Niño WMO animated explainer video"
-      ]
-     }
-    }
-   ]
-  },
-  {
-   "eid": "vv6",
-   "tipo": "fb",
-   "encargo": "res1",
-   "hora_fb": "14:00",
-   "hora_short": "14:00",
-   "intro": false,
-   "titulo_video": " ",
-   "gancho": 1,
-   "articulo": "sondeo",
-   "fuente": "x",
-   "titulos_opciones": [
-    "x"
-   ],
-   "descripcion_youtube": "x",
-   "etiquetas": [
-    "x"
-   ],
-   "texto_facebook": "x",
-   "titulo_youtube": "x",
-   "miniatura": {
-    "texto": "X"
-   },
-   "segmentos": [
-    {
-     "texto": "Uno.",
-     "escena": {
-      "tipo": "video",
-      "desde": 100,
-      "dur": 7,
-      "buscar_video": [
-       "Hells Bells Sampling Zapote 2017"
-      ]
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7f/Hurricane_Harvey%27s_Devastating_Flooding_in_La_Grange%2C_Texas.webm/Hurricane_Harvey%27s_Devastating_Flooding_in_La_Grange%2C_Texas.webm.480p.vp9.webm"
      }
     },
     {
      "texto": "Uno.",
      "escena": {
-      "tipo": "video",
-      "desde": 5,
-      "dur": 7,
-      "buscar_video": [
-       "Nile river Egypt"
-      ]
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c9/Galapagos_sea_lions.webm/Galapagos_sea_lions.webm.720p.vp9.webm"
      }
     },
     {
      "texto": "Uno.",
      "escena": {
-      "tipo": "video",
-      "desde": 5,
-      "dur": 7,
-      "buscar_video": [
-       "Chernobyl"
-      ]
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c9/Galapagos_sea_lions.webm/Galapagos_sea_lions.webm.480p.vp9.webm"
      }
     },
     {
      "texto": "Uno.",
      "escena": {
-      "tipo": "video",
-      "desde": 5,
-      "dur": 7,
-      "buscar_video": [
-       "sea lion"
-      ]
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/be/St._Lucia_Irma_Waves.webm/St._Lucia_Irma_Waves.webm.720p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/be/St._Lucia_Irma_Waves.webm/St._Lucia_Irma_Waves.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cf/Darian_Churns_as_a_Powerful_Cyclone_in_Indian_Ocean_%28CIRA_2022-12-20_-_nolabels%29.webm/Darian_Churns_as_a_Powerful_Cyclone_in_Indian_Ocean_%28CIRA_2022-12-20_-_nolabels%29.webm.720p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/55/El_Ni%C3%B1o_%E2%80%93_WMO_animated_explainer_video_%28Spanish%29.webm/El_Ni%C3%B1o_%E2%80%93_WMO_animated_explainer_video_%28Spanish%29.webm.720p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/94/Radioactive_vehicles_near_the_Yanov_train_station%2C_Pripyat.webm/Radioactive_vehicles_near_the_Yanov_train_station%2C_Pripyat.webm.720p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/94/Radioactive_vehicles_near_the_Yanov_train_station%2C_Pripyat.webm/Radioactive_vehicles_near_the_Yanov_train_station%2C_Pripyat.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/40/Castle_Bravo_15_megaton_detonation%2C_1954.webm/Castle_Bravo_15_megaton_detonation%2C_1954.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/40/Castle_Bravo_15_megaton_detonation%2C_1954.webm/Castle_Bravo_15_megaton_detonation%2C_1954.webm.360p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fa/Baker_Shot.ogv/Baker_Shot.ogv.240p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/fa/Baker_Shot.ogv/Baker_Shot.ogv.360p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b9/Ocean_Moon_Glint_and_City_Night_Lights_in_4K.webm/Ocean_Moon_Glint_and_City_Night_Lights_in_4K.webm.720p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ee/Earth_at_night_seen_from_space_video.ogv/Earth_at_night_seen_from_space_video.ogv.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/54/The_crystallization_phenomenon_when_liquid_gold_solidifies_is_full_of_dendrites..webm/The_crystallization_phenomenon_when_liquid_gold_solidifies_is_full_of_dendrites..webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/54/The_crystallization_phenomenon_when_liquid_gold_solidifies_is_full_of_dendrites..webm/The_crystallization_phenomenon_when_liquid_gold_solidifies_is_full_of_dendrites..webm.360p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6b/DNA_replication_-_3D.webm/DNA_replication_-_3D.webm.720p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/6b/DNA_replication_-_3D.webm/DNA_replication_-_3D.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d3/Zoom_in_on_DNA_-_biology_animations.webm/Zoom_in_on_DNA_-_biology_animations.webm.720p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/66/Vitosha_Area%2C_Sofia%2C_Bulgaria_in_4K_60_FPS.webm/Vitosha_Area%2C_Sofia%2C_Bulgaria_in_4K_60_FPS.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c3/Thunder_in_Sofia%2C_07.06.2017.webm/Thunder_in_Sofia%2C_07.06.2017.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/ff/DUBAI_SANDSTORM_APRIL_2015.webm/DUBAI_SANDSTORM_APRIL_2015.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/04/Nile-River-Cruise.ogv/Nile-River-Cruise.ogv.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/04/Nile-River-Cruise.ogv/Nile-River-Cruise.ogv.360p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/43/Giza_pyramid_complex_3D_flyover.webm/Giza_pyramid_complex_3D_flyover.webm.720p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/43/Giza_pyramid_complex_3D_flyover.webm/Giza_pyramid_complex_3D_flyover.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/46/Gondolas_in_Venice.webm/Gondolas_in_Venice.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/46/Gondolas_in_Venice.webm/Gondolas_in_Venice.webm.360p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/92/Piazza_San_Marco_MVI_0628.webm/Piazza_San_Marco_MVI_0628.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1c/Venise%2C_Panorama_du_Grand_Canal%2C_1896.webm/Venise%2C_Panorama_du_Grand_Canal%2C_1896.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/49/Street_Vendors_of_Cairo.webm/Street_Vendors_of_Cairo.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7f/Ancient_Bosra%2C_Syria_%28October_2009%29.webm/Ancient_Bosra%2C_Syria_%28October_2009%29.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7f/Ancient_Bosra%2C_Syria_%28October_2009%29.webm/Ancient_Bosra%2C_Syria_%28October_2009%29.webm.360p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a1/Banks_of_the_Nile_%281911%29.webm/Banks_of_the_Nile_%281911%29.webm.480p.vp9.webm"
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia26/pia26710/animations/PIA26710.mp4"
      }
     }
    ]
