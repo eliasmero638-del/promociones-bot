@@ -5,7 +5,7 @@ del más viejo al más nuevo) y los publica solos:
 7-dic: el dueño pidió 5 por día en cada red desde el primer día (sin arranque suave).
 Nada antes de las 14:00. Cada cuenta empieza recién cuando está conectada (/cuentanueva, /ytnuevo).
 """
-import glob, json, os, subprocess, threading, time
+import glob, json, os, re, subprocess, threading, time
 import requests
 import config as C, fb, tg
 
@@ -173,8 +173,22 @@ def _ig(path, texto, ig_id, tok):
         u = requests.post(uri, data=f, timeout=900, headers={
             'Authorization': f'OAuth {tok}', 'offset': '0', 'file_size': str(os.path.getsize(path))}).json()
     log('ig subida', os.path.basename(path), round(os.path.getsize(path) / 1e6, 1), 'MB', str(u)[:200])
-    if not u.get('success', True) and 'error' in u:
-        raise RuntimeError(str(u['error'])[:200])
+    if 'debug_info' in u or ('error' in u and not u.get('success')):
+        # 17-dic: la subida directa falla con los de 3 min (ProcessingFailedError): plan B, que Instagram lo baje de aquí
+        import shutil
+        os.makedirs(DIR_IG, exist_ok=True)
+        nom = os.path.basename(path)
+        if not re.match(r'^nuevo_[0-9]{8}_[0-9]{6}\.mp4$', nom):
+            nom = f'ig_{int(time.time())}.mp4'
+            shutil.copy(path, os.path.join(DIR_IG, nom))
+        url = f"{C.get().get('web_url', 'http://173.249.44.95')}/igv/{C.get().get('tk_clave')}/{nom}"
+        r = requests.post(f'https://graph.facebook.com/{v}/{ig_id}/media', data={
+            'media_type': 'REELS', 'video_url': url, 'caption': texto[:2100], 'share_to_feed': 'true',
+            'access_token': tok}, timeout=60).json()
+        log('ig plan B (video_url)', nom, str(r)[:200])
+        if 'id' not in r:
+            raise RuntimeError('plan B: ' + r.get('error', {}).get('message', str(r)))
+        cid = r['id']
     s = {}
     for _ in range(150):                                  # 17-dic: hasta 25 min procesando (los de 3 min tardan más)
         s = requests.get(f'https://graph.facebook.com/{v}/{cid}', params={'fields': 'status_code,status',
@@ -235,7 +249,7 @@ def ciclo():
         cupo = _cupo(e, red, hay_largo)
         # se reparten en los turnos: con cupo 2 → turnos 1 y 3, etc.
         permitidos = min(cupo, -(-turno * cupo // len(HORAS)))
-        if n_hoy >= permitidos or e['hoy'].get(red + '_falla', 0) >= 6:
+        if n_hoy >= permitidos or e['hoy'].get(red + '_falla', 0) >= 10:
             continue
         if red == 'yt_largo':
             lista = _largos_yt()

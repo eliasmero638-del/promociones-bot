@@ -253,6 +253,14 @@ class H(BaseHTTPRequestHandler):
                 return self._send(200, json.dumps(d, ensure_ascii=False, default=str), 'application/json')
             except Exception as e:
                 return self._send(500, json.dumps({'error': str(e)[:200]}), 'application/json')
+        if self.path.startswith('/igv/'):                 # 17-dic: Instagram baja el video desde aquí (plan B)
+            m_ = re.match(r'^/igv/([A-Za-z0-9_-]{16,64})/(nuevo_[0-9]{8}_[0-9]{6}\.mp4|ig_[0-9]+\.mp4)$', self.path.split('?')[0])
+            if not m_ or m_.group(1) != C.get().get('tk_clave'):
+                return self._send(404, 'No')
+            p_ = os.path.join(C.DATA, 'respaldo', 'ig_nuevos', m_.group(2))
+            if not os.path.exists(p_):
+                return self._send(404, 'No')
+            return self._archivo(p_, 'video/mp4')
         if self.path.startswith('/tk/'):
             return self._tiktok()
         if self.path.startswith('/encargos/'):
