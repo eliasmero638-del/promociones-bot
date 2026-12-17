@@ -12,7 +12,7 @@ import config as C, fb, tg
 D = os.path.join(C.DATA, 'respaldo')
 EST = os.path.join(D, 'nuevas_estado.json')
 HORAS = ['14:10', '16:10', '18:10', '20:10', '22:10']           # turnos del día (hora de Ecuador)
-TOPE = {'fb': 5, 'ig': 5, 'yt_short': 4, 'yt_largo': 1}
+TOPE = {'fb': 5, 'ig': 10, 'yt_short': 4, 'yt_largo': 1}
 BITA = os.path.join(D, 'bitacora.md')
 
 
