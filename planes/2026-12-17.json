@@ -2275,6 +2275,411 @@
      }
     }
    ]
+  },
+  {
+   "eid": "vv4",
+   "tipo": "fb",
+   "encargo": "res1",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "intro": false,
+   "titulo_video": " ",
+   "gancho": 1,
+   "articulo": "sondeo",
+   "fuente": "x",
+   "titulos_opciones": [
+    "x"
+   ],
+   "descripcion_youtube": "x",
+   "etiquetas": [
+    "x"
+   ],
+   "texto_facebook": "x",
+   "titulo_youtube": "x",
+   "miniatura": {
+    "texto": "X"
+   },
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://www.vistazo.com/binrepository/800x600/201c0/600d600/none/12727/JSMK/san-vicente-2784280-2784280_2784280_20261205193141.jpg",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://pxcdn.reduno.com.bo/reduno/122026/1796664346165.webp?extw=jpg&cw=600&ch=365",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://imagenes.extra.ec/files/image_composite_mobile/uploads/2026/12/08/6b181c095d55e.jpeg",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://imagenes.extra.ec/files/related_image/uploads/2026/12/16/6b22c083f30cd.jpeg",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://imagenes.extra.ec/files/image_composite_mobile/uploads/2026/12/08/6b181af7103e7.jpeg",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://imagenes.teleamazonas.com/files/image_448_252/uploads/2026/12/14/6b2031f02b4e7.jpeg",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26710/PIA26710.jpg?w=1024&h=885&fit=clip",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://img-o.heraldodemexico.com.mx/Is8sAohWPKSpoRPK9g1dV3jPX7ZjTituHBz6aOYOiz4/rs:fit:1280:0:0/q:65/aHR0cHM6Ly9hc3NldHMtby5oZXJhbGRvZGVtZXhpY28uY29tLm14L2ltZy8xNzg2Mjk2OTAzMDgyLXozcjA1aC5KUEc",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://img-o.heraldodemexico.com.mx/wDIVyp_yu42nLriLiB9I8n0SP2GlTVLrsAKECo5j2GA/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMtby5oZXJhbGRvZGVtZXhpY28uY29tLm14L2ltZy8xNzg2Mjk3NzEwNTcwLXBydDkzNi5KUEc",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://img-o.heraldodemexico.com.mx/6ma-fRJ10lk9PiIP07WOk6BzT5IQuUuumhKv1dugfbU/rs:fit:1080:0:0/aHR0cHM6Ly9hc3NldHMtby5oZXJhbGRvZGVtZXhpY28uY29tLm14L2ltZy8xNzg2Mjk3ODU5MzAyLWQ3d3hwdS5KUEc",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://televen.com/wp-content/uploads/2026/08/foto-obtenida-de-facebook.webp",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://allthatsinteresting.com/wordpress/wp-content/uploads/2022/04/baba-vanga.jpeg",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://allthatsinteresting.com/wordpress/wp-content/uploads/2022/04/baba-vanga-young.jpeg",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://stirileprotv.ro/img/2022/11/20/220000/62304768.jpg?fm=jpg&q=80&fit=crop&crop=818%2C460%2C0%2C0&w=1280",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20the%20Great%20statue%20head%20discoverd%20in%202009%20by%20Mrs.%20Limneou-Papakosta%20now%20in%20Alexandria%20National%20Museum.jpg?width=1600",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auguste%20devant%20le%20tombeau%20d%27Alexandre%20-%20S%C3%A9bastien%20Bourdon%20-%20Mus%C3%A9e%20du%20Louvre%20Peintures%20INV%202810%20%3B%20MR%201260.jpg?width=1600",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mid-nineteenth%20century%20reconstruction%20of%20Alexander%27s%20catafalque%20based%20on%20the%20description%20by%20Diodorus.jpg?width=1600",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Augustus%20at%20the%20Tomb%20of%20Alexander%20-%20Courtois%201878.jpg?width=1600",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Auguste%20au%20tombeau%20d%27Alexandre%20%28Schommer%29.jpg?width=1600",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Pharos%20of%20Alexandria.jpg?width=1600",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/AlexandriaSkyline.jpg?width=1600",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Corniche%20of%20Alexandria.jpg?width=1600",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shallalat%20gardens.JPG?width=1600",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander%20Sarcophagus%20Battle%20of%20Issus.jpg?width=1600",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alessandria%2C%20cittadella%20di%20Qaitbay%2C%20sul%20sito%20del%20faro%20di%20alessandria.JPG?width=1600",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Greek%20-%20Alexander%20the%20Great%20-%20Walters%20541075.jpg?width=1600",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander1256.jpg?width=1600",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Domen%20i%20Alexandria%20Nordisk%20familjebok.png?width=1600",
+      "buscar": [
+       "zzqx"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Julius Caesar bust Turin"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ptolemy IV Philopator coin"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "map of ancient Alexandria"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Vergina royal tomb entrance"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "flooded street Peru El Niño 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "old notebook handwriting"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Institute Sofia Bulgaria building"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "old newspapers"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hurricane satellite image"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "sea waves coast"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "NOAA headquarters"
+      ]
+     }
+    }
+   ]
   }
  ],
  "radar": [
