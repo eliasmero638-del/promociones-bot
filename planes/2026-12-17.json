@@ -1815,230 +1815,6 @@
    ]
   },
   {
-   "eid": "vv1",
-   "tipo": "fb",
-   "encargo": "res1",
-   "intro": false,
-   "titulo_video": " ",
-   "gancho": 1,
-   "musica": "misterio",
-   "articulo": "sondeo",
-   "fuente": "https://es.wikipedia.org/wiki/El_Ni%C3%B1o_(fen%C3%B3meno)",
-   "titulos_opciones": [
-    "sondeo"
-   ],
-   "descripcion_youtube": "sondeo",
-   "etiquetas": [
-    "x"
-   ],
-   "texto_facebook": "x",
-   "texto_tiktok": "x",
-   "miniatura": {
-    "texto": "X"
-   },
-   "titulo_youtube": "sondeo",
-   "segmentos": [
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 24,
-      "dur": 7,
-      "url": "https://x.com/imagendelgolfo_/status/2086260536270811359"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 9,
-      "dur": 7,
-      "url": "https://www.tiktok.com/@milenio/video/7673572249806572820"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 19,
-      "dur": 7,
-      "url": "https://www.tiktok.com/@milenio/video/7673572249806572820"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 29,
-      "dur": 7,
-      "url": "https://www.tiktok.com/@milenio/video/7673572249806572820"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 39,
-      "dur": 7,
-      "url": "https://www.tiktok.com/@milenio/video/7673572249806572820"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 52,
-      "dur": 7,
-      "url": "https://www.tiktok.com/@milenio/video/7673572249806572820"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 14,
-      "dur": 7,
-      "url": "https://x.com/AFP/status/2129765531217518953"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 12,
-      "dur": 7,
-      "url": "https://x.com/elpais_america/status/2129970632540753948"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 9,
-      "dur": 7,
-      "url": "https://x.com/RT_Visual_on_X/status/2129576879115866414"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 4,
-      "dur": 7,
-      "url": "https://x.com/IndiaToday/status/2130845532168090044"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 3,
-      "dur": 7,
-      "url": "https://x.com/AlertaNews24/status/2129704940469649912"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 3,
-      "dur": 7,
-      "url": "https://x.com/ndtv/status/2130635485894893985"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 5,
-      "dur": 7,
-      "url": "https://www.tiktok.com/@dmaxes/video/7345065488432581920"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 20,
-      "dur": 7,
-      "url": "https://www.tiktok.com/@dmaxes/video/7345065488432581920"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 10,
-      "dur": 7,
-      "url": "https://www.facebook.com/natgeotvUS/videos/the-lost-tomb-of-alexander-the-great/2237587889656909/"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 90,
-      "dur": 7,
-      "url": "https://www.facebook.com/natgeotvUS/videos/the-lost-tomb-of-alexander-the-great/2237587889656909/"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 28,
-      "dur": 7,
-      "url": "https://x.com/HomerPavlos/status/2129595811449213239"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 14,
-      "dur": 7,
-      "url": "https://x.com/ElHorizontemx/status/2128900034611585085"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 14,
-      "dur": 7,
-      "url": "https://x.com/dw_espanol/status/2129654460419022935"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 15,
-      "dur": 7,
-      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a005600/a005683/elnino_2026_ssta_cb_1010_1080p60.mp4"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 12,
-      "dur": 7,
-      "url": "https://x.com/geonews_english/status/2132088816978772312"
-     }
-    },
-    {
-     "texto": "Uno dos tres.",
-     "escena": {
-      "tipo": "video",
-      "desde": 10,
-      "dur": 7,
-      "url": "https://www.dvidshub.net/video/520945.m3u8"
-     }
-    }
-   ]
-  },
-  {
    "eid": "fb1f",
    "tipo": "foto",
    "omitir": true,
@@ -2053,6 +1829,452 @@
    "hora_foto": "20:00",
    "titulo_youtube": "Bajaron a buscar su cadáver y les contestó: “Aquí estoy”",
    "texto_foto": "Bajaron a buscar su cadáver… y alguien contestó: “Aquí estoy” 😱\n\nEl 23 de julio de 2026, Erasto Crisanto, pescador de 31 años, entró con su papá a un cenote entre Veracruz y Oaxaca, en México. Le disparó a un robalo con el arpón y lo siguió hacia adentro de la cueva. Cuando se dio la vuelta, ya no encontró la salida.\n\nSe le acabó el aire. Soltó el tanque, siguió a ciegas y llegó a una cámara de aire escondida, a unos 100 metros bajo la superficie. Sin comida, sin luz, solo con agua de la cueva.\n\nLos buzos de la Marina hallaron su arpón, pero la búsqueda se suspendió. Días después entró otro equipo de buzos de cuevas, listo para sacar un cuerpo. El 7 de agosto Erasto escuchó burbujas, vio una luz y oyó una voz: “¿Hay alguien ahí?”.\n\nHabían pasado 15 días. Él los sintió como tres.\n\n¿Tú habrías aguantado 15 días en esa oscuridad? 👇\n#HistoriasReales #México #Supervivencia"
+  },
+  {
+   "eid": "vv2",
+   "tipo": "fb",
+   "encargo": "res1",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "intro": false,
+   "titulo_video": " ",
+   "gancho": 1,
+   "articulo": "sondeo",
+   "fuente": "x",
+   "titulos_opciones": [
+    "x"
+   ],
+   "descripcion_youtube": "x",
+   "etiquetas": [
+    "x"
+   ],
+   "texto_facebook": "x",
+   "titulo_youtube": "x",
+   "miniatura": {
+    "texto": "X"
+   },
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "Hells Bells Sampling Zapote 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 45,
+      "dur": 7,
+      "buscar_video": [
+       "Hells Bells Sampling Zapote 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 90,
+      "dur": 7,
+      "buscar_video": [
+       "Hells Bells Sampling Zapote 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 130,
+      "dur": 7,
+      "buscar_video": [
+       "Hells Bells Sampling Zapote 2017",
+       "cave diving"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 15,
+      "dur": 7,
+      "buscar_video": [
+       "El Niño WMO animated explainer video"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 45,
+      "dur": 7,
+      "buscar_video": [
+       "El Niño WMO animated explainer video"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 75,
+      "dur": 7,
+      "buscar_video": [
+       "El Niño WMO animated explainer video"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 12,
+      "dur": 7,
+      "buscar_video": [
+       "How El Niño Impacts Marine Plant Life"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 40,
+      "dur": 7,
+      "buscar_video": [
+       "How El Niño Impacts Marine Plant Life"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "Hurricane Harvey's Devastating Flooding in La Grange"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "Water flood at Tuapse freight station"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "flooded street rain car",
+       "flash flood"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "sea lion colony",
+       "South American sea lion"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "cyclone satellite Indian Ocean",
+       "tropical cyclone satellite loop"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "storm surge waves",
+       "stormy sea waves coast"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "forest fire aerial",
+       "peat fire Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 4,
+      "dur": 7,
+      "buscar_video": [
+       "heavy rain thunderstorm"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vv3",
+   "tipo": "fb",
+   "encargo": "res1",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "intro": false,
+   "titulo_video": " ",
+   "gancho": 1,
+   "articulo": "sondeo",
+   "fuente": "x",
+   "titulos_opciones": [
+    "x"
+   ],
+   "descripcion_youtube": "x",
+   "etiquetas": [
+    "x"
+   ],
+   "texto_facebook": "x",
+   "titulo_youtube": "x",
+   "miniatura": {
+    "texto": "X"
+   },
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "Chernobyl",
+       "Pripyat drone"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "Crossroads Baker nuclear test",
+       "nuclear test explosion"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "DNA structure rotating",
+       "DNA animation"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "gold casting",
+       "melting gold"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "Earth at night from ISS time-lapse",
+       "ISS timelapse"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "mitosis time lapse",
+       "cell division"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "Sofia Bulgaria tram",
+       "Bulgaria landscape drone"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "dust storm",
+       "sandstorm"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "Nile felucca",
+       "Nile river Egypt"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 4,
+      "dur": 7,
+      "buscar_video": [
+       "Street Vendors of Cairo"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "Piazza San Marco Venice",
+       "Venice Grand Canal"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "archaeological excavation Egypt",
+       "archaeological excavation"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "underwater archaeology shipwreck",
+       "underwater archaeology"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 4,
+      "dur": 7,
+      "buscar_video": [
+       "Colosseum Rome",
+       "Roman Forum"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "desert dunes Sahara",
+       "camel caravan desert"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "Siwa Oasis"
+      ]
+     }
+    },
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 4,
+      "dur": 7,
+      "buscar_video": [
+       "Alexandria Egypt"
+      ]
+     }
+    }
+   ]
   }
  ],
  "radar": [
