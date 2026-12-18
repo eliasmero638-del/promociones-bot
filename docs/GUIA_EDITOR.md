@@ -379,3 +379,10 @@ El dueño vio la prueba del radar viral y le gustaron estos 3 temas. El 16-dic �
 - fb2 18:30 — El "VIRUS MISTERIOSO" que tiene enfermos a muchos en México y EE. UU. (viral en redes, dic-2026): los médicos y la Secretaría de Salud dicen que NO es un virus nuevo, sino adenovirus, VSR y rinovirus a la vez + fallas de las pruebas. Sin asustar, solo lo que dicen los médicos.
 - fb3 21:00 — En Chubut (Argentina) apareció una ballena franca joven muerta el 13-dic en una playa al norte de Comodoro Rivadavia y al día siguiente, cuando llegaron los guardaparques, ya no estaba (la marea, según una bióloga). Y en 2026 ya murieron más de 160 ballenas francas en Golfo Nuevo / Península Valdés, casi todas crías; se sospecha de una bacteria tóxica y marea roja.
 - Si ese día toca LARGO: la historia completa de los archivos OVNI que el Pentágono viene publicando en 2026, con Minot como plato fuerte (solo hechos documentados).
+
+## OJO CON LOS DERECHOS DE AUTOR EN YOUTUBE (18-dic)
+El Short "MURIÓ PUNCH, el mono bebé…" quedó BLOQUEADO en YouTube por un reclamo de derechos de autor (Content ID). Para que no vuelva a pasar:
+- Evita clips de canales de televisión y agencias grandes (CNN, Telemundo, Univision, BBC, Reuters, AP, AFP, NBC, Fox, etc.), de zoológicos/empresas con canal oficial y de documentales comerciales: casi todos tienen Content ID.
+- Prefiere videos de aficionados, redes sociales, archivos públicos/gobierno (NASA, militares, etc.) o Creative Commons.
+- Si no hay otra opción, usa trozos MUY cortos (máx. 4–5 s), dentro del recuadro y con zoom/efecto, nunca a pantalla completa ni con su audio original.
+- Nunca uses el audio original de un clip de noticiero ni música de fondo de otros videos.
