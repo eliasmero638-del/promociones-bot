@@ -333,7 +333,24 @@ TU TRABAJO: subir a TikTok, desde esta computadora, los videos NUEVOS de Ridmer 
 """
 
 
+PAUSA_TK = """
+==================== AVISO PARA CLAUDE DE LA LAPTOP (18-dic, pedido de Ricardo) ====================
+PAUSA EN TIKTOK: la cuenta nueva de TikTok quedó frenada (máx. 2 vistas) por subir ~50 videos en pocos días y en baja calidad.
+- NO subas nada a TikTok hasta el 22-dic.
+- Desde el 22-dic: máximo 2 videos por día, separados por varias horas, SOLO el archivo completo (nunca la copia liviana).
+  Si el navegador no deja subir el completo, no lo subas: anótalo en la bitácora y avísale a Ricardo.
+- No borres los videos que ya están subidos.
+=====================================================================================================
+"""
+
+
 def bucle():
+    try:
+        if 'AVISO PARA CLAUDE DE LA LAPTOP (18-dic' not in (open(BITA).read() if os.path.exists(BITA) else ''):
+            with open(BITA, 'a') as f:
+                f.write(PAUSA_TK)
+    except Exception as ex:
+        log('aviso bitácora', ex)
     try:
         if 'INSTRUCCIONES PARA CLAUDE DE LA LAPTOP (11-dic' not in (open(BITA).read() if os.path.exists(BITA) else ''):
             with open(BITA, 'a') as f:
