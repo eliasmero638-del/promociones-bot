@@ -3044,6 +3044,296 @@
      }
     }
    ]
+  },
+  {
+   "eid": "cl4",
+   "tipo": "fb",
+   "omitir_banco": true,
+   "articulo": "SOLO FOTOS para el editor del 2026-12-18 (no armar ni publicar)",
+   "titulo_video": " ",
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Punch_the_Monkey_Ichikawa_City_Zoo_2026.png",
+      "buscar": [
+       "Punch-kun"
+      ]
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Punch_the_Monkey_Ichikawa_City_Zoo_2026_2.png",
+      "buscar": [
+       "Punch-kun"
+      ]
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Punch_the_Monkey_Ichikawa_City_Zoo_2026_3.png",
+      "buscar": [
+       "Punch-kun"
+      ]
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Punch_the_Monkey_Ichikawa_City_Zoo_2026_4.png",
+      "buscar": [
+       "Punch-kun"
+      ]
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Punch_the_Monkey_Ichikawa_City_Zoo_2026_5.png",
+      "buscar": [
+       "Punch-kun"
+      ]
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Punch_the_Monkey_Ichikawa_City_Zoo_2026_6.png",
+      "buscar": [
+       "Punch-kun"
+      ]
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Punch_the_Monkey_Ichikawa_City_Zoo_2026_8.png",
+      "buscar": [
+       "Punch-kun"
+      ]
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Punch_the_Monkey_Ichikawa_City_Zoo_2026_9.png",
+      "buscar": [
+       "Punch-kun"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "cl5",
+   "tipo": "fb",
+   "omitir_banco": true,
+   "articulo": "SOLO FOTOS para el editor del 2026-12-18 (no armar ni publicar)",
+   "titulo_video": " ",
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raoni---portrait.jpg",
+      "buscar": [
+       "Raoni Metuktire"
+      ]
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raoni.jpg",
+      "buscar": [
+       "Raoni Metuktire"
+      ]
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cacique_Raoni_(2013).jpg",
+      "buscar": [
+       "Raoni Metuktire"
+      ]
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raoni_and_singer_Sting.jpg",
+      "buscar": [
+       "Raoni Metuktire"
+      ]
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Le_cacique_Raoni_Metuktire_et_son_neveu_Megaron_Txucarram%C3%A3e_pendant_le_S.O.S._Amaz%C3%B4nia_Tour.jpg",
+      "buscar": [
+       "Raoni Metuktire"
+      ]
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Raoni_Metuktire_e_Kahn%C3%B5c_Kayap%C3%B3_em_frente_ao_congresso_1988.jpg",
+      "buscar": [
+       "Raoni Metuktire"
+      ]
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/L%C3%ADderes_ind%C3%ADgenas.jpg",
+      "buscar": [
+       "Raoni Metuktire"
+      ]
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Belo Monte Dam"
+      ]
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Xingu Indigenous Park"
+      ]
+     }
+    },
+    {
+     "texto": "Diez.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Kayapo village"
+      ]
+     }
+    },
+    {
+     "texto": "Once.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Amazon deforestation aerial"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "cl6",
+   "tipo": "fb",
+   "omitir_banco": true,
+   "articulo": "SOLO FOTOS para el editor del 2026-12-18 (no armar ni publicar)",
+   "titulo_video": " ",
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Enfrentamiento_de_un_Sukhoi_SU-22_con_un_Ovni_en_Arequipa.jpg",
+      "buscar": [
+       "Sukhoi Su-22"
+      ]
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SU-22_Fitter.JPG",
+      "buscar": [
+       "Sukhoi Su-22"
+      ]
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sukhoi Su-22 in Peruvian service"
+      ]
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Arequipa Misti volcano"
+      ]
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "La Joya Arequipa"
+      ]
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sukhoi Su-22 cockpit"
+      ]
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Fuerza Aérea del Perú Su-22"
+      ]
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Arequipa desert"
+      ]
+     }
+    }
+   ]
   }
  ]
 }
