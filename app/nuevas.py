@@ -249,14 +249,20 @@ def ciclo():
         cupo = _cupo(e, red, hay_largo)
         # se reparten en los turnos: con cupo 2 → turnos 1 y 3, etc.
         permitidos = min(cupo, -(-turno * cupo // len(HORAS)))
-        if n_hoy >= permitidos or e['hoy'].get(red + '_falla', 0) >= 10:
+        fresco = []
+        if red == 'ig':      # 18-dic: lo que salió HOY en Ridmer TV va a Instagram enseguida (las noticias caducan)
+            hoy_ = 'nuevo_' + time.strftime('%Y%m%d')
+            fresco = [v for v in _cola_ig() if v['clave'].startswith(hoy_) and v['clave'] not in hechos
+                      and e.setdefault('fallos', {}).setdefault('ig', {}).get(v['clave'], 0) < 2]
+        if (n_hoy >= permitidos and not fresco) or e['hoy'].get(red + '_falla', 0) >= 10:
             continue
         if red == 'yt_largo':
             lista = _largos_yt()
         elif red == 'yt_short':
             lista = _shorts_yt()
         elif red == 'ig':
-            lista = _cola_ig() + fbv                  # 11-dic: primero los videos NUEVOS de Ridmer TV, después la resubida
+            cola = _cola_ig()
+            lista = fresco + [v for v in cola if v not in fresco] + fbv   # hoy primero, luego banco/nuevos, luego resubida
         else:
             lista = fbv
         import respaldo as R
@@ -300,8 +306,12 @@ def conteo_txt():
         fbv = _videos_fb(); sh = _shorts_yt(); lg = _largos_yt()
         import respaldo as R
         crudo = len(glob.glob(os.path.join(D, 'fb', '*.mp4')))
+        e = _leer(); h = e.get('hechos', {}).get('ig', {}); m = e.get('fallos', {}).get('ig', {})
+        cola = _cola_ig()
+        pc = len([v for v in cola if v['clave'] not in h and m.get(v['clave'], 0) < 2])
+        pr = len([v for v in fbv if v['clave'] not in h and m.get(v['clave'], 0) < 2])
         return (f"Facebook/Instagram/TikTok {len(fbv)} (de {crudo} bajados, {len(R.no_3d())} automáticos sin 3D fuera) · YouTube Shorts {len(sh)} · "
-                f"YouTube largos {len(lg)}")
+                f"YouTube largos {len(lg)} · INSTAGRAM: publicados {len(h)}, faltan {pc} nuevos/banco + {pr} de la resubida (antes de quitar repetidos)")
     except Exception as ex:
         return 'error ' + str(ex)[:80]
 
