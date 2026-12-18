@@ -2559,6 +2559,491 @@
     }
    ],
    "encargo": "b5"
+  },
+  {
+   "eid": "cl1",
+   "tipo": "fb",
+   "omitir_banco": true,
+   "articulo": "SOLO CLIPS de video para el editor del 2026-12-18 (no armar ni publicar)",
+   "titulo_video": " ",
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque baby"
+      ],
+      "url": "https://www.tiktok.com/@abc.es/video/7607424575298686230"
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "desde": 14,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque"
+      ],
+      "url": "https://www.tiktok.com/@abc.es/video/7607424575298686230"
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "desde": 4,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque baby"
+      ],
+      "url": "https://www.tiktok.com/@larepublica.pe/video/7608603015737511189"
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "desde": 15,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaques"
+      ],
+      "url": "https://www.tiktok.com/@larepublica.pe/video/7608603015737511189"
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaques"
+      ],
+      "url": "https://www.tiktok.com/@straitstimes/video/7608815157590068500"
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque"
+      ],
+      "url": "https://www.tiktok.com/@straitstimes/video/7608815157590068500"
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "desde": 1,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaques"
+      ],
+      "url": "https://x.com/ABC7Chicago/status/2024899400296804669"
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaques grooming"
+      ],
+      "url": "https://x.com/FoxNews/status/2025637895437000902"
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque"
+      ],
+      "url": "https://x.com/nexta_tv/status/2121098227579490525"
+     }
+    },
+    {
+     "texto": "Diez.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaques"
+      ],
+      "url": "https://x.com/nexta_tv/status/2024735771044040934"
+     }
+    },
+    {
+     "texto": "Once.",
+     "escena": {
+      "tipo": "video",
+      "desde": 1,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque"
+      ],
+      "url": "https://x.com/visegrad24/status/2131474754318241833"
+     }
+    },
+    {
+     "texto": "Doce.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque"
+      ],
+      "url": "https://x.com/Reuters/status/2131448943061950660"
+     }
+    },
+    {
+     "texto": "Trece.",
+     "escena": {
+      "tipo": "video",
+      "desde": 12,
+      "dur": 7,
+      "buscar_video": [
+       "zoo"
+      ],
+      "url": "https://x.com/Reuters/status/2131448943061950660"
+     }
+    },
+    {
+     "texto": "Catorce.",
+     "escena": {
+      "tipo": "video",
+      "desde": 1,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque"
+      ],
+      "url": "https://x.com/RT_com/status/2131435015770681819"
+     }
+    },
+    {
+     "texto": "Quince.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque baby"
+      ],
+      "url": "https://www.tiktok.com/@dailymail/video/7608901721191959822"
+     }
+    }
+   ]
+  },
+  {
+   "eid": "cl2",
+   "tipo": "fb",
+   "omitir_banco": true,
+   "articulo": "SOLO CLIPS de video para el editor del 2026-12-18 (no armar ni publicar)",
+   "titulo_video": " ",
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Raoni"
+      ],
+      "url": "https://www.tiktok.com/@metropolesoficial/video/7573013017324031239"
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "Kayapo"
+      ],
+      "url": "https://www.tiktok.com/@metropolesoficial/video/7573013017324031239"
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Raoni"
+      ],
+      "url": "https://x.com/RT_com/status/2132542449407107214"
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "desde": 12,
+      "dur": 7,
+      "buscar_video": [
+       "Kayapo"
+      ],
+      "url": "https://x.com/RT_com/status/2132542449407107214"
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Raoni"
+      ]
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Kayapo"
+      ]
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Amazon rainforest aerial"
+      ]
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Amazon deforestation"
+      ]
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Xingu"
+      ]
+     }
+    },
+    {
+     "texto": "Diez.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Amazon river"
+      ]
+     }
+    },
+    {
+     "texto": "Once.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Belo Monte"
+      ]
+     }
+    },
+    {
+     "texto": "Doce.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Brasilia Planalto"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "cl3",
+   "tipo": "fb",
+   "omitir_banco": true,
+   "articulo": "SOLO CLIPS de video para el editor del 2026-12-18 (no armar ni publicar)",
+   "titulo_video": " ",
+   "gancho": 1,
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "Arequipa"
+      ],
+      "url": "https://x.com/noticias_tvperu/status/1904223394733625589"
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "desde": 15,
+      "dur": 7,
+      "buscar_video": [
+       "fighter jet"
+      ],
+      "url": "https://x.com/noticias_tvperu/status/1904223394733625589"
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "Sukhoi Su-22"
+      ],
+      "url": "https://x.com/noticias_tvperu/status/1904223394733625589"
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "desde": 45,
+      "dur": 7,
+      "buscar_video": [
+       "fighter jet"
+      ],
+      "url": "https://x.com/noticias_tvperu/status/1904223394733625589"
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "desde": 60,
+      "dur": 7,
+      "buscar_video": [
+       "pilot"
+      ],
+      "url": "https://www.facebook.com/chileovni/videos/conferencia-%C3%B3scar-santa-mar%C3%ADa-comandante-peruano-que-dispar%C3%B3-a-un-ovni-en-arequi/516488352229650/"
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "desde": 300,
+      "dur": 7,
+      "buscar_video": [
+       "sky"
+      ],
+      "url": "https://www.facebook.com/chileovni/videos/conferencia-%C3%B3scar-santa-mar%C3%ADa-comandante-peruano-que-dispar%C3%B3-a-un-ovni-en-arequi/516488352229650/"
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "desde": 600,
+      "dur": 7,
+      "buscar_video": [
+       "sky"
+      ],
+      "url": "https://www.facebook.com/chileovni/videos/conferencia-%C3%B3scar-santa-mar%C3%ADa-comandante-peruano-que-dispar%C3%B3-a-un-ovni-en-arequi/516488352229650/"
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Sukhoi Su-22"
+      ]
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Su-22 takeoff"
+      ]
+     }
+    },
+    {
+     "texto": "Diez.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "fighter jet takeoff"
+      ]
+     }
+    },
+    {
+     "texto": "Once.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "clouds timelapse"
+      ]
+     }
+    },
+    {
+     "texto": "Doce.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Arequipa Misti"
+      ]
+     }
+    }
+   ]
   }
  ]
 }
