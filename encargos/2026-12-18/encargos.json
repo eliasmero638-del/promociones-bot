@@ -144,6 +144,63 @@
     }
    ],
    "hoja": "res1/hoja.jpg"
+  },
+  {
+   "eid": "urg1",
+   "tipo": "fb",
+   "titulo": "Terremoto de magnitud 7.2 sacude Japón y Rusia, con amenaza de tsunami",
+   "titulo_sugerido": "Terremoto de magnitud 7.2 sacude Japón y Rusia, con amenaza de tsunami",
+   "fuente": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xWGhKSC1ocDMzMFJwWkVPZ2lITjZwNzVGd0szSlo4YXpLQVpkUG5fb0xSOVNIaHFzRmlxbjlLY2pXVUJmU3g2NmFhUjJSVlJoSWd1NWFZU2s3Y0UwNXo4MWFJeEJrVGRNMzh6NXVJSFJpVE50WnF5SVhDSkt2cjg?oc=5",
+   "texto": "- Un terremoto de magnitud 7,2 sacude el norte de Japón - HolaNews (HolaNews, Fri, 18 Dec 2026 13:47:03 GMT):  Un terremoto de magnitud 7,2 sacude el norte de Japón    HolaNews \n- Alerta en Rusia: terremoto de magnitud 7,1 sacudió las islas Kuriles - Minuto60 (Minuto60, Fri, 18 Dec 2026 13:18:45 GMT):  Alerta en Rusia: terremoto de magnitud 7,1 sacudió las islas Kuriles    Minuto60 \n- 🔴🔵🚨 #URGENTE | Un terremoto de magnitud superior a 7 azotó la costa de Rusia y Japón, este viernes 18 de diciembre. El evento sísmico tuvo una profundidad de 40 km y fue percibido en más de 100 municipios aledaños.\n\n🌐Más información en: https://www.exitosanoticias.pe - Facebook (Facebook, Fri, 18 Dec 2026 13:38:23 GMT):  🔴🔵🚨 #URGENTE | Un terremoto de magnitud superior a 7 azotó la costa de Rusia y Japón, este viernes 18 de diciembre. El evento sísmico tuvo una profundidad de 40 km y fue percibido en más de 100 municipios aledaños.\n\n🌐Más información en: https://www.exitosanoticias.pe    Facebook \n- Fuerte terremoto de magnitud 7,1 sacude las costas del extremo oriental de Rusia - AlbertoNews (AlbertoNews, Fri, 18 Dec 2026 13:44:25 GMT):  Fuerte terremoto de magnitud 7,1 sacude las costas del extremo oriental de Rusia    AlbertoNews \n- Terremoto de 7,2 grados en Japón: el epicentro fue frente a las costas de Hokkaido - Infobae (Infobae, Fri, 18 Dec 2026 13:40:00 GMT):  Terremoto de 7,2 grados en Japón: el epicentro fue frente a las costas de Hokkaido    Infobae \n- Terremoto de magnitud 7.1 sacude las islas Kuriles; Japón descarta peligro de tsunami - Sociedad Noticias (Sociedad Noticias, Fri, 18 Dec 2026 13:35:15 GMT):  Terremoto de magnitud 7.1 sacude las islas Kuriles; Japón descarta peligro de tsunami    Sociedad Noticias \n- Potente terremoto de 7.2 grados sacude a Japón. Se activa el monitoreo de alarma en la zona - Revista Semana (Revista Semana, Fri, 18 Dec 2026 13:31:41 GMT):  Potente terremoto de 7.2 grados sacude a Japón. Se activa el monitoreo de alarma en la zona    Revista Semana \n- Japón: fuerte terremoto de 7,2 se registra frente a Hokkaido - El Comercio Perú (El Comercio Perú, Fri, 18 Dec 2026 13:19:00 GMT):  Japón: fuerte terremoto de 7,2 se registra frente a Hokkaido    El Comercio Perú \n- Terremoto en Rusia: El Salvador sin amenaza de tsunami - elsalvador.com (elsalvador.com, Fri, 18 Dec 2026 13:43:42 GMT):  Terremoto en Rusia: El Salvador sin amenaza de tsunami    elsalvador.com \n- Magnitude 7.1 earthquake strikes Russia's Shikotan region, USGS says - Reuters (Reuters, Fri, 18 Dec 2026 13:38:16 GMT):  Magnitude 7.1 earthquake strikes Russia's Shikotan region, USGS says    Reuters \n- Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire - FOX Weather (FOX Weather, Fri, 18 Dec 2026 13:28:00 GMT):  Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire    FOX Weather \n- Japan's Hokkaido region under tsunami threat after earthquake strikes off coast - The Jerusalem Post (The Jerusalem Post, Fri, 18 Dec 2026 13:29:26 GMT):  Japan's Hokkaido region under tsunami threat after earthquake strikes off coast    The Jerusalem Post \n- Earthquake alert (automated) - Japan Wire by Kyodo News (Japan Wire by Kyodo News, Fri, 18 Dec 2026 13:10:10 GMT):  Earthquake alert (automated)    Japan Wire by Kyodo News \n- Major magnitude 7.1 earthquake strikes off the coast of Japan - FOX Weather (FOX Weather, Fri, 18 Dec 2026 13:29:08 GMT):  Major magnitude 7.1 earthquake strikes off the coast of Japan    FOX Weather \n- Magnitude 7.2 earthquake strikes off Japan's Hokkaido, near Russian island - Türkiye Today (Türkiye Today, Fri, 18 Dec 2026 13:27:34 GMT):  Magnitude 7.2 earthquake strikes off Japan's Hokkaido, near Russian island    Türkiye Today ",
+   "candidatos": [],
+   "hoja": "urg1/hoja.jpg",
+   "urgente": true,
+   "creado": 1797601700.8076813,
+   "resumen": "Un sismo de magnitud 7.2 se registró frente a Hokkaido, Japón, y otro de 7.1 sacudió las islas Kuriles en Rusia; se reportó amenaza de tsunami, se sintió en varias regiones y fue cubierto por numerosos medios en América Latina y EE. UU."
+  },
+  {
+   "eid": "urg2",
+   "tipo": "fb",
+   "titulo": "Terremoto de magnitud 7.1‑7.2 sacude Japón (Hokkaido y costa norte) y genera alerta de tsunami",
+   "titulo_sugerido": "Terremoto de magnitud 7.1‑7.2 sacude Japón (Hokkaido y costa norte) y genera alerta de tsunami",
+   "fuente": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcUxSYzBoQk1DSUlfdzl5WUlRTGEyM1ZfQ3ZaZ3BKd3hiZ19YX0V2ekpXQ0lHSGJtLUFObW45ZVY3REFsU3BvVXBfNXFNTFlaSEVkUGtldU8zZjYxMHEzbnVEREl2LTBQSG81YjZ3MEEzcTNMZTRYcklQWGZZUV9WR2V5cFFIRHE4dFZQYV9ncV90MUhLZ2FBZjQzT0xER1NJeXVkUkM2RzROZkJtNnROTEtGOA?oc=5",
+   "texto": "- Un terremoto en Japón de 7. 2 preliminar sacude la costa este de Hokkaido - Univision (Univision, Fri, 18 Dec 2026 13:48:47 GMT):  Un terremoto en Japón de 7. 2 preliminar sacude la costa este de Hokkaido    Univision \n- Terremoto de 7,1 sacude Japón: así se vivió el movimiento en Hokkaido y Tokio - Minuto60 (Minuto60, Fri, 18 Dec 2026 13:51:23 GMT):  Terremoto de 7,1 sacude Japón: así se vivió el movimiento en Hokkaido y Tokio    Minuto60 \n- Un terremoto de magnitud 7,2 sacude el norte de Japón - EFE - Agencia de noticias (EFE - Agencia de noticias, Fri, 18 Dec 2026 13:51:30 GMT):  Un terremoto de magnitud 7,2 sacude el norte de Japón    EFE - Agencia de noticias \n- Terremoto de 7,2 grados en Japón: el epicentro fue frente a las costas de Hokkaido - Infobae (Infobae, Fri, 18 Dec 2026 13:40:00 GMT):  Terremoto de 7,2 grados en Japón: el epicentro fue frente a las costas de Hokkaido    Infobae \n- Terremoto en Japón: un sísmo de 7,2 sacude el país y activa la alerta de tsunami - OkDiario (OkDiario, Fri, 18 Dec 2026 13:54:41 GMT):  Terremoto en Japón: un sísmo de 7,2 sacude el país y activa la alerta de tsunami    OkDiario \n- Potente terremoto de 7.2 grados sacude a Japón. Se activa el monitoreo de alarma en la zona - Revista Semana (Revista Semana, Fri, 18 Dec 2026 13:31:41 GMT):  Potente terremoto de 7.2 grados sacude a Japón. Se activa el monitoreo de alarma en la zona    Revista Semana \n- Un terremoto de magnitud 7.2 sacude la costa norte de Japón - Periódico Zócalo (Periódico Zócalo, Fri, 18 Dec 2026 14:00:58 GMT):  Un terremoto de magnitud 7.2 sacude la costa norte de Japón    Periódico Zócalo \n- Sacude sismo de 7.2 área frente a costa de Japón - Reforma (Reforma, Fri, 18 Dec 2026 13:53:59 GMT):  Sacude sismo de 7.2 área frente a costa de Japón    Reforma \n- Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire - FOX Weather (FOX Weather, Fri, 18 Dec 2026 13:28:00 GMT):  Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire    FOX Weather \n- Japan's Hokkaido region under tsunami threat after earthquake strikes off coast - The Jerusalem Post (The Jerusalem Post, Fri, 18 Dec 2026 13:29:26 GMT):  Japan's Hokkaido region under tsunami threat after earthquake strikes off coast    The Jerusalem Post \n- Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued - USA Today (USA Today, Fri, 18 Dec 2026 13:56:00 GMT):  Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued    USA Today \n- Powerful earthquake strikes off Japan and Russia, prompting conflicting tsunami alerts - Ynetnews (Ynetnews, Fri, 18 Dec 2026 13:47:29 GMT):  Powerful earthquake strikes off Japan and Russia, prompting conflicting tsunami alerts    Ynetnews \n- Earthquake alert (automated) - Japan Wire by Kyodo News (Japan Wire by Kyodo News, Fri, 18 Dec 2026 13:10:10 GMT):  Earthquake alert (automated)    Japan Wire by Kyodo News \n- Major magnitude 7.1 earthquake strikes off the coast of Japan - FOX Weather (FOX Weather, Fri, 18 Dec 2026 13:29:08 GMT):  Major magnitude 7.1 earthquake strikes off the coast of Japan    FOX Weather ",
+   "candidatos": [
+    {
+     "n": 1,
+     "desc": "Dianmu 2004-06-20 0225Z.jpg",
+     "q": "Hokkaido coast damage"
+    },
+    {
+     "n": 2,
+     "desc": "Japan fires in Ofunato now tmo 20250301.jpg",
+     "q": "Hokkaido coast damage"
+    },
+    {
+     "n": 3,
+     "desc": "Japan fires in Ofunato now tmo 20250301 lrg.jpg",
+     "q": "Hokkaido coast damage"
+    },
+    {
+     "n": 4,
+     "desc": "Okinawa Japan Tsunami-Warning-Sign-01.jpg",
+     "q": "Tsunami warning sign Japan"
+    },
+    {
+     "n": 5,
+     "desc": "Okinawa Japan Tsunami-Warning-Sign-02.jpg",
+     "q": "Tsunami warning sign Japan"
+    },
+    {
+     "n": 6,
+     "desc": "A tsunami warning sign in Kamakura, Japan.jpg",
+     "q": "Tsunami warning sign Japan"
+    }
+   ],
+   "hoja": "urg2/hoja.jpg",
+   "urgente": true,
+   "creado": 1797602925.7395358,
+   "resumen": "Un sismo de entre 7.1 y 7.2 de magnitud golpeó la costa norte de Japón, especialmente la región de Hokkaido, provocando temblores percibidos en Rusia y activando alertas de tsunami; múltiples medios de América Latina y EE. UU. cubren el hecho."
   }
  ],
  "creado": 1797577260.4181497
