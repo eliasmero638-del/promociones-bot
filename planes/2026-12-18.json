@@ -1,0 +1,995 @@
+{
+ "fecha": "2026-12-18",
+ "modo": "claude",
+ "radar": [
+  {
+   "tema": "Murió Punch, el mono bebé del peluche de IKEA (Ichikawa, Japón)",
+   "porque": "murió el 11-dic; fue el animal más viral de 2026 (peluche agotado en el mundo); notas en AP, NHK, Hola, Infobae, El Tiempo, Ámbito, Bloomberg Línea",
+   "paises": "Japón, EE. UU., Reino Unido, Argentina, Colombia, México, Tailandia, Emiratos",
+   "palabras": "murió punch, punch el mono, mono del peluche, punch monkey",
+   "elegido": "fb1"
+  },
+  {
+   "tema": "Murió el cacique Raoni Metuktire a los 94 años",
+   "porque": "murió el 14-dic; homenajes de Lula, Sting y Macron; 3 días de luto en Brasil",
+   "paises": "Brasil, Francia, EE. UU., Argentina, Ecuador, Costa Rica, Polonia, Corea, Portugal",
+   "palabras": "murió raoni, cacique raoni, raoni sting, raoni metuktire",
+   "elegido": "fb2"
+  },
+  {
+   "tema": "Incidente ovni de La Joya, Arequipa (1980)",
+   "porque": "encargo del sistema; ovnis + cazas es de lo que mejor funciona en la página (1.000+ vistas) y en México hay ola de videos de ovnis esta semana (Popocatépetl, Puebla, Toluca)",
+   "paises": "Perú, México, Serbia (nota reciente), EE. UU.",
+   "palabras": "piloto peruano disparó a un ovni, ovni la joya arequipa, oscar santa maría ovni",
+   "elegido": "fb3"
+  },
+  {
+   "tema": "Explosión en mina de carbón en India: 50 atrapados, gas tóxico",
+   "porque": "13–16 dic, Al Jazeera, ABC, 18 muertos; rescate frenado por monóxido",
+   "paises": "India, Australia, Qatar, Reino Unido",
+   "palabras": "mineros atrapados india"
+  },
+  {
+   "tema": "Ovnis captados en México (Popocatépetl, Puebla, Toluca)",
+   "porque": "varios videos virales 4–15 dic en Heraldo y TV Azteca",
+   "paises": "México",
+   "palabras": "ovni popocatépetl, ovni puebla video"
+  },
+  {
+   "tema": "Choque de colas de dos aviones en el aeropuerto JFK",
+   "porque": "15-dic, 8 medios; 3 heridos leves",
+   "paises": "EE. UU. y otros",
+   "palabras": "choque aviones jfk"
+  },
+  {
+   "tema": "Microbio del Ártico que come como animal y hace fotosíntesis",
+   "porque": "ScienceDaily 16-dic",
+   "paises": "EE. UU., Europa",
+   "palabras": "microbio ártico"
+  },
+  {
+   "tema": "Lluvia de estrellas Gemínidas 2026",
+   "porque": "pico del fin de semana pasado, fotos virales",
+   "paises": "mundial",
+   "palabras": "gemínidas 2026, lluvia de estrellas"
+  },
+  {
+   "tema": "Kenia: 5 muertos por comer carne de hipopótamo con ántrax",
+   "porque": "16-dic, 6 medios",
+   "paises": "Kenia, Reino Unido, EE. UU.",
+   "palabras": "ántrax hipopótamo kenia"
+  },
+  {
+   "tema": "Avengers: Doomsday y tráiler de Narnia con Meryl Streep",
+   "porque": "lo más visto en redes 16-dic (cine; no es historia real)",
+   "paises": "EE. UU., Reino Unido, mundial",
+   "palabras": "avengers doomsday"
+  }
+ ],
+ "videos": [
+  {
+   "eid": "fb1",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "musica": "triste",
+   "tipo": "fb",
+   "intro": false,
+   "titulo_video": " ",
+   "gancho": 1,
+   "articulo": "Punch (mono)",
+   "fuente": "https://en.wikipedia.org/wiki/Punch_(monkey)",
+   "titulos_opciones": [
+    "MURIÓ PUNCH, el mono bebé que abrazaba un PELUCHE 😢",
+    "Su mamá lo abandonó… y un PELUCHE lo salvó. Hoy el mundo llora a Punch",
+    "Punch, el mono del peluche de IKEA: así fueron sus últimos días",
+    "¿De qué murió Punch, el mono más famoso del mundo?",
+    "El mono que AGOTÓ los peluches de IKEA en todo el planeta… murió con 16 meses",
+    "Lo enterraron junto a lo único que nunca soltó 😢 La historia de Punch",
+    "Punch the monkey: la historia completa del mono que hizo llorar al mundo"
+   ],
+   "descripcion_youtube": "Punch, el macaco del zoológico de Ichikawa (Japón) que el mundo entero vio abrazado a un orangután de peluche, murió el 11 de diciembre de 2026 con 16 meses. Te cuento su historia completa: el abandono de su madre, el peluche, su lucha por ser aceptado y sus últimos días.\n\nLas escenas 3D son recreaciones. Fuentes: AP, EFE, Kyodo, El Tiempo, IBTimes, Bloomberg Línea.\n#punch #mono #animales #japon #ridmer",
+   "etiquetas": [
+    "murió punch",
+    "punch el mono",
+    "mono del peluche",
+    "punch monkey",
+    "zoológico de ichikawa",
+    "peluche ikea",
+    "animales",
+    "Ridmer"
+   ],
+   "texto_facebook": "Su mamá lo abandonó al nacer y un peluche lo salvó… El mono que enterneció al mundo murió con 16 meses 😢 #Punch #Animales #HistoriasReales",
+   "texto_tiktok": "MURIÓ PUNCH, el mono bebé que abrazaba un PELUCHE 😢 Su mamá lo abandonó al nacer… y el mundo entero lo vio crecer. Así fueron sus últimos días. #punch #punchthemonkey #mono #animales #japon #ripPunch",
+   "miniatura": {
+    "texto": "ADIÓS PUNCH"
+   },
+   "titulo_youtube": "MURIÓ PUNCH, el mono bebé que abrazaba un PELUCHE 😢",
+   "segmentos": [
+    {
+     "texto": "El mono bebé que el mundo entero vio abrazado a un peluche… acaba de morir.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Japanese macaque baby"
+      ]
+     }
+    },
+    {
+     "texto": "Se llamaba Punch. Y su historia hizo llorar a millones de personas en todo el planeta.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=YL5a6-0PCoM",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque baby"
+      ],
+      "buscar": [
+       "Japanese macaque baby"
+      ]
+     }
+    },
+    {
+     "texto": "Nació el veintiséis de julio de dos mil veinticinco, en un zoológico de Ichikawa, muy cerca de Tokio.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=t5O6MHYu9mU",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque"
+      ],
+      "buscar": [
+       "Japanese macaque"
+      ]
+     }
+    },
+    {
+     "texto": "Y ese mismo día pasó algo terrible: su madre lo abandonó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Japanese macaque mother"
+      ]
+     }
+    },
+    {
+     "texto": "Un macaco recién nacido pasa el día colgado de su mamá. Así fortalece las manos y aprende a agarrarse para sobrevivir.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Macaca fuscata mother baby"
+      ]
+     }
+    },
+    {
+     "texto": "Pero Punch no tenía de quién agarrarse.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PiaeGUvZQss",
+      "desde": 8,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque baby"
+      ],
+      "buscar": [
+       "Japanese macaque baby"
+      ]
+     }
+    },
+    {
+     "texto": "Dos cuidadores lo criaron con biberón. Y le dieron algo para abrazar: un orangután de peluche.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "orangutan plush toy"
+      ]
+     }
+    },
+    {
+     "texto": "Punch no lo soltó nunca. Dormía con él, comía con él, y lo arrastraba a todas partes, aunque era casi de su tamaño.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=YL5a6-0PCoM",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque baby"
+      ],
+      "buscar": [
+       "Japanese macaque baby"
+      ]
+     }
+    },
+    {
+     "texto": "En enero, lo llevaron a la Montaña de los Monos, con unos sesenta macacos adultos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=iYcDumNEhQg",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaques group"
+      ],
+      "buscar": [
+       "Japanese macaques group"
+      ]
+     }
+    },
+    {
+     "texto": "No fue fácil. En un video, un mono grande lo empuja y lo arrastra. Y Punch corre a refugiarse en su peluche.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PiaeGUvZQss",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaques"
+      ],
+      "buscar": [
+       "Japanese macaques"
+      ]
+     }
+    },
+    {
+     "texto": "El cinco de febrero, el zoológico contó su historia en internet. Y en una sola noche, se volvió viral en todo el mundo. Los videos de Punch con su peluche dieron la vuelta al planeta.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=rkPheP1Di60",
+      "desde": 8,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque baby"
+      ],
+      "buscar": [
+       "Japanese macaque baby"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta la cantante Lisa, de Blackpink, fue a visitarlo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lisa Blackpink"
+      ]
+     }
+    },
+    {
+     "texto": "Llegaron decenas de miles de visitantes, casi la mitad desde otros países.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ichikawa zoo"
+      ]
+     }
+    },
+    {
+     "texto": "El peluche, un orangután de IKEA, se agotó en casi todas las tiendas. Y en internet lo revendían por cientos de dólares.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "IKEA store"
+      ]
+     }
+    },
+    {
+     "texto": "Poco a poco, Punch cambió. Empezó a jugar con los otros monos, a comer sin ayuda, y a soltar el peluche cada vez más.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=iYcDumNEhQg",
+      "desde": 25,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaques playing"
+      ],
+      "buscar": [
+       "Japanese macaques playing"
+      ]
+     }
+    },
+    {
+     "texto": "En su primer cumpleaños recibió unas dos mil quinientas tarjetas, de Japón y de todo el mundo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=dHEMuEjaLpQ",
+      "desde": 15,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque"
+      ],
+      "buscar": [
+       "Japanese macaque"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el nueve de diciembre, amaneció decaído y sin hambre. Lo separaron del grupo y lo llevaron al hospital del zoológico.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "veterinary hospital"
+      ]
+     }
+    },
+    {
+     "texto": "Los veterinarios sospecharon de una infección intestinal rara, causada por un parásito. Le pusieron suero dos veces.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "veterinarian"
+      ]
+     }
+    },
+    {
+     "texto": "El viernes once, al mediodía, su corazón empezó a fallar. Le hicieron masaje cardíaco y le dieron medicinas. No reaccionó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "veterinary clinic"
+      ]
+     }
+    },
+    {
+     "texto": "Punch murió con apenas dieciséis meses de edad.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=t5O6MHYu9mU",
+      "desde": 25,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque baby"
+      ],
+      "buscar": [
+       "Japanese macaque baby"
+      ]
+     }
+    },
+    {
+     "texto": "El alcalde de Ichikawa lo anunció en un video: los veterinarios hicieron todo lo que pudieron.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ichikawa city hall"
+      ]
+     }
+    },
+    {
+     "texto": "Y a su lado pusieron lo único que nunca soltó: su orangután de peluche.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=rkPheP1Di60",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "orangutan plush"
+      ],
+      "buscar": [
+       "orangutan plush"
+      ]
+     }
+    },
+    {
+     "texto": "La causa exacta todavía se investiga. Y frente al zoológico, sus fans se reunieron para despedirlo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=GEtIdIGtMV8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "zoo visitors"
+      ],
+      "buscar": [
+       "zoo visitors"
+      ]
+     }
+    },
+    {
+     "texto": "Punch nos enseñó que hasta el más pequeño necesita algo a qué aferrarse. Comparte su historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=YL5a6-0PCoM",
+      "desde": 40,
+      "dur": 7,
+      "buscar_video": [
+       "Japanese macaque baby"
+      ],
+      "buscar": [
+       "Japanese macaque baby"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2",
+   "hora_fb": "18:30",
+   "hora_short": "18:30",
+   "musica": "epico",
+   "tipo": "fb",
+   "intro": false,
+   "titulo_video": " ",
+   "gancho": 1,
+   "articulo": "Raoni Metuktire",
+   "fuente": "https://en.wikipedia.org/wiki/Raoni_Metuktire",
+   "titulos_opciones": [
+    "MURIÓ RAONI, el cacique que se fue de gira con STING para salvar la Amazonía",
+    "El anciano del DISCO EN EL LABIO acaba de morir: esta es su historia",
+    "¿Quién era Raoni? El guerrero que hizo temblar a presidentes",
+    "Raoni Metuktire: de no conocer al hombre blanco… a reunirse con el PAPA",
+    "Murió el cacique Raoni a los 94 años: lo que no te contaron",
+    "Recorrió 17 PAÍSES con Sting… y el mundo descubrió la Amazonía",
+    "Lo nominaron al NOBEL, un presidente lo atacó en la ONU… adiós a Raoni"
+   ],
+   "descripcion_youtube": "El cacique Raoni Metuktire, líder del pueblo kayapó y símbolo mundial de la defensa de la Amazonía, murió el 14 de diciembre de 2026 a los 94 años. Su gira con Sting, el documental narrado por Marlon Brando, su lucha contra Belo Monte y sus últimos días.\n\nLas escenas 3D son recreaciones. Fuentes: AP, AFP, Univision, El Universo, National Geographic Brasil.\n#raoni #amazonia #brasil #historia #ridmer",
+   "etiquetas": [
+    "murió raoni",
+    "cacique raoni",
+    "raoni metuktire",
+    "raoni sting",
+    "amazonía",
+    "kayapó",
+    "brasil",
+    "Ridmer"
+   ],
+   "texto_facebook": "No tenía ejército ni dinero, solo su voz… y con ella hizo que el mundo escuchara a la selva. Adiós a Raoni 🌿 #Raoni #Amazonia #HistoriasReales",
+   "texto_tiktok": "MURIÓ RAONI, el cacique que se fue de gira con STING para salvar la Amazonía 🌿 17 países, papas, presidentes… y una batalla que no pudo ganar. #raoni #amazonia #brasil #sting #historia #datoscuriosos",
+   "miniatura": {
+    "texto": "ADIÓS RAONI"
+   },
+   "titulo_youtube": "MURIÓ RAONI, el cacique que se fue de gira con STING para salvar la Amazonía",
+   "segmentos": [
+    {
+     "texto": "El hombre que obligó al mundo entero a mirar la Amazonía… acaba de morir.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Raoni Metuktire"
+      ]
+     }
+    },
+    {
+     "texto": "Se llamaba Raoni Metuktire. Seguro lo has visto: el anciano con un enorme disco de madera en el labio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Raoni Metuktire 2019"
+      ]
+     }
+    },
+    {
+     "texto": "Era el gran jefe del pueblo kayapó, en la selva de Brasil. Nadie sabe su fecha de nacimiento: se calcula que tenía noventa y cuatro años.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=UaYwpx0DQgY",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "Amazon rainforest river"
+      ],
+      "buscar": [
+       "Amazon rainforest river"
+      ]
+     }
+    },
+    {
+     "texto": "A los quince años le pusieron ese disco en el labio. Para su pueblo, es la marca de un guerrero.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Raoni"
+      ]
+     }
+    },
+    {
+     "texto": "En mil novecientos cincuenta y cuatro, llegaron a su tierra unos exploradores: los hermanos Villas-Bôas. Fue uno de los primeros contactos de su pueblo con hombres blancos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Villas-Bôas brothers Xingu"
+      ]
+     }
+    },
+    {
+     "texto": "Ellos le enseñaron portugués. Y juntos crearon un enorme territorio protegido junto al río Xingú.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Xingu River"
+      ]
+     }
+    },
+    {
+     "texto": "Pero afuera de ese territorio, la selva caía. Llegaban madereros, carreteras y buscadores de oro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=9ZhG2tCXmvc",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "Amazon deforestation"
+      ],
+      "buscar": [
+       "Amazon deforestation"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces Raoni hizo algo que casi ningún jefe indígena había hecho: salir a contárselo al mundo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Raoni Metuktire speech"
+      ]
+     }
+    },
+    {
+     "texto": "En mil novecientos setenta y ocho, un documental sobre él fue nominado al Óscar. Lo narraba Marlon Brando.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=eNEvbYJR7Sw",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "Kayapo"
+      ],
+      "buscar": [
+       "Kayapo"
+      ]
+     }
+    },
+    {
+     "texto": "En mil novecientos ochenta y siete, llegó a su aldea un visitante famoso: el cantante Sting.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=vP3rN8n2SlY",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "Sting"
+      ],
+      "buscar": [
+       "Sting"
+      ]
+     }
+    },
+    {
+     "texto": "Y entre abril y junio de mil novecientos ochenta y nueve, los dos recorrieron diecisiete países.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=vP3rN8n2SlY",
+      "desde": 40,
+      "dur": 7,
+      "buscar_video": [
+       "Sting 1989"
+      ],
+      "buscar": [
+       "Sting 1989"
+      ]
+     }
+    },
+    {
+     "texto": "Raoni se reunió con presidentes, con reyes y con el papa Juan Pablo Segundo. Su cara salió en periódicos de todo el planeta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Raoni Sting"
+      ]
+     }
+    },
+    {
+     "texto": "Esa gira juntó dinero para proteger un territorio gigantesco de selva, donde viven varios pueblos indígenas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Xingu Indigenous Park aerial"
+      ]
+     }
+    },
+    {
+     "texto": "Pero no ganó todas sus batallas. Durante años luchó contra la represa de Belo Monte. Y en dos mil dieciséis, la represa empezó a funcionar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Belo Monte dam"
+      ]
+     }
+    },
+    {
+     "texto": "En dos mil diecinueve, el presidente de Brasil lo criticó en plena ONU. Ese mismo año lo recibió el papa Francisco, y lo propusieron para el Premio Nobel de la Paz.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Raoni Pope Francis"
+      ]
+     }
+    },
+    {
+     "texto": "Y en dos mil veintitrés, subió la rampa del palacio presidencial junto a Lula, el día que asumió.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=mTIT-vZdpwo",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "Planalto Palace"
+      ],
+      "buscar": [
+       "Planalto Palace"
+      ]
+     }
+    },
+    {
+     "texto": "En septiembre de este año, le encontraron un cáncer muy agresivo. Pasó sus últimos meses en casa, con cuidados paliativos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Raoni Metuktire 2023"
+      ]
+     }
+    },
+    {
+     "texto": "El sábado doce de diciembre lo internaron con una infección en los pulmones. El lunes catorce, murió.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hospital Brazil"
+      ]
+     }
+    },
+    {
+     "texto": "Brasil decretó tres días de luto. Y desde Sting hasta el presidente de Francia, el mundo lo despidió.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=P9sVpGRdC_k",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "Amazon rainforest"
+      ],
+      "buscar": [
+       "Amazon rainforest"
+      ]
+     }
+    },
+    {
+     "texto": "Lo enterraron en su aldea, en la selva por la que luchó toda su vida. Antes de irse, eligió a su sobrino Megaron para guiar a su pueblo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=XoucaKd__sk",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "Amazon rainforest aerial"
+      ],
+      "buscar": [
+       "Amazon rainforest aerial"
+      ]
+     }
+    },
+    {
+     "texto": "Raoni no tenía ejército ni dinero. Solo su voz. Y con ella, hizo que el mundo escuchara a la selva. Comparte su historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Raoni Metuktire portrait"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb3",
+   "encargo": "fb1",
+   "hora_fb": "21:00",
+   "hora_short": "21:00",
+   "musica": "suspenso",
+   "tipo": "fb",
+   "intro": false,
+   "titulo_video": " ",
+   "gancho": 1,
+   "articulo": "Incidente ovni de la Joya - Arequipa",
+   "fuente": "https://es.wikipedia.org/wiki/Incidente_ovni_de_la_Joya_-_Arequipa",
+   "titulos_opciones": [
+    "Un piloto peruano le DISPARÓ a un OVNI… y no le hizo nada 😱",
+    "64 BALAS contra un ovni: el caso de La Joya, Arequipa",
+    "El único piloto que DISPARÓ contra un ovni… y EE. UU. lo confirmó en un documento",
+    "¿Qué persiguió este caza sobre Arequipa en 1980?",
+    "1.800 personas lo vieron: el OVNI que esquivó a un caza peruano",
+    "Lo tenía en la mira… y el ovni se ELEVÓ: el caso Santa María",
+    "Ovni en Perú: el documento desclasificado que nadie puede explicar"
+   ],
+   "descripcion_youtube": "El 11 de abril de 1980, el teniente Óscar Santa María Huertas despegó en un Sukhoi Su-22 desde la base de La Joya (Arequipa, Perú) para derribar un objeto que flotaba sobre la base. Disparó 64 proyectiles y no pasó nada. Paso a paso, la persecución y el documento desclasificado de EE. UU.\n\nLas escenas 3D son recreaciones basadas en su testimonio.\n#ovni #peru #arequipa #misterio #ridmer",
+   "etiquetas": [
+    "ovni la joya",
+    "piloto peruano disparó a un ovni",
+    "oscar santa maría",
+    "ovni arequipa",
+    "ovnis",
+    "misterio",
+    "fuerza aérea del perú",
+    "Ridmer"
+   ],
+   "texto_facebook": "Disparó 64 proyectiles contra un ovni sobre Arequipa… y el objeto ni se inmutó 😱 1.800 personas lo vieron. #Ovni #Peru #Misterio",
+   "texto_tiktok": "Un piloto peruano le DISPARÓ a un OVNI… y no le hizo nada 😱 64 proyectiles, 1.800 testigos y un documento de EE. UU. ¿Qué crees que era? #ovni #ovnis #peru #arequipa #misterio #ufo",
+   "miniatura": {
+    "img": 2,
+    "texto": "LE DISPARÓ"
+   },
+   "titulo_youtube": "Un piloto peruano le DISPARÓ a un OVNI… y no le hizo nada 😱",
+   "segmentos": [
+    {
+     "texto": "Un piloto peruano le disparó sesenta y cuatro proyectiles a un ovni… y no le hizo nada.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "Pasó en Perú, el once de abril de mil novecientos ochenta, a las siete y cuarto de la mañana.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=oSiIkg8DUIM",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "Arequipa"
+      ],
+      "buscar": [
+       "Arequipa"
+      ]
+     }
+    },
+    {
+     "texto": "En la base aérea de La Joya, en Arequipa, unas mil ochocientas personas miraron al cielo al mismo tiempo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Arequipa desert"
+      ]
+     }
+    },
+    {
+     "texto": "Algo flotaba quieto, a unos quinientos metros del suelo. Parecía un globo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Misti volcano Arequipa"
+      ]
+     }
+    },
+    {
+     "texto": "Eran años de tensión con Chile. Y los militares pensaron lo peor: un aparato espía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Peruvian Air Force"
+      ]
+     }
+    },
+    {
+     "texto": "Por eso Perú le había comprado cincuenta y dos cazas supersónicos a la Unión Soviética. Muchos estaban justo ahí, en La Joya.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sukhoi Su-22 Peruvian Air Force"
+      ]
+     }
+    },
+    {
+     "texto": "Le dieron la orden a un teniente de veintitrés años, Óscar Santa María Huertas: derribarlo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=oSiIkg8DUIM",
+      "desde": 60,
+      "dur": 7,
+      "buscar_video": [
+       "fighter jet"
+      ],
+      "buscar": [
+       "fighter jet"
+      ]
+     }
+    },
+    {
+     "texto": "Subió a su Sukhoi Su-veintidós, uno de los cazas más modernos de su tiempo, con dos cañones de treinta milímetros.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Despegó, se acercó al objeto, y disparó una ráfaga de sesenta y cuatro proyectiles.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=OTEi6k-4roo",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "Sukhoi Su-22"
+      ],
+      "buscar": [
+       "Sukhoi Su-22"
+      ]
+     }
+    },
+    {
+     "texto": "Nada. Parecía absorber las balas, contó después. Era como disparar contra el aire.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=oSiIkg8DUIM",
+      "desde": 120,
+      "dur": 7,
+      "buscar_video": [
+       "fighter jet"
+      ],
+      "buscar": [
+       "fighter jet"
+      ]
+     }
+    },
+    {
+     "texto": "Y entonces el objeto empezó a subir, y a alejarse a toda velocidad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sukhoi Su-22 flight"
+      ]
+     }
+    },
+    {
+     "texto": "Santa María lo persiguió. Pero cada vez que lo tenía en la mira, el objeto se elevaba y le rompía la maniobra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Su-22 Peru"
+      ]
+     }
+    },
+    {
+     "texto": "Era como si supiera exactamente lo que él iba a hacer.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=y1Gdxw8xmfI",
+      "desde": 40,
+      "dur": 7,
+      "buscar_video": [
+       "sky clouds"
+      ],
+      "buscar": [
+       "sky clouds"
+      ]
+     }
+    },
+    {
+     "texto": "A unos diecinueve mil metros de altura, el objeto se detuvo de golpe. Él tuvo que esquivarlo para no chocar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "stratosphere sky"
+      ]
+     }
+    },
+    {
+     "texto": "En un momento, según él, estuvo a menos de cien metros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "fighter jet cockpit"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces lo vio de cerca: una esfera de unos diez metros, brillante como plata, sin alas, sin ventanas, sin motores.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "Arriba tenía una cúpula color crema. Abajo, una base ancha y gris, como un cenicero de metal.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "metal sphere"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el combustible se le acababa. Tuvo que volver a la base, sin saber qué había perseguido. La persecución había durado más de veinte minutos, y cientos de personas la siguieron desde tierra.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=OTEi6k-4roo",
+      "desde": 80,
+      "dur": 7,
+      "buscar_video": [
+       "Sukhoi landing"
+      ],
+      "buscar": [
+       "Sukhoi landing"
+      ]
+     }
+    },
+    {
+     "texto": "Durante más de veinte años, casi no habló del tema.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=oSiIkg8DUIM",
+      "desde": 200,
+      "dur": 7,
+      "buscar_video": [
+       "pilot"
+      ],
+      "buscar": [
+       "pilot"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta que Estados Unidos desclasificó un documento del Departamento de Defensa, enviado a la CIA. Su título: ovni avistado en Perú.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "declassified document"
+      ]
+     }
+    },
+    {
+     "texto": "Ahí estaba contado lo de La Joya. Y decía que el origen del objeto seguía siendo desconocido.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pentagon"
+      ]
+     }
+    },
+    {
+     "texto": "En dos mil diecisiete, ya retirado, Santa María contó su historia en el Club Nacional de Prensa, en Washington.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=SS0Ws1WSuyI",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "Washington"
+      ],
+      "buscar": [
+       "Washington"
+      ]
+     }
+    },
+    {
+     "texto": "Los escépticos creen que pudo ser un globo. Pero hasta hoy, nadie ha explicado qué era. ¿Tú qué crees? Comparte esta historia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=oSiIkg8DUIM",
+      "desde": 300,
+      "dur": 7,
+      "buscar_video": [
+       "sky"
+      ],
+      "buscar": [
+       "sky"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "15:30",
+   "titulo_youtube": "Su mamá lo abandonó al nacer… y un peluche lo salvó. Hoy el mundo llora a Punch",
+   "texto_foto": "Su mamá lo abandonó el mismo día que nació… y un peluche lo salvó 😢\n\nPunch nació el 26 de julio de 2025 en el zoológico de Ichikawa, cerca de Tokio. Su madre no lo cuidó, y un macaco bebé necesita colgarse de alguien para fortalecer sus manos. Sus cuidadores lo criaron con biberón y le dieron un orangután de peluche de IKEA.\n\nNunca lo soltó. En febrero su historia se volvió viral, el peluche se agotó en casi todo el mundo y llegaron decenas de miles de visitantes. Poco a poco aprendió a jugar con los otros monos y a comer solo. Para su primer cumpleaños recibió unas 2.500 tarjetas.\n\nEl 9 de diciembre amaneció decaído. Los veterinarios sospecharon de una infección intestinal rara, le pusieron suero y masaje cardíaco… pero murió el viernes 11, con 16 meses. A su lado pusieron su peluche. La causa exacta aún se investiga.\n\n¿Tú también seguías la historia de Punch? 👇\n#Punch #Animales #HistoriasReales"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "omitir": true,
+   "hora_foto": "20:00",
+   "titulo_youtube": "Un piloto peruano le disparó 64 proyectiles a un ovni… y no le hizo nada",
+   "texto_foto": "Le disparó 64 proyectiles a un ovni… y el objeto ni se inmutó 😱\n\nFue el 11 de abril de 1980, a las 7:15 de la mañana, en la base aérea de La Joya (Arequipa, Perú). Unas 1.800 personas vieron algo flotando quieto a unos 500 metros del suelo. Por la tensión con Chile, pensaron que era un aparato espía.\n\nEl teniente Óscar Santa María Huertas, de 23 años, despegó en su Sukhoi Su-22 y disparó una ráfaga de 64 proyectiles de 30 mm. \"Parecía absorber las balas\", contó. El objeto subió y lo hizo perseguirlo por más de 20 minutos, hasta unos 19.000 metros, donde se detuvo de golpe. Lo vio de cerca: una esfera plateada de unos 10 metros, sin alas ni motores. Sin combustible, tuvo que volver.\n\nAños después, EE. UU. desclasificó un documento titulado \"Ovni avistado en Perú\".\n\n¿Qué crees que era? 👇\n#Ovni #Peru #Misterio"
+  }
+ ]
+}
