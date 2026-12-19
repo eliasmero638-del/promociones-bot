@@ -354,6 +354,86 @@ PAUSA EN TIKTOK: la cuenta nueva de TikTok quedó frenada (máx. 2 vistas) por s
 """
 
 
+CAR_HECHOS = os.path.join(D, 'carruseles.json')
+
+
+def carruseles():
+    """19-dic: carruseles de Instagram. El editor deja en la rama `carrusel` carpetas carruseles/<fecha>_<n>/ con
+    slide_01.jpg… (1080x1350), caption.txt y meta.json {"hora": "14:30"}. Se publican desde la hora indicada."""
+    c = C.get()
+    _, tok, _, ig_id = fb.nueva()
+    if not (tok and ig_id and c.get('tk_clave')):
+        return
+    try:
+        hechos = json.load(open(CAR_HECHOS))
+    except Exception:
+        hechos = {}
+    api = 'https://api.github.com/repos/eliasmero638-del/promociones-bot/contents/carruseles?ref=carrusel'
+    r = requests.get(api, timeout=30)
+    if r.status_code != 200:
+        return
+    hoy, ahora = time.strftime('%Y-%m-%d'), time.strftime('%H:%M')
+    raw = 'https://raw.githubusercontent.com/eliasmero638-del/promociones-bot/carrusel/carruseles/'
+    for x in sorted(r.json(), key=lambda x: x['name']):
+        nom = x['name']
+        if x.get('type') != 'dir' or nom in hechos or not re.match(r'^\d{4}-\d{2}-\d{2}_[A-Za-z0-9_-]+$', nom):
+            continue
+        if nom[:10] > hoy:
+            continue
+        try:
+            meta = requests.get(raw + nom + '/meta.json', timeout=30).json()
+        except Exception:
+            meta = {}
+        if nom[:10] == hoy and meta.get('hora', '00:00') > ahora:
+            continue
+        v = fb._v()
+        try:
+            cap = requests.get(raw + nom + '/caption.txt', timeout=30).text.strip()
+            os.makedirs(DIR_IG, exist_ok=True)
+            hijos = []
+            for i in range(1, 11):
+                rr = requests.get(raw + f'{nom}/slide_{i:02d}.jpg', timeout=60)
+                if rr.status_code != 200:
+                    break
+                f_ = f'car_{nom}_{i:02d}.jpg'
+                open(os.path.join(DIR_IG, f_), 'wb').write(rr.content)
+                url = f"{c.get('web_url', 'http://173.249.44.95')}/igv/{c['tk_clave']}/{f_}"
+                h = requests.post(f'https://graph.facebook.com/{v}/{ig_id}/media', data={
+                    'image_url': url, 'is_carousel_item': 'true', 'access_token': tok}, timeout=60).json()
+                if 'id' not in h:
+                    raise RuntimeError(f'imagen {i}: ' + h.get('error', {}).get('message', str(h)))
+                hijos.append(h['id'])
+            if len(hijos) < 2:
+                raise RuntimeError('menos de 2 imágenes')
+            cont = requests.post(f'https://graph.facebook.com/{v}/{ig_id}/media', data={
+                'media_type': 'CAROUSEL', 'children': ','.join(hijos), 'caption': cap[:2100],
+                'access_token': tok}, timeout=60).json()
+            if 'id' not in cont:
+                raise RuntimeError('carrusel: ' + cont.get('error', {}).get('message', str(cont)))
+            for _ in range(60):
+                s_ = requests.get(f'https://graph.facebook.com/{v}/{cont["id"]}', params={
+                    'fields': 'status_code', 'access_token': tok}, timeout=30).json()
+                if s_.get('status_code') in ('FINISHED', 'ERROR'):
+                    break
+                time.sleep(5)
+            pub = requests.post(f'https://graph.facebook.com/{v}/{ig_id}/media_publish', data={
+                'creation_id': cont['id'], 'access_token': tok}, timeout=60).json()
+            if 'id' not in pub:
+                raise RuntimeError('publicar: ' + pub.get('error', {}).get('message', str(pub)))
+            hechos[nom] = {'id': pub['id'], 'hora': time.strftime('%F %H:%M'), 'imagenes': len(hijos)}
+            log('carrusel publicado', nom, pub['id'], len(hijos), 'imágenes')
+            bitacora(f'Instagram carrusel publicado | {nom} | {len(hijos)} imágenes')
+            tg.texto(f'🖼 Carrusel publicado en Instagram: {cap.splitlines()[0][:120] if cap else nom}')
+        except Exception as ex:
+            hechos.setdefault('_fallos', {})[nom] = hechos.get('_fallos', {}).get(nom, 0) + 1
+            log('carrusel FALLÓ', nom, ex)
+            if hechos['_fallos'][nom] >= 3:
+                hechos[nom] = {'error': str(ex)[:300]}
+                tg.texto(f'⚠️ Carrusel de Instagram {nom} falló 3 veces: {str(ex)[:200]}')
+        json.dump(hechos, open(CAR_HECHOS, 'w'), ensure_ascii=False, indent=1)
+        break                                            # uno por vuelta
+
+
 def bucle():
     try:
         if 'AVISO PARA CLAUDE DE LA LAPTOP (18-dic' not in (open(BITA).read() if os.path.exists(BITA) else ''):
@@ -371,6 +451,10 @@ def bucle():
     while True:
         try:
             ciclo()
+            try:
+                carruseles()
+            except Exception as ex:
+                log('carruseles', ex)
         except Exception as ex:
             log('error', ex)
         time.sleep(300)

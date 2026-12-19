@@ -260,7 +260,7 @@ class H(BaseHTTPRequestHandler):
             p_ = os.path.join(C.DATA, 'respaldo', 'ig_nuevos', m_.group(2))
             if not os.path.exists(p_):
                 return self._send(404, 'No')
-            return self._archivo(p_, 'video/mp4')
+            return self._archivo(p_, 'image/jpeg' if p_.endswith('.jpg') else 'video/mp4')
         if self.path.startswith('/tk/'):
             return self._tiktok()
         if self.path.startswith('/encargos/'):
