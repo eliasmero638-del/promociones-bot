@@ -3554,3 +3554,72 @@ export async function cuerpoDorado(sc, tu, quien = 'Male_Adult_06') {
 export function espumar(ola) { const cv = document.createElement('canvas'); cv.width = cv.height = 512; const g = cv.getContext('2d'), az = _azar(3), gr = g.createLinearGradient(0, 0, 0, 512); gr.addColorStop(0, '#7fa6a8'); gr.addColorStop(0.25, '#2f626c'); gr.addColorStop(1, '#173a44'); g.fillStyle = gr; g.fillRect(0, 0, 512, 512);
   for (let i = 0; i < 420; i++) { const x = az() * 512, y = az() * 420 - 40, l = 30 + az() * 190; g.strokeStyle = az() < 0.6 ? `rgba(225,240,240,${0.05 + az() * 0.16})` : `rgba(8,30,38,${0.08 + az() * 0.2})`; g.lineWidth = 1 + az() * 5; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + (az() - 0.5) * 30, y + l / 2, x + (az() - 0.5) * 40, y + l); g.stroke(); }
   const t = new THREE.CanvasTexture(cv); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.repeat.set(14, 1); const m = ola.g.children[0]; m.material = new THREE.MeshStandardMaterial({ map: t, color: 0xffffff, roughness: 0.35 }); ola.g.children[1].material = m.material; ola.g.children[2].visible = false; return x => { t.offset.x = Math.sin(x * 0.7) * 0.02; }; }
+
+// ======================= 19-dic: observatorio SOHO, Sol brillante, cañón del desierto (Arizona) =======================
+/** Observatorio solar SOHO (NASA/ESA): cuerpo con lámina dorada, dos paneles solares azules a los lados (eje X) y la cara de
+ *  instrumentos mirando a +Z (hacia el Sol). Centro en el origen. ~ 4,3 m de alto, 9,5 m con paneles (escala 1). */
+export function soho(sc, escala = 1) {
+  const g = new THREE.Group(), oro = M.mat(0xd6a63a, { metalness: 0.85, roughness: 0.32 }), plata = M.mat(0xcfd3d8, { metalness: 0.8, roughness: 0.3 });
+  const cuerpo = new THREE.Mesh(new THREE.BoxGeometry(2.4, 3.0, 2.4), oro); g.add(cuerpo);
+  const mod = new THREE.Mesh(new THREE.BoxGeometry(2.0, 1.3, 2.0), plata); mod.position.y = -2.1; g.add(mod);
+  const panel = M.mat(0x1b2f7a, { metalness: 0.55, roughness: 0.28, emissive: 0x0a1648, emissiveIntensity: 0.35 });
+  for (const s of [1, -1]) { const p = new THREE.Mesh(new THREE.BoxGeometry(3.6, 0.06, 1.9), panel); p.position.set(s * 3.1, -2.1, 0); g.add(p);
+    for (let i = -1; i <= 1; i++) { const r = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.08, 1.9), plata); r.position.set(s * 3.1 + i * 1.2, -2.07, 0); g.add(r); } }
+  for (const [x, y, r, l] of [[0.6, 0.6, 0.22, 0.9], [-0.5, 0.8, 0.28, 0.7], [0.1, -0.5, 0.18, 1.1]]) { const c = new THREE.Mesh(new THREE.CylinderGeometry(r, r, l, 16), plata); c.rotation.x = Math.PI / 2; c.position.set(x, y, 1.2 + l / 2); g.add(c); }
+  const ant = new THREE.Mesh(new THREE.SphereGeometry(0.6, 20, 10, 0, Math.PI * 2, 0, 0.9), M.mat(0xeeeeee, { side: THREE.DoubleSide })); ant.position.set(0, -2.9, -0.6); ant.rotation.x = Math.PI; g.add(ant);
+  g.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } }); g.scale.setScalar(escala); sc.add(g); return g;
+}
+/** Sol brillante lejano: esfera emisiva + halo grande + rayos de corona (sprites). pos [x,y,z], r radio. Devuelve {g, latir(t)}. */
+export function solBrillante(sc, pos = [0, 0, -300], r = 30) {
+  const g = new THREE.Group(); g.position.set(...pos); sc.add(g);
+  g.add(new THREE.Mesh(new THREE.SphereGeometry(r, 48, 32), new THREE.MeshBasicMaterial({ color: 0xfff3c8, fog: false })));
+  const h1 = brilloSprite('#ffb040', r * 5, 0.9), h2 = brilloSprite('#ff7a20', r * 11, 0.45); g.add(h1); g.add(h2);
+  const luz = new THREE.PointLight(0xfff0d0, 4, 0, 0); g.add(luz);
+  return { g, latir(t) { h1.material.opacity = 0.82 + 0.08 * Math.sin(t * 3); h2.scale.setScalar(r * (11 + 0.6 * Math.sin(t * 1.7))); } };
+}
+/** Imagen tipo coronógrafo LASCO C3 en un canvas (disco que tapa el Sol, corona, estrellas, y un punto brillante en (ox,oy) 0..1).
+ *  Devuelve {tex, dibujar(t, ox, oy, rastro=[])} para usar en pantallas. */
+export function imagenCoronografo(w = 512, h = 512) {
+  const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
+  const az = _azar(21), est = Array.from({ length: 160 }, () => [az() * w, az() * h, az()]);
+  return { tex, dibujar(t, ox = -1, oy = -1, rastro = []) {
+    const g = cv.getContext('2d'); g.fillStyle = '#0a1f3a'; g.fillRect(0, 0, w, h);
+    const gr = g.createRadialGradient(w / 2, h / 2, w * 0.04, w / 2, h / 2, w * 0.5); gr.addColorStop(0, 'rgba(255,240,200,0.95)'); gr.addColorStop(0.25, 'rgba(240,200,120,0.55)'); gr.addColorStop(1, 'rgba(10,31,58,0)');
+    g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    for (let i = 0; i < 10; i++) { const a = i / 10 * 6.283 + 0.3; g.strokeStyle = 'rgba(255,230,170,0.07)'; g.lineWidth = 9; g.beginPath(); g.moveTo(w / 2, h / 2); g.lineTo(w / 2 + Math.cos(a) * w * 0.45, h / 2 + Math.sin(a) * h * 0.45); g.stroke(); }
+    for (const [x, y, b] of est) { g.fillStyle = `rgba(255,255,255,${0.3 + 0.5 * b})`; g.fillRect(x, y, 2, 2); }
+    g.fillStyle = '#1a1a1e'; g.beginPath(); g.arc(w / 2, h / 2, w * 0.085, 0, 6.283); g.fill();
+    g.strokeStyle = '#2c2c30'; g.lineWidth = 6; g.beginPath(); g.moveTo(w / 2, h / 2); g.lineTo(w * 0.15, h * 0.9); g.stroke();
+    g.strokeStyle = 'rgba(255,255,255,0.8)'; g.lineWidth = 2; g.beginPath(); g.arc(w / 2, h / 2, w * 0.03, 0, 6.283); g.stroke();
+    rastro.forEach(([x, y], i) => { g.fillStyle = `rgba(255,255,255,${0.1 + 0.4 * i / rastro.length})`; g.beginPath(); g.arc(x * w, y * h, 3, 0, 6.283); g.fill(); });
+    if (ox >= 0) { const b = g.createRadialGradient(ox * w, oy * h, 0, ox * w, oy * h, w * 0.035); b.addColorStop(0, 'rgba(255,255,255,1)'); b.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = b; g.beginPath(); g.arc(ox * w, oy * h, w * 0.035, 0, 6.283); g.fill(); }
+    g.fillStyle = '#e8e8e8'; g.font = `bold ${Math.round(w * 0.04)}px monospace`; g.fillText('SOHO/LASCO C3', w * 0.03, h * 0.96); tex.needsUpdate = true; } };
+}
+/** Cañón del desierto de Arizona: fondo plano con arroyo (a lo largo de Z en x≈0), paredes de roca rojiza a los lados (x≈±7),
+ *  rocas, arbustos y saguaros arriba. noche = luna azul y estrellas; dia = sol de tarde. Devuelve {agua, mover(t)}. */
+export function canonDesierto(sc, { noche = false, semilla = 12, ancho = 7 } = {}) {
+  const az = _azar(semilla);
+  if (noche) { M.cielo(sc, '#03050c', '#121a30'); sc.fog = new THREE.FogExp2(0x0a0f1c, 0.02); sc.add(new THREE.HemisphereLight(0x5a6a98, 0x120e0a, 0.5));
+    const l = new THREE.DirectionalLight(0x9aaeff, 0.7); l.position.set(-10, 30, 8); l.castShadow = true; l.shadow.mapSize.set(2048, 2048); Object.assign(l.shadow.camera, { left: -20, right: 20, top: 20, bottom: -20 }); sc.add(l);
+    const est = new Float32Array(1500 * 3); for (let i = 0; i < 1500; i++) { const a = az() * 6.28, e = 0.15 + az() * 1.3; est.set([Math.cos(a) * Math.cos(e) * 300, Math.sin(e) * 300, Math.sin(a) * Math.cos(e) * 300], i * 3); }
+    const gg = new THREE.BufferGeometry(); gg.setAttribute('position', new THREE.BufferAttribute(est, 3)); sc.add(new THREE.Points(gg, new THREE.PointsMaterial({ color: 0xffffff, size: 1.3, sizeAttenuation: false, fog: false })));
+  } else { M.cielo(sc, '#5a86c4', '#f2c89a'); sc.fog = new THREE.Fog(0xe8c8a0, 30, 160); sc.add(new THREE.HemisphereLight(0xffe8cc, 0x6a4a30, 0.8));
+    const l = new THREE.DirectionalLight(0xffcf9a, 2.4); l.position.set(-14, 22, -6); l.castShadow = true; l.shadow.mapSize.set(2048, 2048); Object.assign(l.shadow.camera, { left: -20, right: 20, top: 20, bottom: -20 }); sc.add(l); }
+  M.caja(sc, 200, 0.2, 200, 0, -0.1, 0, M.matTex(M.TEX.arena(), [40, 40], noche ? 0x5a4a3c : 0xa07a56));
+  const roca = M.matTex(M.TEX.roca(), [2, 2], noche ? 0x5a4034 : 0xa25a3a, { flatShading: true });
+  for (const s of [-1, 1]) for (let i = 0; i < 26; i++) { const h = 6 + az() * 7, m = new THREE.Mesh(new THREE.DodecahedronGeometry(4 + az() * 3, 1), roca);
+    m.scale.set(1, h / 6, 1.3); m.position.set(s * (ancho + 3.5 + az() * 2.5), h * 0.45, 20 - i * 4.2 - az() * 2); m.rotation.y = az() * 3; m.castShadow = true; m.receiveShadow = true; sc.add(m); }
+  const agua = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 140, 8, 140), new THREE.MeshStandardMaterial({ color: noche ? 0x24384a : 0x5a8a9a, roughness: 0.12, metalness: 0.3, transparent: true, opacity: 0.9 }));
+  agua.rotation.x = -Math.PI / 2; agua.position.set(0, 0.03, -40); sc.add(agua);
+  const piedra = M.mat(noche ? 0x4a4038 : 0x8a7260, { flatShading: true }), arb = M.mat(noche ? 0x2a3424 : 0x6a7a44, { flatShading: true, roughness: 1 });
+  for (let i = 0; i < 160; i++) { const x = (az() - 0.5) * ancho * 2, z = 18 - az() * 90; if (Math.abs(x) < 1.0) continue; const r = 0.1 + az() * 0.5, m = new THREE.Mesh(new THREE.IcosahedronGeometry(r, 0), piedra); m.position.set(x, r * 0.3, z); m.scale.y = 0.6; m.castShadow = true; sc.add(m); }
+  for (let i = 0; i < 60; i++) { const x = (az() - 0.5) * ancho * 1.8, z = 16 - az() * 80; if (Math.abs(x) < 1.3) continue; const m = new THREE.Mesh(new THREE.IcosahedronGeometry(0.35 + az() * 0.5, 0), arb); m.position.set(x, 0.3, z); m.scale.y = 0.7; m.castShadow = true; sc.add(m); }
+  return { agua, mover(t) { agua.material.color.offsetHSL(0, 0, 0); agua.position.y = 0.03 + Math.sin(t * 2) * 0.004; } };
+}
+/** Arbusto grande del desierto (ramas oscuras + hojas) para refugios. Devuelve el grupo. */
+export function arbustoDesierto(sc, x = 0, z = 0, { r = 1.1, noche = false, semilla = 4 } = {}) {
+  const g = new THREE.Group(), az = _azar(semilla), hoja = M.mat(noche ? 0x283222 : 0x5a6a3a, { flatShading: true, roughness: 1 }), rama = M.mat(0x3a2a1e);
+  for (let i = 0; i < 14; i++) { const m = new THREE.Mesh(new THREE.IcosahedronGeometry(r * (0.35 + az() * 0.3), 0), hoja); const a = az() * 6.28, d = az() * r * 0.7; m.position.set(Math.cos(a) * d, r * (0.4 + az() * 0.6), Math.sin(a) * d); m.castShadow = true; g.add(m); }
+  for (let i = 0; i < 8; i++) { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.04, r * 1.2, 5), rama); m.position.set((az() - 0.5) * r, r * 0.45, (az() - 0.5) * r); m.rotation.set((az() - 0.5) * 1.2, 0, (az() - 0.5) * 1.2); g.add(m); }
+  g.position.set(x, 0, z); sc.add(g); return g;
+}
