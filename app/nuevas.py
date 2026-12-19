@@ -354,7 +354,7 @@ PAUSA EN TIKTOK: la cuenta nueva de TikTok quedó frenada (máx. 2 vistas) por s
 """
 
 
-CAR_HECHOS = os.path.join(D, 'carruseles.json')
+CAR_HECHOS = os.path.join(D, 'carruseles2.json')   # 19-dic: el 1.º falló por /igv sin .jpg
 
 
 def carruseles():
@@ -383,8 +383,8 @@ def carruseles():
         try:
             meta = requests.get(raw + nom + '/meta.json', timeout=30).json()
         except Exception:
-            meta = {}
-        if nom[:10] == hoy and meta.get('hora', '00:00') > ahora:
+            continue                                     # sin meta no se sabe la hora: se reintenta luego
+        if nom[:10] == hoy and meta.get('hora', '23:59') > ahora:
             continue
         v = fb._v()
         try:
