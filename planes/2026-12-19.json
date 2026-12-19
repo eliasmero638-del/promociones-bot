@@ -1,0 +1,1864 @@
+{
+ "fecha": "2026-12-19",
+ "modo": "claude",
+ "radar": [
+  {
+   "tema": "'OVNI' captado por SOHO (NASA/ESA) cerca del Sol: esfera que hace una curva y vuelve 3 días después",
+   "porque": "imágenes LASCO C3 del 15 y 18-dic; Daily Mail, Yahoo, Briev, decenas de webs y videos con millones; la NASA dice basura/Mercurio",
+   "paises": "EE. UU., Reino Unido, India, México, España, mundial",
+   "palabras": "ovni cerca del sol, ufo near the sun, nasa ovni sol, soho ufo",
+   "elegido": "fb1"
+  },
+  {
+   "tema": "Hombre perdido desde Acción de Gracias en un cañón de Arizona, salvado por una linterna (15 días)",
+   "porque": "rescate del 11-dic contado 15–19 dic por FOX 10, KTAR, AP/Gray (cientos de canales), Upworthy; muy compartido",
+   "paises": "EE. UU., Reino Unido, Latinoamérica",
+   "palabras": "perdido desde acción de gracias, rescatado linterna arizona, lost since thanksgiving",
+   "elegido": "fb2"
+  },
+  {
+   "tema": "Genghis Ahmed, niño de 6 años que sobrevivió una noche bajo cero en la montaña (Tucson) metiéndose en su sudadera",
+   "porque": "AP/Gray, GMA, UNILAD, NBC; viral 8–15 dic",
+   "paises": "EE. UU., Reino Unido, Australia",
+   "palabras": "niño perdido montaña arizona, genghis ahmed, niño sobrevivió noche helada",
+   "elegido": "fb3"
+  },
+  {
+   "tema": "Archivos OVNI del Pentágono: 9.º paquete (11-dic) con el correo de Robert Biby sobre un cuerpo extraterrestre llevado a la base Minot",
+   "porque": "sigue en tendencia mundial; 81 archivos; medios de EE. UU., Europa y Latinoamérica",
+   "paises": "EE. UU., México, España, Argentina, Reino Unido",
+   "palabras": "archivos ovni pentágono, cuerpo extraterrestre minot, ufo files",
+   "elegido": "largo1"
+  },
+  {
+   "tema": "Terremoto de 7,2 frente a Hokkaido (18-dic)",
+   "porque": "JMA/USGS, sin tsunami ni víctimas reportadas",
+   "paises": "Japón, mundial",
+   "palabras": "terremoto japón hoy, sismo hokkaido"
+  },
+  {
+   "tema": "63 tumbas antiguas con un carrito de bronce junto al Vesubio (San Marzano sul Sarno)",
+   "porque": "Greek Reporter, medios italianos 18-dic",
+   "paises": "Italia, Grecia, EE. UU.",
+   "palabras": "tumbas pompeya, descubrimiento vesubio"
+  },
+  {
+   "tema": "Puerto sumergido de 4.000 años con tumbas selladas en Israel (Tel Nami)",
+   "porque": "Antiquity / Daily Galaxy 16-dic",
+   "paises": "Israel, EE. UU., Europa",
+   "palabras": "ciudad sumergida, puerto hundido"
+  },
+  {
+   "tema": "Ovnis sobre el aeropuerto de Toluca y Puebla (videos virales)",
+   "porque": "Heraldo de México, TV Azteca 9–15 dic",
+   "paises": "México",
+   "palabras": "ovnis toluca, ovni puebla video"
+  },
+  {
+   "tema": "Video del supuesto 'nahual' desde el Cablebús de la CDMX: ¿real o IA?",
+   "porque": "Heraldo 14-dic, viral en TikTok",
+   "paises": "México",
+   "palabras": "nahual cablebús"
+  },
+  {
+   "tema": "Lo más buscado en Google 2026 (Mundial, GTA VI, therians, Claude)",
+   "porque": "balances de fin de año 9–17 dic",
+   "paises": "México, Argentina, Colombia, España",
+   "palabras": "lo más buscado 2026"
+  }
+ ],
+ "videos": [
+  {
+   "eid": "fb1",
+   "tipo": "fb",
+   "gancho": 1,
+   "titulo_video": " ",
+   "segmentos": [
+    {
+     "texto": "Una cámara de la NASA captó algo que se movía junto al Sol… y después volvió.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "SOHO LASCO C3"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó el quince de diciembre. Y desde entonces, medio internet no habla de otra cosa.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=o-DHwNFDgOU",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "SOHO LASCO coronagraph"
+      ],
+      "buscar": [
+       "SOHO LASCO coronagraph"
+      ]
+     }
+    },
+    {
+     "texto": "La cámara va a bordo de SOHO, un observatorio de la NASA y la Agencia Espacial Europea que vigila el Sol desde mil novecientos noventa y cinco.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "SOHO spacecraft"
+      ]
+     }
+    },
+    {
+     "texto": "Flota a más de un millón y medio de kilómetros de la Tierra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "SOHO spacecraft model"
+      ]
+     }
+    },
+    {
+     "texto": "Su cámara LASCO C tres tapa el Sol con un disco para ver lo que lo rodea. Y toma una foto cada doce minutos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ooiNoQMJ3fg",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "LASCO C3 coronagraph"
+      ],
+      "buscar": [
+       "LASCO C3 coronagraph"
+      ]
+     }
+    },
+    {
+     "texto": "Ese martes, a media tarde, en las fotos apareció una esfera brillante.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "LASCO C3 image"
+      ]
+     }
+    },
+    {
+     "texto": "Entró por la derecha, muy cerca de la nave, y avanzó hacia el Sol durante casi dos horas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=vk1YrGLdZ8g",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "SOHO comet LASCO"
+      ],
+      "buscar": [
+       "SOHO comet LASCO"
+      ]
+     }
+    },
+    {
+     "texto": "Y entonces hizo algo raro. En vez de seguir derecho, dibujó una curva… y se perdió de vista.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "SOHO LASCO C3"
+      ]
+     }
+    },
+    {
+     "texto": "Tres días después, el viernes a la una de la madrugada, la esfera volvió a aparecer. Del mismo tamaño, o un poco más grande.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=o-DHwNFDgOU",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "SOHO sun"
+      ],
+      "buscar": [
+       "SOHO sun"
+      ]
+     }
+    },
+    {
+     "texto": "Y no venía sola. Ese mismo día entró otro objeto idéntico.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sun corona coronagraph"
+      ]
+     }
+    },
+    {
+     "texto": "Los videos explotaron en redes. El geofísico Stefan Burns lo resumió con una frase que se volvió viral: no digo que fueran los extraterrestres… pero fueron los extraterrestres.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "unidentified flying object"
+      ]
+     }
+    },
+    {
+     "texto": "Pero Shane Ross, profesor de Virginia Tech, siguió el objeto foto por foto. Su camino coincidía con el de una partícula liviana empujada por la luz del Sol.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Virginia Tech campus"
+      ]
+     }
+    },
+    {
+     "texto": "Y justo antes de que apareciera, las fotos muestran una lluvia de rayitas: restos diminutos, como si algo hubiera golpeado la nave.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=vk1YrGLdZ8g",
+      "desde": 45,
+      "dur": 6,
+      "buscar_video": [
+       "SOHO comet LASCO"
+      ],
+      "buscar": [
+       "SOHO comet LASCO"
+      ]
+     }
+    },
+    {
+     "texto": "La NASA explicó que SOHO ve seguido lo que llama basura: pedacitos de pintura o polvo que se sueltan cuando un micrometeorito golpea la nave.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "micrometeoroid impact"
+      ]
+     }
+    },
+    {
+     "texto": "La luz solar y la carga eléctrica de la nave los empujan, y por eso parecen hacer curvas. Y no le hacen ningún daño.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "SOHO spacecraft"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y el objeto que volvió el viernes? Hay una explicación sorprendente: podría ser el planeta Mercurio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mercury planet MESSENGER"
+      ]
+     }
+    },
+    {
+     "texto": "Un proyecto del Laboratorio de Investigación Naval de Estados Unidos había avisado que Mercurio entraría en la vista de SOHO desde el dieciocho de diciembre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mercury transit"
+      ]
+     }
+    },
+    {
+     "texto": "Pero hay un detalle que no cuadra. El mismo Shane Ross dijo que, si fuera solo basura empujada por el Sol, no volvería tres días después.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "LASCO C3 image"
+      ]
+     }
+    },
+    {
+     "texto": "Y no es la primera vez. El veinte de diciembre de dos mil veintidós, SOHO captó algo muy parecido. Y la NASA también dijo que era basura.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ooiNoQMJ3fg",
+      "desde": 80,
+      "dur": 6,
+      "buscar_video": [
+       "SOHO sun"
+      ],
+      "buscar": [
+       "SOHO sun"
+      ]
+     }
+    },
+    {
+     "texto": "Esta nave ha descubierto miles de cometas. Muchos los hallaron personas comunes, revisando sus fotos desde casa.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=vk1YrGLdZ8g",
+      "desde": 70,
+      "dur": 6,
+      "buscar_video": [
+       "SOHO comet"
+      ],
+      "buscar": [
+       "SOHO comet"
+      ]
+     }
+    },
+    {
+     "texto": "Por ahora, nadie ha demostrado que fuera una nave extraterrestre. Pero el misterio de la esfera que volvió sigue abierto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sun SDO"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú qué crees que era? Déjalo en los comentarios, y sigue a Ridmer para más misterios.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sun corona eclipse"
+      ]
+     }
+    }
+   ],
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "intro": false,
+   "musica": "misterio",
+   "encargo": "fb1",
+   "articulo": "Objeto captado por SOHO cerca del Sol (15 y 18 de diciembre de 2026)",
+   "fuente": "https://www.dailymail.co.uk/ (Chris Melore, 19-dic-2026); NASA SOHO",
+   "titulos_opciones": [
+    "¿OVNI junto al SOL? La NASA captó algo que hizo una curva… y VOLVIÓ",
+    "La NASA grabó una ESFERA cerca del Sol y nadie se pone de acuerdo 😱",
+    "«No digo que fueran extraterrestres… pero fueron»: el OVNI cerca del Sol",
+    "Un objeto brillante dio la vuelta junto al Sol y regresó 3 días después",
+    "OVNI CERCA DEL SOL: lo que captó la cámara de la NASA el 15 de diciembre",
+    "¿Basura espacial o algo más? El misterio de la esfera que VOLVIÓ",
+    "Lo que la NASA NO puede explicar del objeto que apareció junto al Sol"
+   ],
+   "titulo_youtube": "¿OVNI junto al SOL? La NASA captó algo que hizo una curva… y VOLVIÓ",
+   "descripcion_youtube": "El 15 de diciembre, la cámara LASCO C3 del observatorio SOHO (NASA/ESA) captó una esfera brillante que hizo una curva junto al Sol… y volvió tres días después. ¿Extraterrestres, basura espacial o Mercurio? Te contamos lo que se sabe.\nLas escenas 3D son recreaciones.\n#ovni #misterio #nasa #espacio #ridmer",
+   "etiquetas": [
+    "ovni cerca del sol",
+    "ufo near the sun",
+    "nasa ovni",
+    "soho",
+    "lasco c3",
+    "ovni diciembre 2026",
+    "misterio",
+    "Ridmer"
+   ],
+   "texto_facebook": "Una cámara de la NASA grabó una esfera brillante junto al Sol… hizo una curva y volvió 3 días después 😱 La NASA dice una cosa, pero un experto dice que no cuadra. ¿Tú qué crees que era? 👇 #Ovni #NASA #Misterio #Espacio",
+   "texto_tiktok": "¿OVNI junto al SOL? 😱 La cámara de la NASA captó una esfera que hizo una curva… y volvió 3 días después. Nadie se pone de acuerdo. #ovni #ufo #nasa #sol #misterio #espacio",
+   "miniatura": {
+    "texto": "¿OVNI EN EL SOL?"
+   }
+  },
+  {
+   "eid": "fb1r",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "hora_fb": "15:00",
+   "titulo_video": " ",
+   "intro": false,
+   "titulos_opciones": [
+    "¿OVNI junto al SOL? La NASA captó algo que hizo una curva… y VOLVIÓ",
+    "La NASA grabó una ESFERA cerca del Sol y nadie se pone de acuerdo 😱",
+    "«No digo que fueran extraterrestres… pero fueron»: el OVNI cerca del Sol",
+    "Un objeto brillante dio la vuelta junto al Sol y regresó 3 días después",
+    "OVNI CERCA DEL SOL: lo que captó la cámara de la NASA el 15 de diciembre",
+    "¿Basura espacial o algo más? El misterio de la esfera que VOLVIÓ",
+    "Lo que la NASA NO puede explicar del objeto que apareció junto al Sol"
+   ],
+   "titulo_youtube": "¿OVNI junto al SOL? La NASA captó algo que hizo una curva… y VOLVIÓ",
+   "texto_facebook": "¿Un OVNI junto al Sol? 😱 La cámara de la NASA vio una esfera hacer una curva… ¿Tú qué crees que era? 👇\n👉 La historia completa está en nuestra página #Ovni #NASA #Misterio",
+   "guion": "(se completa al cortar)"
+  },
+  {
+   "eid": "fb2",
+   "tipo": "fb",
+   "gancho": 1,
+   "titulo_video": " ",
+   "segmentos": [
+    {
+     "texto": "Estuvo perdido quince días en un cañón… y lo salvó una linterna pequeña.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Agua Fria National Monument canyon"
+      ]
+     }
+    },
+    {
+     "texto": "Esta historia acaba de pasar en Arizona, Estados Unidos, y está dando la vuelta al mundo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=K_bUlXr0r5g",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Agua Fria River Arizona"
+      ],
+      "buscar": [
+       "Agua Fria River Arizona"
+      ]
+     }
+    },
+    {
+     "texto": "Todo empezó el Día de Acción de Gracias, el veintiséis de noviembre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Black Canyon City Arizona"
+      ]
+     }
+    },
+    {
+     "texto": "Un hombre que vive en Anthem, al norte de Phoenix, estaba en un campamento en el fondo de un cañón, a unos dieciséis kilómetros al oeste de Black Canyon City.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Agua Fria National Monument"
+      ]
+     }
+    },
+    {
+     "texto": "Se alejó del campamento. Y en algún momento perdió su mochila, con todas sus provisiones.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=0Jr0pCIGZ9E",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Arizona canyon hiking"
+      ],
+      "buscar": [
+       "Arizona canyon hiking"
+      ]
+     }
+    },
+    {
+     "texto": "Se quedó sin comida, en uno de los terrenos más agrestes y remotos del condado de Yavapai.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Yavapai County Arizona desert canyon"
+      ]
+     }
+    },
+    {
+     "texto": "Su familia reportó su desaparición a la policía de Phoenix.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Phoenix Arizona skyline"
+      ]
+     }
+    },
+    {
+     "texto": "De día, el sol del desierto. Pero de noche, la temperatura bajaba a entre cinco y ocho grados bajo cero.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sonoran Desert night"
+      ]
+     }
+    },
+    {
+     "texto": "¿Cómo sobrevivió? Las autoridades creen que lo mantuvo vivo un pequeño arroyo en el fondo del cañón. Tenía agua para beber.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=K_bUlXr0r5g",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Agua Fria River"
+      ],
+      "buscar": [
+       "Agua Fria River"
+      ]
+     }
+    },
+    {
+     "texto": "Y le quedaba algo de ropa gruesa para aguantar el frío.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Agua Fria River canyon"
+      ]
+     }
+    },
+    {
+     "texto": "Pero pasaban los días, y nadie llegaba. Se fue quedando sin fuerzas. Adelgazó, se deshidrató, y el frío empezó a vencerlo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Arizona desert canyon"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta el viernes once de diciembre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Arizona canyon sunset"
+      ]
+     }
+    },
+    {
+     "texto": "Esa tarde, una pareja paseaba en un vehículo todoterreno por la zona. Y en el fondo del cañón vio una luz débil.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=7eaJFml7PUM",
+      "desde": 25,
+      "dur": 6,
+      "buscar_video": [
+       "off-road Arizona desert"
+      ],
+      "buscar": [
+       "off-road Arizona desert"
+      ]
+     }
+    },
+    {
+     "texto": "Cerca de las seis, mandaron un mensaje de texto al nueve uno uno. Pero la señal del celular era tan mala que se perdió el contacto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Arizona desert dusk"
+      ]
+     }
+    },
+    {
+     "texto": "Por suerte, el helicóptero de rescate del sheriff, el Rescue Uno, estaba de patrullaje nocturno muy cerca.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ll1JOK6qHu0",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "rescue helicopter Arizona"
+      ],
+      "buscar": [
+       "rescue helicopter Arizona"
+      ]
+     }
+    },
+    {
+     "texto": "Lo piloteaba el jefe adjunto Jeff Newnum. Y a su lado iba su propio hijo, Spencer, policía estatal de Arizona.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Bell 407 helicopter sheriff"
+      ]
+     }
+    },
+    {
+     "texto": "Solo tenían una idea general del lugar. Así que buscaron con gafas de visión nocturna.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "night vision goggles helicopter"
+      ]
+     }
+    },
+    {
+     "texto": "Y en medio de la oscuridad, la vieron: el brillo débil de una linterna pequeña. Era la del hombre perdido.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "flashlight night"
+      ]
+     }
+    },
+    {
+     "texto": "Aterrizaron en el lecho de un arroyo y caminaron unos cuatrocientos metros por el cañón hasta llegar a él.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ll1JOK6qHu0",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "rescue helicopter"
+      ],
+      "buscar": [
+       "rescue helicopter"
+      ]
+     }
+    },
+    {
+     "texto": "Estaba deshidratado, con hipotermia y muy delgado. Casi no podía hablar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Agua Fria River canyon"
+      ]
+     }
+    },
+    {
+     "texto": "Entre lágrimas, les dijo a los rescatistas que estaba perdido desde el Día de Acción de Gracias.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Black Canyon City Arizona"
+      ]
+     }
+    },
+    {
+     "texto": "Newnum contó que, al ver el helicóptero, el hombre se emocionó muchísimo. No estaba seguro de que alguien fuera a llegar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "helicopter night landing"
+      ]
+     }
+    },
+    {
+     "texto": "Lo ayudaron a caminar hasta el helicóptero y lo llevaron a la estación de bomberos de Black Canyon City.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ll1JOK6qHu0",
+      "desde": 70,
+      "dur": 6,
+      "buscar_video": [
+       "rescue helicopter"
+      ],
+      "buscar": [
+       "rescue helicopter"
+      ]
+     }
+    },
+    {
+     "texto": "La oficina del sheriff dijo que, por lo remoto del terreno, era poco probable que hubiera sobrevivido mucho más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Yavapai County Sheriff"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy se está recuperando. Su familia pidió mantener su nombre en privado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Arizona desert sunrise"
+      ]
+     }
+    },
+    {
+     "texto": "Quince días perdido, y una linterna pequeña lo salvó. ¿Tú habrías aguantado? Sigue a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Agua Fria National Monument"
+      ]
+     }
+    }
+   ],
+   "hora_fb": "17:00",
+   "hora_short": "17:00",
+   "intro": false,
+   "musica": "suspenso",
+   "encargo": "fb2",
+   "articulo": "Hombre perdido desde Acción de Gracias rescatado cerca de Black Canyon City (Arizona, dic-2026)",
+   "fuente": "https://www.fox10phoenix.com/news/missing-phoenix-man-rescued-after-surviving-remote-arizona-backcountry-since-thanksgiving",
+   "titulos_opciones": [
+    "Perdido 15 DÍAS en un cañón… lo salvó una LINTERNA diminuta",
+    "Desapareció el Día de Acción de Gracias y lo encontraron 15 días después",
+    "Vieron una LUZ en el fondo del cañón… era un hombre perdido desde hace 15 días",
+    "Sobrevivió 15 días bebiendo de un arroyo: el rescate que conmueve a Arizona",
+    "«No sabía si alguien vendría»: el hombre que vivió 15 días perdido",
+    "Un piloto y su HIJO lo encontraron con visión nocturna: rescate increíble"
+   ],
+   "titulo_youtube": "Perdido 15 DÍAS en un cañón… lo salvó una LINTERNA diminuta",
+   "descripcion_youtube": "Se perdió el Día de Acción de Gracias en un cañón de Arizona, perdió su mochila y sobrevivió 15 días bebiendo de un arroyo. Una pareja vio una luz y un helicóptero con visión nocturna lo encontró.\nLas escenas 3D son recreaciones. Fuentes: FOX 10, KTAR, Oficina del Sheriff de Yavapai.\n#rescate #supervivencia #arizona #historiasreales #ridmer",
+   "etiquetas": [
+    "perdido 15 días",
+    "rescate arizona",
+    "sobrevivió",
+    "linterna",
+    "helicóptero de rescate",
+    "historias reales",
+    "supervivencia",
+    "Ridmer"
+   ],
+   "texto_facebook": "Se perdió en un cañón el Día de Acción de Gracias… y 15 días después una pequeña luz lo salvó 😱 ¿Tú habrías aguantado 15 días así? 👇 #Supervivencia #Rescate #HistoriasReales #Arizona",
+   "texto_tiktok": "Perdido 15 DÍAS en un cañón… y lo salvó una LINTERNA 😱 Una pareja vio una luz y un piloto con visión nocturna hizo el resto. #rescate #supervivencia #arizona #historiasreales #viral",
+   "miniatura": {
+    "texto": "15 DÍAS PERDIDO"
+   }
+  },
+  {
+   "eid": "fb2r",
+   "tipo": "fb",
+   "encargo": "fb2",
+   "hora_fb": "16:00",
+   "titulo_video": " ",
+   "intro": false,
+   "titulos_opciones": [
+    "Perdido 15 DÍAS en un cañón… lo salvó una LINTERNA diminuta",
+    "Desapareció el Día de Acción de Gracias y lo encontraron 15 días después",
+    "Vieron una LUZ en el fondo del cañón… era un hombre perdido desde hace 15 días",
+    "Sobrevivió 15 días bebiendo de un arroyo: el rescate que conmueve a Arizona",
+    "«No sabía si alguien vendría»: el hombre que vivió 15 días perdido",
+    "Un piloto y su HIJO lo encontraron con visión nocturna: rescate increíble"
+   ],
+   "titulo_youtube": "Perdido 15 DÍAS en un cañón… lo salvó una LINTERNA diminuta",
+   "texto_facebook": "Perdido 15 días en un cañón… y una pequeña luz lo cambió todo 😱 ¿Tú habrías aguantado? 👇\n👉 La historia completa está en nuestra página #Rescate #Supervivencia #HistoriasReales",
+   "guion": "(se completa al cortar)"
+  },
+  {
+   "eid": "fb3",
+   "tipo": "fb",
+   "gancho": 1,
+   "titulo_video": " ",
+   "segmentos": [
+    {
+     "texto": "Un niño de seis años pasó una noche helada solo en una montaña… y sobrevivió con un truco.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Santa Catalina Mountains Tucson"
+      ]
+     }
+    },
+    {
+     "texto": "Se llama Genghis Ahmed. Y su historia conmovió a Estados Unidos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Kr-zKlOReXw",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Santa Catalina Mountains"
+      ],
+      "buscar": [
+       "Santa Catalina Mountains"
+      ]
+     }
+    },
+    {
+     "texto": "Fue el sábado cinco de diciembre, en las faldas de los montes Santa Catalina, al norte de Tucson, Arizona.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Catalina Foothills Tucson"
+      ]
+     }
+    },
+    {
+     "texto": "Genghis caminaba con su familia por el sendero Pontatoc, una ruta de montaña llena de curvas y piedras.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=4DkXEAzVWGo",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Pontatoc trail"
+      ],
+      "buscar": [
+       "Pontatoc trail"
+      ]
+     }
+    },
+    {
+     "texto": "Su papá, Tariq, contó que el niño solía adelantarse un poco y detenerse a esperarlos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pontatoc Ridge Trail"
+      ]
+     }
+    },
+    {
+     "texto": "Pero esa vez no se detuvo. Siguió de largo y, en una curva del sendero, desapareció de su vista.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Kr-zKlOReXw",
+      "desde": 120,
+      "dur": 6,
+      "buscar_video": [
+       "desert hiking trail"
+      ],
+      "buscar": [
+       "desert hiking trail"
+      ]
+     }
+    },
+    {
+     "texto": "Eran casi las cinco de la tarde. El papá corrió detrás de él. Y la familia avisó a la policía en pocos minutos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Santa Catalina Mountains sunset"
+      ]
+     }
+    },
+    {
+     "texto": "Pero empezaba a oscurecer. Y en el desierto, cuando cae la noche, la temperatura se desploma.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tucson night mountains"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche bajó a varios grados bajo cero.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sonoran Desert frost"
+      ]
+     }
+    },
+    {
+     "texto": "Empezó una búsqueda enorme: el sheriff del condado de Pima, voluntarios de rescate, militares de la base aérea Davis-Monthan, y drones MQ nueve vigilando desde el aire.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "MQ-9 Reaper Davis-Monthan"
+      ]
+     }
+    },
+    {
+     "texto": "Buscaron toda la noche. Y nada.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ztG_mywiu5g",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Santa Catalina Mountains"
+      ],
+      "buscar": [
+       "Santa Catalina Mountains"
+      ]
+     }
+    },
+    {
+     "texto": "Mientras tanto, Genghis estaba solo, en la ladera de la montaña. Sin comida, sin agua, sin nada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Santa Catalina Mountains"
+      ]
+     }
+    },
+    {
+     "texto": "Pero hizo algo muy inteligente.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sonoran Desert shrubs"
+      ]
+     }
+    },
+    {
+     "texto": "Primero buscó refugio. Él mismo lo contó: el refugio eran árboles viejos y un arbusto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "desert scrub Arizona"
+      ]
+     }
+    },
+    {
+     "texto": "Y cuando el frío se volvió insoportable, se metió entero dentro de su sudadera. Se encogió como una tortuga en su caparazón.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tortoise shell"
+      ]
+     }
+    },
+    {
+     "texto": "Así guardó el calor de su cuerpo durante toda la noche.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Santa Catalina Mountains night"
+      ]
+     }
+    },
+    {
+     "texto": "A la mañana siguiente, un vecino escuchó algo: un grito de auxilio, muy débil. Sonaba como un niño.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ztG_mywiu5g",
+      "desde": 150,
+      "dur": 6,
+      "buscar_video": [
+       "Catalina Foothills"
+      ],
+      "buscar": [
+       "Catalina Foothills"
+      ]
+     }
+    },
+    {
+     "texto": "Avisó a las autoridades, y los rescatistas fueron a ese lugar. Le gritaban… y el niño les respondía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Catalina Foothills"
+      ]
+     }
+    },
+    {
+     "texto": "Así lo encontraron: en una zona muy peligrosa de la montaña, a unos cuatro kilómetros de donde lo vieron por última vez.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Santa Catalina Mountains cliffs"
+      ]
+     }
+    },
+    {
+     "texto": "La primera en llegar fue la doctora Nichola Baker, del grupo de Rescate del Sur de Arizona. Dijo que el niño parecía estar bien.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "mountain rescue Arizona"
+      ]
+     }
+    },
+    {
+     "texto": "Cerca del mediodía, un helicóptero del Departamento de Seguridad Pública lo subió con una grúa y lo llevó al hospital.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=9DIaUd3wfqI",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "rescue helicopter hoist"
+      ],
+      "buscar": [
+       "rescue helicopter hoist"
+      ]
+     }
+    },
+    {
+     "texto": "Allí se reencontró con sus papás. Había pasado unas veinte horas solo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tucson Arizona"
+      ]
+     }
+    },
+    {
+     "texto": "El sheriff Chris Nanos dijo que sus habilidades de senderismo lo ayudaron a sobrevivir.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pima County Sheriff"
+      ]
+     }
+    },
+    {
+     "texto": "Su papá lo llamó muy valiente. Y Genghis dijo que estaba feliz de ver a sus papás… y que quiere volver a salir de excursión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Santa Catalina Mountains"
+      ]
+     }
+    },
+    {
+     "texto": "Un niño de seis años, una noche bajo cero, y un truco de tortuga. ¿Tú qué habrías hecho a su edad? Sigue a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Catalina Foothills sunset"
+      ]
+     }
+    }
+   ],
+   "hora_fb": "20:00",
+   "hora_short": "20:00",
+   "intro": false,
+   "musica": "epico",
+   "encargo": "fb3",
+   "articulo": "Genghis Ahmed, niño de 6 años perdido en los montes Santa Catalina (Tucson, dic-2026)",
+   "fuente": "https://goodmorningamerica.com/culture/story/missing-boy-speaks-after-night-arizonas-catalina-foothills-138834254",
+   "titulos_opciones": [
+    "Niño de 6 AÑOS sobrevivió una noche bajo cero solo en la montaña 😱",
+    "Se perdió en la montaña y sobrevivió con un TRUCO de tortuga",
+    "Genghis, 6 años: 20 horas solo en la montaña… y lo que hizo para no congelarse",
+    "Un vecino escuchó un grito débil… era el niño perdido en la montaña",
+    "El niño que se metió en su sudadera para vivir: la historia que conmueve al mundo",
+    "Perdido en la montaña a los 6 años: así lo encontraron"
+   ],
+   "titulo_youtube": "Niño de 6 AÑOS sobrevivió una noche bajo cero solo en la montaña 😱",
+   "descripcion_youtube": "Genghis Ahmed, de 6 años, se perdió en el sendero Pontatoc (Tucson, Arizona) y pasó unas 20 horas solo en la montaña con temperaturas bajo cero. Se refugió bajo un arbusto y se metió dentro de su sudadera como una tortuga.\nLas escenas 3D son recreaciones. Fuentes: AP, GMA, Sheriff de Pima.\n#supervivencia #rescate #historiasreales #ridmer",
+   "etiquetas": [
+    "niño perdido montaña",
+    "genghis ahmed",
+    "niño sobrevivió",
+    "rescate",
+    "tucson",
+    "historias reales",
+    "supervivencia",
+    "Ridmer"
+   ],
+   "texto_facebook": "Tenía 6 años, se perdió en la montaña y pasó la noche bajo cero solo… lo que hizo para no congelarse sorprendió a los rescatistas 😱 ¿Tú qué habrías hecho a su edad? 👇 #HistoriasReales #Rescate #Supervivencia",
+   "texto_tiktok": "Niño de 6 AÑOS sobrevivió una noche bajo cero solo en la montaña 😱 Su truco: meterse en la sudadera como una tortuga 🐢 #rescate #supervivencia #niño #historiasreales #viral",
+   "miniatura": {
+    "texto": "6 AÑOS Y SOLO"
+   }
+  },
+  {
+   "eid": "fb3r",
+   "tipo": "fb",
+   "encargo": "fb3",
+   "hora_fb": "18:00",
+   "titulo_video": " ",
+   "intro": false,
+   "titulos_opciones": [
+    "Niño de 6 AÑOS sobrevivió una noche bajo cero solo en la montaña 😱",
+    "Se perdió en la montaña y sobrevivió con un TRUCO de tortuga",
+    "Genghis, 6 años: 20 horas solo en la montaña… y lo que hizo para no congelarse",
+    "Un vecino escuchó un grito débil… era el niño perdido en la montaña",
+    "El niño que se metió en su sudadera para vivir: la historia que conmueve al mundo",
+    "Perdido en la montaña a los 6 años: así lo encontraron"
+   ],
+   "titulo_youtube": "Niño de 6 AÑOS sobrevivió una noche bajo cero solo en la montaña 😱",
+   "texto_facebook": "6 años, solo en la montaña y la noche bajo cero… ¿Tú qué habrías hecho a su edad? 👇\n👉 La historia completa está en nuestra página #Rescate #HistoriasReales #Supervivencia",
+   "guion": "(se completa al cortar)"
+  },
+  {
+   "eid": "largo1",
+   "tipo": "largo",
+   "gancho": 2,
+   "titulo_video": " ",
+   "segmentos": [
+    {
+     "texto": "Un correo de dos mil seis dice que Estados Unidos guardó el cuerpo de un extraterrestre en una base militar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Minot Air Force Base"
+      ]
+     }
+    },
+    {
+     "texto": "Y no lo publicó un aficionado. Lo publicó el Pentágono, este mes de diciembre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "The Pentagon"
+      ]
+     }
+    },
+    {
+     "texto": "Esta es la historia completa de los archivos ovni que el gobierno de Estados Unidos ha liberado durante todo dos mil veintiséis. Qué dicen, qué muestran… y qué no.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=8C5gW8hWu3Y",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "UFO"
+      ],
+      "buscar": [
+       "UFO"
+      ]
+     }
+    },
+    {
+     "texto": "Todo empezó en febrero. El presidente Donald Trump ordenó a las agencias federales buscar y desclasificar sus documentos sobre ovnis, fenómenos aéreos no identificados y extraterrestres.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "White House"
+      ]
+     }
+    },
+    {
+     "texto": "Dos congresistas republicanos llevaban años presionando por eso: Anna Paulina Luna y Tim Burchett.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "United States Capitol"
+      ]
+     }
+    },
+    {
+     "texto": "Para publicarlos se creó un sitio web llamado PURSUE: el Sistema Presidencial de Desclasificación y Reporte de Encuentros con Fenómenos Anómalos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "The Pentagon aerial"
+      ]
+     }
+    },
+    {
+     "texto": "Lo maneja el Departamento de Guerra, el nuevo nombre del Departamento de Defensa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "The Pentagon"
+      ]
+     }
+    },
+    {
+     "texto": "Ojo con este dato: en dos mil veintidós, la NASA dijo que no encontró pruebas de visitas extraterrestres. Y en dos mil veinticuatro, el Departamento de Defensa negó tener tecnología recuperada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "NASA headquarters"
+      ]
+     }
+    },
+    {
+     "texto": "El secretario Pete Hegseth prometió máxima transparencia. Y la directora de Inteligencia Nacional, Tulsi Gabbard, habló de un programa completo, entre varias agencias.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "The Pentagon"
+      ]
+     }
+    },
+    {
+     "texto": "Y el ocho de mayo salió el primer paquete.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "declassified documents"
+      ]
+     }
+    },
+    {
+     "texto": "Más de ciento sesenta archivos, con unos veinte videos, desde la Segunda Guerra Mundial hasta casi hoy.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=oIN4BOzN-DI",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "UFO video"
+      ],
+      "buscar": [
+       "UFO video"
+      ]
+     }
+    },
+    {
+     "texto": "Había material de las misiones Apolo. El astronauta Buzz Aldrin, el segundo hombre en pisar la Luna, describía luces y objetos extraños.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Buzz Aldrin portrait"
+      ]
+     }
+    },
+    {
+     "texto": "Y una foto del Apolo diecisiete mostraba tres puntos de luz formando un triángulo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 17"
+      ]
+     }
+    },
+    {
+     "texto": "Había testigos que describían un objeto en forma de cigarro sobre una instalación secreta de pruebas del gobierno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nevada Test Site"
+      ]
+     }
+    },
+    {
+     "texto": "Y había un video policial que la propia oficina de ovnis del Pentágono, llamada AARO, calificó como uno de los más convincentes: esferas de luz que lanzaban otras esferas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=8C5gW8hWu3Y",
+      "desde": 120,
+      "dur": 6,
+      "buscar_video": [
+       "UFO"
+      ],
+      "buscar": [
+       "UFO"
+      ]
+     }
+    },
+    {
+     "texto": "El Pentágono los llamó casos sin resolver. Y Trump escribió en su red social: diviértanse y disfrútenlo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "The Pentagon"
+      ]
+     }
+    },
+    {
+     "texto": "Pero eso era solo el principio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "declassified documents"
+      ]
+     }
+    },
+    {
+     "texto": "El veintidós de mayo llegó el segundo paquete: doscientos veintidós documentos nuevos, unas cincuenta grabaciones de audio y más de cuarenta videos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=oIN4BOzN-DI",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "UFO video"
+      ],
+      "buscar": [
+       "UFO video"
+      ]
+     }
+    },
+    {
+     "texto": "Uno mostraba cuatro objetos volando en formación cerca de Irán, en dos mil veintidós, captados por cámaras infrarrojas del ejército estadounidense.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=J1BPcL5CBc0",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "infrared"
+      ],
+      "buscar": [
+       "infrared"
+      ]
+     }
+    },
+    {
+     "texto": "Otro, según su descripción, mostraba un ovni siendo derribado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "F-22 Raptor"
+      ]
+     }
+    },
+    {
+     "texto": "Y había testimonios de esferas verdes durante la misión Apolo doce.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 12"
+      ]
+     }
+    },
+    {
+     "texto": "El doce de junio salió el tercer paquete, con archivos de la CIA, el FBI, la NASA y el Pentágono.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "CIA headquarters"
+      ]
+     }
+    },
+    {
+     "texto": "Según el Pentágono, el archivo ya reunía doscientos nueve avistamientos de esferas verdes, discos y bolas de fuego cerca de una instalación militar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "military base night"
+      ]
+     }
+    },
+    {
+     "texto": "Ahí apareció un informe del director de AARO, Jon Kosloski, sobre una esfera madre de color naranja que soltaba esferas rojas más pequeñas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=8C5gW8hWu3Y",
+      "desde": 200,
+      "dur": 6,
+      "buscar_video": [
+       "UFO"
+      ],
+      "buscar": [
+       "UFO"
+      ]
+     }
+    },
+    {
+     "texto": "Un reporte de dos mil veintidós contaba que cinco soldados vieron un objeto blanco, con forma de papa, sobre el complejo militar de la montaña Cheyenne, en Colorado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cheyenne Mountain Complex"
+      ]
+     }
+    },
+    {
+     "texto": "Y aparecieron registros de las famosas bolas de fuego verdes de Nuevo México, de mil novecientos cuarenta y nueve.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "New Mexico desert night"
+      ]
+     }
+    },
+    {
+     "texto": "Incluso había una carta de la CIA de mil novecientos noventa y dos, en la que admitía que no podía darle a la gente la verdadera causa de ciertos avistamientos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "CIA seal"
+      ]
+     }
+    },
+    {
+     "texto": "En julio salió el cuarto paquete. Un aviador militar decía de un objeto: no se parece a nada que haya visto en mis veintiocho años de servicio.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=oIN4BOzN-DI",
+      "desde": 100,
+      "dur": 6,
+      "buscar_video": [
+       "UFO video"
+      ],
+      "buscar": [
+       "UFO video"
+      ]
+     }
+    },
+    {
+     "texto": "En agosto, el quinto, con formularios de testigos del FBI desde mil novecientos cincuenta. La mayoría de sus videos eran borrosos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "FBI headquarters"
+      ]
+     }
+    },
+    {
+     "texto": "Y en octubre, otro paquete incluyó informes de la empresa Bigelow Aerospace que ponían a la base de Minot, en Dakota del Norte, en una lista de sitios nucleares que había que revisar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Minot Air Force Base"
+      ]
+     }
+    },
+    {
+     "texto": "Recuerda ese nombre: Minot. Porque va a volver.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=qKPMZ_t765I",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "B-52 Minot"
+      ],
+      "buscar": [
+       "B-52 Minot"
+      ]
+     }
+    },
+    {
+     "texto": "El veinte de noviembre salió el octavo paquete. Y el once de diciembre, el noveno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "declassified documents"
+      ]
+     }
+    },
+    {
+     "texto": "Unos ochenta archivos más, según varios medios.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Project Blue Book"
+      ]
+     }
+    },
+    {
+     "texto": "La mayoría eran del verano de mil novecientos cincuenta y dos, cuando los radares detectaron objetos extraños sobre Washington, la capital de Estados Unidos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Rk5Z4CqIzy0",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "1952 Washington UFO"
+      ],
+      "buscar": [
+       "1952 Washington UFO"
+      ]
+     }
+    },
+    {
+     "texto": "Durante varias noches de julio, radares de la zona y de las bases aéreas Andrews y Langley marcaron cosas que nadie supo explicar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "1952 Washington, D.C. UFO incident"
+      ]
+     }
+    },
+    {
+     "texto": "El revuelo fue tan grande que, el veintinueve de julio de mil novecientos cincuenta y dos, la Fuerza Aérea dio una conferencia de prensa en el Pentágono. La transcripción completa está en el paquete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=1iER6ESzscY",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "1952 Washington UFO"
+      ],
+      "buscar": [
+       "1952 Washington UFO"
+      ]
+     }
+    },
+    {
+     "texto": "También había reportes de peligro de la Marina, de dos mil trece a dos mil diecinueve, y doce reportes de la aviación civil.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "US Navy F/A-18"
+      ]
+     }
+    },
+    {
+     "texto": "Pero entre todos esos papeles había uno de una sola página. Y es el que dio la vuelta al mundo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "email printout"
+      ]
+     }
+    },
+    {
+     "texto": "Es un correo electrónico del veintiocho de marzo de dos mil seis. Lo escribió un hombre llamado Robert Biby a otro llamado Kurt Schmid. El asunto decía: por cierto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "George W. Bush Presidential Library"
+      ]
+     }
+    },
+    {
+     "texto": "Ese correo estaba guardado en la Biblioteca Presidencial de George W. Bush.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "George W. Bush Presidential Center"
+      ]
+     }
+    },
+    {
+     "texto": "Biby cuenta algo que, según él, le dijo un buen amigo, un funcionario federal jubilado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "George W. Bush Presidential Library"
+      ]
+     }
+    },
+    {
+     "texto": "Ese amigo decía que había visto con sus propios ojos el cuerpo de un extraterrestre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Minot Air Force Base"
+      ]
+     }
+    },
+    {
+     "texto": "Según el correo, a mediados de los años sesenta, una nave se estrelló cerca de la frontera con Canadá.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "North Dakota Canada border"
+      ]
+     }
+    },
+    {
+     "texto": "Estados Unidos la recuperó, dice, antes de que los canadienses pudieran llegar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "North Dakota prairie"
+      ]
+     }
+    },
+    {
+     "texto": "Y el cuerpo, o los cuerpos, fueron llevados a la base aérea de Minot, al menos por un tiempo. Y ese amigo, según Biby, era uno de los que los vigilaban.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Minot Air Force Base"
+      ]
+     }
+    },
+    {
+     "texto": "Y Minot no es cualquier base. Allí hay bombarderos B cincuenta y dos y misiles nucleares.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=qKPMZ_t765I",
+      "desde": 80,
+      "dur": 6,
+      "buscar_video": [
+       "B-52 Minot"
+      ],
+      "buscar": [
+       "B-52 Minot"
+      ]
+     }
+    },
+    {
+     "texto": "Ahora, lo importante. ¿Esto prueba algo?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Minot Air Force Base"
+      ]
+     }
+    },
+    {
+     "texto": "No. El amigo nunca es nombrado. El correo no da fecha exacta ni lugar exacto. Y ningún otro documento del paquete lo respalda.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "declassified documents"
+      ]
+     }
+    },
+    {
+     "texto": "El propio archivo advierte que un correo así, por sí solo, no demuestra que lo que dice sea cierto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "National Archives"
+      ]
+     }
+    },
+    {
+     "texto": "Y el gobierno no ha dicho que ese choque haya ocurrido.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "The Pentagon"
+      ]
+     }
+    },
+    {
+     "texto": "De hecho, desde el primer paquete el Pentágono repite lo mismo: los documentos no confirman que exista vida extraterrestre, y la gente puede sacar sus propias conclusiones.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "The Pentagon aerial"
+      ]
+     }
+    },
+    {
+     "texto": "Muchos científicos son escépticos. El astrónomo Seth Shostak dijo que hasta ahora no hay ninguna prueba convincente de vida extraterrestre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Seth Shostak"
+      ]
+     }
+    },
+    {
+     "texto": "Otro analista, David Whitehouse, revisó el material y encontró reflejos de las cámaras y globos. Nada extraterrestre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "weather balloon"
+      ]
+     }
+    },
+    {
+     "texto": "Y Mick West, conocido por desmentir videos de ovnis, dijo que en el primer paquete no había nada realmente interesante.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=oIN4BOzN-DI",
+      "desde": 140,
+      "dur": 6,
+      "buscar_video": [
+       "UFO video"
+      ],
+      "buscar": [
+       "UFO video"
+      ]
+     }
+    },
+    {
+     "texto": "Pero hay preguntas que siguen ahí. ¿Quién era el amigo de Biby? ¿Por qué se guardó ese correo? ¿Y qué marcaron de verdad los radares sobre Washington en mil novecientos cincuenta y dos?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "1952 Washington, D.C. UFO incident"
+      ]
+     }
+    },
+    {
+     "texto": "El Pentágono ya avisó que seguirá publicando archivos poco a poco.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "The Pentagon"
+      ]
+     }
+    },
+    {
+     "texto": "Según un conteo, en nueve paquetes ya son unos seiscientos documentos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "declassified documents"
+      ]
+     }
+    },
+    {
+     "texto": "Así que esta historia no termina aquí. El próximo paquete podría traer más respuestas… o más misterios.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=8C5gW8hWu3Y",
+      "desde": 300,
+      "dur": 6,
+      "buscar_video": [
+       "UFO"
+      ],
+      "buscar": [
+       "UFO"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú qué crees? ¿El correo de Minot es verdad, o es solo un rumor? Déjalo en los comentarios. Y suscríbete a Ridmer para más historias como esta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "night sky stars"
+      ]
+     }
+    }
+   ],
+   "hora_youtube": "18:00",
+   "intro": true,
+   "musica": "misterio",
+   "encargo": "largo1",
+   "articulo": "Archivos OVNI de EE. UU. (PURSUE, 2026) y el correo de Minot",
+   "fuente": "https://en.wikipedia.org/wiki/United_States_UFO_files",
+   "titulos_opciones": [
+    "El Pentágono publicó un correo sobre un CUERPO EXTRATERRESTRE en una base militar",
+    "ARCHIVOS OVNI del Pentágono: todo lo que revelaron en 2026 (y el correo de Minot)",
+    "¿Guardaron un EXTRATERRESTRE en la base Minot? Lo que dice el correo que publicó el Pentágono",
+    "9 paquetes de ARCHIVOS OVNI: esferas que sueltan esferas, Apolo y un cuerpo alienígena",
+    "Lo que el gobierno de EE. UU. desclasificó sobre OVNIS en 2026",
+    "El correo de 2006 que habla de un ALIENÍGENA… y por qué nadie puede probarlo",
+    "Archivos OVNI 2026: Washington 1952, Buzz Aldrin y el misterio de Minot"
+   ],
+   "titulo_youtube": "El Pentágono publicó un correo sobre un CUERPO EXTRATERRESTRE en una base militar",
+   "descripcion_youtube": "Desde mayo de 2026, el Pentágono (Departamento de Guerra) publica archivos OVNI desclasificados en PURSUE. En el 9.º paquete (11-dic) apareció un correo de 2006 de Robert Biby que habla de un cuerpo extraterrestre llevado a la base aérea de Minot. Te contamos todo lo que revelaron… y lo que no se puede probar.\nLas escenas 3D son recreaciones.\n#ovni #archivosovni #pentagono #misterio #ridmer",
+   "etiquetas": [
+    "archivos ovni",
+    "pentágono ovni",
+    "cuerpo extraterrestre",
+    "base minot",
+    "ufo files 2026",
+    "pursue",
+    "misterio",
+    "Ridmer"
+   ],
+   "texto_facebook": "El Pentágono publicó un correo que habla del cuerpo de un extraterrestre en una base nuclear… ¿Tú qué crees? 👇 #Ovni #Misterio #Pentagono",
+   "miniatura": {
+    "texto": "CUERPO ALIEN"
+   }
+  },
+  {
+   "eid": "largo1t",
+   "tipo": "tiktok",
+   "gancho": 2,
+   "titulo_video": " ",
+   "segmentos": [
+    {
+     "texto": "Un correo de dos mil seis dice que Estados Unidos guardó el cuerpo de un extraterrestre en una base militar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Minot Air Force Base"
+      ]
+     }
+    },
+    {
+     "texto": "Y no lo publicó un aficionado. Lo publicó el Pentágono, este mes de diciembre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "The Pentagon"
+      ]
+     }
+    },
+    {
+     "texto": "Todo empezó en febrero. El presidente Donald Trump ordenó a las agencias federales buscar y desclasificar sus documentos sobre ovnis, fenómenos aéreos no identificados y extraterrestres.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "White House"
+      ]
+     }
+    },
+    {
+     "texto": "Y el ocho de mayo salió el primer paquete.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "declassified documents"
+      ]
+     }
+    },
+    {
+     "texto": "Más de ciento sesenta archivos, con unos veinte videos, desde la Segunda Guerra Mundial hasta casi hoy.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=oIN4BOzN-DI",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "UFO video"
+      ],
+      "buscar": [
+       "UFO video"
+      ]
+     }
+    },
+    {
+     "texto": "Y había un video policial que la propia oficina de ovnis del Pentágono, llamada AARO, calificó como uno de los más convincentes: esferas de luz que lanzaban otras esferas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=8C5gW8hWu3Y",
+      "desde": 120,
+      "dur": 6,
+      "buscar_video": [
+       "UFO"
+      ],
+      "buscar": [
+       "UFO"
+      ]
+     }
+    },
+    {
+     "texto": "El veinte de noviembre salió el octavo paquete. Y el once de diciembre, el noveno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "declassified documents"
+      ]
+     }
+    },
+    {
+     "texto": "Pero entre todos esos papeles había uno de una sola página. Y es el que dio la vuelta al mundo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "email printout"
+      ]
+     }
+    },
+    {
+     "texto": "Es un correo electrónico del veintiocho de marzo de dos mil seis. Lo escribió un hombre llamado Robert Biby a otro llamado Kurt Schmid. El asunto decía: por cierto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "George W. Bush Presidential Library"
+      ]
+     }
+    },
+    {
+     "texto": "Biby cuenta algo que, según él, le dijo un buen amigo, un funcionario federal jubilado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "George W. Bush Presidential Library"
+      ]
+     }
+    },
+    {
+     "texto": "Ese amigo decía que había visto con sus propios ojos el cuerpo de un extraterrestre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Minot Air Force Base"
+      ]
+     }
+    },
+    {
+     "texto": "Según el correo, a mediados de los años sesenta, una nave se estrelló cerca de la frontera con Canadá.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "North Dakota Canada border"
+      ]
+     }
+    },
+    {
+     "texto": "Estados Unidos la recuperó, dice, antes de que los canadienses pudieran llegar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "North Dakota prairie"
+      ]
+     }
+    },
+    {
+     "texto": "Y el cuerpo, o los cuerpos, fueron llevados a la base aérea de Minot, al menos por un tiempo. Y ese amigo, según Biby, era uno de los que los vigilaban.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Minot Air Force Base"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué pasó después? Lo que viene te va a dejar sin palabras. Mira el video completo en YouTube, en el canal Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Minot Air Force Base"
+      ]
+     }
+    }
+   ],
+   "encargo": "largo1",
+   "hora_youtube": "18:00",
+   "intro": false,
+   "musica": "misterio",
+   "titulos_opciones": [
+    "El Pentágono publicó un correo sobre un CUERPO EXTRATERRESTRE en una base militar",
+    "ARCHIVOS OVNI del Pentágono: todo lo que revelaron en 2026 (y el correo de Minot)",
+    "¿Guardaron un EXTRATERRESTRE en la base Minot? Lo que dice el correo que publicó el Pentágono",
+    "9 paquetes de ARCHIVOS OVNI: esferas que sueltan esferas, Apolo y un cuerpo alienígena",
+    "Lo que el gobierno de EE. UU. desclasificó sobre OVNIS en 2026",
+    "El correo de 2006 que habla de un ALIENÍGENA… y por qué nadie puede probarlo",
+    "Archivos OVNI 2026: Washington 1952, Buzz Aldrin y el misterio de Minot"
+   ],
+   "titulo_youtube": "El Pentágono publicó un correo sobre un CUERPO EXTRATERRESTRE en una base militar",
+   "descripcion_youtube": "Desde mayo de 2026, el Pentágono (Departamento de Guerra) publica archivos OVNI desclasificados en PURSUE. En el 9.º paquete (11-dic) apareció un correo de 2006 de Robert Biby que habla de un cuerpo extraterrestre llevado a la base aérea de Minot. Te contamos todo lo que revelaron… y lo que no se puede probar.\nLas escenas 3D son recreaciones.\n#ovni #archivosovni #pentagono #misterio #ridmer\nVideo completo en YouTube: Ridmer",
+   "texto_facebook": "",
+   "miniatura": {
+    "texto": "CUERPO ALIEN"
+   }
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "hora_foto": "15:30",
+   "titulo_youtube": "La NASA captó una esfera junto al Sol… hizo una curva y volvió 3 días después",
+   "texto_foto": "Una cámara de la NASA grabó algo junto al Sol… y tres días después volvió 😱\n\nEl martes 15 de diciembre, la cámara LASCO C3 del observatorio SOHO (NASA y Agencia Espacial Europea), que vigila el Sol desde 1995, captó una esfera brillante. Entró muy cerca de la nave, avanzó hacia el Sol durante casi dos horas, hizo una curva y desapareció.\n\nEl viernes 18, a la una de la madrugada, volvió a aparecer, del mismo tamaño o un poco más grande. Y ese mismo día entró otro objeto idéntico.\n\nEl geofísico Stefan Burns bromeó: «No digo que fueran los extraterrestres… pero fueron los extraterrestres». La NASA dice que SOHO ve con frecuencia «basura»: pedacitos de pintura o polvo que se sueltan cuando un micrometeorito golpea la nave. Y el objeto del viernes podría ser el planeta Mercurio. Pero el profesor Shane Ross (Virginia Tech) señaló que, si fuera solo basura empujada por el Sol, no volvería tres días después.\n\n¿Tú qué crees que era? 👇\n#Ovni #NASA #Misterio"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "hora_foto": "19:00",
+   "titulo_youtube": "Tenía 6 años, pasó la noche bajo cero solo en la montaña… y sobrevivió con un truco de tortuga",
+   "texto_foto": "Tenía 6 años y pasó la noche solo en una montaña, bajo cero… y sobrevivió 😱\n\nEl sábado 5 de diciembre, Genghis Ahmed caminaba con su familia por el sendero Pontatoc, al norte de Tucson (Arizona). Se adelantó, como siempre… pero esta vez no se detuvo y desapareció en una curva. Eran casi las cinco de la tarde.\n\nSheriffs, voluntarios, militares de la base Davis-Monthan y drones lo buscaron toda la noche. Él, sin comida ni agua, se refugió entre árboles viejos y un arbusto. Y cuando el frío se volvió insoportable, se metió entero dentro de su sudadera, como una tortuga en su caparazón.\n\nA la mañana siguiente, un vecino oyó un grito débil. Los rescatistas le gritaron y él respondió. Estaba a unos 4 kilómetros de donde se perdió. Un helicóptero lo subió con una grúa y, tras unas 20 horas solo, se reencontró con sus papás. Ya dijo que quiere volver a salir de excursión.\n\n¿Tú qué habrías hecho a su edad? 👇\n#HistoriasReales #Rescate #Supervivencia"
+  }
+ ]
+}
