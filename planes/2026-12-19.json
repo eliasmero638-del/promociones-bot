@@ -3690,6 +3690,327 @@
      }
     }
    ]
+  },
+  {
+   "eid": "esp1v",
+   "tipo": "fb",
+   "encargo": "esp1",
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "articulo": "Fenómeno de El Niño en Ecuador 2026-2027",
+   "fuente": "https://www.primicias.ec/guayaquil/lluvias-guayaquil-elnino-doble-niveles-precipitaciones-fenomeno-1997-pronosticos-inamhi-erfen-138874/",
+   "titulo_youtube": "¿HASTA CUÁNDO va a llover en Ecuador? Esto dicen los expertos",
+   "titulos_opciones": [
+    "¿HASTA CUÁNDO va a llover en Ecuador? Esto dicen los expertos",
+    "El Niño ya dejó 74 muertos en Ecuador… y todavía no se va",
+    "¿Cuándo se va El Niño? La respuesta de la OMM y la NOAA",
+    "Lo peor de las lluvias podría venir en FEBRERO y MARZO, según el INAMHI",
+    "El Niño más fuerte desde 1950 golpea Ecuador: estos son los meses que vienen",
+    "Emergencia nacional en Ecuador: ¿hasta qué mes durará El Niño?",
+    "El mar está casi 4 grados más caliente… por eso llueve así en la Costa",
+    "¿Se acaba en abril? Lo que dicen los pronósticos sobre El Niño en Ecuador"
+   ],
+   "descripcion_youtube": "¿Hasta cuándo va a llover en Ecuador? El Niño ya deja 74 fallecidos (SNGR, corte 18-dic) y el país está en emergencia nacional por 90 días.\nLa OMM ve el pico entre diciembre y enero; el ERFEN/INAMHI prevé más lluvias hasta abril de 2027, con posible intensificación en febrero y marzo; la NOAA ve la vuelta a la normalidad entre abril y junio. Son pronósticos: sigue los reportes oficiales.\n#ElNiño #Ecuador #lluvias #INAMHI #ridmer",
+   "etiquetas": [
+    "El Niño",
+    "Ecuador",
+    "lluvias Ecuador",
+    "INAMHI",
+    "ERFEN",
+    "OMM",
+    "NOAA",
+    "inundaciones",
+    "Manabí",
+    "Guayaquil",
+    "emergencia nacional",
+    "Ridmer"
+   ],
+   "texto_facebook": "¿Hasta cuándo va a llover en Ecuador? 🌧️ El Niño ya deja 74 fallecidos y más de 265 mil personas afectadas, y el país está en emergencia nacional por 90 días.\nLa OMM dice que el pico llegaría entre diciembre y enero, pero el ERFEN y el INAMHI prevén más lluvias hasta abril de 2027, con posible intensificación en febrero y marzo. La NOAA calcula que el mar volvería a la normalidad entre abril y junio. Son pronósticos y pueden cambiar.\nNuestro abrazo a las familias afectadas. 🙏\n¿Cómo está la lluvia en tu ciudad hoy? Cuéntanos en los comentarios 👇\n#ElNiño #Ecuador #Lluvias #INAMHI #Manabí",
+   "texto_tiktok": "¿Hasta cuándo va a llover en Ecuador? 🌧️ Lo que dicen la OMM, la NOAA y el INAMHI sobre cuándo se va El Niño. Son pronósticos: sigue los reportes oficiales. #ElNiño #Ecuador #lluvias #INAMHI #Manabí #Guayaquil",
+   "miniatura": {
+    "img": 2,
+    "texto": "¿HASTA CUÁNDO?"
+   },
+   "segmentos": [
+    {
+     "texto": "Setenta y cuatro muertos, ríos desbordados y ciudades bajo el agua. Y El Niño todavía no se va.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ecuador flood",
+       "Guayaquil flood"
+      ]
+     }
+    },
+    {
+     "texto": "Este dieciocho de diciembre, las lluvias dejaron doce fallecidos en Manta y San Vicente, en Manabí.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=oDsnAmvv7bE",
+      "desde": 6,
+      "dur": 5,
+      "buscar_video": [
+       "Ecuador flood"
+      ],
+      "buscar": [
+       "Ecuador flood"
+      ]
+     }
+    },
+    {
+     "texto": "Calles convertidas en ríos, casas arrasadas y familias que lo perdieron todo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=VynLM3kqTXw",
+      "desde": 12,
+      "dur": 5,
+      "buscar_video": [
+       "flood Ecuador street"
+      ],
+      "buscar": [
+       "flood Ecuador street"
+      ]
+     }
+    },
+    {
+     "texto": "Desde agosto, Gestión de Riesgos registra setenta y cuatro fallecidos y más de doscientas sesenta y cinco mil personas afectadas.",
+     "escena": {
+      "tipo": "contador",
+      "n": 74,
+      "texto": "FALLECIDOS",
+      "sub": "SNGR · 29 ago – 18 dic 2026"
+     }
+    },
+    {
+     "texto": "Hay más de setenta mil viviendas afectadas en las veinticuatro provincias.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=yGLaeHZ1qpY",
+      "desde": 8,
+      "dur": 5,
+      "buscar_video": [
+       "flooded street"
+      ],
+      "buscar": [
+       "flooded street"
+      ]
+     }
+    },
+    {
+     "texto": "Por eso, el Gobierno declaró la emergencia nacional por noventa días.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EMERGENCIA NACIONAL",
+      "sub": "90 días · Ecuador"
+     }
+    },
+    {
+     "texto": "Y el INAMHI mantiene la alerta por lluvias fuertes en Esmeraldas, Manabí, Guayas, Los Ríos, Santa Elena, El Oro y Santo Domingo.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -1.3,
+      "lon": -79.8,
+      "lugar": "COSTA DE ECUADOR",
+      "km": 220
+     }
+    },
+    {
+     "texto": "Solo en Guayaquil, de septiembre a noviembre, llovió casi el doble que en esos meses de mil novecientos noventa y siete, el año del gran Niño.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=4brUvSulA50",
+      "desde": 10,
+      "dur": 5,
+      "buscar_video": [
+       "Guayaquil rain"
+      ],
+      "buscar": [
+       "Guayaquil rain"
+      ]
+     }
+    },
+    {
+     "texto": "Pero, ¿por qué pasa esto? Normalmente, los vientos del Pacífico empujan el agua caliente hacia Asia. Con El Niño, esos vientos se debilitan y el agua caliente se viene hacia nuestras costas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pacific Ocean satellite"
+      ]
+     }
+    },
+    {
+     "texto": "La Organización Meteorológica Mundial calcula que en enero el océano podría estar casi cuatro grados por encima de lo normal.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "El Niño sea surface temperature anomaly"
+      ]
+     }
+    },
+    {
+     "texto": "Un mar más caliente evapora más agua. Se forman más nubes, y esas nubes descargan sobre la Costa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rain clouds ocean"
+      ]
+     }
+    },
+    {
+     "texto": "Para la OMM, es el Niño más intenso desde mil novecientos cincuenta, cuando empezaron los registros modernos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "World Meteorological Organization"
+      ]
+     }
+    },
+    {
+     "texto": "Ahora sí, la gran pregunta: ¿cuándo se va?",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=pSG4TelVuck",
+      "desde": 15,
+      "dur": 4,
+      "buscar_video": [
+       "heavy rain city"
+      ],
+      "buscar": [
+       "heavy rain city"
+      ]
+     }
+    },
+    {
+     "texto": "Según la OMM, El Niño llegaría a su punto más alto entre diciembre y enero.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=wvmTGgG6zuA",
+      "desde": 20,
+      "dur": 4,
+      "buscar_video": [
+       "Guayaquil flood"
+      ],
+      "buscar": [
+       "Guayaquil flood"
+      ]
+     }
+    },
+    {
+     "texto": "Pero ojo: el pico en el océano no significa el fin de las lluvias.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Guayaquil flood",
+       "Ecuador rain"
+      ]
+     }
+    },
+    {
+     "texto": "El ERFEN y el INAMHI prevén más lluvias de lo normal hasta abril de dos mil veintisiete, con posible intensificación en febrero y marzo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ecuador rain"
+      ]
+     }
+    },
+    {
+     "texto": "La NOAA, de Estados Unidos, calcula que El Niño empezaría a debilitarse entre marzo y mayo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "NOAA Climate Prediction Center"
+      ]
+     }
+    },
+    {
+     "texto": "Y que el mar volvería a la normalidad con más probabilidad entre abril y junio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pacific Ocean equator"
+      ]
+     }
+    },
+    {
+     "texto": "En resumen: lo más probable es que El Niño se despida entre abril y junio. Pero sus efectos pueden durar varios meses más.",
+     "escena": {
+      "tipo": "linea_tiempo",
+      "hitos": [
+       [
+        "DIC–ENE",
+        "Pico del Niño (OMM)"
+       ],
+       [
+        "DIC–ABR",
+        "Más lluvias (ERFEN)"
+       ],
+       [
+        "FEB–MAR",
+        "Posible intensificación"
+       ],
+       [
+        "ABR–JUN",
+        "Vuelta a lo normal (NOAA)"
+       ]
+      ]
+     }
+    },
+    {
+     "texto": "Recuerda: son pronósticos y pueden cambiar. Sigue los reportes oficiales del INAMHI y de Gestión de Riesgos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=8zX3Mi4wMtQ",
+      "desde": 10,
+      "dur": 4,
+      "buscar_video": [
+       "river flood"
+      ],
+      "buscar": [
+       "river flood"
+      ]
+     }
+    },
+    {
+     "texto": "Mientras tanto, Gestión de Riesgos recomienda tener provisiones para al menos tres días: agua, comida, linterna, botiquín y documentos protegidos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "emergency kit backpack",
+       "emergency supplies"
+      ]
+     }
+    },
+    {
+     "texto": "Identifica las zonas seguras y las rutas de evacuación de tu barrio. Y ante cualquier emergencia, llama al ECU nueve uno uno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "evacuation route sign",
+       "tsunami evacuation route"
+      ]
+     }
+    },
+    {
+     "texto": "Nuestro abrazo a las familias que perdieron a sus seres queridos. Sigue a Ridmer para todas las actualizaciones de El Niño en Ecuador.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=VynLM3kqTXw",
+      "desde": 40,
+      "dur": 5,
+      "buscar_video": [
+       "Ecuador flood"
+      ],
+      "buscar": [
+       "Ecuador flood"
+      ]
+     }
+    }
+   ],
+   "nota": "solo material para esp1 (la voz del primer material salió dañada); no publicar"
   }
  ]
 }
