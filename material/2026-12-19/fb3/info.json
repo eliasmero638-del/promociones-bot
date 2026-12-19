@@ -1,0 +1,2565 @@
+{
+ "eid": "fb3",
+ "hook_fin": 8.05,
+ "duracion_voz": 176.202,
+ "segmentos": [
+  {
+   "texto": "Un niño de seis años pasó una noche helada solo en una montaña… y sobrevivió con un truco.",
+   "t0": 0.0,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Santa Catalina Mountains Tucson"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Se llama Genghis Ahmed. Y su historia conmovió a Estados Unidos.",
+   "t0": 8.05,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=Kr-zKlOReXw",
+    "desde": 30,
+    "dur": 6,
+    "buscar_video": [
+     "Santa Catalina Mountains"
+    ],
+    "buscar": [
+     "Santa Catalina Mountains"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Fue el sábado cinco de diciembre, en las faldas de los montes Santa Catalina, al norte de Tucson, Arizona.",
+   "t0": 13.78,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Catalina Foothills Tucson"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Genghis caminaba con su familia por el sendero Pontatoc, una ruta de montaña llena de curvas y piedras.",
+   "t0": 21.36,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=4DkXEAzVWGo",
+    "desde": 40,
+    "dur": 6,
+    "buscar_video": [
+     "Pontatoc trail"
+    ],
+    "buscar": [
+     "Pontatoc trail"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Su papá, Tariq, contó que el niño solía adelantarse un poco y detenerse a esperarlos.",
+   "t0": 28.64,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Pontatoc Ridge Trail"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Pero esa vez no se detuvo. Siguió de largo y, en una curva del sendero, desapareció de su vista.",
+   "t0": 34.88,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=Kr-zKlOReXw",
+    "desde": 120,
+    "dur": 6,
+    "buscar_video": [
+     "desert hiking trail"
+    ],
+    "buscar": [
+     "desert hiking trail"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Eran casi las cinco de la tarde. El papá corrió detrás de él. Y la familia avisó a la policía en pocos minutos.",
+   "t0": 43.38,
+   "img": "esc_06.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Santa Catalina Mountains sunset"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Pero empezaba a oscurecer. Y en el desierto, cuando cae la noche, la temperatura se desploma.",
+   "t0": 50.84,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Tucson night mountains"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Esa noche bajó a varios grados bajo cero.",
+   "t0": 57.52,
+   "img": "esc_08.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Sonoran Desert frost"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Empezó una búsqueda enorme: el sheriff del condado de Pima, voluntarios de rescate, militares de la base aérea Davis-Monthan, y drones MQ nueve vigilando desde el aire.",
+   "t0": 60.58,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "MQ-9 Reaper Davis-Monthan"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Buscaron toda la noche. Y nada.",
+   "t0": 71.72,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=ztG_mywiu5g",
+    "desde": 60,
+    "dur": 6,
+    "buscar_video": [
+     "Santa Catalina Mountains"
+    ],
+    "buscar": [
+     "Santa Catalina Mountains"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Mientras tanto, Genghis estaba solo, en la ladera de la montaña. Sin comida, sin agua, sin nada.",
+   "t0": 75.02,
+   "img": "esc_11.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Santa Catalina Mountains"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Pero hizo algo muy inteligente.",
+   "t0": 83.32,
+   "img": "esc_12.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Sonoran Desert shrubs"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Primero buscó refugio. Él mismo lo contó: el refugio eran árboles viejos y un arbusto.",
+   "t0": 85.78,
+   "img": "esc_13.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "desert scrub Arizona"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y cuando el frío se volvió insoportable, se metió entero dentro de su sudadera. Se encogió como una tortuga en su caparazón.",
+   "t0": 89.16,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "tortoise shell"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Así guardó el calor de su cuerpo durante toda la noche.",
+   "t0": 100.64,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Santa Catalina Mountains night"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "A la mañana siguiente, un vecino escuchó algo: un grito de auxilio, muy débil. Sonaba como un niño.",
+   "t0": 104.4,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=ztG_mywiu5g",
+    "desde": 150,
+    "dur": 6,
+    "buscar_video": [
+     "Catalina Foothills"
+    ],
+    "buscar": [
+     "Catalina Foothills"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Avisó a las autoridades, y los rescatistas fueron a ese lugar. Le gritaban… y el niño les respondía.",
+   "t0": 110.52,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Catalina Foothills"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Así lo encontraron: en una zona muy peligrosa de la montaña, a unos cuatro kilómetros de donde lo vieron por última vez.",
+   "t0": 120.0,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Santa Catalina Mountains cliffs"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "La primera en llegar fue la doctora Nichola Baker, del grupo de Rescate del Sur de Arizona. Dijo que el niño parecía estar bien.",
+   "t0": 127.24,
+   "img": "esc_19.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "mountain rescue Arizona"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Cerca del mediodía, un helicóptero del Departamento de Seguridad Pública lo subió con una grúa y lo llevó al hospital.",
+   "t0": 134.24,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=9DIaUd3wfqI",
+    "desde": 30,
+    "dur": 6,
+    "buscar_video": [
+     "rescue helicopter hoist"
+    ],
+    "buscar": [
+     "rescue helicopter hoist"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Allí se reencontró con sus papás. Había pasado unas veinte horas solo.",
+   "t0": 142.93,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Tucson Arizona"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El sheriff Chris Nanos dijo que sus habilidades de senderismo lo ayudaron a sobrevivir.",
+   "t0": 149.21,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Pima County Sheriff"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Su papá lo llamó muy valiente. Y Genghis dijo que estaba feliz de ver a sus papás… y que quiere volver a salir de excursión.",
+   "t0": 155.31,
+   "img": "esc_23.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Santa Catalina Mountains"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Un niño de seis años, una noche bajo cero, y un truco de tortuga. ¿Tú qué habrías hecho a su edad? Sigue a Ridmer para más historias reales.",
+   "t0": 164.65,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Catalina Foothills sunset"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  }
+ ],
+ "palabras": [
+  [
+   0.08,
+   0.46,
+   "un"
+  ],
+  [
+   0.46,
+   0.88,
+   "niño"
+  ],
+  [
+   0.88,
+   1.3,
+   "de"
+  ],
+  [
+   1.3,
+   1.68,
+   "seis"
+  ],
+  [
+   1.68,
+   2.22,
+   "años"
+  ],
+  [
+   2.22,
+   2.8,
+   "pasó"
+  ],
+  [
+   2.8,
+   3.1,
+   "una"
+  ],
+  [
+   3.1,
+   3.44,
+   "noche"
+  ],
+  [
+   3.44,
+   4.14,
+   "helada"
+  ],
+  [
+   4.14,
+   4.9,
+   "solo"
+  ],
+  [
+   4.9,
+   5.18,
+   "en"
+  ],
+  [
+   5.18,
+   5.32,
+   "una"
+  ],
+  [
+   5.32,
+   6.46,
+   "montaña"
+  ],
+  [
+   6.46,
+   6.74,
+   "y"
+  ],
+  [
+   6.74,
+   7.54,
+   "sobrevivió"
+  ],
+  [
+   7.54,
+   7.96,
+   "con"
+  ],
+  [
+   7.96,
+   8.05,
+   "un"
+  ],
+  [
+   8.13,
+   8.89,
+   "Se"
+  ],
+  [
+   8.89,
+   9.17,
+   "llama"
+  ],
+  [
+   9.17,
+   9.87,
+   "Jenkins"
+  ],
+  [
+   9.87,
+   10.39,
+   "Ahmed"
+  ],
+  [
+   10.85,
+   11.23,
+   "y"
+  ],
+  [
+   11.23,
+   11.35,
+   "su"
+  ],
+  [
+   11.35,
+   11.73,
+   "historia"
+  ],
+  [
+   11.73,
+   12.31,
+   "conmovió"
+  ],
+  [
+   12.31,
+   12.39,
+   "a"
+  ],
+  [
+   12.39,
+   12.67,
+   "Estados"
+  ],
+  [
+   12.67,
+   13.11,
+   "Unidos."
+  ],
+  [
+   14.03,
+   14.41,
+   "fue"
+  ],
+  [
+   14.41,
+   14.57,
+   "el"
+  ],
+  [
+   14.57,
+   14.83,
+   "sábado"
+  ],
+  [
+   14.83,
+   15.19,
+   "5"
+  ],
+  [
+   15.19,
+   15.41,
+   "de"
+  ],
+  [
+   15.41,
+   15.81,
+   "diciembre."
+  ],
+  [
+   15.81,
+   16.65,
+   "en"
+  ],
+  [
+   16.65,
+   16.79,
+   "las"
+  ],
+  [
+   16.79,
+   17.15,
+   "faldas"
+  ],
+  [
+   17.15,
+   17.29,
+   "de"
+  ],
+  [
+   17.29,
+   17.41,
+   "los"
+  ],
+  [
+   17.41,
+   17.85,
+   "montes"
+  ],
+  [
+   17.85,
+   18.27,
+   "santa"
+  ],
+  [
+   18.27,
+   18.81,
+   "catalina"
+  ],
+  [
+   18.81,
+   19.47,
+   "al"
+  ],
+  [
+   19.47,
+   19.69,
+   "norte"
+  ],
+  [
+   19.69,
+   19.89,
+   "de"
+  ],
+  [
+   19.89,
+   20.27,
+   "Tuxon,"
+  ],
+  [
+   20.47,
+   20.71,
+   "Arizona."
+  ],
+  [
+   21.61,
+   22.09,
+   "Jenkins"
+  ],
+  [
+   22.09,
+   22.59,
+   "caminaba"
+  ],
+  [
+   22.59,
+   22.77,
+   "con"
+  ],
+  [
+   22.77,
+   22.89,
+   "su"
+  ],
+  [
+   22.89,
+   23.25,
+   "familia"
+  ],
+  [
+   23.25,
+   23.49,
+   "por"
+  ],
+  [
+   23.49,
+   23.61,
+   "el"
+  ],
+  [
+   23.61,
+   23.97,
+   "sendero"
+  ],
+  [
+   23.97,
+   24.41,
+   "Ponte"
+  ],
+  [
+   24.41,
+   24.65,
+   "Toc."
+  ],
+  [
+   25.27,
+   25.57,
+   "una"
+  ],
+  [
+   25.57,
+   25.85,
+   "ruta"
+  ],
+  [
+   25.85,
+   26.01,
+   "de"
+  ],
+  [
+   26.01,
+   26.43,
+   "montaña"
+  ],
+  [
+   26.43,
+   26.83,
+   "llena"
+  ],
+  [
+   26.83,
+   27.01,
+   "de"
+  ],
+  [
+   27.01,
+   27.43,
+   "curvas"
+  ],
+  [
+   27.43,
+   27.63,
+   "y"
+  ],
+  [
+   27.63,
+   27.93,
+   "piedras."
+  ],
+  [
+   28.89,
+   28.99,
+   "su"
+  ],
+  [
+   28.99,
+   29.41,
+   "papá,"
+  ],
+  [
+   29.75,
+   30.11,
+   "Tarik,"
+  ],
+  [
+   30.67,
+   30.97,
+   "contó"
+  ],
+  [
+   30.97,
+   31.03,
+   "que"
+  ],
+  [
+   31.03,
+   31.19,
+   "el"
+  ],
+  [
+   31.19,
+   31.39,
+   "niño"
+  ],
+  [
+   31.39,
+   31.87,
+   "solía"
+  ],
+  [
+   31.87,
+   32.53,
+   "adelantarse"
+  ],
+  [
+   32.53,
+   32.75,
+   "un"
+  ],
+  [
+   32.75,
+   32.99,
+   "poco"
+  ],
+  [
+   32.99,
+   33.19,
+   "y"
+  ],
+  [
+   33.19,
+   33.75,
+   "detenerse"
+  ],
+  [
+   33.75,
+   33.83,
+   "a"
+  ],
+  [
+   33.83,
+   34.33,
+   "esperarlos."
+  ],
+  [
+   35.13,
+   35.59,
+   "pero"
+  ],
+  [
+   35.59,
+   35.77,
+   "esa"
+  ],
+  [
+   35.77,
+   35.99,
+   "vez"
+  ],
+  [
+   35.99,
+   36.97,
+   "no"
+  ],
+  [
+   36.97,
+   37.11,
+   "se"
+  ],
+  [
+   37.11,
+   37.41,
+   "detuvo."
+  ],
+  [
+   38.13,
+   38.69,
+   "siguió"
+  ],
+  [
+   38.69,
+   38.77,
+   "de"
+  ],
+  [
+   38.77,
+   39.03,
+   "largo"
+  ],
+  [
+   39.03,
+   39.91,
+   "y"
+  ],
+  [
+   39.91,
+   40.01,
+   "en"
+  ],
+  [
+   40.01,
+   40.17,
+   "una"
+  ],
+  [
+   40.17,
+   40.51,
+   "curva"
+  ],
+  [
+   40.51,
+   40.69,
+   "del"
+  ],
+  [
+   40.69,
+   41.09,
+   "sendero"
+  ],
+  [
+   41.09,
+   42.13,
+   "desapareció"
+  ],
+  [
+   42.13,
+   42.27,
+   "de"
+  ],
+  [
+   42.27,
+   42.39,
+   "su"
+  ],
+  [
+   42.39,
+   42.67,
+   "vista."
+  ],
+  [
+   43.63,
+   43.89,
+   "eran"
+  ],
+  [
+   43.89,
+   44.15,
+   "casi"
+  ],
+  [
+   44.15,
+   44.35,
+   "las"
+  ],
+  [
+   44.35,
+   44.63,
+   "cinco"
+  ],
+  [
+   44.63,
+   44.81,
+   "de"
+  ],
+  [
+   44.81,
+   44.91,
+   "la"
+  ],
+  [
+   44.91,
+   45.11,
+   "tarde."
+  ],
+  [
+   45.67,
+   45.79,
+   "y"
+  ],
+  [
+   45.79,
+   45.79,
+   "en"
+  ],
+  [
+   45.79,
+   45.79,
+   "una"
+  ],
+  [
+   45.79,
+   45.79,
+   "curva"
+  ],
+  [
+   45.79,
+   45.79,
+   "del"
+  ],
+  [
+   45.79,
+   45.79,
+   "sendero"
+  ],
+  [
+   45.79,
+   46.01,
+   "el"
+  ],
+  [
+   46.01,
+   46.27,
+   "pata"
+  ],
+  [
+   46.27,
+   46.61,
+   "corrió"
+  ],
+  [
+   46.61,
+   46.97,
+   "detrás"
+  ],
+  [
+   46.97,
+   47.05,
+   "de"
+  ],
+  [
+   47.05,
+   47.23,
+   "él"
+  ],
+  [
+   47.23,
+   47.95,
+   "y"
+  ],
+  [
+   47.95,
+   48.09,
+   "la"
+  ],
+  [
+   48.09,
+   48.41,
+   "familia"
+  ],
+  [
+   48.41,
+   48.85,
+   "avisó"
+  ],
+  [
+   48.85,
+   48.91,
+   "a"
+  ],
+  [
+   48.91,
+   48.99,
+   "la"
+  ],
+  [
+   48.99,
+   49.45,
+   "policía"
+  ],
+  [
+   49.45,
+   49.65,
+   "en"
+  ],
+  [
+   49.65,
+   49.95,
+   "pocos"
+  ],
+  [
+   49.95,
+   50.33,
+   "minutos."
+  ],
+  [
+   51.09,
+   51.41,
+   "pero"
+  ],
+  [
+   51.41,
+   51.89,
+   "empezaba"
+  ],
+  [
+   51.89,
+   51.97,
+   "a"
+  ],
+  [
+   51.97,
+   52.41,
+   "oscurecer."
+  ],
+  [
+   53.13,
+   53.35,
+   "y"
+  ],
+  [
+   53.35,
+   53.45,
+   "en"
+  ],
+  [
+   53.45,
+   53.55,
+   "el"
+  ],
+  [
+   53.55,
+   53.93,
+   "desierto"
+  ],
+  [
+   53.93,
+   54.57,
+   "cuando"
+  ],
+  [
+   54.57,
+   54.85,
+   "cae"
+  ],
+  [
+   54.85,
+   54.95,
+   "la"
+  ],
+  [
+   54.95,
+   55.19,
+   "noche"
+  ],
+  [
+   55.19,
+   55.87,
+   "la"
+  ],
+  [
+   55.87,
+   56.31,
+   "temperatura"
+  ],
+  [
+   56.31,
+   56.57,
+   "se"
+  ],
+  [
+   56.57,
+   57.01,
+   "desploma."
+  ],
+  [
+   57.77,
+   58.09,
+   "esa"
+  ],
+  [
+   58.09,
+   58.33,
+   "noche"
+  ],
+  [
+   58.33,
+   58.71,
+   "bajó"
+  ],
+  [
+   58.71,
+   58.83,
+   "a"
+  ],
+  [
+   58.83,
+   59.17,
+   "varios"
+  ],
+  [
+   59.17,
+   59.63,
+   "grados"
+  ],
+  [
+   59.63,
+   59.81,
+   "bajo"
+  ],
+  [
+   59.81,
+   60.15,
+   "cero."
+  ],
+  [
+   60.83,
+   61.39,
+   "empezó"
+  ],
+  [
+   61.39,
+   61.51,
+   "una"
+  ],
+  [
+   61.51,
+   61.83,
+   "búsqueda"
+  ],
+  [
+   61.83,
+   62.21,
+   "enorme."
+  ],
+  [
+   62.77,
+   62.99,
+   "el"
+  ],
+  [
+   62.99,
+   63.29,
+   "sheriff"
+  ],
+  [
+   63.29,
+   63.51,
+   "del"
+  ],
+  [
+   63.51,
+   63.79,
+   "condado"
+  ],
+  [
+   63.79,
+   63.95,
+   "de"
+  ],
+  [
+   63.95,
+   64.23,
+   "Pima"
+  ],
+  [
+   64.23,
+   65.17,
+   "voluntarios"
+  ],
+  [
+   65.17,
+   65.33,
+   "de"
+  ],
+  [
+   65.33,
+   65.79,
+   "rescate"
+  ],
+  [
+   65.79,
+   66.75,
+   "militares"
+  ],
+  [
+   66.75,
+   66.89,
+   "de"
+  ],
+  [
+   66.89,
+   66.97,
+   "la"
+  ],
+  [
+   66.97,
+   67.17,
+   "base"
+  ],
+  [
+   67.17,
+   67.49,
+   "aérea"
+  ],
+  [
+   67.49,
+   67.91,
+   "Davis"
+  ],
+  [
+   67.91,
+   68.35,
+   "Mountain"
+  ],
+  [
+   68.35,
+   69.03,
+   "y"
+  ],
+  [
+   69.03,
+   69.31,
+   "drones"
+  ],
+  [
+   69.31,
+   69.89,
+   "MQ"
+  ],
+  [
+   69.89,
+   70.15,
+   "-9"
+  ],
+  [
+   70.15,
+   70.75,
+   "vigilando"
+  ],
+  [
+   70.75,
+   70.95,
+   "desde"
+  ],
+  [
+   70.95,
+   71.15,
+   "el"
+  ],
+  [
+   71.15,
+   71.31,
+   "aire."
+  ],
+  [
+   71.97,
+   72.59,
+   "buscaron"
+  ],
+  [
+   72.59,
+   72.79,
+   "toda"
+  ],
+  [
+   72.79,
+   72.99,
+   "la"
+  ],
+  [
+   72.99,
+   73.27,
+   "noche"
+  ],
+  [
+   73.27,
+   74.17,
+   "y"
+  ],
+  [
+   74.17,
+   74.41,
+   "nada."
+  ],
+  [
+   75.27,
+   75.59,
+   "mientras"
+  ],
+  [
+   75.59,
+   75.97,
+   "tanto,"
+  ],
+  [
+   76.47,
+   76.91,
+   "Jengiz"
+  ],
+  [
+   76.91,
+   77.19,
+   "estaba"
+  ],
+  [
+   77.19,
+   77.53,
+   "solo"
+  ],
+  [
+   77.53,
+   78.29,
+   "en"
+  ],
+  [
+   78.29,
+   78.39,
+   "la"
+  ],
+  [
+   78.39,
+   78.69,
+   "ladera"
+  ],
+  [
+   78.69,
+   78.81,
+   "de"
+  ],
+  [
+   78.81,
+   78.91,
+   "la"
+  ],
+  [
+   78.91,
+   79.85,
+   "montaña."
+  ],
+  [
+   79.97,
+   80.23,
+   "sin"
+  ],
+  [
+   80.23,
+   80.61,
+   "comida,"
+  ],
+  [
+   81.29,
+   81.45,
+   "sin"
+  ],
+  [
+   81.45,
+   81.77,
+   "agua,"
+  ],
+  [
+   82.41,
+   82.57,
+   "sin"
+  ],
+  [
+   82.57,
+   82.87,
+   "nada."
+  ],
+  [
+   83.57,
+   83.89,
+   "pero"
+  ],
+  [
+   83.89,
+   84.09,
+   "hizo"
+  ],
+  [
+   84.09,
+   84.35,
+   "algo"
+  ],
+  [
+   84.35,
+   84.63,
+   "muy"
+  ],
+  [
+   84.63,
+   85.29,
+   "inteligente."
+  ],
+  [
+   86.03,
+   86.43,
+   "primero"
+  ],
+  [
+   86.43,
+   86.79,
+   "buscó"
+  ],
+  [
+   86.79,
+   87.21,
+   "refugio."
+  ],
+  [
+   87.87,
+   88.07,
+   "él"
+  ],
+  [
+   88.07,
+   88.29,
+   "mismo"
+  ],
+  [
+   88.29,
+   88.45,
+   "lo"
+  ],
+  [
+   88.45,
+   88.71,
+   "contó."
+  ],
+  [
+   89.41,
+   89.53,
+   "el"
+  ],
+  [
+   89.53,
+   89.95,
+   "refugio"
+  ],
+  [
+   89.95,
+   90.15,
+   "eran"
+  ],
+  [
+   90.15,
+   90.67,
+   "árboles"
+  ],
+  [
+   90.67,
+   91.17,
+   "viejos"
+  ],
+  [
+   91.17,
+   91.39,
+   "y"
+  ],
+  [
+   91.39,
+   91.51,
+   "un"
+  ],
+  [
+   91.51,
+   91.87,
+   "arbusto."
+  ],
+  [
+   92.55,
+   92.83,
+   "y"
+  ],
+  [
+   92.83,
+   92.99,
+   "cuando"
+  ],
+  [
+   92.99,
+   93.13,
+   "el"
+  ],
+  [
+   93.13,
+   93.33,
+   "frío"
+  ],
+  [
+   93.33,
+   93.47,
+   "se"
+  ],
+  [
+   93.47,
+   93.83,
+   "volvió"
+  ],
+  [
+   93.83,
+   94.69,
+   "insoportable"
+  ],
+  [
+   94.69,
+   95.37,
+   "se"
+  ],
+  [
+   95.37,
+   95.69,
+   "metió"
+  ],
+  [
+   95.69,
+   96.09,
+   "entero"
+  ],
+  [
+   96.09,
+   96.35,
+   "dentro"
+  ],
+  [
+   96.35,
+   96.59,
+   "de"
+  ],
+  [
+   96.59,
+   96.71,
+   "su"
+  ],
+  [
+   96.71,
+   97.23,
+   "sudadera."
+  ],
+  [
+   97.73,
+   98.13,
+   "se"
+  ],
+  [
+   98.13,
+   98.57,
+   "encogió"
+  ],
+  [
+   98.57,
+   98.77,
+   "como"
+  ],
+  [
+   98.77,
+   98.95,
+   "una"
+  ],
+  [
+   98.95,
+   99.41,
+   "tortuga"
+  ],
+  [
+   99.41,
+   99.51,
+   "en"
+  ],
+  [
+   99.51,
+   99.63,
+   "su"
+  ],
+  [
+   99.63,
+   100.13,
+   "caparazón."
+  ],
+  [
+   100.89,
+   101.21,
+   "así"
+  ],
+  [
+   101.21,
+   101.57,
+   "guardó"
+  ],
+  [
+   101.57,
+   101.65,
+   "el"
+  ],
+  [
+   101.65,
+   101.85,
+   "calor"
+  ],
+  [
+   101.85,
+   102.01,
+   "de"
+  ],
+  [
+   102.01,
+   102.13,
+   "su"
+  ],
+  [
+   102.13,
+   102.41,
+   "cuerpo"
+  ],
+  [
+   102.41,
+   102.77,
+   "durante"
+  ],
+  [
+   102.77,
+   103.15,
+   "toda"
+  ],
+  [
+   103.15,
+   103.33,
+   "la"
+  ],
+  [
+   103.33,
+   103.59,
+   "noche."
+  ],
+  [
+   104.65,
+   104.81,
+   "a"
+  ],
+  [
+   104.81,
+   104.89,
+   "la"
+  ],
+  [
+   104.89,
+   105.11,
+   "mañana"
+  ],
+  [
+   105.11,
+   105.47,
+   "siguiente,"
+  ],
+  [
+   105.99,
+   106.21,
+   "un"
+  ],
+  [
+   106.21,
+   106.53,
+   "vecino"
+  ],
+  [
+   106.53,
+   106.85,
+   "escuchó"
+  ],
+  [
+   106.85,
+   107.09,
+   "algo."
+  ],
+  [
+   107.71,
+   107.85,
+   "un"
+  ],
+  [
+   107.85,
+   108.11,
+   "grito"
+  ],
+  [
+   108.11,
+   108.23,
+   "de"
+  ],
+  [
+   108.23,
+   108.71,
+   "auxilio."
+  ],
+  [
+   109.11,
+   109.57,
+   "muy"
+  ],
+  [
+   109.57,
+   109.97,
+   "débil."
+  ],
+  [
+   110.77,
+   111.25,
+   "sonaba"
+  ],
+  [
+   111.25,
+   111.51,
+   "como"
+  ],
+  [
+   111.51,
+   111.71,
+   "un"
+  ],
+  [
+   111.71,
+   111.93,
+   "niño."
+  ],
+  [
+   112.71,
+   113.07,
+   "avisó"
+  ],
+  [
+   113.07,
+   113.17,
+   "a"
+  ],
+  [
+   113.17,
+   113.23,
+   "las"
+  ],
+  [
+   113.23,
+   113.71,
+   "autoridades."
+  ],
+  [
+   114.41,
+   114.57,
+   "y"
+  ],
+  [
+   114.57,
+   114.73,
+   "los"
+  ],
+  [
+   114.73,
+   115.33,
+   "rescatistas"
+  ],
+  [
+   115.33,
+   115.59,
+   "fueron"
+  ],
+  [
+   115.59,
+   115.77,
+   "a"
+  ],
+  [
+   115.77,
+   115.95,
+   "ese"
+  ],
+  [
+   115.95,
+   116.19,
+   "lugar."
+  ],
+  [
+   117.11,
+   117.25,
+   "le"
+  ],
+  [
+   117.25,
+   117.69,
+   "gritaban."
+  ],
+  [
+   118.25,
+   118.45,
+   "y"
+  ],
+  [
+   118.45,
+   118.55,
+   "el"
+  ],
+  [
+   118.55,
+   118.71,
+   "niño"
+  ],
+  [
+   118.71,
+   118.87,
+   "le"
+  ],
+  [
+   118.87,
+   119.41,
+   "respondía."
+  ],
+  [
+   120.25,
+   120.43,
+   "así"
+  ],
+  [
+   120.43,
+   120.57,
+   "lo"
+  ],
+  [
+   120.57,
+   121.09,
+   "encontraron."
+  ],
+  [
+   121.69,
+   121.89,
+   "en"
+  ],
+  [
+   121.89,
+   122.03,
+   "una"
+  ],
+  [
+   122.03,
+   122.25,
+   "zona"
+  ],
+  [
+   122.25,
+   122.53,
+   "muy"
+  ],
+  [
+   122.53,
+   123.13,
+   "peligrosa"
+  ],
+  [
+   123.13,
+   123.21,
+   "de"
+  ],
+  [
+   123.21,
+   123.31,
+   "la"
+  ],
+  [
+   123.31,
+   124.05,
+   "montaña"
+  ],
+  [
+   124.05,
+   124.27,
+   "a"
+  ],
+  [
+   124.27,
+   124.41,
+   "unos"
+  ],
+  [
+   124.41,
+   124.73,
+   "4"
+  ],
+  [
+   124.73,
+   125.25,
+   "kilómetros"
+  ],
+  [
+   125.25,
+   125.47,
+   "de"
+  ],
+  [
+   125.47,
+   125.61,
+   "donde"
+  ],
+  [
+   125.61,
+   125.81,
+   "lo"
+  ],
+  [
+   125.81,
+   126.05,
+   "vieron"
+  ],
+  [
+   126.05,
+   126.27,
+   "por"
+  ],
+  [
+   126.27,
+   126.51,
+   "última"
+  ],
+  [
+   126.51,
+   126.79,
+   "vez."
+  ],
+  [
+   127.49,
+   127.81,
+   "la"
+  ],
+  [
+   127.81,
+   128.09,
+   "primera"
+  ],
+  [
+   128.09,
+   128.25,
+   "en"
+  ],
+  [
+   128.25,
+   128.41,
+   "llegar"
+  ],
+  [
+   128.41,
+   128.65,
+   "fue"
+  ],
+  [
+   128.65,
+   128.77,
+   "la"
+  ],
+  [
+   128.77,
+   129.15,
+   "doctora"
+  ],
+  [
+   129.15,
+   129.53,
+   "Nicola"
+  ],
+  [
+   129.53,
+   129.85,
+   "Baker"
+  ],
+  [
+   129.85,
+   130.43,
+   "del"
+  ],
+  [
+   130.43,
+   130.69,
+   "grupo"
+  ],
+  [
+   130.69,
+   130.89,
+   "de"
+  ],
+  [
+   130.89,
+   131.29,
+   "rescate"
+  ],
+  [
+   131.29,
+   131.47,
+   "del"
+  ],
+  [
+   131.47,
+   131.69,
+   "sur"
+  ],
+  [
+   131.69,
+   131.81,
+   "de"
+  ],
+  [
+   131.81,
+   132.11,
+   "Arizona."
+  ],
+  [
+   132.65,
+   133.15,
+   "dijo"
+  ],
+  [
+   133.15,
+   133.33,
+   "que"
+  ],
+  [
+   133.33,
+   133.47,
+   "el"
+  ],
+  [
+   133.47,
+   133.61,
+   "niño"
+  ],
+  [
+   133.61,
+   134.05,
+   "parecía"
+  ],
+  [
+   134.05,
+   134.22,
+   "estar"
+  ],
+  [
+   134.3,
+   134.9,
+   "cerca"
+  ],
+  [
+   134.9,
+   135.16,
+   "del"
+  ],
+  [
+   135.16,
+   135.74,
+   "mediodía"
+  ],
+  [
+   135.74,
+   136.38,
+   "un"
+  ],
+  [
+   136.38,
+   137.06,
+   "helicóptero"
+  ],
+  [
+   137.06,
+   137.2,
+   "del"
+  ],
+  [
+   137.2,
+   137.98,
+   "departamento"
+  ],
+  [
+   137.98,
+   138.14,
+   "de"
+  ],
+  [
+   138.14,
+   138.6,
+   "seguridad"
+  ],
+  [
+   138.6,
+   139.16,
+   "pública"
+  ],
+  [
+   139.16,
+   139.68,
+   "lo"
+  ],
+  [
+   139.68,
+   140.12,
+   "subió"
+  ],
+  [
+   140.12,
+   140.3,
+   "con"
+  ],
+  [
+   140.3,
+   140.48,
+   "una"
+  ],
+  [
+   140.48,
+   140.8,
+   "grúa"
+  ],
+  [
+   140.8,
+   141.2,
+   "y"
+  ],
+  [
+   141.2,
+   141.3,
+   "lo"
+  ],
+  [
+   141.3,
+   141.58,
+   "llevó"
+  ],
+  [
+   141.58,
+   141.7,
+   "al"
+  ],
+  [
+   141.7,
+   141.98,
+   "hospital."
+  ],
+  [
+   143.18,
+   143.54,
+   "allí"
+  ],
+  [
+   143.54,
+   143.8,
+   "se"
+  ],
+  [
+   143.8,
+   144.44,
+   "reencontró"
+  ],
+  [
+   144.44,
+   144.66,
+   "con"
+  ],
+  [
+   144.66,
+   144.82,
+   "sus"
+  ],
+  [
+   144.82,
+   145.24,
+   "papás."
+  ],
+  [
+   146.02,
+   146.48,
+   "había"
+  ],
+  [
+   146.48,
+   146.8,
+   "pasado"
+  ],
+  [
+   146.8,
+   147.08,
+   "unas"
+  ],
+  [
+   147.08,
+   147.46,
+   "20"
+  ],
+  [
+   147.46,
+   147.88,
+   "horas"
+  ],
+  [
+   147.88,
+   148.3,
+   "solo."
+  ],
+  [
+   149.46,
+   149.72,
+   "el"
+  ],
+  [
+   149.72,
+   150.04,
+   "sheriff"
+  ],
+  [
+   150.04,
+   150.42,
+   "Chris"
+  ],
+  [
+   150.42,
+   150.98,
+   "Nanos"
+  ],
+  [
+   150.98,
+   151.4,
+   "dijo"
+  ],
+  [
+   151.4,
+   151.56,
+   "que"
+  ],
+  [
+   151.56,
+   151.7,
+   "sus"
+  ],
+  [
+   151.7,
+   151.8,
+   "padres"
+  ],
+  [
+   151.8,
+   151.8,
+   "las"
+  ],
+  [
+   151.8,
+   152.32,
+   "habilidades"
+  ],
+  [
+   152.32,
+   152.48,
+   "de"
+  ],
+  [
+   152.48,
+   153.08,
+   "senderismo"
+  ],
+  [
+   153.08,
+   153.48,
+   "lo"
+  ],
+  [
+   153.48,
+   153.98,
+   "ayudaron"
+  ],
+  [
+   153.98,
+   154.1,
+   "a"
+  ],
+  [
+   154.1,
+   154.78,
+   "sobrevivir."
+  ],
+  [
+   155.56,
+   155.7,
+   "su"
+  ],
+  [
+   155.7,
+   155.96,
+   "papá"
+  ],
+  [
+   155.96,
+   156.08,
+   "lo"
+  ],
+  [
+   156.08,
+   156.42,
+   "llamó"
+  ],
+  [
+   156.42,
+   156.78,
+   "muy"
+  ],
+  [
+   156.78,
+   157.26,
+   "valiente."
+  ],
+  [
+   158.04,
+   158.42,
+   "y"
+  ],
+  [
+   158.42,
+   158.76,
+   "Genghis"
+  ],
+  [
+   158.76,
+   159.02,
+   "dijo"
+  ],
+  [
+   159.02,
+   159.14,
+   "que"
+  ],
+  [
+   159.14,
+   159.38,
+   "estaba"
+  ],
+  [
+   159.38,
+   159.84,
+   "feliz"
+  ],
+  [
+   159.84,
+   160.08,
+   "de"
+  ],
+  [
+   160.08,
+   160.2,
+   "ver"
+  ],
+  [
+   160.2,
+   160.3,
+   "a"
+  ],
+  [
+   160.3,
+   160.42,
+   "sus"
+  ],
+  [
+   160.42,
+   160.88,
+   "papás."
+  ],
+  [
+   161.38,
+   161.78,
+   "y"
+  ],
+  [
+   161.78,
+   161.88,
+   "que"
+  ],
+  [
+   161.88,
+   162.16,
+   "quiere"
+  ],
+  [
+   162.16,
+   162.54,
+   "volver"
+  ],
+  [
+   162.54,
+   162.74,
+   "a"
+  ],
+  [
+   162.74,
+   162.98,
+   "salir"
+  ],
+  [
+   162.98,
+   163.18,
+   "de"
+  ],
+  [
+   163.18,
+   163.78,
+   "excursión."
+  ],
+  [
+   164.9,
+   165.16,
+   "un"
+  ],
+  [
+   165.16,
+   165.44,
+   "niño"
+  ],
+  [
+   165.44,
+   165.6,
+   "de"
+  ],
+  [
+   165.6,
+   165.94,
+   "6"
+  ],
+  [
+   165.94,
+   166.3,
+   "años."
+  ],
+  [
+   166.86,
+   167.04,
+   "una"
+  ],
+  [
+   167.04,
+   167.4,
+   "noche"
+  ],
+  [
+   167.4,
+   167.76,
+   "bajo"
+  ],
+  [
+   167.76,
+   168.3,
+   "cero."
+  ],
+  [
+   168.78,
+   168.98,
+   "y"
+  ],
+  [
+   168.98,
+   169.12,
+   "un"
+  ],
+  [
+   169.12,
+   169.58,
+   "truco"
+  ],
+  [
+   169.58,
+   169.74,
+   "de"
+  ],
+  [
+   169.74,
+   170.3,
+   "tortuga."
+  ],
+  [
+   171.26,
+   171.56,
+   "¿tú"
+  ],
+  [
+   171.56,
+   171.68,
+   "qué"
+  ],
+  [
+   171.68,
+   172.0,
+   "habrías"
+  ],
+  [
+   172.0,
+   172.24,
+   "hecho"
+  ],
+  [
+   172.24,
+   172.38,
+   "a"
+  ],
+  [
+   172.38,
+   172.5,
+   "su"
+  ],
+  [
+   172.5,
+   172.76,
+   "edad?"
+  ],
+  [
+   173.38,
+   173.72,
+   "sigue"
+  ],
+  [
+   173.72,
+   173.9,
+   "a"
+  ],
+  [
+   173.9,
+   174.18,
+   "Riedmer"
+  ],
+  [
+   174.18,
+   174.44,
+   "para"
+  ],
+  [
+   174.44,
+   174.64,
+   "más"
+  ],
+  [
+   174.64,
+   175.14,
+   "historias"
+  ],
+  [
+   175.14,
+   175.64,
+   "reales."
+  ]
+ ]
+}

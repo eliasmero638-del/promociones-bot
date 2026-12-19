@@ -1,0 +1,2619 @@
+{
+ "eid": "fb2",
+ "hook_fin": 5.072,
+ "duracion_voz": 199.385,
+ "segmentos": [
+  {
+   "texto": "Estuvo perdido quince días en un cañón… y lo salvó una linterna pequeña.",
+   "t0": 0.0,
+   "img": "esc_00.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Agua Fria National Monument canyon"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Esta historia acaba de pasar en Arizona, Estados Unidos, y está dando la vuelta al mundo.",
+   "t0": 5.072,
+   "img": "esc_01.jpg",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=K_bUlXr0r5g",
+    "desde": 20,
+    "dur": 6,
+    "buscar_video": [
+     "Agua Fria River Arizona"
+    ],
+    "buscar": [
+     "Agua Fria River Arizona"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Todo empezó el Día de Acción de Gracias, el veintiséis de noviembre.",
+   "t0": 11.57,
+   "img": "esc_02.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Black Canyon City Arizona"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Un hombre que vive en Anthem, al norte de Phoenix, estaba en un campamento en el fondo de un cañón, a unos dieciséis kilómetros al oeste de Black Canyon City.",
+   "t0": 16.47,
+   "img": "esc_03.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Agua Fria National Monument"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Se alejó del campamento. Y en algún momento perdió su mochila, con todas sus provisiones.",
+   "t0": 26.91,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=0Jr0pCIGZ9E",
+    "desde": 30,
+    "dur": 6,
+    "buscar_video": [
+     "Arizona canyon hiking"
+    ],
+    "buscar": [
+     "Arizona canyon hiking"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Se quedó sin comida, en uno de los terrenos más agrestes y remotos del condado de Yavapai.",
+   "t0": 35.15,
+   "img": "esc_05.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Yavapai County Arizona desert canyon"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Su familia reportó su desaparición a la policía de Phoenix.",
+   "t0": 41.69,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Phoenix Arizona skyline"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "De día, el sol del desierto. Pero de noche, la temperatura bajaba a entre cinco y ocho grados bajo cero.",
+   "t0": 46.53,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Sonoran Desert night"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "¿Cómo sobrevivió? Las autoridades creen que lo mantuvo vivo un pequeño arroyo en el fondo del cañón. Tenía agua para beber.",
+   "t0": 57.55,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=K_bUlXr0r5g",
+    "desde": 60,
+    "dur": 6,
+    "buscar_video": [
+     "Agua Fria River"
+    ],
+    "buscar": [
+     "Agua Fria River"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y le quedaba algo de ropa gruesa para aguantar el frío.",
+   "t0": 63.31,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Agua Fria River canyon"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Pero pasaban los días, y nadie llegaba. Se fue quedando sin fuerzas. Adelgazó, se deshidrató, y el frío empezó a vencerlo.",
+   "t0": 69.97,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Arizona desert canyon"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Hasta el viernes once de diciembre.",
+   "t0": 81.29,
+   "img": "esc_11.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Arizona canyon sunset"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Esa tarde, una pareja paseaba en un vehículo todoterreno por la zona. Y en el fondo del cañón vio una luz débil.",
+   "t0": 84.67,
+   "img": "esc_12.jpg",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=7eaJFml7PUM",
+    "desde": 25,
+    "dur": 6,
+    "buscar_video": [
+     "off-road Arizona desert"
+    ],
+    "buscar": [
+     "off-road Arizona desert"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Cerca de las seis, mandaron un mensaje de texto al nueve uno uno. Pero la señal del celular era tan mala que se perdió el contacto.",
+   "t0": 93.95,
+   "img": "esc_13.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Arizona desert dusk"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Por suerte, el helicóptero de rescate del sheriff, el Rescue Uno, estaba de patrullaje nocturno muy cerca.",
+   "t0": 103.99,
+   "img": "esc_14.jpg",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=ll1JOK6qHu0",
+    "desde": 10,
+    "dur": 6,
+    "buscar_video": [
+     "rescue helicopter Arizona"
+    ],
+    "buscar": [
+     "rescue helicopter Arizona"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Lo piloteaba el jefe adjunto Jeff Newnum. Y a su lado iba su propio hijo, Spencer, policía estatal de Arizona.",
+   "t0": 112.77,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Bell 407 helicopter sheriff"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Solo tenían una idea general del lugar. Así que buscaron con gafas de visión nocturna.",
+   "t0": 122.07,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "night vision goggles helicopter"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y en medio de la oscuridad, la vieron: el brillo débil de una linterna pequeña. Era la del hombre perdido.",
+   "t0": 129.07,
+   "img": "esc_17.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "flashlight night"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Aterrizaron en el lecho de un arroyo y caminaron unos cuatrocientos metros por el cañón hasta llegar a él.",
+   "t0": 138.15,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=ll1JOK6qHu0",
+    "desde": 40,
+    "dur": 6,
+    "buscar_video": [
+     "rescue helicopter"
+    ],
+    "buscar": [
+     "rescue helicopter"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Estaba deshidratado, con hipotermia y muy delgado. Casi no podía hablar.",
+   "t0": 144.69,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Agua Fria River canyon"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Entre lágrimas, les dijo a los rescatistas que estaba perdido desde el Día de Acción de Gracias.",
+   "t0": 149.03,
+   "img": "esc_20.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Black Canyon City Arizona"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Newnum contó que, al ver el helicóptero, el hombre se emocionó muchísimo. No estaba seguro de que alguien fuera a llegar.",
+   "t0": 158.15,
+   "img": "esc_21.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "helicopter night landing"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Lo ayudaron a caminar hasta el helicóptero y lo llevaron a la estación de bomberos de Black Canyon City.",
+   "t0": 167.83,
+   "img": "esc_22.jpg",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=ll1JOK6qHu0",
+    "desde": 70,
+    "dur": 6,
+    "buscar_video": [
+     "rescue helicopter"
+    ],
+    "buscar": [
+     "rescue helicopter"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "La oficina del sheriff dijo que, por lo remoto del terreno, era poco probable que hubiera sobrevivido mucho más.",
+   "t0": 174.48,
+   "img": "esc_23.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Yavapai County Sheriff"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Hoy se está recuperando. Su familia pidió mantener su nombre en privado.",
+   "t0": 182.87,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Arizona desert sunrise"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Quince días perdido, y una linterna pequeña lo salvó. ¿Tú habrías aguantado? Sigue a Ridmer para más historias reales.",
+   "t0": 189.23,
+   "img": "esc_25.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Agua Fria National Monument"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  }
+ ],
+ "palabras": [
+  [
+   0.0,
+   0.34,
+   "Estuvo"
+  ],
+  [
+   0.34,
+   0.88,
+   "perdido"
+  ],
+  [
+   0.88,
+   1.14,
+   "15"
+  ],
+  [
+   1.14,
+   1.6,
+   "días"
+  ],
+  [
+   1.6,
+   1.84,
+   "en"
+  ],
+  [
+   1.84,
+   1.98,
+   "un"
+  ],
+  [
+   1.98,
+   2.38,
+   "cañón"
+  ],
+  [
+   2.38,
+   2.84,
+   "y"
+  ],
+  [
+   2.84,
+   2.98,
+   "lo"
+  ],
+  [
+   2.98,
+   3.36,
+   "salvó"
+  ],
+  [
+   3.36,
+   3.54,
+   "una"
+  ],
+  [
+   3.54,
+   4.16,
+   "linterna"
+  ],
+  [
+   4.16,
+   4.54,
+   "pequeña."
+  ],
+  [
+   5.04,
+   5.3,
+   "Esta"
+  ],
+  [
+   5.3,
+   5.72,
+   "historia"
+  ],
+  [
+   5.72,
+   6.06,
+   "acaba"
+  ],
+  [
+   6.06,
+   6.32,
+   "de"
+  ],
+  [
+   6.32,
+   6.56,
+   "pasar"
+  ],
+  [
+   6.56,
+   6.82,
+   "en"
+  ],
+  [
+   6.82,
+   7.18,
+   "Arizona,"
+  ],
+  [
+   7.8,
+   8.08,
+   "Estados"
+  ],
+  [
+   8.08,
+   8.56,
+   "Unidos"
+  ],
+  [
+   8.56,
+   9.14,
+   "y"
+  ],
+  [
+   9.14,
+   9.46,
+   "está"
+  ],
+  [
+   9.46,
+   9.74,
+   "dando"
+  ],
+  [
+   9.74,
+   9.96,
+   "la"
+  ],
+  [
+   9.96,
+   10.2,
+   "vuelta"
+  ],
+  [
+   10.2,
+   10.44,
+   "al"
+  ],
+  [
+   10.44,
+   10.72,
+   "mundo."
+  ],
+  [
+   11.82,
+   12.06,
+   "Todo"
+  ],
+  [
+   12.06,
+   12.5,
+   "empezó"
+  ],
+  [
+   12.5,
+   12.62,
+   "el"
+  ],
+  [
+   12.62,
+   12.82,
+   "día"
+  ],
+  [
+   12.82,
+   13.0,
+   "de"
+  ],
+  [
+   13.0,
+   13.3,
+   "acción"
+  ],
+  [
+   13.3,
+   13.44,
+   "de"
+  ],
+  [
+   13.44,
+   13.78,
+   "gracias"
+  ],
+  [
+   13.78,
+   14.4,
+   "el"
+  ],
+  [
+   14.4,
+   14.94,
+   "26"
+  ],
+  [
+   14.94,
+   15.18,
+   "de"
+  ],
+  [
+   15.18,
+   15.68,
+   "noviembre."
+  ],
+  [
+   16.72,
+   16.94,
+   "Un"
+  ],
+  [
+   16.94,
+   17.16,
+   "hombre"
+  ],
+  [
+   17.16,
+   17.38,
+   "que"
+  ],
+  [
+   17.38,
+   17.56,
+   "vive"
+  ],
+  [
+   17.56,
+   17.82,
+   "en"
+  ],
+  [
+   17.82,
+   18.2,
+   "Anthem"
+  ],
+  [
+   18.2,
+   18.68,
+   "al"
+  ],
+  [
+   18.68,
+   19.0,
+   "norte"
+  ],
+  [
+   19.0,
+   19.24,
+   "de"
+  ],
+  [
+   19.24,
+   19.6,
+   "Phoenix"
+  ],
+  [
+   19.6,
+   20.42,
+   "estaba"
+  ],
+  [
+   20.42,
+   20.62,
+   "en"
+  ],
+  [
+   20.62,
+   20.76,
+   "un"
+  ],
+  [
+   20.76,
+   21.32,
+   "campamento"
+  ],
+  [
+   21.32,
+   21.52,
+   "en"
+  ],
+  [
+   21.52,
+   21.64,
+   "el"
+  ],
+  [
+   21.64,
+   21.86,
+   "fondo"
+  ],
+  [
+   21.86,
+   22.12,
+   "de"
+  ],
+  [
+   22.12,
+   22.28,
+   "un"
+  ],
+  [
+   22.28,
+   22.82,
+   "cañón"
+  ],
+  [
+   22.82,
+   23.18,
+   "a"
+  ],
+  [
+   23.18,
+   23.38,
+   "unos"
+  ],
+  [
+   23.38,
+   23.96,
+   "16"
+  ],
+  [
+   23.96,
+   24.64,
+   "kilómetros"
+  ],
+  [
+   24.64,
+   24.98,
+   "al"
+  ],
+  [
+   24.98,
+   25.32,
+   "oeste"
+  ],
+  [
+   25.32,
+   25.52,
+   "de"
+  ],
+  [
+   25.52,
+   25.78,
+   "Black"
+  ],
+  [
+   25.78,
+   26.2,
+   "Canyon."
+  ],
+  [
+   27.16,
+   27.92,
+   "Se"
+  ],
+  [
+   27.92,
+   28.32,
+   "alejó"
+  ],
+  [
+   28.32,
+   28.48,
+   "del"
+  ],
+  [
+   28.48,
+   29.16,
+   "campamento"
+  ],
+  [
+   29.16,
+   30.5,
+   "y"
+  ],
+  [
+   30.5,
+   30.66,
+   "en"
+  ],
+  [
+   30.66,
+   30.94,
+   "algún"
+  ],
+  [
+   30.94,
+   31.32,
+   "momento"
+  ],
+  [
+   31.32,
+   31.88,
+   "perdió"
+  ],
+  [
+   31.88,
+   32.04,
+   "su"
+  ],
+  [
+   32.04,
+   32.52,
+   "mochila"
+  ],
+  [
+   32.52,
+   33.04,
+   "con"
+  ],
+  [
+   33.04,
+   33.36,
+   "todas"
+  ],
+  [
+   33.36,
+   33.66,
+   "sus"
+  ],
+  [
+   33.66,
+   34.6,
+   "provisiones."
+  ],
+  [
+   35.4,
+   35.8,
+   "Se"
+  ],
+  [
+   35.8,
+   36.12,
+   "quedó"
+  ],
+  [
+   36.12,
+   36.34,
+   "sin"
+  ],
+  [
+   36.34,
+   36.74,
+   "comida"
+  ],
+  [
+   36.74,
+   37.36,
+   "en"
+  ],
+  [
+   37.36,
+   37.52,
+   "uno"
+  ],
+  [
+   37.52,
+   37.66,
+   "de"
+  ],
+  [
+   37.66,
+   37.8,
+   "los"
+  ],
+  [
+   37.8,
+   38.34,
+   "terrenos"
+  ],
+  [
+   38.34,
+   38.56,
+   "más"
+  ],
+  [
+   38.56,
+   39.16,
+   "agrestes"
+  ],
+  [
+   39.16,
+   39.34,
+   "y"
+  ],
+  [
+   39.34,
+   39.84,
+   "remotos"
+  ],
+  [
+   39.84,
+   40.0,
+   "del"
+  ],
+  [
+   40.0,
+   40.46,
+   "condado"
+  ],
+  [
+   40.46,
+   40.64,
+   "de"
+  ],
+  [
+   40.64,
+   41.16,
+   "Yabapai."
+  ],
+  [
+   41.94,
+   42.4,
+   "Su"
+  ],
+  [
+   42.4,
+   42.78,
+   "familia"
+  ],
+  [
+   42.78,
+   43.42,
+   "reportó"
+  ],
+  [
+   43.42,
+   43.58,
+   "su"
+  ],
+  [
+   43.58,
+   44.26,
+   "desaparición"
+  ],
+  [
+   44.26,
+   44.46,
+   "a"
+  ],
+  [
+   44.46,
+   44.56,
+   "la"
+  ],
+  [
+   44.56,
+   45.1,
+   "policía"
+  ],
+  [
+   45.1,
+   45.24,
+   "de"
+  ],
+  [
+   45.24,
+   45.7,
+   "Phoenix."
+  ],
+  [
+   46.78,
+   47.0,
+   "De"
+  ],
+  [
+   47.0,
+   47.3,
+   "día,"
+  ],
+  [
+   47.76,
+   47.88,
+   "el"
+  ],
+  [
+   47.88,
+   48.1,
+   "sol"
+  ],
+  [
+   48.1,
+   48.3,
+   "del"
+  ],
+  [
+   48.3,
+   48.82,
+   "desierto."
+  ],
+  [
+   49.86,
+   50.14,
+   "Pero"
+  ],
+  [
+   50.14,
+   50.3,
+   "de"
+  ],
+  [
+   50.3,
+   50.58,
+   "noche,"
+  ],
+  [
+   51.08,
+   51.18,
+   "la"
+  ],
+  [
+   51.18,
+   51.7,
+   "temperatura"
+  ],
+  [
+   51.7,
+   52.34,
+   "bajaba"
+  ],
+  [
+   52.34,
+   52.5,
+   "a"
+  ],
+  [
+   52.5,
+   52.7,
+   "entre"
+  ],
+  [
+   52.7,
+   53.1,
+   "5"
+  ],
+  [
+   53.1,
+   53.42,
+   "y"
+  ],
+  [
+   53.42,
+   53.68,
+   "8"
+  ],
+  [
+   53.68,
+   54.14,
+   "grados"
+  ],
+  [
+   54.14,
+   54.32,
+   "bajo"
+  ],
+  [
+   54.32,
+   54.86,
+   "cero."
+  ],
+  [
+   55.73,
+   56.08,
+   "¿Cómo"
+  ],
+  [
+   56.08,
+   56.8,
+   "sobrevivió?"
+  ],
+  [
+   57.8,
+   58.2,
+   "Las"
+  ],
+  [
+   58.2,
+   58.86,
+   "autoridades"
+  ],
+  [
+   58.86,
+   59.32,
+   "creen"
+  ],
+  [
+   59.32,
+   59.48,
+   "que"
+  ],
+  [
+   59.48,
+   59.6,
+   "lo"
+  ],
+  [
+   59.6,
+   60.04,
+   "mantuvo"
+  ],
+  [
+   60.04,
+   60.34,
+   "vivo"
+  ],
+  [
+   60.34,
+   60.6,
+   "un"
+  ],
+  [
+   60.6,
+   60.9,
+   "pequeño"
+  ],
+  [
+   60.9,
+   61.44,
+   "arroyo"
+  ],
+  [
+   61.44,
+   61.54,
+   "en"
+  ],
+  [
+   61.54,
+   61.68,
+   "el"
+  ],
+  [
+   61.68,
+   61.94,
+   "fondo"
+  ],
+  [
+   61.94,
+   62.22,
+   "del"
+  ],
+  [
+   62.22,
+   62.64,
+   "cañón."
+  ],
+  [
+   63.56,
+   64.06,
+   "Tenía"
+  ],
+  [
+   64.06,
+   64.4,
+   "agua"
+  ],
+  [
+   64.4,
+   64.66,
+   "para"
+  ],
+  [
+   64.66,
+   64.92,
+   "beber"
+  ],
+  [
+   64.92,
+   66.26,
+   "y"
+  ],
+  [
+   66.26,
+   66.4,
+   "le"
+  ],
+  [
+   66.4,
+   66.76,
+   "quedaba"
+  ],
+  [
+   66.76,
+   67.04,
+   "algo"
+  ],
+  [
+   67.04,
+   67.22,
+   "de"
+  ],
+  [
+   67.22,
+   67.54,
+   "ropa"
+  ],
+  [
+   67.54,
+   68.02,
+   "gruesa"
+  ],
+  [
+   68.02,
+   68.24,
+   "para"
+  ],
+  [
+   68.24,
+   68.78,
+   "aguantar"
+  ],
+  [
+   68.78,
+   68.92,
+   "el"
+  ],
+  [
+   68.92,
+   69.24,
+   "frío."
+  ],
+  [
+   70.22,
+   70.54,
+   "Pero"
+  ],
+  [
+   70.54,
+   71.04,
+   "pasaban"
+  ],
+  [
+   71.04,
+   71.22,
+   "los"
+  ],
+  [
+   71.22,
+   71.5,
+   "días"
+  ],
+  [
+   71.5,
+   72.04,
+   "y"
+  ],
+  [
+   72.04,
+   72.34,
+   "nadie"
+  ],
+  [
+   72.34,
+   72.86,
+   "llegaba."
+  ],
+  [
+   73.94,
+   74.18,
+   "Se"
+  ],
+  [
+   74.18,
+   74.38,
+   "fue"
+  ],
+  [
+   74.38,
+   74.82,
+   "quedando"
+  ],
+  [
+   74.82,
+   75.06,
+   "sin"
+  ],
+  [
+   75.06,
+   75.56,
+   "fuerzas."
+  ],
+  [
+   76.76,
+   77.46,
+   "Adelgasó,"
+  ],
+  [
+   77.9,
+   77.98,
+   "se"
+  ],
+  [
+   77.98,
+   78.7,
+   "deshidrató"
+  ],
+  [
+   78.7,
+   79.18,
+   "y"
+  ],
+  [
+   79.18,
+   79.36,
+   "el"
+  ],
+  [
+   79.36,
+   79.62,
+   "frío"
+  ],
+  [
+   79.62,
+   80.16,
+   "empezó"
+  ],
+  [
+   80.16,
+   80.22,
+   "a"
+  ],
+  [
+   80.22,
+   80.88,
+   "vencerlo."
+  ],
+  [
+   81.54,
+   82.14,
+   "Hasta"
+  ],
+  [
+   82.14,
+   82.3,
+   "el"
+  ],
+  [
+   82.3,
+   82.66,
+   "viernes"
+  ],
+  [
+   82.66,
+   82.9,
+   "11"
+  ],
+  [
+   82.9,
+   83.24,
+   "de"
+  ],
+  [
+   83.24,
+   83.78,
+   "diciembre."
+  ],
+  [
+   84.92,
+   85.3,
+   "Esa"
+  ],
+  [
+   85.3,
+   85.58,
+   "tarde,"
+  ],
+  [
+   86.0,
+   86.22,
+   "una"
+  ],
+  [
+   86.22,
+   86.66,
+   "pareja"
+  ],
+  [
+   86.66,
+   87.18,
+   "paseaba"
+  ],
+  [
+   87.18,
+   87.32,
+   "en"
+  ],
+  [
+   87.32,
+   87.44,
+   "un"
+  ],
+  [
+   87.44,
+   87.94,
+   "vehículo"
+  ],
+  [
+   87.94,
+   88.76,
+   "todoterreno"
+  ],
+  [
+   88.76,
+   89.02,
+   "por"
+  ],
+  [
+   89.02,
+   89.16,
+   "la"
+  ],
+  [
+   89.16,
+   89.46,
+   "zona."
+  ],
+  [
+   90.48,
+   90.78,
+   "Y"
+  ],
+  [
+   90.78,
+   90.94,
+   "en"
+  ],
+  [
+   90.94,
+   91.06,
+   "el"
+  ],
+  [
+   91.06,
+   91.32,
+   "fondo"
+  ],
+  [
+   91.32,
+   91.6,
+   "del"
+  ],
+  [
+   91.6,
+   91.98,
+   "cañón"
+  ],
+  [
+   91.98,
+   92.26,
+   "vio"
+  ],
+  [
+   92.26,
+   92.5,
+   "una"
+  ],
+  [
+   92.5,
+   92.76,
+   "luz"
+  ],
+  [
+   92.76,
+   93.16,
+   "débil."
+  ],
+  [
+   94.2,
+   94.7,
+   "Cerca"
+  ],
+  [
+   94.7,
+   94.86,
+   "de"
+  ],
+  [
+   94.86,
+   94.98,
+   "las"
+  ],
+  [
+   94.98,
+   95.28,
+   "seis,"
+  ],
+  [
+   95.68,
+   96.22,
+   "mandaron"
+  ],
+  [
+   96.22,
+   96.46,
+   "un"
+  ],
+  [
+   96.46,
+   96.94,
+   "mensaje"
+  ],
+  [
+   96.94,
+   97.14,
+   "de"
+  ],
+  [
+   97.14,
+   97.52,
+   "texto"
+  ],
+  [
+   97.52,
+   97.72,
+   "al"
+  ],
+  [
+   97.72,
+   98.28,
+   "911."
+  ],
+  [
+   99.52,
+   99.96,
+   "Pero"
+  ],
+  [
+   99.96,
+   100.12,
+   "la"
+  ],
+  [
+   100.12,
+   100.56,
+   "señal"
+  ],
+  [
+   100.56,
+   100.7,
+   "del"
+  ],
+  [
+   100.7,
+   101.12,
+   "celular"
+  ],
+  [
+   101.12,
+   101.36,
+   "era"
+  ],
+  [
+   101.36,
+   101.62,
+   "tan"
+  ],
+  [
+   101.62,
+   101.92,
+   "mala"
+  ],
+  [
+   101.92,
+   102.14,
+   "que"
+  ],
+  [
+   102.14,
+   102.3,
+   "se"
+  ],
+  [
+   102.3,
+   102.72,
+   "perdió"
+  ],
+  [
+   102.72,
+   102.84,
+   "el"
+  ],
+  [
+   102.84,
+   103.46,
+   "contacto."
+  ],
+  [
+   104.24,
+   104.6,
+   "Por"
+  ],
+  [
+   104.6,
+   105.1,
+   "suerte,"
+  ],
+  [
+   105.48,
+   105.64,
+   "el"
+  ],
+  [
+   105.64,
+   106.34,
+   "helicóptero"
+  ],
+  [
+   106.34,
+   106.44,
+   "de"
+  ],
+  [
+   106.44,
+   106.92,
+   "rescate"
+  ],
+  [
+   106.92,
+   107.12,
+   "del"
+  ],
+  [
+   107.12,
+   107.64,
+   "Serif,"
+  ],
+  [
+   107.96,
+   108.16,
+   "el"
+  ],
+  [
+   108.16,
+   108.6,
+   "RASCUE"
+  ],
+  [
+   108.6,
+   108.92,
+   "-1,"
+  ],
+  [
+   109.32,
+   109.7,
+   "estaba"
+  ],
+  [
+   109.7,
+   109.9,
+   "de"
+  ],
+  [
+   109.9,
+   110.5,
+   "patrullaje"
+  ],
+  [
+   110.5,
+   111.2,
+   "nocturno"
+  ],
+  [
+   111.2,
+   111.44,
+   "muy"
+  ],
+  [
+   111.44,
+   111.82,
+   "cerca."
+  ],
+  [
+   113.02,
+   113.24,
+   "Lo"
+  ],
+  [
+   113.24,
+   113.78,
+   "pilotaba"
+  ],
+  [
+   113.78,
+   113.98,
+   "el"
+  ],
+  [
+   113.98,
+   114.18,
+   "jefe"
+  ],
+  [
+   114.18,
+   114.74,
+   "adjunto"
+  ],
+  [
+   114.74,
+   115.02,
+   "Jeff"
+  ],
+  [
+   115.02,
+   115.42,
+   "Newnham."
+  ],
+  [
+   116.38,
+   116.68,
+   "Y"
+  ],
+  [
+   116.68,
+   116.8,
+   "a"
+  ],
+  [
+   116.8,
+   116.9,
+   "su"
+  ],
+  [
+   116.9,
+   117.14,
+   "lado"
+  ],
+  [
+   117.14,
+   117.42,
+   "iba"
+  ],
+  [
+   117.42,
+   117.64,
+   "su"
+  ],
+  [
+   117.64,
+   118.0,
+   "propio"
+  ],
+  [
+   118.0,
+   118.36,
+   "hijo,"
+  ],
+  [
+   118.8,
+   119.2,
+   "Spencer,"
+  ],
+  [
+   119.72,
+   120.18,
+   "policía"
+  ],
+  [
+   120.18,
+   120.7,
+   "estatal"
+  ],
+  [
+   120.7,
+   120.82,
+   "de"
+  ],
+  [
+   120.82,
+   121.12,
+   "Arizona."
+  ],
+  [
+   122.32,
+   122.66,
+   "Solo"
+  ],
+  [
+   122.66,
+   123.02,
+   "tenían"
+  ],
+  [
+   123.02,
+   123.34,
+   "una"
+  ],
+  [
+   123.34,
+   123.62,
+   "idea"
+  ],
+  [
+   123.62,
+   124.14,
+   "general"
+  ],
+  [
+   124.14,
+   124.36,
+   "del"
+  ],
+  [
+   124.36,
+   124.64,
+   "lugar."
+  ],
+  [
+   125.66,
+   126.04,
+   "Así"
+  ],
+  [
+   126.04,
+   126.24,
+   "que"
+  ],
+  [
+   126.24,
+   126.78,
+   "buscaron"
+  ],
+  [
+   126.78,
+   126.98,
+   "con"
+  ],
+  [
+   126.98,
+   127.34,
+   "gafas"
+  ],
+  [
+   127.34,
+   127.5,
+   "de"
+  ],
+  [
+   127.5,
+   127.82,
+   "visión"
+  ],
+  [
+   127.82,
+   128.44,
+   "nocturna."
+  ],
+  [
+   129.32,
+   129.62,
+   "Y"
+  ],
+  [
+   129.62,
+   129.82,
+   "en"
+  ],
+  [
+   129.82,
+   130.1,
+   "medio"
+  ],
+  [
+   130.1,
+   130.26,
+   "de"
+  ],
+  [
+   130.26,
+   130.36,
+   "la"
+  ],
+  [
+   130.36,
+   130.9,
+   "oscuridad,"
+  ],
+  [
+   131.22,
+   131.44,
+   "la"
+  ],
+  [
+   131.44,
+   131.76,
+   "vieron,"
+  ],
+  [
+   132.2,
+   132.36,
+   "el"
+  ],
+  [
+   132.36,
+   132.72,
+   "brillo"
+  ],
+  [
+   132.72,
+   133.04,
+   "débil"
+  ],
+  [
+   133.04,
+   133.22,
+   "de"
+  ],
+  [
+   133.22,
+   133.42,
+   "una"
+  ],
+  [
+   133.42,
+   134.08,
+   "linterna"
+  ],
+  [
+   134.08,
+   134.48,
+   "pequeña."
+  ],
+  [
+   135.64,
+   135.9,
+   "Era"
+  ],
+  [
+   135.9,
+   136.06,
+   "la"
+  ],
+  [
+   136.06,
+   136.22,
+   "del"
+  ],
+  [
+   136.22,
+   136.52,
+   "hombre"
+  ],
+  [
+   136.52,
+   137.08,
+   "perdido."
+  ],
+  [
+   138.4,
+   139.0,
+   "Aterrizaron"
+  ],
+  [
+   139.0,
+   139.24,
+   "en"
+  ],
+  [
+   139.24,
+   139.4,
+   "el"
+  ],
+  [
+   139.4,
+   139.66,
+   "lecho"
+  ],
+  [
+   139.66,
+   139.82,
+   "de"
+  ],
+  [
+   139.82,
+   140.02,
+   "un"
+  ],
+  [
+   140.02,
+   140.5,
+   "arroyo"
+  ],
+  [
+   140.5,
+   140.66,
+   "y"
+  ],
+  [
+   140.66,
+   141.22,
+   "caminaron"
+  ],
+  [
+   141.22,
+   141.5,
+   "unos"
+  ],
+  [
+   141.5,
+   141.88,
+   "400"
+  ],
+  [
+   141.88,
+   142.62,
+   "metros"
+  ],
+  [
+   142.62,
+   142.98,
+   "por"
+  ],
+  [
+   142.98,
+   143.16,
+   "el"
+  ],
+  [
+   143.16,
+   143.5,
+   "cañón"
+  ],
+  [
+   143.5,
+   143.78,
+   "hasta"
+  ],
+  [
+   143.78,
+   144.12,
+   "llegar"
+  ],
+  [
+   144.12,
+   144.36,
+   "a"
+  ],
+  [
+   144.36,
+   144.58,
+   "él."
+  ],
+  [
+   144.94,
+   145.34,
+   "Estaba"
+  ],
+  [
+   145.34,
+   146.16,
+   "deshidratado,"
+  ],
+  [
+   146.46,
+   146.64,
+   "con"
+  ],
+  [
+   146.64,
+   147.26,
+   "hipotérnia"
+  ],
+  [
+   147.26,
+   147.46,
+   "y"
+  ],
+  [
+   147.46,
+   147.68,
+   "muy"
+  ],
+  [
+   147.68,
+   148.14,
+   "delgado."
+  ],
+  [
+   149.28,
+   149.56,
+   "Casi"
+  ],
+  [
+   149.56,
+   149.78,
+   "no"
+  ],
+  [
+   149.78,
+   150.16,
+   "podía"
+  ],
+  [
+   150.16,
+   150.44,
+   "hablar."
+  ],
+  [
+   151.36,
+   151.96,
+   "Entre"
+  ],
+  [
+   151.96,
+   152.56,
+   "lágrimas,"
+  ],
+  [
+   152.9,
+   153.12,
+   "les"
+  ],
+  [
+   153.12,
+   153.46,
+   "dijo"
+  ],
+  [
+   153.46,
+   153.56,
+   "a"
+  ],
+  [
+   153.56,
+   153.66,
+   "los"
+  ],
+  [
+   153.66,
+   154.36,
+   "rescatistas"
+  ],
+  [
+   154.36,
+   154.64,
+   "que"
+  ],
+  [
+   154.64,
+   155.0,
+   "estaba"
+  ],
+  [
+   155.0,
+   155.58,
+   "perdido"
+  ],
+  [
+   155.58,
+   155.78,
+   "desde"
+  ],
+  [
+   155.78,
+   156.04,
+   "el"
+  ],
+  [
+   156.04,
+   156.28,
+   "día"
+  ],
+  [
+   156.28,
+   156.44,
+   "de"
+  ],
+  [
+   156.44,
+   156.8,
+   "acción"
+  ],
+  [
+   156.8,
+   156.94,
+   "de"
+  ],
+  [
+   156.94,
+   157.24,
+   "gracias."
+  ],
+  [
+   158.4,
+   158.98,
+   "Newnham"
+  ],
+  [
+   158.98,
+   159.44,
+   "contó"
+  ],
+  [
+   159.44,
+   159.68,
+   "que,"
+  ],
+  [
+   159.98,
+   160.16,
+   "al"
+  ],
+  [
+   160.16,
+   160.34,
+   "ver"
+  ],
+  [
+   160.34,
+   160.5,
+   "el"
+  ],
+  [
+   160.5,
+   161.18,
+   "helicóptero,"
+  ],
+  [
+   161.54,
+   161.7,
+   "el"
+  ],
+  [
+   161.7,
+   161.92,
+   "hombre"
+  ],
+  [
+   161.92,
+   162.16,
+   "se"
+  ],
+  [
+   162.16,
+   162.68,
+   "emocionó"
+  ],
+  [
+   162.68,
+   163.2,
+   "muchísimo."
+  ],
+  [
+   164.3,
+   164.62,
+   "No"
+  ],
+  [
+   164.62,
+   164.92,
+   "estaba"
+  ],
+  [
+   164.92,
+   165.34,
+   "seguro"
+  ],
+  [
+   165.34,
+   165.56,
+   "de"
+  ],
+  [
+   165.56,
+   165.7,
+   "que"
+  ],
+  [
+   165.7,
+   166.02,
+   "alguien"
+  ],
+  [
+   166.02,
+   166.32,
+   "fuera"
+  ],
+  [
+   166.32,
+   166.58,
+   "a"
+  ],
+  [
+   166.58,
+   166.82,
+   "llegar."
+  ],
+  [
+   168.08,
+   168.3,
+   "Lo"
+  ],
+  [
+   168.3,
+   168.8,
+   "ayudaron"
+  ],
+  [
+   168.8,
+   168.94,
+   "a"
+  ],
+  [
+   168.94,
+   169.32,
+   "caminar"
+  ],
+  [
+   169.32,
+   169.64,
+   "hasta"
+  ],
+  [
+   169.64,
+   169.8,
+   "el"
+  ],
+  [
+   169.8,
+   170.5,
+   "helicóptero"
+  ],
+  [
+   170.5,
+   170.64,
+   "y"
+  ],
+  [
+   170.64,
+   170.76,
+   "lo"
+  ],
+  [
+   170.76,
+   171.2,
+   "llevaron"
+  ],
+  [
+   171.2,
+   171.34,
+   "a"
+  ],
+  [
+   171.34,
+   171.46,
+   "la"
+  ],
+  [
+   171.46,
+   171.9,
+   "estación"
+  ],
+  [
+   171.9,
+   172.08,
+   "de"
+  ],
+  [
+   172.08,
+   172.62,
+   "bomberos"
+  ],
+  [
+   172.62,
+   172.76,
+   "de"
+  ],
+  [
+   172.76,
+   172.98,
+   "Black"
+  ],
+  [
+   172.98,
+   173.4,
+   "Canyon"
+  ],
+  [
+   173.4,
+   173.78,
+   "City."
+  ],
+  [
+   174.73,
+   175.08,
+   "La"
+  ],
+  [
+   175.08,
+   175.56,
+   "oficina"
+  ],
+  [
+   175.56,
+   175.78,
+   "del"
+  ],
+  [
+   175.78,
+   176.08,
+   "CERED"
+  ],
+  [
+   176.08,
+   176.56,
+   "dijo"
+  ],
+  [
+   176.56,
+   176.8,
+   "que,"
+  ],
+  [
+   177.16,
+   177.32,
+   "por"
+  ],
+  [
+   177.32,
+   177.44,
+   "lo"
+  ],
+  [
+   177.44,
+   177.8,
+   "remoto"
+  ],
+  [
+   177.8,
+   178.02,
+   "del"
+  ],
+  [
+   178.02,
+   178.52,
+   "terreno,"
+  ],
+  [
+   178.9,
+   179.1,
+   "era"
+  ],
+  [
+   179.1,
+   179.4,
+   "poco"
+  ],
+  [
+   179.4,
+   179.9,
+   "probable"
+  ],
+  [
+   179.9,
+   180.18,
+   "que"
+  ],
+  [
+   180.18,
+   180.5,
+   "hubiera"
+  ],
+  [
+   180.5,
+   181.3,
+   "sobrevivido"
+  ],
+  [
+   181.3,
+   181.6,
+   "mucho"
+  ],
+  [
+   181.6,
+   181.88,
+   "más."
+  ],
+  [
+   183.12,
+   183.32,
+   "Hoy"
+  ],
+  [
+   183.32,
+   183.5,
+   "se"
+  ],
+  [
+   183.5,
+   183.76,
+   "está"
+  ],
+  [
+   183.76,
+   184.48,
+   "recuperando."
+  ],
+  [
+   185.58,
+   185.8,
+   "Su"
+  ],
+  [
+   185.8,
+   186.22,
+   "familia"
+  ],
+  [
+   186.22,
+   186.66,
+   "pidió"
+  ],
+  [
+   186.66,
+   187.06,
+   "mantener"
+  ],
+  [
+   187.06,
+   187.4,
+   "su"
+  ],
+  [
+   187.4,
+   187.74,
+   "nombre"
+  ],
+  [
+   187.74,
+   187.92,
+   "en"
+  ],
+  [
+   187.92,
+   188.42,
+   "privado."
+  ],
+  [
+   189.48,
+   189.74,
+   "15"
+  ],
+  [
+   189.74,
+   190.08,
+   "días"
+  ],
+  [
+   190.08,
+   190.68,
+   "perdido"
+  ],
+  [
+   190.68,
+   191.14,
+   "y"
+  ],
+  [
+   191.14,
+   191.32,
+   "una"
+  ],
+  [
+   191.32,
+   191.94,
+   "linterna"
+  ],
+  [
+   191.94,
+   192.32,
+   "pequeña"
+  ],
+  [
+   192.32,
+   192.6,
+   "lo"
+  ],
+  [
+   192.6,
+   193.04,
+   "salvó."
+  ],
+  [
+   194.2,
+   194.34,
+   "¿Tú"
+  ],
+  [
+   194.34,
+   194.7,
+   "habrías"
+  ],
+  [
+   194.7,
+   195.34,
+   "aguantado?"
+  ],
+  [
+   196.42,
+   196.84,
+   "Sigue"
+  ],
+  [
+   196.84,
+   196.98,
+   "a"
+  ],
+  [
+   196.98,
+   197.22,
+   "Rimmer"
+  ],
+  [
+   197.22,
+   197.56,
+   "para"
+  ],
+  [
+   197.56,
+   197.82,
+   "más"
+  ],
+  [
+   197.82,
+   198.4,
+   "historias"
+  ],
+  [
+   198.4,
+   199.02,
+   "reales."
+  ]
+ ]
+}
