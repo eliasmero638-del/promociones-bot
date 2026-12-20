@@ -5,6 +5,29 @@ El servidor ya preparó los ENCARGOS del día: tema real, texto fuente (Wikipedi
 candidatas numeradas. Tu trabajo: escribir el PLAN de edición (JSON). El servidor hace la voz (Gemini, Algenib),
 prepara el MATERIAL (voz y fotos) y **TÚ armas y revisas cada video** (modo "claude"). El servidor solo los entrega.
 
+## TÁCTICA DE LA SEMANA (actualizada 2026-12-20)
+Datos 14–20 dic (Metricool; solo Facebook y TikTok están conectados, YouTube e Instagram NO se pudieron leer):
+Facebook: 27 reels → 132 vistas en total (5 de media, alcance casi nulo). TikTok: 2 videos → 272 vistas (136 de media).
+- PRIORIDAD 1: menos reels en Facebook, pero ORIGINALES. Nada de repeticiones (`fb1r/fb2r/fb3r`, `*b`) ni versiones
+  "avance" con "La historia completa está en nuestra página": sacaron 1–4 vistas y Meta (2026) frena lo repetido.
+  Máximo 3 reels de FB al día, cada uno con video y texto distintos.
+- PRIORIDAD 2: más TikTok. Cada TikTok rindió ~25 veces más que un reel de FB. Que cada video largo y el mejor reel
+  del día salgan también en TikTok (dentro del cupo de Metricool). Los `largo1t` del 17 y 19-dic no aparecen en Metricool: revisar.
+- REPETIR: noticia de ÚLTIMA HORA que toca a Latinoamérica con dato impactante (El Niño "sacó los ataúdes" = 17 vistas, el mejor;
+  "virus misterioso" = 11; terremoto China = 10). Supervivencia con persona concreta y frase textual ("Aquí estoy", "ataúd" en TikTok).
+- RETENCIÓN: las historias humanas/emotivas se ven más tiempo (Punch ~50 s, volcán Santa Helena ~47 s, Raoni ~43 s, cueva ~29 s).
+- DEJAR / bajar: desastres viejos de otro país sin gancho humano (puente Galloping Gertie 1 vista, Hindenburg 2),
+  espacio abstracto ("algo llegó de otra estrella" 2), correo OVNI del Pentágono (6 vistas pero ~2 s vistos: el gancho no cumple).
+- GANCHOS que sirvieron: objeto inesperado + consecuencia ("la lluvia sacó los ataúdes"), contradicción de la vida diaria
+  ("prueba negativa… y sigues enfermo"), "ya lo daban por muerto… y contestó". Cifra concreta en la primera frase.
+- HORAS: 14:00 dio el mejor (El Niño); con tan pocas vistas las horas no son concluyentes. Mantener 14:00 como el fuerte del día.
+- 5 IDEAS PARA 21–27 DIC:
+  1. Juliane Koepcke: cayó del avión el 24-dic-1971 en la selva de Perú y caminó 11 días sola (aniversario + Navidad + Latam).
+  2. Tsunami del 26-dic-2004: la niña de 10 años que reconoció el mar retirándose y salvó una playa (aniversario).
+  3. Tregua de Navidad de 1914: soldados enemigos jugaron fútbol entre trincheras.
+  4. El Niño en Ecuador/Perú: "¿qué viene en enero?" con cifras nuevas confirmadas (seguimiento del mejor tema).
+  5. Japón: qué pasa cuando termina la alerta de megaterremoto el 25-dic (solo si hay datos nuevos y confirmados).
+
 ## 🎬 EDICIÓN A MEDIDA (9-nov-2026) — EL DUEÑO LO EXIGE, MANDA SOBRE TODO
 "Quedamos que tú ibas a editar todos los videos… no que inicie con las fotos." Cada video lo editas TÚ como un editor
 humano, no solo eligiendo fotos para la plantilla:
