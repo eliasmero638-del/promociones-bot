@@ -1,0 +1,1080 @@
+{
+ "fecha": "2026-12-20",
+ "modo": "claude",
+ "videos": [
+  {
+   "tipo": "fb",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "eid": "fb1",
+   "encargo": "fb1",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "musica": "suspenso",
+   "articulo": "Sismo M7.4 frente a Hokkaido (18-dic-2026) y aviso de megaterremoto de la JMA",
+   "fuente": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620",
+   "titulos_opciones": [
+    "JAPÓN en ALERTA de MEGATERREMOTO: lo que nadie te explicó 😱",
+    "Alerta de MEGATERREMOTO en Japón: el riesgo subió 10 VECES",
+    "Terremoto de 7,4 en Japón… y ahora temen uno MUCHO PEOR",
+    "¿Por qué Japón teme un MEGATERREMOTO esta semana? La razón está en 2011",
+    "Sismo en Hokkaido: Japón activa alerta de megaterremoto hasta el 25 de diciembre",
+    "Un tsunami de hasta 30 METROS: el escenario que Japón no quiere vivir",
+    "Megaterremoto Japón: 182 municipios en alerta tras el sismo de 7,4"
+   ],
+   "descripcion_youtube": "Un sismo de 7,4 sacudió Hokkaido el 18 de diciembre y Japón activó un aviso especial: la probabilidad de un megaterremoto subió diez veces durante una semana. Te explicamos por qué, qué pasó en 2011 y qué significa (no es una predicción).\nLas escenas 3D son recreaciones. Fuentes: AP, JMA, Kyodo.\n#japon #terremoto #megaterremoto #hokkaido #ridmer",
+   "etiquetas": [
+    "megaterremoto japón",
+    "terremoto japón hoy",
+    "sismo hokkaido",
+    "alerta megaterremoto",
+    "tsunami",
+    "japón",
+    "noticias",
+    "Ridmer"
+   ],
+   "texto_facebook": "Japón activó una alerta que solo usa por si llega lo peor 😱 Un sismo de 7,4 y ahora el riesgo de un megaterremoto es 10 veces mayor. ¿Tú vivirías tranquilo con esta alerta? 👇 #Japón #Terremoto #Megaterremoto #Noticias",
+   "texto_tiktok": "JAPÓN en ALERTA de MEGATERREMOTO 😱 Tras el sismo de 7,4 en Hokkaido, el riesgo subió 10 veces… y la razón está en lo que pasó en 2011. #japon #terremoto #megaterremoto #hokkaido #noticias #viral",
+   "miniatura": {
+    "texto": "ALERTA MEGATERREMOTO"
+   },
+   "segmentos": [
+    {
+     "texto": "Japón está en alerta de megaterremoto. Y esta vez no es un simulacro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nemuro Hokkaido night"
+      ]
+     }
+    },
+    {
+     "texto": "El viernes dieciocho de diciembre, a las nueve y cincuenta y cuatro de la noche, la tierra empezó a moverse en el este de Hokkaido, la isla más al norte de Japón.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=VNp0scG7qqw",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "earthquake Japan"
+      ],
+      "buscar": [
+       "earthquake Japan"
+      ]
+     }
+    },
+    {
+     "texto": "El sismo nació bajo el mar, a unos cincuenta kilómetros de profundidad, cerca de la fosa de las Kuriles.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Kuril Trench map",
+       "Kuril Islands"
+      ]
+     }
+    },
+    {
+     "texto": "Primero dijeron magnitud siete punto dos. Horas después, la Agencia Meteorológica de Japón la subió a siete punto cuatro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Japan Meteorological Agency"
+      ]
+     }
+    },
+    {
+     "texto": "En Betsukai, la sacudida llegó a cinco superior en la escala japonesa. Cuesta caminar sin agarrarse de algo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ADSWbhrxIuI",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "earthquake shaking"
+      ],
+      "buscar": [
+       "earthquake shaking"
+      ]
+     }
+    },
+    {
+     "texto": "En Nemuro, Nakashibetsu y Shibetsu también se sintió con fuerza. Y el temblor llegó hasta Tokio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nakashibetsu Hokkaido"
+      ]
+     }
+    },
+    {
+     "texto": "En el municipio de Nakashibetsu se desplomaron placas del techo. Por suerte, el edificio estaba vacío.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nakashibetsu town hall"
+      ]
+     }
+    },
+    {
+     "texto": "En Nemuro se cayó una pared en una calle de bares. Y se detuvieron trenes para revisar las vías.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=mppT5U-x46o",
+      "desde": 25,
+      "dur": 6,
+      "buscar_video": [
+       "Hokkaido train"
+      ],
+      "buscar": [
+       "Hokkaido train"
+      ]
+     }
+    },
+    {
+     "texto": "No hubo alerta de tsunami, y no se reportaron heridos graves.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nemuro port Hokkaido"
+      ]
+     }
+    },
+    {
+     "texto": "Parecía que todo había pasado. Pero a las doce y cuarto de la madrugada, Japón hizo algo que casi nunca hace.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hokkaido night city"
+      ]
+     }
+    },
+    {
+     "texto": "Emitió un aviso especial: el riesgo de un megaterremoto había aumentado.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=BDWcd9_1fBI",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "Japan earthquake alert"
+      ],
+      "buscar": [
+       "Japan earthquake alert"
+      ]
+     }
+    },
+    {
+     "texto": "El aviso cubre ciento ochenta y dos municipios, desde Hokkaido hasta Chiba, en siete prefecturas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sanriku coast"
+      ]
+     }
+    },
+    {
+     "texto": "Normalmente, la probabilidad de un sismo de magnitud ocho o más en una semana es de cero punto uno por ciento. Ahora, uno por ciento: diez veces más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "seismograph"
+      ]
+     }
+    },
+    {
+     "texto": "¿Por qué tanto miedo? Por lo que pasó en dos mil once.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2011 Tohoku earthquake and tsunami"
+      ]
+     }
+    },
+    {
+     "texto": "El nueve de marzo de ese año hubo un sismo de siete punto tres frente a Sanriku. Parecía uno más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sanriku coast Iwate"
+      ]
+     }
+    },
+    {
+     "texto": "Dos días después llegó el terremoto de magnitud nueve. Y un tsunami de más de quince metros.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=5-zfCBCq-8I",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "2011 tsunami Japan"
+      ],
+      "buscar": [
+       "2011 tsunami Japan"
+      ]
+     }
+    },
+    {
+     "texto": "Murieron cerca de dieciocho mil quinientas personas, y la central nuclear de Fukushima quedó destruida.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=2uJN3Z1ryck",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "2011 tsunami Kesennuma"
+      ],
+      "buscar": [
+       "2011 tsunami Kesennuma"
+      ]
+     }
+    },
+    {
+     "texto": "Desde entonces, tras un sismo grande en esta zona, Japón avisa: podría venir otro mayor.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Fukushima Daiichi 2011"
+      ]
+     }
+    },
+    {
+     "texto": "Y la fosa de las Kuriles da miedo. Según los expertos, sus tsunamis más grandes llegan cada trescientos o cuatrocientos años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Kuril Islands coast"
+      ]
+     }
+    },
+    {
+     "texto": "El último fue en el siglo diecisiete. Por eso el gobierno considera que el próximo podría estar cerca.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hokkaido Pacific coast"
+      ]
+     }
+    },
+    {
+     "texto": "Según un cálculo oficial, un megaterremoto frente a Hokkaido y Sanriku podría levantar un tsunami de hasta treinta metros.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=4YPOK_3r8Dc",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "tsunami wave"
+      ],
+      "buscar": [
+       "tsunami wave"
+      ]
+     }
+    },
+    {
+     "texto": "Por eso piden tener agua y comida guardadas, fijar los muebles y dormir con la ropa y los zapatos cerca.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "emergency kit Japan"
+      ]
+     }
+    },
+    {
+     "texto": "Pero ojo: el aviso no es una predicción. No ordena evacuar, y la vida sigue normal.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hokkaido street winter"
+      ]
+     }
+    },
+    {
+     "texto": "Ya pasó antes: en abril hubo un aviso igual, y a la semana se levantó sin que pasara nada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Iwate coast"
+      ]
+     }
+    },
+    {
+     "texto": "Esta alerta dura hasta el veinticinco de diciembre. ¿Tú vivirías tranquilo así? Sigue a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nemuro Hokkaido"
+      ]
+     }
+    }
+   ],
+   "titulo_youtube": "JAPÓN en ALERTA de MEGATERREMOTO: lo que nadie te explicó 😱"
+  },
+  {
+   "eid": "fb1r",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "hora_fb": "15:00",
+   "titulo_video": " ",
+   "intro": false,
+   "titulos_opciones": [
+    "JAPÓN en ALERTA de MEGATERREMOTO: lo que nadie te explicó 😱",
+    "Alerta de MEGATERREMOTO en Japón: el riesgo subió 10 VECES",
+    "Terremoto de 7,4 en Japón… y ahora temen uno MUCHO PEOR",
+    "¿Por qué Japón teme un MEGATERREMOTO esta semana? La razón está en 2011",
+    "Sismo en Hokkaido: Japón activa alerta de megaterremoto hasta el 25 de diciembre",
+    "Un tsunami de hasta 30 METROS: el escenario que Japón no quiere vivir",
+    "Megaterremoto Japón: 182 municipios en alerta tras el sismo de 7,4"
+   ],
+   "titulo_youtube": "JAPÓN en ALERTA de MEGATERREMOTO: lo que nadie te explicó 😱",
+   "texto_facebook": "Japón está en alerta de megaterremoto… y la razón está en 2011 😱 ¿Tú vivirías tranquilo así? 👇\n👉 La historia completa está en nuestra página #Japón #Terremoto #Megaterremoto #Noticias",
+   "guion": "(se completa al cortar)"
+  },
+  {
+   "tipo": "fb",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "eid": "fb2",
+   "encargo": "fb2",
+   "hora_fb": "17:00",
+   "hora_short": "17:00",
+   "musica": "misterio",
+   "articulo": "La sonda IMAP de la NASA revela nuevas estructuras en el borde de la heliosfera (AGU, dic-2026)",
+   "fuente": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+   "titulos_opciones": [
+    "La NASA encontró algo DESCONOCIDO en el borde del sistema solar 😱",
+    "Una estructura que NADIE puede explicar… en el escudo que nos protege",
+    "NASA: hay algo nuevo en la COLA del sistema solar y no saben qué es",
+    "Vivimos dentro de una BURBUJA… y la NASA acaba de ver algo raro en su borde",
+    "La NASA descubre que estamos justo donde se CRUZAN dos nubes interestelares",
+    "Lo que encontró la sonda IMAP en el borde del sistema solar",
+    "¿Qué hay en el borde del sistema solar? La NASA acaba de responder… a medias"
+   ],
+   "descripcion_youtube": "Con solo seis meses de datos, la sonda IMAP de la NASA encontró un filamento que sería un remolino, una estructura desconocida en la cola de la heliosfera y descubrió que estamos donde se cruzan dos nubes interestelares.\nLas escenas 3D son recreaciones. Fuente: NASA.\n#nasa #espacio #misterio #sistemasolar #ridmer",
+   "etiquetas": [
+    "nasa",
+    "borde del sistema solar",
+    "heliosfera",
+    "estructura desconocida",
+    "IMAP",
+    "espacio",
+    "misterio",
+    "Ridmer"
+   ],
+   "texto_facebook": "La NASA encontró algo que nadie esperaba en el borde del sistema solar 😱 Y su origen todavía no está claro. ¿Tú qué crees que es? 👇 #NASA #Espacio #Misterio #SistemaSolar",
+   "texto_tiktok": "La NASA encontró algo DESCONOCIDO en el borde del sistema solar 😱 Está en el escudo que nos protege… y nadie sabe qué es. #nasa #espacio #misterio #sistemasolar #ciencia #viral",
+   "miniatura": {
+    "texto": "ALGO DESCONOCIDO"
+   },
+   "segmentos": [
+    {
+     "texto": "La NASA encontró algo que nadie esperaba en el borde del sistema solar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "heliosphere"
+      ]
+     }
+    },
+    {
+     "texto": "Lo presentó hace unos días en San Francisco, y ya da la vuelta al mundo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=6vhZ5zIcEKU",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "heliosphere NASA"
+      ],
+      "buscar": [
+       "heliosphere NASA"
+      ]
+     }
+    },
+    {
+     "texto": "Para entenderlo, primero hay que saber algo: vivimos dentro de una burbuja.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "heliosphere diagram"
+      ]
+     }
+    },
+    {
+     "texto": "El Sol lanza sin parar un viento de partículas. Ese viento infla una burbuja gigante alrededor de todo el sistema solar. Se llama heliosfera.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=6vhZ5zIcEKU",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "solar wind"
+      ],
+      "buscar": [
+       "solar wind"
+      ]
+     }
+    },
+    {
+     "texto": "Tiene forma de manga de viento, como las de los aeropuertos, con una cola larga hacia atrás.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "windsock"
+      ]
+     }
+    },
+    {
+     "texto": "Y nos protege. Es un escudo contra la radiación y las partículas que llegan de toda la galaxia, y que dañan el ADN.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "cosmic rays"
+      ]
+     }
+    },
+    {
+     "texto": "El problema es que está lejísimos. Solo dos naves la han cruzado: la Voyager uno, en dos mil doce, y la Voyager dos, en dos mil dieciocho.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Voyager spacecraft"
+      ]
+     }
+    },
+    {
+     "texto": "La Voyager uno tardó treinta y cinco años en llegar, a unos dieciocho mil millones de kilómetros de casa.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=gEOraINOI5c",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Voyager spacecraft"
+      ],
+      "buscar": [
+       "Voyager spacecraft"
+      ]
+     }
+    },
+    {
+     "texto": "Así que la NASA tuvo una idea: estudiarla desde aquí cerca.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "NASA Goddard"
+      ]
+     }
+    },
+    {
+     "texto": "En septiembre de dos mil veinticinco lanzó la sonda IMAP, en un cohete Falcon nueve.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=gEOraINOI5c",
+      "desde": 70,
+      "dur": 6,
+      "buscar_video": [
+       "Falcon 9 launch"
+      ],
+      "buscar": [
+       "Falcon 9 launch"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy está a un millón seiscientos mil kilómetros de la Tierra, en dirección al Sol.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "IMAP spacecraft"
+      ]
+     }
+    },
+    {
+     "texto": "¿Cómo ve algo tan lejano? Atrapa átomos que viajan en línea recta desde el borde de la burbuja. Por donde llegan, dibujan un mapa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "IBEX map heliosphere"
+      ]
+     }
+    },
+    {
+     "texto": "Con solo seis meses de datos, ya tiene un mapa hasta cien veces más nítido que el de su antecesora, IBEX.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "IBEX ribbon"
+      ]
+     }
+    },
+    {
+     "texto": "Y apareció lo primero: un filamento tenue, como un hilo de algodón.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=6vhZ5zIcEKU",
+      "desde": 100,
+      "dur": 6,
+      "buscar_video": [
+       "heliosphere"
+      ],
+      "buscar": [
+       "heliosphere"
+      ]
+     }
+    },
+    {
+     "texto": "Los científicos creen que es un remolino. Sería la primera prueba de que el borde de la burbuja tiene ondas y cambia con el ciclo del Sol, que dura once años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sun solar cycle"
+      ]
+     }
+    },
+    {
+     "texto": "Pero lo más raro estaba en la cola.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "heliotail"
+      ]
+     }
+    },
+    {
+     "texto": "Desde dos mil trece se sabía que la cola tiene cuatro lóbulos. Ahora, justo en el centro, entre ellos, apareció una estructura nueva.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=6vhZ5zIcEKU",
+      "desde": 160,
+      "dur": 6,
+      "buscar_video": [
+       "heliosphere tail"
+      ],
+      "buscar": [
+       "heliosphere tail"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué es? Nadie lo sabe todavía. La NASA dice que su origen no está claro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "heliosphere"
+      ]
+     }
+    },
+    {
+     "texto": "Y hubo más sorpresas. Una franja que llaman la cinta resultó ser mucho más delgada de lo que se creía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "IBEX ribbon map"
+      ]
+     }
+    },
+    {
+     "texto": "Y otra franja, que había visto la sonda Cassini, en realidad son varias estructuras separadas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cassini spacecraft"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el dato que más llamó la atención es dónde estamos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Local Interstellar Cloud"
+      ]
+     }
+    },
+    {
+     "texto": "Se pensaba que el sistema solar viajaba dentro de una nube de gas interestelar, rumbo a otra. Pero estamos justo donde las dos nubes se cruzan.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=6vhZ5zIcEKU",
+      "desde": 220,
+      "dur": 6,
+      "buscar_video": [
+       "interstellar cloud"
+      ],
+      "buscar": [
+       "interstellar cloud"
+      ]
+     }
+    },
+    {
+     "texto": "Y en los próximos miles de años, saldremos de esa zona.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Milky Way night sky"
+      ]
+     }
+    },
+    {
+     "texto": "El investigador principal, David McComas, dijo que con seis meses de IMAP pueden responder preguntas que casi veinte años de IBEX no pudieron.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "David McComas"
+      ]
+     }
+    },
+    {
+     "texto": "Una estructura sin explicación, en el escudo que nos protege. ¿Tú qué crees que es? Sigue a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "heliosphere NASA"
+      ]
+     }
+    }
+   ],
+   "titulo_youtube": "La NASA encontró algo DESCONOCIDO en el borde del sistema solar 😱"
+  },
+  {
+   "eid": "fb2r",
+   "tipo": "fb",
+   "encargo": "fb2",
+   "hora_fb": "16:00",
+   "titulo_video": " ",
+   "intro": false,
+   "titulos_opciones": [
+    "La NASA encontró algo DESCONOCIDO en el borde del sistema solar 😱",
+    "Una estructura que NADIE puede explicar… en el escudo que nos protege",
+    "NASA: hay algo nuevo en la COLA del sistema solar y no saben qué es",
+    "Vivimos dentro de una BURBUJA… y la NASA acaba de ver algo raro en su borde",
+    "La NASA descubre que estamos justo donde se CRUZAN dos nubes interestelares",
+    "Lo que encontró la sonda IMAP en el borde del sistema solar",
+    "¿Qué hay en el borde del sistema solar? La NASA acaba de responder… a medias"
+   ],
+   "titulo_youtube": "La NASA encontró algo DESCONOCIDO en el borde del sistema solar 😱",
+   "texto_facebook": "La NASA vio algo que nadie esperaba en el borde del sistema solar 😱 ¿Tú qué crees que es? 👇\n👉 La historia completa está en nuestra página #NASA #Espacio #Misterio #SistemaSolar",
+   "guion": "(se completa al cortar)"
+  },
+  {
+   "tipo": "fb",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "eid": "fb3",
+   "encargo": "fb1",
+   "hora_fb": "20:00",
+   "hora_short": "20:00",
+   "musica": "epico",
+   "articulo": "Gemini 6A (16-dic-1965): el 'OVNI' de traje rojo y Jingle Bells, primera canción en el espacio",
+   "fuente": "https://www.smithsonianmag.com/history/christmas-cards-109444898/",
+   "titulos_opciones": [
+    "Astronautas reportaron un OVNI en Navidad… y el piloto llevaba TRAJE ROJO 🎅",
+    "«Veo un objeto en órbita»: el reporte que puso NERVIOSA a la NASA en 1965",
+    "La PRIMERA canción tocada en el espacio fue… JINGLE BELLS",
+    "Llevaron una armónica a escondidas al espacio… y tocaron Jingle Bells",
+    "El OVNI de Navidad de 1965: lo que dijeron los astronautas por radio",
+    "Dos astronautas vieron 'ocho módulos' y un piloto de rojo… ¿te suena?",
+    "La broma de Navidad más grande de la historia espacial"
+   ],
+   "descripcion_youtube": "16 de diciembre de 1965: Tom Stafford y Wally Schirra, del Gemini 6A, avisaron por radio de un objeto en órbita polar con 'ocho módulos' y un piloto de traje rojo. Luego tocaron Jingle Bells con una armónica y campanitas: la primera canción tocada en el espacio.\nLas escenas 3D son recreaciones. Fuentes: Smithsonian, NASA, Guinness.\n#navidad #nasa #ovni #espacio #ridmer",
+   "etiquetas": [
+    "ovni navidad",
+    "primera canción en el espacio",
+    "jingle bells",
+    "gemini 6",
+    "santa claus",
+    "nasa",
+    "historias reales",
+    "Ridmer"
+   ],
+   "texto_facebook": "En 1965, dos astronautas reportaron un objeto desconocido en órbita… y el piloto llevaba traje rojo 🎅😱 ¿Te la habrías creído? 👇 #Navidad #NASA #Ovni #HistoriasReales",
+   "texto_tiktok": "Astronautas reportaron un OVNI en Navidad… y el piloto llevaba TRAJE ROJO 🎅 Lo que pasó después hizo historia en el espacio. #navidad #nasa #ovni #espacio #jinglebells #historiasreales",
+   "miniatura": {
+    "texto": "OVNI DE NAVIDAD"
+   },
+   "segmentos": [
+    {
+     "texto": "Dos astronautas reportaron un objeto desconocido en órbita, en plena Navidad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gemini 6A"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó de verdad, el dieciséis de diciembre de mil novecientos sesenta y cinco. Y la grabación todavía existe.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=8o4Tbuc_z-Q",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Gemini 6"
+      ],
+      "buscar": [
+       "Gemini 6"
+      ]
+     }
+    },
+    {
+     "texto": "Los astronautas eran Wally Schirra y Tom Stafford, a bordo de la nave Gemini seis A.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Wally Schirra Thomas Stafford Gemini 6"
+      ]
+     }
+    },
+    {
+     "texto": "Su misión ya había sido una pesadilla.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gemini 6 Titan"
+      ]
+     }
+    },
+    {
+     "texto": "En octubre, el cohete que debía esperarlos en órbita, un blanco llamado Agena, explotó poco después del despegue.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Agena target vehicle"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces la NASA cambió el plan: se encontrarían con otra nave tripulada, la Gemini siete, que despegó el cuatro de diciembre.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=x-yNHBcv9Lg",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Gemini 7 launch"
+      ],
+      "buscar": [
+       "Gemini 7 launch"
+      ]
+     }
+    },
+    {
+     "texto": "El doce de diciembre lo intentaron de nuevo. Los motores se encendieron, y un segundo después se apagaron en la plataforma.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gemini 6 launch abort"
+      ]
+     }
+    },
+    {
+     "texto": "Los astronautas podían eyectarse, pero no lo hicieron. Se quedaron sentados sobre un cohete lleno de combustible.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gemini 6 Titan II launch pad"
+      ]
+     }
+    },
+    {
+     "texto": "Tres días después, el quince de diciembre, por fin despegaron rumbo a la Gemini siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=FinKsrsuAaU",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Gemini 6 launch"
+      ],
+      "buscar": [
+       "Gemini 6 launch"
+      ]
+     }
+    },
+    {
+     "texto": "Y lograron algo histórico: el primer encuentro de dos naves tripuladas en el espacio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gemini 7 from Gemini 6"
+      ]
+     }
+    },
+    {
+     "texto": "Llegaron a estar a unos treinta centímetros de la Gemini siete, y volaron juntas unas cinco horas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=GlDMYM-vumU",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Gemini rendezvous"
+      ],
+      "buscar": [
+       "Gemini rendezvous"
+      ]
+     }
+    },
+    {
+     "texto": "Fue un paso clave para llegar a la Luna: sin aprender a encontrarse en órbita, las misiones Apolo no habrían sido posibles.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gemini 6 Gemini 7 rendezvous"
+      ]
+     }
+    },
+    {
+     "texto": "Al día siguiente, poco antes de volver a la Tierra, Stafford llamó por radio al control de misión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gemini 6 crew in spacecraft"
+      ]
+     }
+    },
+    {
+     "texto": "Dijo: «Tenemos un objeto, parece un satélite que va de norte a sur, probablemente en órbita polar».",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gemini 7 in orbit"
+      ]
+     }
+    },
+    {
+     "texto": "En Houston, las voces se pusieron tensas. ¿Qué podía ser?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mission Control Houston 1965"
+      ]
+     }
+    },
+    {
+     "texto": "Stafford siguió: «Veo un módulo de mando y ocho módulos más pequeños adelante. El piloto del módulo de mando lleva un traje rojo».",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Santa Claus sleigh"
+      ]
+     }
+    },
+    {
+     "texto": "Un piloto vestido de rojo, y ocho módulos al frente. ¿Te suena?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Santa Claus reindeer"
+      ]
+     }
+    },
+    {
+     "texto": "Era Santa Claus, con sus ocho renos. Una broma de Navidad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Santa Claus"
+      ]
+     }
+    },
+    {
+     "texto": "Y entonces, por la radio, empezó a sonar algo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=HqfIEQKnkJU",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Gemini 6 spacecraft"
+      ],
+      "buscar": [
+       "Gemini 6 spacecraft"
+      ]
+     }
+    },
+    {
+     "texto": "Schirra sacó una armónica diminuta, de solo ocho notas. Stafford sacudió unas campanitas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gemini 6 harmonica"
+      ]
+     }
+    },
+    {
+     "texto": "Y tocaron Jingle Bells, en vivo, desde la órbita. Según los Récords Guinness, fue la primera canción tocada en el espacio.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=tCkHMWNK564",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "Gemini spacecraft orbit"
+      ],
+      "buscar": [
+       "Gemini spacecraft orbit"
+      ]
+     }
+    },
+    {
+     "texto": "Habían subido los instrumentos entre sus cosas personales, sin decirle nada al control de misión. Los amarraron a la pared con hilo dental y velcro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gemini spacecraft interior"
+      ]
+     }
+    },
+    {
+     "texto": "Habían ensayado dos o tres veces antes del despegue, en secreto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Wally Schirra"
+      ]
+     }
+    },
+    {
+     "texto": "Desde Houston, el comunicador Elliot See solo respondió: «Ustedes son demasiado».",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Elliot See"
+      ]
+     }
+    },
+    {
+     "texto": "La armónica y las campanas todavía existen. En mil novecientos sesenta y siete las donaron al Museo Nacional del Aire y el Espacio, en Washington.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gemini 6 harmonica bells Smithsonian"
+      ]
+     }
+    },
+    {
+     "texto": "El primer ovni de Navidad era una broma. ¿Tú te la habrías creído? Sigue a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gemini 6A splashdown"
+      ]
+     }
+    }
+   ],
+   "titulo_youtube": "Astronautas reportaron un OVNI en Navidad… y el piloto llevaba TRAJE ROJO 🎅"
+  },
+  {
+   "eid": "fb3r",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "hora_fb": "18:00",
+   "titulo_video": " ",
+   "intro": false,
+   "titulos_opciones": [
+    "Astronautas reportaron un OVNI en Navidad… y el piloto llevaba TRAJE ROJO 🎅",
+    "«Veo un objeto en órbita»: el reporte que puso NERVIOSA a la NASA en 1965",
+    "La PRIMERA canción tocada en el espacio fue… JINGLE BELLS",
+    "Llevaron una armónica a escondidas al espacio… y tocaron Jingle Bells",
+    "El OVNI de Navidad de 1965: lo que dijeron los astronautas por radio",
+    "Dos astronautas vieron 'ocho módulos' y un piloto de rojo… ¿te suena?",
+    "La broma de Navidad más grande de la historia espacial"
+   ],
+   "titulo_youtube": "Astronautas reportaron un OVNI en Navidad… y el piloto llevaba TRAJE ROJO 🎅",
+   "texto_facebook": "Dos astronautas reportaron un objeto en órbita… con un piloto de traje rojo 🎅 ¿Te la habrías creído? 👇\n👉 La historia completa está en nuestra página #Navidad #NASA #Ovni #HistoriasReales",
+   "guion": "(se completa al cortar)"
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "hora_foto": "15:30",
+   "titulo_youtube": "Japón activa ALERTA DE MEGATERREMOTO: el riesgo subió 10 veces",
+   "texto_foto": "Japón encendió una alerta que solo usa por si llega lo peor 😱\n\nEl viernes 18 de diciembre, a las 21:54, un sismo de magnitud 7,4 sacudió el este de Hokkaido. En Betsukai casi no se podía caminar; en Nakashibetsu se cayeron placas del techo del ayuntamiento (vacío) y en Nemuro se derrumbó una pared. No hubo tsunami ni heridos graves.\n\nPero a las 00:15, la Agencia Meteorológica de Japón emitió un aviso especial para 182 municipios de siete prefecturas: durante una semana, la probabilidad de un sismo de magnitud 8 o más pasó de 0,1 % a 1 %. Diez veces más.\n\n¿Por qué? En marzo de 2011, un sismo de 7,3 frente a Sanriku fue seguido, dos días después, por el terremoto de magnitud 9 y el tsunami que dejó cerca de 18.500 muertos.\n\nOJO: no es una predicción ni una orden de evacuar. La alerta dura hasta el 25 de diciembre.\n\n¿Tú vivirías tranquilo con esta alerta? 👇\n#Japón #Terremoto #Megaterremoto"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "hora_foto": "19:00",
+   "titulo_youtube": "Astronautas reportaron un OVNI en Navidad… y el piloto llevaba traje rojo",
+   "texto_foto": "En 1965, dos astronautas reportaron un objeto desconocido en órbita 😱🎅\n\nEl 16 de diciembre de 1965, Wally Schirra y Tom Stafford volvían a la Tierra en la Gemini 6A, después de lograr el primer encuentro de dos naves tripuladas en el espacio. Entonces Stafford llamó por radio: «Tenemos un objeto, parece un satélite que va de norte a sur, probablemente en órbita polar».\n\nEn Houston, las voces se pusieron tensas. Y Stafford siguió: «Veo un módulo de mando y ocho módulos más pequeños adelante. El piloto del módulo de mando lleva un traje rojo».\n\nEra Santa Claus con sus ocho renos. Enseguida, Schirra sacó una armónica Hohner de solo ocho notas y Stafford unas campanitas, y tocaron Jingle Bells: la primera canción tocada en el espacio. Los habían subido a escondidas, amarrados con hilo dental. Hoy están en el Museo Nacional del Aire y el Espacio.\n\n¿Te la habrías creído? 👇\n#Navidad #NASA #HistoriasReales"
+  }
+ ],
+ "radar": [
+  {
+   "tema": "Japón en ALERTA DE MEGATERREMOTO tras sismo de 7,4 en Hokkaido (18-dic, 21:54)",
+   "porque": "aviso especial de la JMA por 1 semana (hasta 25-dic) para 182 municipios; probabilidad de M8+ x10; AP, ABC Australia, Nikkei, Japan Times, Infobae, La Nación, Primera Hora y cientos de canales de YouTube",
+   "paises": "Japón, EE. UU., Australia, México, Argentina, España, Chile, mundial",
+   "palabras": "megaterremoto Japón, alerta megaterremoto, terremoto Japón hoy, sismo Hokkaido 7.4, megaquake advisory",
+   "elegido": "fb1"
+  },
+  {
+   "tema": "La NASA encontró una estructura desconocida en el borde del sistema solar (sonda IMAP)",
+   "porque": "presentado en AGU (7–8 dic) y nota NASA del 15–18 dic; ScienceAlert, Live Science, Yahoo, AOL, Daily Galaxy, La Brújula Verde; videos con millones",
+   "paises": "EE. UU., Reino Unido, España, India, Latinoamérica",
+   "palabras": "NASA estructura borde sistema solar, heliosfera, NASA descubre algo extraño, IMAP",
+   "elegido": "fb2"
+  },
+  {
+   "tema": "Navidad 1965: astronautas del Gemini 6A reportaron un 'OVNI' con traje rojo y tocaron Jingle Bells (primera canción en el espacio)",
+   "porque": "historia que se vuelve viral cada diciembre (Smithsonian, Guinness, Mental Floss, Far Out); semana de Navidad; 61.º aniversario el 16-dic (Unexplained Mysteries)",
+   "paises": "mundial (EE. UU., Reino Unido, Latinoamérica)",
+   "palabras": "ovni de navidad astronautas, primera canción en el espacio, jingle bells espacio, Santa Claus NASA",
+   "elegido": "fb3"
+  },
+  {
+   "tema": "'Virus misterioso' en México: gripe que no se quita",
+   "porque": "Infobae, El Financiero, Telediario (10–17 dic)",
+   "paises": "México, Argentina, EE. UU.",
+   "palabras": "virus misterioso 2026, gripe que no se quita",
+   "elegido": "no (ya hecho el 16-dic)"
+  },
+  {
+   "tema": "Cuenta 'Skynet' en X: 'en 42 horas internet se apagará' (20 millones lo vieron)",
+   "porque": "LadBible, Unexplained Mysteries (15-dic)",
+   "paises": "Reino Unido, EE. UU.",
+   "palabras": "internet se apagará 42 horas, skynet post",
+   "elegido": "no (rumor sin base, ya pasó)"
+  },
+  {
+   "tema": "Luces 'OVNI' que giran en círculos en San Miguel Xoxtla (Puebla) y 'OVNI' sobre el tren navideño de Curitiba",
+   "porque": "Heraldo de México, Maussan, TV Azteca (13–19 dic)",
+   "paises": "México, Brasil",
+   "palabras": "ovni Puebla, luces en círculo Puebla, ovni tren navideño Curitiba",
+   "elegido": "no (probablemente reflectores; poco verificable)"
+  },
+  {
+   "tema": "Nueva especie de mamífero en EE. UU. tras más de 80 años: musaraña de 7,6 cm en Colorado",
+   "porque": "Infobae, Journal of Mammalogy (16-dic)",
+   "paises": "EE. UU., Latinoamérica",
+   "palabras": "nueva especie mamífero, musaraña Colorado",
+   "elegido": "no (menos gancho)"
+  },
+  {
+   "tema": "Anciano de 74 años con Alzheimer sobrevivió 11 días perdido en la selva amazónica (Amapá, Brasil)",
+   "porque": "Al Jazeera, Exitosa (26-nov)",
+   "paises": "Brasil, Perú, mundial",
+   "palabras": "anciano sobrevivió 11 días selva",
+   "elegido": "no (de hace 3 semanas; reserva)"
+  },
+  {
+   "tema": "Pareja de turistas hallada con vida tras perderse en El Chaltén (Patagonia, 17–18 dic)",
+   "porque": "Elonce, El Eco, medios argentinos",
+   "paises": "Argentina",
+   "palabras": "turistas perdidos El Chaltén",
+   "elegido": "no (solo Argentina, final rápido)"
+  },
+  {
+   "tema": "IA reconstruyó 109 páginas trituradas de los archivos Epstein",
+   "porque": "CBS News, viral en X (17–19 dic)",
+   "paises": "EE. UU., mundial",
+   "palabras": "chatgpt reconstruyó documentos triturados",
+   "elegido": "no (caso criminal: regla del dueño)"
+  }
+ ]
+}
