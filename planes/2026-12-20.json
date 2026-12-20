@@ -406,8 +406,8 @@
      "texto": "El Sol lanza sin parar un viento de partículas. Ese viento infla una burbuja gigante alrededor de todo el sistema solar. Se llama heliosfera.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=6vhZ5zIcEKU",
-      "desde": 40,
+      "url": "https://assets.science.nasa.gov/content/dam/science/missions/imap/IMAP_Heliotail_4K_YouTube.mp4",
+      "desde": 3,
       "dur": 6,
       "buscar_video": [
        "solar wind"
@@ -514,8 +514,8 @@
      "texto": "Y apareció lo primero: un filamento tenue, como un hilo de algodón.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=6vhZ5zIcEKU",
-      "desde": 100,
+      "url": "https://assets.science.nasa.gov/content/dam/science/missions/imap/IMAP_FilamentConstant_4K_YouTube.mp4",
+      "desde": 3,
       "dur": 6,
       "buscar_video": [
        "heliosphere"
@@ -547,8 +547,8 @@
      "texto": "Desde dos mil trece se sabía que la cola tiene cuatro lóbulos. Ahora, justo en el centro, entre ellos, apareció una estructura nueva.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=6vhZ5zIcEKU",
-      "desde": 160,
+      "url": "https://assets.science.nasa.gov/content/dam/science/missions/imap/IMAP_Heliotail_4K_YouTube.mp4",
+      "desde": 12,
       "dur": 6,
       "buscar_video": [
        "heliosphere tail"
@@ -598,8 +598,8 @@
      "texto": "Se pensaba que el sistema solar viajaba dentro de una nube de gas interestelar, rumbo a otra. Pero estamos justo donde las dos nubes se cruzan.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=6vhZ5zIcEKU",
-      "desde": 220,
+      "url": "https://assets.science.nasa.gov/content/dam/science/missions/imap/IMAP_InterstellarClouds_4K_YouTube.mp4",
+      "desde": 3,
       "dur": 6,
       "buscar_video": [
        "interstellar cloud"
