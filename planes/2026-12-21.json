@@ -3294,7 +3294,9 @@
      }
     }
    ],
-   "titulo_youtube": "Cayó de un AVIÓN a 3.000 metros… y caminó 11 DÍAS sola por la selva"
+   "titulo_youtube": "Cayó de un AVIÓN a 3.000 metros… y caminó 11 DÍAS sola por la selva",
+   "omitir": true,
+   "nota": "omitido un rato solo para que el material de fb4-fb6 baje más liviano; se reactiva enseguida"
   },
   {
    "eid": "largo2t",
@@ -3482,7 +3484,9 @@
       ]
      }
     }
-   ]
+   ],
+   "omitir": true,
+   "nota": "omitido un rato solo para que el material de fb4-fb6 baje más liviano; se reactiva enseguida"
   },
   {
    "eid": "urg1",
