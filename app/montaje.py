@@ -15,17 +15,15 @@ _EQUIV = {'tension': 'suspenso', 'suspenso': 'suspenso', 'misterio': 'misterio',
 
 def musica_ruta(nombre=None):
     """'tension' | 'epico' | 'misterio' | 'suspenso' | 'triste' | 'terror' | 'accion' | ruta a un mp3. Sin nombre: tensión.
-    8-dic: elige al azar entre la pista de siempre y la MÚSICA SIN COPYRIGHT (CC0) de la rama `musica`
-    (assets/musica_libre/<categoría>/ en las sesiones del editor, /var/lib/clipero/musica/<categoría>/ en el servidor)."""
+    21-dic: SOLO MÚSICA PROPIA (tools/musica_cine.py, assets/musica/<tipo>[_N].mp3). La "música sin copyright" bajada de
+    internet (rama musica) tuvo reclamos de derechos en YouTube, así que ya no se usa."""
     import glob as _g, random as _r
-    if nombre and os.path.isfile(str(nombre)):
+    if nombre and os.path.isfile(str(nombre)) and 'musica_libre' not in str(nombre) and '/clipero/musica/' not in str(nombre):
         return nombre
     nombre = nombre or 'tension'
-    p = os.path.join(MUSICAS, f'{nombre}.mp3')
-    opciones = [p] if os.path.exists(p) else []
-    cat = _EQUIV.get(nombre, nombre)
-    for base in (os.path.join(ASSETS, 'musica_libre'), '/var/lib/clipero/musica'):
-        opciones += [f for f in _g.glob(os.path.join(base, cat, '*.mp3')) if os.path.basename(f)[:8] not in MALAS]
+    tipo = {'suspenso': 'tension', 'terror': 'tension', 'tension': 'tension', 'epico': 'epico', 'accion': 'epico',
+            'misterio': 'misterio', 'triste': 'misterio'}.get(nombre, 'tension')
+    opciones = sorted(_g.glob(os.path.join(MUSICAS, f'{tipo}.mp3')) + _g.glob(os.path.join(MUSICAS, f'{tipo}_*.mp3')))
     return _r.choice(opciones) if opciones else MUSICA
 
 

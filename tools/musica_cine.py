@@ -77,37 +77,55 @@ def guardar(nombre, x):
     print('ok', nombre)
 
 
-# 1) TENSIÓN: dron grave + pulso tipo latido + cuerdas en trémolo que suben
-x = np.zeros_like(t)
-x += 0.5 * pad([55, 82.4], t, 0.003)
-x += 0.15 * pad([220, 261.6, 311.1], t, 0.01) * (0.5 + 0.5 * np.sin(2 * np.pi * t / 24 - 1.5)) * (1 + 0.35 * np.sin(2 * np.pi * 9 * t))
-for b in np.arange(0, DUR, 1.0):
-    poner(x, golpe(90, 40, 0.9, 0.1), b, 0.9)
-    poner(x, golpe(80, 38, 0.6, 0.05), b + 0.28, 0.5)
-for b in np.arange(8, DUR, 16):
-    poner(x, golpe(160, 35, 2.2, 0.5), b, 1.3)
-guardar('tension', x)
+# 21-dic: VARIANTES propias (cambian tono, tempo y orden de notas). Toda la música es nuestra: cero derechos de autor.
+VARIANTES = [(0, 1.0), (-2, 0.86), (3, 1.12), (-5, 0.94), (5, 0.9), (-3, 1.06)]
 
-# 2) ÉPICO: tambores tipo taiko + acordes oscuros (Am - F - C - E)
-x = np.zeros_like(t)
-acordes = [[110, 130.8, 164.8], [87.3, 110, 130.8], [65.4, 98, 130.8], [82.4, 103.8, 123.5]]
-for k, a0 in enumerate(np.arange(0, DUR, 4.0)):
-    n = int(4.0 * SR); tt = np.arange(n) / SR
-    ch = pad(acordes[k % 4], tt, 0.006) * env(n, 0.4, 0.6)
-    poner(x, 0.45 * ch, a0)
-patron = [0, 0.75, 1.5, 2.0, 2.5, 3.0, 3.25, 3.5]
-for b in np.arange(0, DUR, 4.0):
-    for p_ in patron:
-        poner(x, golpe(120, 45, 1.0, 0.35), b + p_, 0.8 if p_ in (0, 2.0) else 0.5)
-guardar('epico', x)
 
-# 3) MISTERIO: arpegio menor tipo piano + colchón suave
-x = np.zeros_like(t)
-x += 0.25 * pad([73.4, 110], t, 0.002)
-notas = [220, 261.6, 329.6, 392, 329.6, 261.6, 246.9, 293.7]
-for k, b in enumerate(np.arange(0, DUR, 0.5)):
-    f = notas[k % len(notas)] * (0.5 if (k // 16) % 2 else 1)
-    n = int(1.6 * SR); tt = np.arange(n) / SR
-    s = (np.sin(2 * np.pi * f * tt) + 0.35 * np.sin(4 * np.pi * f * tt) + 0.12 * np.sin(6 * np.pi * f * tt)) * np.exp(-tt * 2.6)
-    poner(x, 0.35 * s, b)
-guardar('misterio', x)
+def generar(v):
+    global rng
+    semis, T = VARIANTES[v]
+    F = 2 ** (semis / 12)
+    SUF = '' if v == 0 else f'_{v}'
+    rng = np.random.default_rng(5 + v)
+    r2 = np.random.default_rng(100 + v)
+    ORDEN = (lambda l: l) if v == 0 else (lambda l: list(r2.permutation(l)))
+    # 1) TENSIÓN: dron grave + pulso tipo latido + cuerdas en trémolo que suben
+    x = np.zeros_like(t)
+    x += 0.5 * pad([55*F, 82.4*F], t, 0.003)
+    x += 0.15 * pad([220*F, 261.6*F, 311.1*F], t, 0.01) * (0.5 + 0.5 * np.sin(2 * np.pi * t / 24 - 1.5)) * (1 + 0.35 * np.sin(2 * np.pi * 9 * t))
+    for b in np.arange(0, DUR, 1.0*T):
+        poner(x, golpe(90, 40, 0.9, 0.1), b, 0.9)
+        poner(x, golpe(80, 38, 0.6, 0.05), b + 0.28*T, 0.5)
+    for b in np.arange(8*T, DUR, 16*T):
+        poner(x, golpe(160, 35, 2.2, 0.5), b, 1.3)
+    guardar('tension' + SUF, x)
+
+    # 2) ÉPICO: tambores tipo taiko + acordes oscuros (Am - F - C - E)
+    x = np.zeros_like(t)
+    acordes = [[f*F for f in a] for a in [[110, 130.8, 164.8], [87.3, 110, 130.8], [65.4, 98, 130.8], [82.4, 103.8, 123.5]]]
+    for k, a0 in enumerate(np.arange(0, DUR, 4.0*T)):
+        n = int(4.0 * T * SR); tt = np.arange(n) / SR
+        ch = pad(acordes[k % 4], tt, 0.006) * env(n, 0.4, 0.6)
+        poner(x, 0.45 * ch, a0)
+    patron = [0, 0.75, 1.5, 2.0, 2.5, 3.0, 3.25, 3.5]
+    for b in np.arange(0, DUR, 4.0*T):
+        for p_ in patron:
+            poner(x, golpe(120, 45, 1.0, 0.35), b + p_*T, 0.8 if p_ in (0, 2.0) else 0.5)
+    guardar('epico' + SUF, x)
+
+    # 3) MISTERIO: arpegio menor tipo piano + colchón suave
+    x = np.zeros_like(t)
+    x += 0.25 * pad([73.4*F, 110*F], t, 0.002)
+    notas = [n*F for n in ORDEN([220, 261.6, 329.6, 392, 329.6, 261.6, 246.9, 293.7])]
+    for k, b in enumerate(np.arange(0, DUR, 0.5*T)):
+        f = notas[k % len(notas)] * (0.5 if (k // 16) % 2 else 1)
+        n = int(1.6 * SR); tt = np.arange(n) / SR
+        s = (np.sin(2 * np.pi * f * tt) + 0.35 * np.sin(4 * np.pi * f * tt) + 0.12 * np.sin(6 * np.pi * f * tt)) * np.exp(-tt * 2.6)
+        poner(x, 0.35 * s, b)
+    guardar('misterio' + SUF, x)
+
+
+if __name__ == '__main__':
+    import sys
+    for v in ([int(a) for a in sys.argv[1:]] or range(len(VARIANTES))):
+        generar(v)

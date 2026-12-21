@@ -409,3 +409,6 @@ El Short "MURIÓ PUNCH, el mono bebé…" quedó BLOQUEADO en YouTube por un rec
 - Prefiere videos de aficionados, redes sociales, archivos públicos/gobierno (NASA, militares, etc.) o Creative Commons.
 - Si no hay otra opción, usa trozos MUY cortos (máx. 4–5 s), dentro del recuadro y con zoom/efecto, nunca a pantalla completa ni con su audio original.
 - Nunca uses el audio original de un clip de noticiero ni música de fondo de otros videos.
+
+## MÚSICA: SOLO LA NUESTRA (21-dic) — manda sobre "MÚSICA SIN COPYRIGHT"
+YouTube puso reclamos de derechos por la música. Desde el 21-dic el programa usa SOLO música propia, hecha por nosotros con `tools/musica_cine.py` (assets/musica/tension*, epico*, misterio* — 18 pistas). En cambios.json sigue poniendo "musica": "suspenso" | "epico" | "misterio" | "triste" | "terror" | "accion" y el programa elige una pista propia. NO copies la rama `musica` ni pongas rutas a otros mp3. Y nunca el audio original de los clips reales.
