@@ -3483,6 +3483,176 @@
      }
     }
    ]
+  },
+  {
+   "eid": "urg1",
+   "tipo": "fb",
+   "encargo": "urg1",
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "articulo": "Frankie Valli",
+   "fuente": "https://www.kcra.com/article/frankie-valli-iconic-four-seasons-frontman-dead-at-92/74754978",
+   "titulo_youtube": "Murió FRANKIE VALLI, la voz de «Can't Take My Eyes Off You», a los 92 años",
+   "titulos_opciones": [
+    "Murió FRANKIE VALLI, la voz de «Can't Take My Eyes Off You», a los 92 años",
+    "Adiós a Frankie Valli: la voz de The Four Seasons muere a los 92 años",
+    "Muere Frankie Valli, el FALSETE que conquistó al mundo",
+    "Se apagó la voz de «Grease»: muere Frankie Valli",
+    "Frankie Valli (1934–2026): la historia detrás de «Jersey Boys»",
+    "Murió Frankie Valli 🕊️ Su familia: «Su voz nunca nos dejará»"
+   ],
+   "descripcion_youtube": "Frankie Valli, la voz de The Four Seasons y de «Can't Take My Eyes Off You», murió a los 92 años, según anunció su familia este domingo 20 de diciembre de 2026. Estaba hospitalizado en Los Ángeles desde el 12 de diciembre; la causa no se ha informado.\n#FrankieValli #TheFourSeasons #ridmer",
+   "etiquetas": [
+    "Frankie Valli",
+    "The Four Seasons",
+    "Can't Take My Eyes Off You",
+    "Grease",
+    "Jersey Boys",
+    "muere Frankie Valli",
+    "noticias",
+    "Ridmer"
+   ],
+   "texto_facebook": "🕊️ Murió Frankie Valli, la voz de The Four Seasons y de «Can't Take My Eyes Off You». Tenía 92 años; su familia lo anunció este domingo.\n«La voz de Frankie nunca nos dejará. Tampoco su amor», escribió su familia.\n¿Cuál es tu canción favorita de Frankie Valli? 👇\n#FrankieValli #TheFourSeasons #DescansaEnPaz",
+   "texto_tiktok": "Murió Frankie Valli, la voz de The Four Seasons, a los 92 años. #FrankieValli #TheFourSeasons #Grease #noticias",
+   "miniatura": {
+    "img": 1,
+    "texto": "ADIÓS, FRANKIE VALLI"
+   },
+   "segmentos": [
+    {
+     "texto": "Murió Frankie Valli, la voz de Can't Take My Eyes Off You.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Frankie Valli",
+       "Frankie Valli concert"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Su familia anunció su muerte este domingo. Tenía noventa y dos años.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "20 DE DICIEMBRE DE 2026",
+      "sub": "Murió a los 92 años"
+     },
+     "short": true
+    },
+    {
+     "texto": "Desde el doce de diciembre estaba hospitalizado en Los Ángeles. La familia no informó la causa de su muerte.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cedars-Sinai Medical Center",
+       "Los Angeles skyline"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Había nacido en Newark, Nueva Jersey, en mil novecientos treinta y cuatro, como Francesco Castelluccio.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Frankie Valli",
+      "sub": "1934 – 2026 · Newark, Nueva Jersey",
+      "buscar": [
+       "Frankie Valli"
+      ]
+     }
+    },
+    {
+     "texto": "Con The Four Seasons y su famoso falsete, llegó al número uno en mil novecientos sesenta y dos con Sherry.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "The Four Seasons band",
+       "The Four Seasons 1960s"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Después vinieron Big Girls Don't Cry, Walk Like a Man y December, 1963.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "vinyl record turntable",
+       "record player"
+      ],
+      "buscar": [
+       "The Four Seasons vinyl record"
+      ]
+     }
+    },
+    {
+     "texto": "En solitario cantó Can't Take My Eyes Off You, un clásico que se canta en todo el mundo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Frankie Valli 1970s",
+       "Frankie Valli singing"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Y su voz abrió la película Grease, en mil novecientos setenta y ocho.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Grease 1978 film",
+       "Grease musical"
+      ]
+     }
+    },
+    {
+     "texto": "Su vida inspiró Jersey Boys, el musical que estuvo en Broadway de dos mil cinco a dos mil diecisiete.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Jersey Boys Broadway",
+       "August Wilson Theatre Jersey Boys"
+      ]
+     }
+    },
+    {
+     "texto": "Siguió cantando pasados los noventa años, hasta que en mayo canceló su gira de despedida por su salud.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "concert stage lights",
+       "concert audience"
+      ],
+      "buscar": [
+       "Frankie Valli 2019"
+      ]
+     }
+    },
+    {
+     "texto": "Su familia escribió: La voz de Frankie nunca nos dejará. Tampoco su amor.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "La voz de Frankie nunca nos dejará. Tampoco su amor.",
+      "autor": "Familia de Frankie Valli"
+     },
+     "short": true
+    },
+    {
+     "texto": "Descansa en paz, Frankie Valli. Comparte esta noticia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Frankie Valli",
+       "Frankie Valli Hollywood Walk of Fame"
+      ]
+     },
+     "short": true
+    }
+   ]
   }
  ],
  "radar": [
