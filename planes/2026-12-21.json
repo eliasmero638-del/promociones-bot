@@ -5098,6 +5098,253 @@
      }
     }
    ]
+  },
+  {
+   "eid": "clima1",
+   "tipo": "fb",
+   "encargo": "clima1",
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "articulo": "Pronóstico INAMHI martes 22 de diciembre de 2026",
+   "fuente": "https://www.eluniverso.com/comunidad/ecuador/fuertes-lluvias-se-esperan-en-algunas-zonas-de-la-costa-entre-la-noche-de-este-lunes-y-la-madrugada-del-martes-22-de-diciembre-nota/",
+   "fuentes": [
+    "https://www.primicias.ec/sociedad/lluvias-clima-ecuador-21y22diciembre-inamhi-fenomeno-elnino-139964/",
+    "https://www.elcomercio.com/actualidad/ecuador/lluvias-ecuador-afectaran-a-provincias-hasta-25-diciembre-inamhi/",
+    "https://www.elcomercio.com/actualidad/ecuador/ecuador-tiene-rios-desbordados-y-otros-riesgo-crecer-lunes-21-de-diciembre/"
+   ],
+   "titulo_youtube": "⚠️ MAÑANA MARTES 22: lluvias FUERTES en Manabí y 7 provincias más",
+   "titulos_opciones": [
+    "⚠️ MAÑANA MARTES 22: lluvias FUERTES en Manabí y 7 provincias más",
+    "Lluvias fuertes en 44 cantones este martes 22: ¿está el tuyo?",
+    "MANABÍ, la más golpeada mañana: 18 cantones con lluvias fuertes",
+    "De 19:00 a 07:00: la noche de lluvias fuertes que viene para la Costa",
+    "23 ríos ya están desbordados… y el INAMHI anuncia más lluvia hasta Navidad",
+    "Martes 22 de diciembre: lo que dice el INAMHI para Portoviejo, Manta y Chone",
+    "Advertencia 94 del INAMHI: lluvias y tormentas hasta el 25 de diciembre"
+   ],
+   "descripcion_youtube": "Pronóstico para el martes 22 de diciembre de 2026 según el INAMHI: lluvias fuertes en 44 cantones de 8 provincias entre las 19:00 del lunes y las 07:00 del martes. Advertencia N.º 94 vigente hasta el viernes 25 a las 16:00. Ríos desbordados según la SNGR y aguaje del INOCAR.\n#Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "etiquetas": [
+    "clima Ecuador",
+    "INAMHI",
+    "El Niño",
+    "Manabí",
+    "lluvias",
+    "pronóstico",
+    "Ecuador",
+    "Ridmer"
+   ],
+   "texto_facebook": "⚠️ PRONÓSTICO PARA MAÑANA, MARTES 22 DE DICIEMBRE\nSegún el INAMHI, entre las 19:00 del lunes y las 07:00 del martes habrá lluvias fuertes en 44 cantones de 8 provincias:\n🔴 Manabí (18): Portoviejo, Manta, Chone, Jipijapa, Montecristi, Pedernales, San Vicente, Puerto López, Sucre, Tosagua, Rocafuerte, Jama, Jaramijó, Junín, Bolívar, El Carmen, Flavio Alfaro y Pichincha\n🔴 Los Ríos (9) · Esmeraldas (6) · Guayas (5) · Santa Elena (3, toda la provincia) · El Oro (El Guabo) · Santo Domingo · Azuay (Camilo Ponce Enríquez)\n📌 La advertencia N.º 94 del INAMHI sigue vigente hasta el viernes 25 a las 16:00: lluvias moderadas a fuertes y tormentas en la Costa; occidente de Pichincha, Cotopaxi, Bolívar y Loja; Amazonía ligera a moderada; Galápagos moderada y puntualmente fuerte.\n🌊 SNGR (corte 07:00 del lunes): 23 ríos y esteros desbordados (17 en Guayas, 6 en Los Ríos) y 29 con tendencia a subir. INOCAR: aguaje del 23 al 26 de diciembre.\n✅ No cruces ríos ni calles inundadas, aléjate de taludes, ten lista tu mochila de emergencia, sigue solo alertas oficiales. Emergencias: ECU 911.\nFuentes: INAMHI, Secretaría de Gestión de Riesgos, INOCAR (vía El Universo, Primicias y El Comercio).\n¿Cómo está el clima en tu ciudad? 👇\n#Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "texto_tiktok": "⚠️ Mañana martes 22: lluvias fuertes en 44 cantones de 8 provincias, Manabí la más afectada (INAMHI). Advertencia vigente hasta el 25. ¿Cómo está el clima en tu ciudad? #Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "miniatura": {
+    "texto": "LLUVIAS FUERTES MAÑANA"
+   },
+   "segmentos": [
+    {
+     "texto": "Mañana martes veintidós, lluvias fuertes en cuarenta y cuatro cantones de la Costa y la Sierra.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "heavy rain night street",
+       "tropical rain storm"
+      ],
+      "buscar": [
+       "heavy rain night"
+      ]
+     }
+    },
+    {
+     "texto": "Según el INAMHI, lo más fuerte llega desde las siete de esta noche hasta las siete de la mañana del martes.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "19:00 → 07:00",
+      "sub": "Lunes 21 a martes 22 · INAMHI"
+     }
+    },
+    {
+     "texto": "Son ocho provincias: Manabí, Esmeraldas, Los Ríos, Guayas, Santa Elena, El Oro, Santo Domingo y Azuay.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "8 PROVINCIAS",
+      "sub": "Lluvias fuertes · INAMHI"
+     }
+    },
+    {
+     "texto": "Manabí es la más golpeada, con dieciocho cantones.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MANABÍ: 18 CANTONES",
+      "sub": "Lluvias fuertes · INAMHI"
+     }
+    },
+    {
+     "texto": "Entre ellos Portoviejo, Manta, Chone, Jipijapa, Montecristi, Pedernales, San Vicente y Puerto López.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=iusj1BtodwM",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "flood street water",
+       "flooded street"
+      ],
+      "buscar": [
+       "inundación Manta Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "En Santa Elena, toda la provincia: Santa Elena, La Libertad y Salinas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Salinas Ecuador",
+       "Santa Elena Ecuador lluvia",
+       "La Libertad Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "En Los Ríos, nueve cantones, entre ellos Babahoyo, Quevedo, Buena Fe y Puebloviejo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Babahoyo inundación",
+       "Babahoyo Ecuador",
+       "río Babahoyo"
+      ]
+     }
+    },
+    {
+     "texto": "En Esmeraldas, seis: Esmeraldas, Atacames, Muisne, Río Verde, Eloy Alfaro y San Lorenzo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Esmeraldas Ecuador",
+       "Atacames Ecuador",
+       "río Esmeraldas"
+      ]
+     }
+    },
+    {
+     "texto": "En Guayas, Balzar, El Empalme, Salitre, Balao y Alfredo Baquerizo Moreno. Además, El Guabo en El Oro, Santo Domingo y Camilo Ponce Enríquez, en Azuay.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Guayas Ecuador río",
+       "Daule river Ecuador",
+       "inundación Guayas"
+      ]
+     }
+    },
+    {
+     "texto": "Y no es solo mañana. La advertencia noventa y cuatro del INAMHI sigue vigente hasta las cuatro de la tarde del viernes veinticinco, día de Navidad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ADVERTENCIA N.º 94",
+      "sub": "Vigente hasta el viernes 25, 16:00 · INAMHI"
+     }
+    },
+    {
+     "texto": "Lluvias moderadas a fuertes y tormentas ocasionales en toda la Costa, y más intensas en el occidente de Pichincha, Cotopaxi, Bolívar y Loja.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "HASTA EL 25",
+      "sub": "INAMHI"
+     }
+    },
+    {
+     "texto": "En la Amazonía, lluvias ligeras a moderadas. En Galápagos, moderadas y por momentos fuertes.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Amazon rainforest rain Ecuador",
+       "Galapagos rain",
+       "rainforest rain"
+      ]
+     }
+    },
+    {
+     "texto": "El INAMHI advierte posibles crecidas y desbordamientos, agua acumulada en casas y calles, caída de árboles, tormentas eléctricas y ráfagas de viento.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "lightning storm",
+       "fallen tree storm",
+       "flooded road"
+      ],
+      "buscar": [
+       "tormenta eléctrica"
+      ]
+     }
+    },
+    {
+     "texto": "Y los ríos ya están altos. Según la Secretaría de Gestión de Riesgos, hasta las siete de la mañana de este lunes había veintitrés ríos y esteros desbordados: diecisiete en Guayas y seis en Los Ríos.",
+     "escena": {
+      "tipo": "contador",
+      "n": 23,
+      "texto": "RÍOS Y ESTEROS DESBORDADOS",
+      "sub": "17 en Guayas · 6 en Los Ríos · SNGR, lunes 07:00"
+     }
+    },
+    {
+     "texto": "Otros veintinueve tienden a subir, en zonas de Esmeraldas, Guayas, Los Ríos, Santo Domingo y Napo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=iusj1BtodwM",
+      "desde": 60,
+      "dur": 5,
+      "buscar_video": [
+       "river flood",
+       "flooded river"
+      ],
+      "buscar": [
+       "río desbordado Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "Además, el INOCAR anuncia aguaje del veintitrés al veintiséis de diciembre, con mareas altas en el río Guayas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "AGUAJE 23–26 DIC",
+      "sub": "INOCAR · mareas altas en el río Guayas"
+     }
+    },
+    {
+     "texto": "¿Qué hacer? No cruces ríos crecidos ni calles inundadas, y aléjate de taludes y laderas.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "flooded street",
+       "river flood water"
+      ],
+      "buscar": [
+       "flooded street"
+      ]
+     }
+    },
+    {
+     "texto": "Ten lista tu mochila de emergencia, sigue solo las alertas oficiales y, si las autoridades ordenan evacuar, hazlo. En una emergencia, llama al ECU nueve uno uno.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EMERGENCIAS: 911",
+      "sub": "ECU 911 · Secretaría de Gestión de Riesgos"
+     }
+    },
+    {
+     "texto": "Síguenos para el pronóstico de cada día. ¿Cómo está el clima en tu ciudad? Cuéntanos en los comentarios.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rain clouds Ecuador coast",
+       "storm clouds sea"
+      ]
+     }
+    }
+   ]
   }
  ],
  "radar": [
