@@ -2517,6 +2517,274 @@
      }
     }
    ]
+  },
+  {
+   "eid": "clima1",
+   "tipo": "fb",
+   "encargo": "clima1",
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "articulo": "Pronóstico INAMHI miércoles 23 de diciembre de 2026",
+   "fuente": "https://www.larepublica.ec/blog/2026/12/22/inamhi-mantiene-advertencia-de-lluvias-fuertes-y-tormentas-hasta-navidad/",
+   "fuentes": [
+    "https://www.elcomercio.com/actualidad/ecuador/lluvias-ecuador-afectaran-a-provincias-hasta-25-diciembre-inamhi/",
+    "https://www.extra.ec/noticia/ecuador/lluvias-ecuador-son-34-cantones-alerta-roja-22-diciembre-171629.html",
+    "https://www.primicias.ec/sociedad/alerta-roja-gris-guayas-rios-santo-domingo-lluvias-nino-inamhi-pronostico-clima-21al25diciembre-feriado-navidad-139909/",
+    "https://www.extra.ec/noticia/guayaquil/aguaje-guayaquil-navidad-horas-mayor-riesgo-inundaciones-171632.html"
+   ],
+   "titulo_youtube": "⚠️ MAÑANA MIÉRCOLES 23: lluvias FUERTES en Manabí y toda la Costa",
+   "titulos_opciones": [
+    "⚠️ MAÑANA MIÉRCOLES 23: lluvias FUERTES en Manabí y toda la Costa",
+    "Miércoles 23 de diciembre: 7 provincias de la Costa con lluvias moderadas a fuertes",
+    "MANABÍ: 13 cantones en rojo… esto dice el INAMHI para mañana miércoles 23",
+    "¿Llueve mañana en tu ciudad? El pronóstico del INAMHI para el miércoles 23",
+    "Lluvias + aguaje: mañana 23 la marea en Guayaquil llega a 4,47 metros",
+    "17 ríos desbordados… y el INAMHI anuncia más lluvia hasta Navidad",
+    "Advertencia 94 del INAMHI: lluvias fuertes hasta el viernes 25 de diciembre"
+   ],
+   "descripcion_youtube": "Pronóstico para el miércoles 23 de diciembre de 2026 según el INAMHI: lluvias moderadas a fuertes en las 7 provincias de la Costa (Advertencia N.º 94, vigente hasta el viernes 25 a las 16:00). Cantones en rojo en Manabí, Los Ríos, Guayas y Esmeraldas, ríos desbordados según la SNGR y aguaje del INOCAR.\n#Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "etiquetas": [
+    "clima Ecuador",
+    "INAMHI",
+    "El Niño",
+    "Manabí",
+    "lluvias",
+    "pronóstico",
+    "Ecuador",
+    "Ridmer"
+   ],
+   "texto_facebook": "⚠️ PRONÓSTICO PARA MAÑANA, MIÉRCOLES 23 DE DICIEMBRE\nSegún la Advertencia Meteorológica N.º 94 del INAMHI (vigente hasta el viernes 25 a las 16:00):\n🔴 Costa, lluvias moderadas a fuertes y tormentas ocasionales: Esmeraldas, Santo Domingo, Manabí, Los Ríos, Guayas, Santa Elena y El Oro.\n🌧️ Sierra: más intensas en el occidente de Pichincha, Cotopaxi, Bolívar y Loja. Amazonía: ligeras a moderadas. Galápagos: moderadas y puntualmente fuertes.\n📍 Mapa del INAMHI del martes 22, cantones en rojo: Manabí (13: Portoviejo, Manta, Jipijapa, Montecristi, Pedernales, San Vicente, Puerto López, Sucre, Jama, Jaramijó, Rocafuerte, Tosagua, Manga del Cura) · Los Ríos (Quevedo, Buena Fe, Ventanas, Valencia, Mocache, Quinsaloma, Urdaneta) · Guayas (El Empalme, Balao, Yaguachi, Puná, Tenguel) · Esmeraldas (Atacames, Muisne) · toda Santa Elena y Santo Domingo.\n🌊 SNGR (corte lunes 21, 11:24): 17 cuerpos de agua desbordados y 27 con tendencia a subir. INOCAR: pleamar en Guayaquil mañana 06:05 (4,34 m) y 18:53 (4,47 m).\n✅ No cruces ríos crecidos ni calles inundadas, ten lista tu mochila de emergencia, sigue solo alertas oficiales. Si las autoridades ordenan evacuar, hazlo. Emergencias: ECU 911.\nFuentes: INAMHI, Secretaría de Gestión de Riesgos e INOCAR (vía El Comercio, Primicias, Extra y La República).\n¿Cómo está el clima en tu ciudad? 👇\n#Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "texto_tiktok": "⚠️ Mañana miércoles 23: lluvias moderadas a fuertes en toda la Costa de Ecuador, Manabí con 13 cantones en rojo (INAMHI, advertencia 94 hasta el 25). ¿Cómo está el clima en tu ciudad? #Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "miniatura": {
+    "texto": "LLUVIAS FUERTES MAÑANA"
+   },
+   "segmentos": [
+    {
+     "texto": "Mañana miércoles veintitrés, lluvias de moderadas a fuertes en las siete provincias de la Costa.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "heavy rain night street",
+       "tropical rain storm"
+      ],
+      "buscar": [
+       "heavy rain night"
+      ]
+     }
+    },
+    {
+     "texto": "Así lo mantiene la advertencia meteorológica noventa y cuatro del INAMHI, vigente hasta las cuatro de la tarde del viernes veinticinco, día de Navidad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ADVERTENCIA N.º 94",
+      "sub": "INAMHI · vigente hasta el viernes 25, 16:00"
+     }
+    },
+    {
+     "texto": "En la Costa: Esmeraldas, Santo Domingo, Manabí, Los Ríos, Guayas, Santa Elena y El Oro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "7 PROVINCIAS",
+      "sub": "Costa · lluvias moderadas a fuertes"
+     }
+    },
+    {
+     "texto": "En la Sierra, lluvias más intensas en el occidente de Pichincha, Cotopaxi, Bolívar y Loja.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SIERRA",
+      "sub": "Occidente de Pichincha, Cotopaxi, Bolívar y Loja"
+     }
+    },
+    {
+     "texto": "En la Amazonía, lluvias ligeras a moderadas. Y en Galápagos, moderadas y por momentos fuertes.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "AMAZONÍA Y GALÁPAGOS",
+      "sub": "INAMHI"
+     }
+    },
+    {
+     "texto": "Manabí sigue en el foco. En el mapa del INAMHI de este martes, trece cantones manabitas aparecen en rojo por lluvias fuertes.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=iusj1BtodwM",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "flood street water",
+       "flooded street"
+      ],
+      "buscar": [
+       "inundación Manta Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "Entre ellos Portoviejo, Manta, Jipijapa, Montecristi, Pedernales, San Vicente, Puerto López y Sucre.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MANABÍ: 13 CANTONES",
+      "sub": "En rojo · mapa del INAMHI del martes 22"
+     }
+    },
+    {
+     "texto": "San Vicente fue declarado zona de desastre el viernes dieciocho de diciembre.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PHXzgOkkBug",
+      "desde": 30,
+      "dur": 4,
+      "buscar_video": [
+       "flooded town aerial",
+       "flood aerial"
+      ],
+      "buscar": [
+       "San Vicente Manabí inundación"
+      ]
+     }
+    },
+    {
+     "texto": "En Los Ríos, el mapa marca en rojo a Quevedo, Buena Fe, Ventanas, Valencia y Mocache, entre otros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Quevedo Ecuador",
+       "río Quevedo",
+       "Los Ríos Ecuador inundación"
+      ]
+     }
+    },
+    {
+     "texto": "En Guayas, a El Empalme, Balao, Yaguachi, Puná y Tenguel. Y en rojo, toda la provincia de Santa Elena y la de Santo Domingo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Guayas Ecuador inundación",
+       "Santa Elena Ecuador lluvia",
+       "Santo Domingo de los Tsáchilas"
+      ]
+     }
+    },
+    {
+     "texto": "En Esmeraldas, Atacames y Muisne.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Atacames Ecuador",
+       "Muisne Ecuador",
+       "Esmeraldas Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "El INAMHI advierte agua acumulada en casas y calles, caída de árboles, tormentas eléctricas y ráfagas de viento.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "lightning storm night",
+       "fallen tree storm"
+      ],
+      "buscar": [
+       "tormenta eléctrica"
+      ]
+     }
+    },
+    {
+     "texto": "Y riesgo de crecidas y desbordamientos de ríos en Esmeraldas, Santo Domingo, Guayas, Santa Elena, Los Ríos y El Oro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=iusj1BtodwM",
+      "desde": 60,
+      "dur": 5,
+      "buscar_video": [
+       "river flood",
+       "flooded river"
+      ],
+      "buscar": [
+       "río desbordado Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "Los ríos ya están altos. Según la Secretaría de Gestión de Riesgos, en su corte del lunes a las once y veinticuatro de la mañana, había diecisiete cuerpos de agua desbordados.",
+     "escena": {
+      "tipo": "contador",
+      "n": 17,
+      "texto": "CUERPOS DE AGUA DESBORDADOS",
+      "sub": "SNGR · corte lunes 21, 11:24"
+     }
+    },
+    {
+     "texto": "Y otros veintisiete con tendencia a subir.",
+     "escena": {
+      "tipo": "contador",
+      "n": 27,
+      "texto": "CON TENDENCIA A SUBIR",
+      "sub": "SNGR · corte lunes 21, 11:24"
+     }
+    },
+    {
+     "texto": "A eso se suma el aguaje. Según el INOCAR, mañana en Guayaquil habrá marea alta de cuatro metros treinta y cuatro a las seis y cinco de la mañana.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "06:05 · 4,34 m",
+      "sub": "Pleamar en Guayaquil · miércoles 23 · INOCAR"
+     }
+    },
+    {
+     "texto": "Y de cuatro metros cuarenta y siete a las seis y cincuenta y tres de la tarde. El INOCAR aclara que el nivel real podría ser mayor.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "18:53 · 4,47 m",
+      "sub": "Pleamar en Guayaquil · miércoles 23 · INOCAR"
+     }
+    },
+    {
+     "texto": "¿Qué hacer? No cruces ríos crecidos ni calles inundadas.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "flooded street",
+       "river flood water"
+      ],
+      "buscar": [
+       "flooded street"
+      ]
+     }
+    },
+    {
+     "texto": "Ten lista tu mochila de emergencia y sigue solo las alertas oficiales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "emergency kit backpack",
+       "emergency supplies"
+      ]
+     }
+    },
+    {
+     "texto": "Si las autoridades ordenan evacuar, hazlo. Y en una emergencia, llama al ECU nueve uno uno.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EMERGENCIAS: 911",
+      "sub": "ECU 911 · Secretaría de Gestión de Riesgos"
+     }
+    },
+    {
+     "texto": "Síguenos para el pronóstico de cada día. ¿Cómo está el clima en tu ciudad? Cuéntanos en los comentarios.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rain clouds Ecuador coast",
+       "storm clouds sea"
+      ]
+     }
+    }
+   ]
   }
  ],
  "nota": "Sin fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (20-dic) pide no publicar reels recortados con 'historia completa en nuestra página' (1-4 vistas). Sin largo: no hay encargo de largo hoy. fb1/fb2/fb3 quedaron con material pobre (sin video); se rehicieron como fb4/fb5/fb6 (mismas historias y horas: 14:00, 17:00, 20:00). fb5 se trabó (archivos enormes al bajar videos); la historia del Delta 500 va como fb7 (17:00). fb7 llegó sin videos: el Delta 500 va como fb8 (17:00) con videos de Commons livianos. fb8 salió con la voz dañada (534 s); va fb9.",
