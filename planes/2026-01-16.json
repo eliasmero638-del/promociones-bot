@@ -1677,6 +1677,195 @@
    ],
    "encargo": "b5",
    "nota": "Repetición de b5: la voz de b5 salió dañada (692 s, se cortó a la mitad). Guion recortado para que dure menos de 3 min."
+  },
+  {
+   "eid": "T3",
+   "tipo": "fb",
+   "intro": false,
+   "gancho": 1,
+   "musica": "terror",
+   "articulo": "Poltergeist de Enfield",
+   "fuente": "https://psi-encyclopedia.spr.ac.uk/articles/enfield-poltergeist/",
+   "titulo_video": " ",
+   "titulo_youtube": "Una POLICÍA vio moverse sola una silla… y lo firmó 😱",
+   "titulos_opciones": [
+    "Una POLICÍA vio moverse sola una silla… y lo firmó 😱",
+    "La casa de Londres donde los muebles se movían solos (caso real)",
+    "Una niña de 11 años habló con la voz de un hombre muerto",
+    "1:00 AM: la policía llegó… y la silla se movió frente a ella",
+    "El caso de terror más documentado de Inglaterra: Enfield 1977",
+    "Nadie ha podido explicar lo que vio esta agente en 1977",
+    "La voz dijo: “morí en una silla, en la esquina, abajo”"
+   ],
+   "descripcion_youtube": "Enfield, Londres, 1977: una cómoda que se mueve sola, golpes en las paredes y una policía que firmó lo que vio. La historia real del poltergeist de Enfield.\n#terror #historiasreales #enfield #ridmer",
+   "etiquetas": [
+    "terror",
+    "historias reales",
+    "poltergeist",
+    "Enfield",
+    "casa embrujada"
+   ],
+   "texto_facebook": "Una policía llegó a la 1:00 AM… y vio cómo una silla se deslizaba sola por la sala 😱 Lo firmó en su declaración. ¿Tú habrías dormido en esa casa? Cuéntanos 👇 #Terror #HistoriasReales #Enfield",
+   "texto_tiktok": "La policía vio moverse sola una silla y lo firmó 😱 Enfield, 1977 #terror #historiasreales #poltergeist #enfield",
+   "segmentos": [
+    {
+     "texto": "Una policía firmó una declaración diciendo que vio una silla moverse sola."
+    },
+    {
+     "texto": "Enfield, al norte de Londres. Treinta y uno de agosto de mil novecientos setenta y siete. Son las nueve y media de la noche en el número doscientos ochenta y cuatro de Green Street.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Enfield poltergeist house Green Street",
+       "284 Green Street Enfield"
+      ]
+     }
+    },
+    {
+     "texto": "Una casa sencilla, de una calle tranquila. Allí vive Peggy Hodgson, una madre sola, con sus cuatro hijos."
+    },
+    {
+     "texto": "En el cuarto de arriba, Janet, de once años, y su hermano Johnny ya están acostados. Entonces escuchan algo. Un arrastre. Como si alguien moviera los muebles."
+    },
+    {
+     "texto": "—Mamá, la cómoda se está moviendo —dice Janet. Peggy Hodgson, la madre, sube molesta. Cree que es un juego de los niños."
+    },
+    {
+     "texto": "Apaga la luz. Y en la oscuridad, la cómoda de madera avanza sola casi medio metro."
+    },
+    {
+     "texto": "Peggy la empuja de vuelta contra la pared. Y la cómoda vuelve a avanzar, como si alguien la empujara desde el otro lado. Años después lo contó así: simplemente no podía creerlo."
+    },
+    {
+     "texto": "Entonces empiezan los golpes. Toc. Toc. Toc. Dentro de la pared. Lentos, uno detrás de otro, como si alguien llamara desde adentro. Peggy agarra a sus hijos y sale corriendo, en plena noche, a tocar la puerta de los vecinos."
+    },
+    {
+     "texto": "Vic Nottingham, el vecino, entra a la casa. Revisa cada cuarto, el jardín, las escaleras. No hay nadie. Pero los golpes siguen, ahora en la pared de la cocina. Vic no entiende nada y llama a la policía."
+    },
+    {
+     "texto": "Es la una de la madrugada. Llegan dos agentes: la policía Carolyn Heeps y su compañero. Escuchan los golpes. Revisan paredes, tuberías y techo. No encuentran nada."
+    },
+    {
+     "texto": "Y entonces, en la sala, una silla empieza a temblar. La agente Heeps la mira fijamente. La silla se desliza sola por el piso, más de un metro, hacia la pared de la cocina. Nadie la toca."
+    },
+    {
+     "texto": "—¿Usted vio eso? —Lo vi. Y lo puso por escrito, en una declaración firmada: vi la silla deslizarse por el suelo hacia la pared de la cocina. Buscó cables o trucos. No encontró ninguno."
+    },
+    {
+     "texto": "Eso fue solo el comienzo. Los periodistas llegaron buscando el truco. Y en los días siguientes, canicas y piezas de Lego volaban por los cuartos. A Graham Morris, fotógrafo del periódico Daily Mirror, una pieza de Lego lo golpeó en la frente. El moretón le duró varios días."
+    },
+    {
+     "texto": "Llegaron dos investigadores, Maurice Grosse y Guy Lyon Playfair. Grosse escuchó con sus propios oídos un estruendo dentro de la casa y decidió quedarse. Pasaron más de un año allí, grabando noches enteras. Una periodista de la radio BBC que los acompañó lo resumió así: solo sé que algo muy raro estaba pasando."
+    },
+    {
+     "texto": "Y en diciembre de mil novecientos setenta y siete pasó lo más escalofriante. De la garganta de Janet, una niña de once años, empezó a salir una voz ronca de hombre viejo."
+    },
+    {
+     "texto": "—¿Quién eres? —le preguntaron. La voz dijo llamarse Bill. Dijo que había vivido en esa casa. Y dijo: me quedé ciego, tuve una hemorragia, me dormí y morí en una silla, en la esquina, abajo."
+    },
+    {
+     "texto": "Grosse le tapó la boca a Janet con cinta adhesiva. Y la voz siguió hablando. Ofreció dinero a cualquier niño que pudiera imitarla. Nadie lo consiguió."
+    },
+    {
+     "texto": "Abajo estaba la sala. La misma sala donde la policía había visto moverse la silla."
+    },
+    {
+     "texto": "Los escépticos dicen que las niñas hacían trampa. Janet, ya adulta, admitió que a veces lo hicieron, como un dos por ciento del tiempo. Pero sostuvo que lo demás fue real."
+    },
+    {
+     "texto": "Los ruidos se calmaron en mil novecientos setenta y ocho. Pero la declaración de la agente Heeps sigue ahí, firmada, y nadie ha podido explicarla. Síguenos para más historias reales de terror."
+    }
+   ]
+  },
+  {
+   "eid": "T4",
+   "tipo": "fb",
+   "intro": false,
+   "gancho": 1,
+   "musica": "terror",
+   "articulo": "Caso Vallecas",
+   "fuente": "https://www.esdiario.com/nacional/251111/172006/expediente-vallecas-historia-unico-caso-portergeist-informe-policial-espana.html",
+   "titulo_video": " ",
+   "titulo_youtube": "La POLICÍA de Madrid entró a este piso… y no pudo explicar lo que vio",
+   "titulos_opciones": [
+    "La POLICÍA de Madrid entró a este piso… y no pudo explicar lo que vio",
+    "El único informe policial de España que habla de lo INEXPLICABLE 😱",
+    "Un armario se abrió solo delante de cuatro policías (caso Vallecas)",
+    "Jugó a la Ouija en el colegio… y su casa nunca volvió a ser igual",
+    "La madrugada en que la policía entró al piso de Vallecas",
+    "“Situación de misterio y rareza”: lo que escribió el inspector Negri",
+    "La historia real detrás de Verónica: Vallecas, 1992"
+   ],
+   "descripcion_youtube": "Madrid, 1992: cuatro policías entran a un piso de Vallecas y firman un informe con hechos que no supieron explicar. La historia real del caso Vallecas.\n#terror #historiasreales #vallecas #ridmer",
+   "etiquetas": [
+    "terror",
+    "historias reales",
+    "caso Vallecas",
+    "poltergeist",
+    "Madrid"
+   ],
+   "texto_facebook": "Cuatro policías entraron de madrugada a un piso de Vallecas… y un armario cerrado se abrió de golpe frente a ellos 😱 Lo escribieron en su informe. ¿Tú habrías dormido en esa casa? Cuéntanos 👇 #Terror #HistoriasReales #Vallecas",
+   "texto_tiktok": "La policía de Madrid no pudo explicar lo que vio en este piso 😱 #terror #historiasreales #vallecas #veronica",
+   "segmentos": [
+    {
+     "texto": "Cuatro policías entraron a un piso de Madrid, y escribieron que no pudieron explicar lo que vieron."
+    },
+    {
+     "texto": "Barrio de Vallecas, Madrid. Madrugada del veintisiete de noviembre de mil novecientos noventa y dos. En la calle Luis Marín, número ocho, una familia entera espera en la calle, bajo la lluvia. Es un piso pequeño de un barrio obrero.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "calle Luis Marín Vallecas Madrid",
+       "Vallecas Madrid edificio"
+      ]
+     }
+    },
+    {
+     "texto": "No quieren volver a entrar a su propio piso. Llega la patrulla. La dirige el inspector jefe José Pedro Negri, con tres agentes más. Un policía con años de oficio, que no creía en fantasmas."
+    },
+    {
+     "texto": "—¿Qué pasa aquí? —pregunta el inspector. —Hay algo dentro de la casa —le dicen los padres—. Los crucifijos se mueven. Y hemos visto una figura en el pasillo."
+    },
+    {
+     "texto": "Para entender esa noche hay que volver atrás. En mil novecientos noventa, Estefanía Gutiérrez Lázaro, una adolescente de ese piso, jugó a la Ouija con dos amigas en su colegio."
+    },
+    {
+     "texto": "En un rincón del colegio, las tres chicas, con los dedos sobre el vaso. Querían contactar a un chico que había muerto en un accidente de moto. Según contaron sus amigas, un profesor las descubrió y rompió el tablero. Y dijeron que de la tabla salió un humo oscuro que Estefanía respiró por la nariz."
+    },
+    {
+     "texto": "Desde ese día, según su familia, nada volvió a ser igual. Estefanía tenía convulsiones, veía figuras, oía voces, no podía dormir. Los médicos no encontraron una causa clara. Su madre lo repetía una y otra vez: mi hija ha sido poseída."
+    },
+    {
+     "texto": "En agosto de mil novecientos noventa y uno la llevaron de urgencia al hospital Gregorio Marañón. Murió esa misma noche. El informe forense habló de una muerte súbita y sospechosa. Era apenas una adolescente."
+    },
+    {
+     "texto": "Pero según la familia, después de su partida, el piso empeoró. Puertas que se abrían solas. Golpes en la terraza. Crucifijos arrancados. Y una sombra grande en el pasillo, mirándolos."
+    },
+    {
+     "texto": "Por eso, esa madrugada, llamaron a la policía. Los agentes entran con sus linternas. Afuera sigue la lluvia. Adentro, el piso está en silencio. Revisan la sala, los cuartos, la cocina. Nada. Según contaron después, algunos agentes prefirieron quedarse fuera del edificio."
+    },
+    {
+     "texto": "Y entonces, en un cuarto, la puerta de un armario que estaba perfectamente cerrada se abre de golpe. Sola. De una forma brusca y totalmente antinatural, según los agentes."
+    },
+    {
+     "texto": "—¿Lo ha visto, inspector? —Lo he visto. Después encuentran un Cristo desprendido de su cruz. Escuchan golpes fuertes en la terraza."
+    },
+    {
+     "texto": "Y sobre una mesa aparece una mancha marrón, como de baba, que nadie supo explicar. Los agentes se miran en silencio. —Inspector, ¿qué ponemos en el informe? —La verdad. Lo que hemos visto."
+    },
+    {
+     "texto": "El inspector Negri volvió a la comisaría y escribió su informe. Habló de una situación de misterio y rareza, y de hechos inexplicables. Un documento oficial que no tiene igual en España."
+    },
+    {
+     "texto": "Y la familia contó que las cosas no terminaron ahí. Un primero de noviembre, día de Todos los Santos, encontraron una foto de Estefanía quemada solo en la cara. El marco estaba intacto."
+    },
+    {
+     "texto": "Años después, Negri dijo en televisión que era escéptico, y que lo del armario podía tener veinte mil explicaciones. Y en dos mil diecisiete, Ricardo, un hermano de Estefanía, contó que esa noche tiró una piedra a la terraza, a pedido de su madre. Sus hermanos creen que ella tenía epilepsia sin diagnosticar, y que todo fue psicológico."
+    },
+    {
+     "texto": "Pero el armario, el Cristo y la mancha nunca tuvieron explicación. Su hermana sigue diciendo que todo fue real. Y aquel informe sigue siendo el más extraño de la policía española. Esta historia inspiró la película Verónica, en dos mil diecisiete. Síguenos para más historias reales de terror."
+    }
+   ]
   }
  ]
 }
