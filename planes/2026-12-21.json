@@ -5345,6 +5345,362 @@
      }
     }
    ]
+  },
+  {
+   "eid": "esp2",
+   "tipo": "fb",
+   "encargo": "esp2",
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "articulo": "Middle East respiratory syndrome (MERS) – China",
+   "fuente": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+   "fuentes": [
+    "https://www.who.int/westernpacific/news/item/20-12-2026-disease-outbreak-news--middle-east-respiratory-syndrome-(mers)---china",
+    "https://www.cp24.com/news/world/2026/12/21/china-tells-who-of-first-mers-cases-since-2015-including-death/",
+    "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who",
+    "https://www.euronews.com/2026/12/21/what-is-mers-china-confirms-three-cases-of-the-virus-for-the-first-time-since-2015",
+    "https://www.ecdc.europa.eu/en/middle-east-respiratory-syndrome-coronavirus/threats-and-outbreaks"
+   ],
+   "titulo_youtube": "¿El MERS se está expandiendo en CHINA? Esto es lo que dice la OMS",
+   "titulos_opciones": [
+    "¿El MERS se está expandiendo en CHINA? Esto es lo que dice la OMS",
+    "¿Mata a 1 de cada 3? La VERDAD sobre el MERS en China",
+    "MERS en China: 3 casos, 1 muerte… y un mensaje de WhatsApp que exagera",
+    "Te llegó este mensaje del MERS por WhatsApp? Esto es VERDAD y esto es FALSO",
+    "Primeros casos de MERS en China desde 2015: lo que SÍ se sabe",
+    "El MERS volvió a China y nadie sabe cómo se contagiaron",
+    "¿Pandemia de MERS en China? La OMS responde",
+    "367 contactos vigilados en China por MERS: esto encontraron"
+   ],
+   "descripcion_youtube": "¿El MERS se está propagando a gran escala en China, como dice un mensaje de WhatsApp? Esto es lo que dice la OMS.\nVERDAD: China notificó el 18-dic-2026 tres casos confirmados en Urumqi (Xinjiang), los primeros desde 2015, con una muerte. El MERS es grave (2.649 casos y 967 muertes desde 2012, ~37 %) y no tiene vacuna ni tratamiento específico.\nFALSO / SIN PRUEBA: que se propague a gran escala. La OMS no ha visto transmisión sostenida entre personas; 281 de 367 contactos terminaron la vigilancia sin contagios.\nFuente: OMS, Disease Outbreak News, 20-dic-2026.\n#MERS #China #OMS #VerdadOMentira #ridmer",
+   "etiquetas": [
+    "MERS",
+    "China",
+    "Urumqi",
+    "coronavirus",
+    "OMS",
+    "verdad o mentira",
+    "WhatsApp",
+    "salud",
+    "Ridmer"
+   ],
+   "texto_facebook": "¿Un virus que mata a 1 de cada 3 se está esparciendo en China? 😳\nVERDAD: China confirmó 3 casos de MERS en Urumqi (1 murió), los primeros desde 2015, y el MERS no tiene vacuna. El ~37 % es la cifra histórica desde 2012, no de un brote nuevo.\nFALSO: no hay ninguna prueba de que se propague \"a gran escala\": la OMS no ha visto transmisión sostenida y 281 contactos ya terminaron la vigilancia sin contagios.\nFuente: OMS (Disease Outbreak News, 20-dic-2026).\n¿A ti también te llegó este mensaje? 👇\n#MERS #China #OMS #VerdadOMentira",
+   "texto_tiktok": "¿El MERS se está expandiendo en China? 3 casos confirmados en Urumqi, 1 muerte, sin prueba de propagación masiva (OMS, 20-dic). ¿Te llegó este mensaje? 👇 #MERS #China #OMS #VerdadOMentira #salud",
+   "miniatura": {
+    "texto": "¿MERS EN CHINA?"
+   },
+   "segmentos": [
+    {
+     "texto": "¿Un virus que mata a uno de cada tres se está esparciendo en China?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hospital intensive care",
+       "MERS coronavirus particles"
+      ]
+     }
+    },
+    {
+     "texto": "Eso dice un mensaje de WhatsApp, con el video de un hospital lleno.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "hospital corridor",
+       "hospital ward patients"
+      ],
+      "buscar": [
+       "crowded hospital"
+      ]
+     }
+    },
+    {
+     "texto": "Vamos a ver qué es verdad y qué es mentira, solo con fuentes serias.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "¿VERDAD O MENTIRA?",
+      "sub": "Fuentes: OMS · ECDC · agencias"
+     }
+    },
+    {
+     "texto": "Primero, lo confirmado. El dieciocho de diciembre, China avisó a la OMS de tres casos de MERS.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "18 DE DICIEMBRE",
+      "sub": "China notifica a la OMS 3 casos de MERS"
+     }
+    },
+    {
+     "texto": "Fueron en Urumqi, la capital de Xinjiang, en el noroeste del país.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 43.825,
+      "lon": 87.617,
+      "lugar": "Urumqi, Xinjiang (China)",
+      "km": 900
+     }
+    },
+    {
+     "texto": "Son los primeros casos de MERS en China desde el año dos mil quince.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Urumqi"
+      ],
+      "buscar": [
+       "Urumqi city",
+       "Ürümqi"
+      ]
+     }
+    },
+    {
+     "texto": "Los tres tenían más de cincuenta años y otras enfermedades previas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Urumqi",
+       "Ürümqi skyline"
+      ]
+     }
+    },
+    {
+     "texto": "Un hombre ya se recuperó. Una mujer de más de ochenta años sigue hospitalizada, aunque mejoró.",
+     "escena": {
+      "tipo": "linea_tiempo",
+      "hitos": [
+       [
+        "17 NOV",
+        "Mujer de +80 internada"
+       ],
+       [
+        "19 NOV",
+        "Mujer de +70 internada"
+       ],
+       [
+        "21 NOV",
+        "Hombre de 50-59 internado"
+       ],
+       [
+        "2 DIC",
+        "Muere la mujer de +70"
+       ],
+       [
+        "18 DIC",
+        "China avisa a la OMS"
+       ]
+      ]
+     }
+    },
+    {
+     "texto": "Y otra mujer, de más de setenta, murió el dos de diciembre.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2 DE DICIEMBRE",
+      "sub": "Muere una paciente de más de 70 años"
+     }
+    },
+    {
+     "texto": "Se vigiló a trescientos sesenta y siete contactos, entre ellos ochenta y un trabajadores de salud.",
+     "escena": {
+      "tipo": "contador",
+      "n": 367,
+      "texto": "CONTACTOS VIGILADOS",
+      "sub": "81 trabajadores de salud · OMS"
+     }
+    },
+    {
+     "texto": "Al dieciséis de diciembre, doscientos ochenta y uno terminaron la vigilancia sin contagiarse.",
+     "escena": {
+      "tipo": "contador",
+      "n": 281,
+      "texto": "SIN NUEVOS CONTAGIOS",
+      "sub": "Terminaron la vigilancia al 16 de diciembre"
+     }
+    },
+    {
+     "texto": "El misterio: todavía no se sabe cómo se contagiaron.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "laboratory virus research",
+       "MERS coronavirus"
+      ]
+     }
+    },
+    {
+     "texto": "No viajaron, no tocaron camellos y no hay relación entre ellos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "dromedary camels",
+       "camel"
+      ]
+     }
+    },
+    {
+     "texto": "Ahora, el mensaje. ¿Es verdad que el MERS es grave? Sí, es verdad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "VERDAD",
+      "sub": "El MERS es un virus grave"
+     }
+    },
+    {
+     "texto": "Es un coronavirus, de la familia del que causó el covid, y ataca los pulmones.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "MERS coronavirus particles NIAID",
+       "MERS-CoV"
+      ]
+     }
+    },
+    {
+     "texto": "Desde dos mil doce, la OMS suma dos mil seiscientos cuarenta y nueve casos y novecientas sesenta y siete muertes.",
+     "escena": {
+      "tipo": "contador",
+      "n": 2649,
+      "texto": "CASOS DE MERS DESDE 2012",
+      "sub": "967 muertes · OMS, 20-dic-2026"
+     }
+    },
+    {
+     "texto": "Eso es cerca del treinta y siete por ciento. Pero es la cifra acumulada desde dos mil doce, no de un brote nuevo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "≈ 37 %",
+      "sub": "Cifra histórica 2012-2026 · no es un brote nuevo"
+     }
+    },
+    {
+     "texto": "¿Y que no hay vacuna? También es verdad: no existe vacuna ni tratamiento específico.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "MERS coronavirus electron micrograph",
+       "coronavirus laboratory"
+      ]
+     }
+    },
+    {
+     "texto": "Ahora, lo falso. ¿Se está propagando a gran escala en China? No hay ninguna prueba de eso.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "FALSO",
+      "sub": "No hay propagación a gran escala"
+     }
+    },
+    {
+     "texto": "Son tres casos, y la OMS dice que hasta hoy no se ha visto transmisión sostenida entre personas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "World Health Organization headquarters Geneva"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y el video del hospital lleno? No hay prueba de que sea de MERS. Suelen ser de olas de gripe u otros virus comunes.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "hospital ward",
+       "hospital corridor"
+      ],
+      "buscar": [
+       "hospital ward"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué es el MERS? Apareció en dos mil doce en Arabia Saudita: síndrome respiratorio de Oriente Medio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Saudi Arabia desert",
+       "Riyadh"
+      ]
+     }
+    },
+    {
+     "texto": "Viene de los camellos dromedarios. Las personas se contagian por contacto con ellos, su leche cruda o su carne mal cocida.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "dromedary camel",
+       "camels desert"
+      ],
+      "buscar": [
+       "dromedary camels"
+      ]
+     }
+    },
+    {
+     "texto": "Entre personas se pasa poco, sobre todo en hospitales o cuidando a un enfermo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hospital nurse patient",
+       "hospital room"
+      ]
+     }
+    },
+    {
+     "texto": "Los síntomas: fiebre, tos y falta de aire. Algunos llegan a una neumonía grave.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "chest x-ray pneumonia",
+       "pneumonia x-ray"
+      ]
+     }
+    },
+    {
+     "texto": "¿Por qué preocupa a la OMS? Porque no se sabe de dónde salió, y es grave en mayores y enfermos crónicos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "World Health Organization",
+       "WHO headquarters"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué hacer? Lávate las manos seguido. Si tienes fiebre y tos tras un viaje, ve al médico y cuéntaselo.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "hand washing",
+       "washing hands soap"
+      ],
+      "buscar": [
+       "hand washing"
+      ]
+     }
+    },
+    {
+     "texto": "Infórmate por la OMS y tu Ministerio de Salud, y no compartas rumores.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "smartphone message",
+       "WhatsApp phone"
+      ]
+     }
+    },
+    {
+     "texto": "¿A ti también te llegó este mensaje? Cuéntanos y sigue a Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Urumqi night",
+       "Ürümqi"
+      ]
+     }
+    }
+   ]
   }
  ],
  "radar": [
