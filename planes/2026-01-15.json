@@ -1385,6 +1385,794 @@
      }
     }
    ]
+  },
+  {
+   "eid": "T1",
+   "tipo": "fb",
+   "intro": false,
+   "gancho": 1,
+   "musica": "terror",
+   "titulo_video": " ",
+   "articulo": "Blue Bell Hill: la autoestopista fantasma (Kent, Inglaterra, 1992)",
+   "fuente": "https://www.kentonline.co.uk/maidstone/news/the-true-story-behind-the-ghost-of-blue-bell-hill-214650/",
+   "titulo_youtube": "La atropelló en la carretera… y debajo del carro NO HABÍA NADIE 😱",
+   "titulos_opciones": [
+    "La atropelló en la carretera… y debajo del carro NO HABÍA NADIE 😱",
+    "Frenó, sintió el golpe… y la muchacha había desaparecido",
+    "La novia que murió en 1965 ¿sigue cruzándose en esta carretera?",
+    "La POLICÍA buscó a la mujer atropellada… y nunca la encontró",
+    "Nadie ha podido explicar lo que pasó en la colina de Blue Bell",
+    "Varios conductores juraron atropellar a la MISMA mujer… que no existe",
+    "Lo miró a los ojos… y se lanzó frente a su carro",
+    "La carretera más temida de Inglaterra: el caso Blue Bell Hill"
+   ],
+   "descripcion_youtube": "Noviembre de 1992: un conductor sintió que atropelló a una muchacha en la colina de Blue Bell… pero debajo del carro no había nadie. Historia real contada por los testigos.\n#terror #historiasreales #bluebellhill #ridmer",
+   "etiquetas": [
+    "terror",
+    "historias reales de terror",
+    "Blue Bell Hill",
+    "autoestopista fantasma",
+    "Ridmer"
+   ],
+   "texto_facebook": "Sintió el golpe… bajó a ayudarla… y debajo del carro NO HABÍA NADIE 😱 La policía buscó y no encontró nada. Pasó en la colina de Blue Bell, en 1992. ¿Tú habrías parado? Cuéntanos 👇 #terror #historiasreales #misterio",
+   "texto_tiktok": "La atropelló… y desapareció 😱 Historia real de Blue Bell Hill (1992) #terror #historiasreales #miedo #misterio #carretera",
+   "miniatura": {
+    "texto": "NO HABÍA NADIE"
+   },
+   "segmentos": [
+    {
+     "texto": "Si una noche, en la colina de Blue Bell, una muchacha aparece frente a tu carro… ya es tarde para frenar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Esto no es una leyenda de internet. Es lo que contó un conductor inglés llamado Ian Sharpe.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y lo que le pasó esa noche, nadie ha podido explicarlo hasta hoy.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Noviembre de mil novecientos noventa y dos. Condado de Kent, en Inglaterra.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Una carretera que baja por la colina de Blue Bell, entre árboles, con muy pocas luces.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Blue Bell Hill A229 Kent",
+       "Blue Bell Hill road"
+      ]
+     }
+    },
+    {
+     "texto": "Ian manejaba de regreso. Afuera, solo la oscuridad, los árboles y el ruido del motor.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "A esa hora, la colina queda casi desierta. Casi nunca pasa nadie.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Faltaba apenas una semana para un aniversario que en esa zona nadie olvida.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Porque en esa misma colina, en noviembre de mil novecientos sesenta y cinco, hubo un accidente terrible.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Una joven llamada Suzanne Browne iba a casarse al día siguiente.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Esa noche, su carro chocó contra otro en la carretera. Ella y dos amigas perdieron la vida.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Desde entonces, muchos conductores contaron haber visto a una muchacha en esa colina.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "En los años setenta, varios dijeron que la recogieron en el camino… y que desapareció del asiento.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Algunos contaron que la muchacha subía, pedía que la llevaran… y cuando volteaban, el asiento de atrás estaba vacío.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Ian conocía esas historias. Pero, como casi todos, nunca las había creído.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Hasta esa noche.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Los faros iluminaban la bajada. Y de pronto, de entre los árboles, salió una mujer joven.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "No corrió. No gritó. Se paró en medio del camino.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Según contó Ian, ella lo miró fijamente. Directo a los ojos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Él frenó con todas sus fuerzas. Pero estaba demasiado cerca.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Sintió el golpe. Y vio cómo la muchacha desaparecía bajo el frente del carro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "El carro se detuvo. Silencio. Ian se quedó inmóvil, con las manos pegadas al volante.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Estaba seguro de que la había matado.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Abrió la puerta y bajó, con el corazón a mil.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "¡Señorita! ¿Me escucha? ¿Está bien?, gritó en la oscuridad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Nadie contestó. Solo el viento entre los árboles.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Ian respiró hondo y caminó hacia el frente del carro. Tenía miedo de lo que iba a encontrar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Se arrodilló en el asfalto, esperando lo peor, y miró debajo del carro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y ahí no había nada.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Ni una muchacha. Ni una marca. Ni un rasguño en el carro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Revisó otra vez. Y otra vez. No había ningún cuerpo. No había nadie.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Buscó a los lados del camino, entre los arbustos. ¿Hay alguien ahí? Silencio.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Ian fue a la policía y contó lo que había pasado.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Los agentes revisaron la carretera y los alrededores con sus linternas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Señor, aquí no hay nadie, le dijeron. No encontraron absolutamente nada.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Para ellos, era solo un hombre asustado en la oscuridad. Pero Ian sabía lo que había sentido.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y lo más inquietante es que Ian no fue el único.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Ese mismo mes, otros conductores denunciaron casi lo mismo en la colina de Blue Bell.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Todos decían haber atropellado a una mujer joven que se les cruzó de noche.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y en ningún caso apareció nadie. Ni una persona herida. Ni una pista.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Ian llegó a contar su historia en la televisión inglesa. Y nunca cambió una sola palabra.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Han pasado más de treinta años. Y la colina de Blue Bell sigue siendo uno de los caminos más temidos de Inglaterra.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "¿Quién era esa muchacha? Muchos creen que es Suzanne, la novia que nunca llegó a su boda.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Otros piensan que todo tiene una explicación lógica. Pero nadie ha podido darla.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Lo único seguro es que, cada noviembre, hay conductores que bajan esa colina… mirando el retrovisor.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y tú, ¿habrías parado? Síguenos para más historias reales de terror.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    }
+   ]
+  },
+  {
+   "eid": "T2",
+   "tipo": "fb",
+   "intro": false,
+   "gancho": 1,
+   "musica": "terror",
+   "titulo_video": " ",
+   "articulo": "Resurrection Mary: la muchacha de la avenida Archer (Chicago, 1939)",
+   "fuente": "https://en.wikipedia.org/wiki/Resurrection_Mary",
+   "titulo_youtube": "Bailó toda la noche con ella… y al día siguiente supo que llevaba 5 años MUERTA 😱",
+   "titulos_opciones": [
+    "Bailó toda la noche con ella… y al día siguiente supo que llevaba 5 años MUERTA 😱",
+    "La llevó a su casa… y se bajó frente a un CEMENTERIO",
+    "\"Adonde yo voy, tú no puedes seguirme\": la chica de la avenida Archer",
+    "Un taxista la recogió… y desapareció SIN abrir la puerta",
+    "Resurrection Mary: la autoestopista que nadie ha podido explicar",
+    "Sus manos estaban HELADAS… y él no sabía por qué",
+    "Vio su foto en la sala… y se le heló la sangre",
+    "Tres docenas de conductores cuentan lo mismo en esta carretera de Chicago"
+   ],
+   "descripcion_youtube": "Chicago, 1939: Jerry Palus bailó con una muchacha llamada Mary, la llevó por la avenida Archer… y ella se bajó frente al cementerio Resurrección. Testimonios reales.\n#terror #historiasreales #resurrectionmary #ridmer",
+   "etiquetas": [
+    "terror",
+    "historias reales de terror",
+    "Resurrection Mary",
+    "Chicago",
+    "Ridmer"
+   ],
+   "texto_facebook": "Bailó toda la noche con ella, la llevó a casa… y se bajó frente a un CEMENTERIO 😱 Al día siguiente vio su foto en la sala de una señora. ¿Tú habrías parado? Cuéntanos 👇 #terror #historiasreales #misterio",
+   "texto_tiktok": "Se bajó frente al cementerio… y desapareció 😱 Resurrection Mary, Chicago 1939 #terror #historiasreales #miedo #chicago #misterio",
+   "miniatura": {
+    "texto": "ESTABA MUERTA"
+   },
+   "segmentos": [
+    {
+     "texto": "Si en la avenida Archer una muchacha de vestido blanco te pide que la lleves… fíjate bien dónde se baja.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Porque un joven de Chicago la llevó una noche. Y ella se bajó frente a un cementerio.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Se llamaba Jerry Palus. Y hasta el final de su vida juró que esto le pasó de verdad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Chicago, mil novecientos treinta y nueve. Un salón de baile del barrio Brighton Park, el Liberty Grove.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Música de orquesta, parejas que giran, luces cálidas. Era una noche como cualquier otra.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Jerry no imaginaba que esa noche iba a vivir algo que contaría por el resto de su vida.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Hasta que Jerry vio a una muchacha joven, rubia, de vestido claro, y la invitó a bailar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "¿Cómo te llamas?, le preguntó. Mary, respondió ella con una sonrisa.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Le contó que vivía en la avenida South Damen. Bailaron toda la noche.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Pero había algo extraño. Según contó Jerry, sus manos estaban heladas. Frías como el hielo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y él no lo pensó mucho. Hasta después.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Cuando el baile terminó, ella le pidió que la llevara a casa.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Llévame por la avenida Archer, le dijo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Jerry manejó por la carretera oscura, con ella sentada a su lado, mirando por la ventana.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Iban en silencio. Ella no decía nada. Solo miraba hacia adelante.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Resurrection Cemetery Justice Illinois gate",
+       "Resurrection Cemetery Archer Avenue"
+      ]
+     }
+    },
+    {
+     "texto": "Afuera, la avenida Archer estaba oscura. Solo los faros iluminaban el camino.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Hasta que pasaron frente a las rejas del cementerio Resurrección.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "¡Para aquí!, le dijo de golpe.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Jerry no entendía. Ahí no hay casas. Te llevo hasta tu puerta, le dijo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Pero ella abrió la puerta y bajó. Y antes de irse, le dijo algo que él nunca olvidó.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Adonde yo voy, tú no puedes seguirme.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Caminó hacia las rejas del cementerio. Y frente a los ojos de Jerry… desapareció.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Jerry se quedó paralizado. Miró a todos lados. No había nadie.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Al día siguiente, Jerry fue a la dirección que ella le había dado, en South Damen.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Tocó la puerta. Le abrió una señora mayor.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Buenos días. Busco a Mary, dijo Jerry. Aquí no vive ninguna Mary, contestó ella.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Pero entonces Jerry vio una foto enmarcada en la sala. Y se le heló la sangre.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Era ella. La muchacha con la que había bailado la noche anterior.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Es mi hija, le dijo la señora. Murió hace cinco años.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Jerry no supo qué decir. Salió de esa casa sin entender nada.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Jerry contó esta historia durante décadas. En mil novecientos ochenta y seis la repitió frente a una cámara.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Ese video salió en la televisión de Estados Unidos años después, cuando él ya había muerto.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y no fue el único. En mil novecientos setenta y nueve, un taxista llamado Ralph recogió a una joven de vestido blanco.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Ella le dijo: la nieve llegó antes este año. Y le pidió bajarse en la avenida Archer.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Según Ralph, la puerta nunca se abrió. Y cuando volteé, ya no estaba. ¡Desapareció!",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "En mil novecientos ochenta, una pareja que pasaba frente al cementerio vio a una muchacha que brillaba en la oscuridad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Dieron la vuelta para mirarla mejor. Y ya no había nadie.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y en octubre de mil novecientos ochenta y nueve, una mujer llamada Janet Kalal frenó de golpe.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Estaba segura de que había atropellado a una joven que se le cruzó. Pero no hubo golpe. Ni un ruido.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Un investigador de Chicago llegó a reunir unas tres docenas de relatos parecidos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Hoy la llaman Mary la de la Resurrección. Y nadie ha podido explicar qué ve tanta gente en esa carretera.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Así que si una noche, por la avenida Archer, alguien te pide que la lleves… piénsalo dos veces.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "¿Tú la habrías llevado? Síguenos para más historias reales de terror.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": " ",
+      "sub": ""
+     }
+    }
+   ]
   }
  ]
 }
