@@ -60,7 +60,7 @@ def ciclo():
     if r.status_code != 200:
         return
     # 16-dic: también los VIDEOS LARGOS del banco (_L1.._L5). Solo se mandan a Telegram; publicar_dia sigue solo con _bN.
-    carpetas = sorted(x['name'] for x in r.json() if x.get('type') == 'dir' and re.match(r'\d{4}-\d{2}-\d{2}_[bL]\d+$', x['name']))
+    carpetas = sorted(x['name'] for x in r.json() if x.get('type') == 'dir' and re.match(r'\d{4}-\d{2}-\d{2}_[bLT]\d+$', x['name']))
     for nom in carpetas:
         try:
             meta = requests.get(RAW + nom + '/meta.json', timeout=30).json()
