@@ -1,0 +1,267 @@
+{
+"0": {
+"plano": "mujer",
+"d0": 30,
+"d1": 6,
+"temblor": true,
+"hora": "23:52",
+"golpe": 0.93,
+"mujer": "Female_Adult_03"
+},
+"1": {
+"plano": "interior",
+"hora": "23:44",
+"texto": {
+"t": "Ian Sharpe",
+"s": "conductor · Inglaterra"
+}
+},
+"2": {
+"plano": "novia",
+"parpadea": true,
+"mujer": "Female_Adult_03"
+},
+"3": {
+"plano": "auto",
+"cam": "alto",
+"texto": {
+"f": "Noviembre de 1992",
+"t": "Condado de Kent",
+"s": "Inglaterra"
+}
+},
+"5": {
+"plano": "auto",
+"cam": "lado",
+"hora": "23:45"
+},
+"6": {
+"plano": "titulo",
+"sinNegro": true,
+"hora": "23:46"
+},
+"7": {
+"plano": "interior",
+"cerca": true,
+"hora": "23:47"
+},
+"8": {
+"plano": "anos65",
+"texto": {
+"f": "Noviembre de 1965",
+"t": "Colina de Blue Bell"
+}
+},
+"9": {
+"plano": "novia",
+"cerca": true,
+"texto": {
+"t": "Suzanne Browne",
+"s": "iba a casarse al día siguiente"
+},
+"mujer": "Female_Adult_03"
+},
+"10": {
+"plano": "titulo",
+"texto": {
+"f": "19 de noviembre de 1965"
+}
+},
+"11": {
+"plano": "novia",
+"desaparece": 0.7,
+"mujer": "Female_Adult_03"
+},
+"12": {
+"plano": "asiento",
+"atras": "Female_Adult_03",
+"aparece": 0.25,
+"texto": {
+"f": "Años setenta",
+"t": "La autoestopista"
+}
+},
+"13": {
+"plano": "asiento",
+"atras": "Female_Adult_03",
+"aparece": 0.0
+},
+"14": {
+"plano": "interior",
+"hora": "23:50"
+},
+"15": {
+"plano": "auto",
+"cam": "frente",
+"hora": "23:51"
+},
+"16": {
+"plano": "parabrisas",
+"mujer": "Female_Adult_03",
+"mujerK": 0.75,
+"hora": "23:52"
+},
+"17": {
+"plano": "mujer",
+"mujer": "Female_Adult_03",
+"d0": 24,
+"d1": 10,
+"temblor": true
+},
+"18": {
+"plano": "mujer",
+"mujer": "Female_Adult_03",
+"cara": true
+},
+"19": {
+"plano": "parabrisas",
+"mujer": "Female_Adult_03",
+"mujerK": 0.62,
+"frena": true,
+"temblor": true,
+"golpe": 0.9
+},
+"20": {
+"plano": "frena",
+"mujer": "Female_Adult_03",
+"tb": 0.55
+},
+"21": {
+"plano": "interior",
+"cerca": true,
+"anim": "m_sit_chair_idle_nervous_01.max.fbx",
+"vel": 0,
+"temblor": true,
+"hora": "23:53"
+},
+"22": {
+"plano": "interior",
+"anim": "m_sit_chair_idle_nervous_01.max.fbx",
+"vel": 0
+},
+"23": {
+"plano": "afuera",
+"modo": "mira",
+"cam": "medio"
+},
+"24": {
+"plano": "afuera",
+"modo": "grita",
+"cam": "cara"
+},
+"25": {
+"plano": "afuera",
+"modo": "mira",
+"cam": "lejos"
+},
+"26": {
+"plano": "afuera",
+"modo": "nervioso",
+"cam": "medio"
+},
+"27": {
+"plano": "afuera",
+"modo": "arrodilla",
+"cam": "bajo"
+},
+"28": {
+"plano": "afuera",
+"modo": "arrodilla",
+"cam": "cara"
+},
+"29": {
+"plano": "titulo",
+"sinNegro": true
+},
+"30": {
+"plano": "afuera",
+"modo": "arrodilla",
+"cam": "bajo"
+},
+"31": {
+"plano": "afuera",
+"modo": "busca",
+"cam": "arbustos"
+},
+"32": {
+"plano": "afuera",
+"modo": "mira",
+"policia": 1,
+"cam": "lejos"
+},
+"33": {
+"plano": "afuera",
+"modo": "busca",
+"policia": 2,
+"cam": "arbustos"
+},
+"34": {
+"plano": "afuera",
+"modo": "mira",
+"policia": 2,
+"cam": "medio"
+},
+"35": {
+"plano": "afuera",
+"modo": "nervioso",
+"policia": 1,
+"cam": "cara"
+},
+"36": {
+"plano": "novia",
+"parpadea": true,
+"mujer": "Female_Adult_03"
+},
+"37": {
+"plano": "auto",
+"cam": "alto",
+"texto": {
+"f": "Noviembre de 1992",
+"t": "Otros conductores"
+}
+},
+"38": {
+"plano": "frena",
+"mujer": "Female_Adult_03",
+"tb": 0.7
+},
+"39": {
+"plano": "titulo",
+"sinNegro": true
+},
+"40": {
+"plano": "interior",
+"cerca": true,
+"texto": {
+"t": "Ian Sharpe",
+"s": "contó su historia en la televisión"
+}
+},
+"41": {
+"plano": "auto",
+"cam": "atras",
+"texto": {
+"t": "Colina de Blue Bell",
+"s": "Kent · Inglaterra"
+}
+},
+"42": {
+"plano": "novia",
+"cerca": true,
+"mujer": "Female_Adult_03"
+},
+"43": {
+"plano": "novia",
+"desaparece": 0.5,
+"mujer": "Female_Adult_03"
+},
+"44": {
+"plano": "asiento",
+"atras": "Female_Adult_03",
+"aparece": 0.6
+},
+"45": {
+"plano": "titulo",
+"mujer": "Female_Adult_03"
+}
+}

@@ -1,0 +1,309 @@
+{
+"0": {
+"plano": "reja",
+"fase": "camina",
+"cam": "carro",
+"vanish": 0.8,
+"mary": "Female_Adult_01"
+},
+"1": {
+"plano": "auto",
+"cam": "lado",
+"hora": "23:58",
+"color": 2761760,
+"campo": true
+},
+"2": {
+"plano": "salon",
+"cam": "cerca",
+"texto": {
+"t": "Jerry Palus",
+"s": "Chicago"
+}
+},
+"3": {
+"plano": "salon",
+"cam": "amplio",
+"texto": {
+"f": "Chicago · 1939",
+"t": "Liberty Grove",
+"s": "Brighton Park"
+}
+},
+"4": {
+"plano": "salon",
+"cam": "amplio"
+},
+"5": {
+"plano": "salon",
+"cam": "cerca"
+},
+"6": {
+"plano": "salon",
+"cam": "mary"
+},
+"7": {
+"plano": "salon",
+"cam": "cerca",
+"rotulo": "«MARY»"
+},
+"8": {
+"plano": "salon",
+"cam": "amplio",
+"texto": {
+"s": "Avenida South Damen"
+}
+},
+"9": {
+"plano": "salon",
+"cam": "mary",
+"frio": true
+},
+"10": {
+"plano": "salon",
+"cam": "cerca",
+"frio": true
+},
+"11": {
+"plano": "auto",
+"cam": "frente",
+"hora": "23:41",
+"color": 2761760,
+"campo": true
+},
+"12": {
+"plano": "interior",
+"izq": true,
+"quien": "Male_Adult_06",
+"pasajera": "Female_Adult_01",
+"pasFantasma": true,
+"hora": "23:43",
+"campo": true
+},
+"13": {
+"plano": "auto",
+"cam": "alto",
+"color": 2761760,
+"texto": {
+"t": "Avenida Archer"
+},
+"campo": true
+},
+"14": {
+"plano": "interior",
+"izq": true,
+"quien": "Male_Adult_06",
+"pasajera": "Female_Adult_01",
+"pasFantasma": true,
+"cerca": true,
+"campo": true
+},
+"15": {
+"plano": "parabrisas",
+"izq": true,
+"quien": "Male_Adult_06",
+"pasajera": "Female_Adult_01",
+"pasFantasma": true,
+"hora": "23:47",
+"campo": true
+},
+"16": {
+"plano": "reja",
+"fase": "vacio",
+"cam": "lejos",
+"texto": {
+"t": "Cementerio Resurrección",
+"s": "Avenida Archer"
+},
+"mary": "Female_Adult_01"
+},
+"18": {
+"plano": "interior",
+"izq": true,
+"quien": "Male_Adult_06",
+"pasajera": "Female_Adult_01",
+"pasFantasma": true,
+"vel": 0,
+"cerca": true,
+"campo": true
+},
+"19": {
+"plano": "reja",
+"fase": "camina",
+"cam": "carro",
+"vanish": 1.1,
+"mary": "Female_Adult_01"
+},
+"20": {
+"plano": "reja",
+"fase": "camina",
+"cam": "cerca",
+"vanish": 1.1,
+"mary": "Female_Adult_01"
+},
+"21": {
+"plano": "reja",
+"fase": "camina",
+"cam": "carro",
+"vanish": 0.55,
+"mary": "Female_Adult_01"
+},
+"22": {
+"plano": "reja",
+"fase": "vacio",
+"cam": "cerca",
+"jerry": true,
+"mary": "Female_Adult_01"
+},
+"23": {
+"plano": "puerta",
+"texto": {
+"f": "Al día siguiente",
+"t": "Avenida South Damen"
+}
+},
+"24": {
+"plano": "puerta"
+},
+"25": {
+"plano": "sala",
+"cam": "senora"
+},
+"26": {
+"plano": "sala",
+"cam": "amplio"
+},
+"27": {
+"plano": "sala",
+"cam": "foto"
+},
+"28": {
+"plano": "sala",
+"cam": "senora"
+},
+"29": {
+"plano": "sala",
+"cam": "amplio"
+},
+"30": {
+"plano": "interior",
+"izq": true,
+"quien": "Male_Adult_06",
+"vel": 6,
+"texto": {
+"f": "1986",
+"t": "Jerry Palus",
+"s": "repitió su relato ante una cámara"
+},
+"campo": true
+},
+"31": {
+"plano": "titulo",
+"sinNegro": true,
+"texto": {
+"f": "1994",
+"t": "Unsolved Mysteries",
+"s": "televisión de EE. UU."
+},
+"campo": true
+},
+"32": {
+"plano": "auto",
+"cam": "lado",
+"color": 14200864,
+"nieve": true,
+"texto": {
+"f": "Enero de 1979",
+"t": "El taxista Ralph"
+},
+"campo": true
+},
+"33": {
+"plano": "asiento",
+"atras": "Female_Adult_01",
+"aparece": 0.0,
+"nieve": true,
+"izq": true,
+"quien": "Male_Adult_02",
+"campo": true
+},
+"34": {
+"plano": "asiento",
+"atras": "Female_Adult_01",
+"aparece": -1,
+"nieve": true,
+"izq": true,
+"quien": "Male_Adult_02",
+"temblor": true,
+"campo": true
+},
+"35": {
+"plano": "reja",
+"fase": "brilla",
+"brilla": true,
+"cam": "lejos",
+"texto": {
+"f": "1980"
+},
+"mary": "Female_Adult_01"
+},
+"36": {
+"plano": "reja",
+"fase": "vacio",
+"cam": "lejos",
+"mary": "Female_Adult_01"
+},
+"37": {
+"plano": "frena",
+"mujer": "Female_Adult_01",
+"tb": 0.6,
+"desaparece": true,
+"color": 3820122,
+"texto": {
+"f": "Octubre de 1989",
+"t": "Janet Kalal"
+},
+"campo": true
+},
+"38": {
+"plano": "mujer",
+"mujer": "Female_Adult_01",
+"d0": 18,
+"d1": 8,
+"desaparece": 0.6,
+"temblor": true,
+"campo": true
+},
+"39": {
+"plano": "reja",
+"fase": "vacio",
+"cam": "carro",
+"texto": {
+"s": "Unas tres docenas de relatos"
+},
+"mary": "Female_Adult_01"
+},
+"40": {
+"plano": "novia",
+"mujer": "Female_Adult_01",
+"cerca": true,
+"texto": {
+"t": "Resurrection Mary"
+},
+"campo": true
+},
+"41": {
+"plano": "parabrisas",
+"izq": true,
+"quien": "Male_Adult_06",
+"mujer": "Female_Adult_01",
+"mujerK": 0.8,
+"hora": "23:59",
+"campo": true
+},
+"42": {
+"plano": "titulo",
+"mujer": "Female_Adult_01",
+"campo": true
+}
+}
