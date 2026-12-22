@@ -97,14 +97,15 @@ def ciclo():
                                 '-c:v', 'libx264', '-preset', 'veryfast', '-b:v', f'{kb}k', '-maxrate', f'{int(kb * 1.2)}k',
                                 '-bufsize', f'{kb * 2}k', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', envio],
                                timeout=2400)
-        if '_L' in nom:
-            cap = ((f"📁 <b>#BANCO</b> · 🎬 VIDEO LARGO {nom.split('_')[-1]} · guardado, NO publicado\n" if ver == 1 else
+        if '_L' in nom or '_T' in nom:
+            tipo_ = '🎬 VIDEO LARGO' if '_L' in nom else '👻 TERROR (testimonio)'
+            cap = ((f"📁 <b>#BANCO</b> · {tipo_} {nom.split('_')[-1]} · guardado, NO publicado\n" if ver == 1 else
                     f"📁 <b>#BANCO</b> · 🎬 VIDEO LARGO · ✅ VERSIÓN CORREGIDA · NO publicado\n") +
                    f"<b>{meta.get('titulo', '')}</b>\n⏱ {meta.get('duracion') or ''} s · {meta.get('tema', '')}\n\n"
                    f"{(meta.get('texto') or '')[:600]}")
-        n = len([x for x in e['enviados'] if '_v' not in x and '_L' not in x]) + (1 if ver == 1 else 0)
+        n = len([x for x in e['enviados'] if '_v' not in x and '_L' not in x and '_T' not in x]) + (1 if ver == 1 else 0)
         dur = meta.get('duracion') or ''
-        if '_L' not in nom:
+        if '_L' not in nom and '_T' not in nom:
           cap = ((f"📁 <b>#BANCO</b> · video {n} de {TOTAL} · guardado, NO publicado\n" if ver == 1 else
                 f"📁 <b>#BANCO</b> · ✅ VERSIÓN CORREGIDA (reemplaza a la anterior) · NO publicado\n") +
                  f"<b>{meta.get('titulo', '')}</b>\n⏱ {dur} s · {meta.get('tema', '')}\n\n{(meta.get('texto') or '')[:600]}")
@@ -126,7 +127,7 @@ def ciclo():
             e.setdefault('titulos', {})[nom] = meta.get('titulo', '')
             json.dump(e, open(EST, 'w'), ensure_ascii=False, indent=1)
             log('enviado a Telegram', nom)
-    if len([x for x in e['enviados'] if '_v' not in x and '_L' not in x]) >= TOTAL and not e.get('resumen'):
+    if len([x for x in e['enviados'] if '_v' not in x and '_L' not in x and '_T' not in x]) >= TOTAL and not e.get('resumen'):
         lista = '\n'.join(f"{i + 1}. {e.get('titulos', {}).get(n_, n_)}" for i, n_ in enumerate(x for x in e['enviados'] if '_v' not in x))
         for c in C.get()['chat_ids']:
             res = tg._api('sendMessage', chat_id=c, parse_mode='HTML',
