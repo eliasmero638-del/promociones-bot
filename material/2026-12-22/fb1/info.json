@@ -1,0 +1,2105 @@
+{
+ "eid": "fb1",
+ "hook_fin": 7.07,
+ "duracion_voz": 150.386,
+ "segmentos": [
+  {
+   "texto": "Un científico revisó quinientos veintinueve millones de órbitas para encontrar la estrella de Belén.",
+   "t0": 0.0,
+   "img": "esc_00.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Adoration of the Magi"
+    ],
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto_-_Scrovegni_-_-18-_-_Adoration_of_the_Magi.jpg?width=1600"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y lo que encontró está dando la vuelta al mundo esta Navidad.",
+   "t0": 7.07,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "desde": 2,
+    "dur": 6,
+    "buscar_video": [
+     "NEOWISE from the International space station",
+     "comet time lapse"
+    ],
+    "buscar": [
+     "comet night sky"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Según el Evangelio de Mateo, unos sabios de Oriente vieron una estrella y la siguieron hasta Belén.",
+   "t0": 12.12,
+   "img": "esc_02.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Bethlehem"
+    ],
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto_-_Scrovegni_-_-18-_-_Adoration_of_the_Magi.jpg?width=1600"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y el texto dice algo muy preciso: que la estrella iba delante de ellos, y que se detuvo justo encima del lugar donde estaba el niño.",
+   "t0": 19.02,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Bethlehem night"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Durante siglos, los astrónomos han intentado explicar qué fue esa luz.",
+   "t0": 29.08,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "desde": 2,
+    "dur": 6,
+    "buscar_video": [
+     "Time-lapse night sky",
+     "Milky Way time lapse"
+    ],
+    "buscar": [
+     "night sky stars"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Johannes Kepler, hace más de cuatrocientos años, pensó que fue un encuentro de los planetas Júpiter y Saturno.",
+   "t0": 33.69,
+   "img": "esc_05.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Johannes Kepler"
+    ],
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Kepler_1610.jpg?width=1600"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Otros dijeron que fue una supernova. Otros, el cometa Halley. Y hay quienes hablaron de un ovni.",
+   "t0": 41.62,
+   "img": "esc_06.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Halley comet 1986"
+    ],
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lspn_comet_halley.jpg?width=1600"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Ahora, el físico Aaron Adair lo puso a prueba con matemáticas, en un estudio de la revista Heritage Science.",
+   "t0": 49.84,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "astronomy calculations",
+     "orbit diagram"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Primero, tomó todas las fechas propuestas, entre el año doce y el año uno antes de Cristo.",
+   "t0": 58.16,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "ancient star chart"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Después, simuló todas las órbitas posibles: cometas, planetas, estrellas nuevas. Quinientos veintinueve millones de combinaciones.",
+   "t0": 65.02,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "desde": 2,
+    "dur": 6,
+    "buscar_video": [
+     "Solar System orbits animation",
+     "planets orbit animation"
+    ],
+    "buscar": [
+     "solar system orbits"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y buscó una sola que guiara a unos viajeros por un camino, y luego se quedara quieta sobre un pueblo.",
+   "t0": 76.12,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "desert night caravan"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El resultado fue cero. Ni una sola.",
+   "t0": 82.85,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "night sky"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Por cómo se mueven los astros, ningún objeto del cielo puede guiar a alguien hasta una casa y detenerse encima.",
+   "t0": 87.8,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "desde": 2,
+    "dur": 6,
+    "buscar_video": [
+     "Star trails time lapse",
+     "Time-lapse night sky"
+    ],
+    "buscar": [
+     "star trails"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Su conclusión: la estrella, tal como la cuenta Mateo, no es un objeto natural. Se explica mejor como un relato.",
+   "t0": 94.78,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Star of Bethlehem painting"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Pero ojo: un cometa o una supernova sí pudieron inspirar la historia.",
+   "t0": 103.22,
+   "img": "esc_14.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Crab Nebula supernova"
+    ],
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crab_Nebula.jpg?width=1600"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y no todos están de acuerdo. Mark Matney, científico de la NASA, propuso hace un año otra idea.",
+   "t0": 107.73,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "NASA Johnson Space Center"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Un cometa que pasó muy cerca de la Tierra, más o menos a la distancia de la Luna.",
+   "t0": 114.94,
+   "img": "esc_16.jpg",
+   "escena": {
+    "tipo": "video",
+    "desde": 10,
+    "dur": 6,
+    "buscar_video": [
+     "NEOWISE from the International space station",
+     "comet"
+    ],
+    "buscar": [
+     "comet Earth"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Visto desde el suelo, un cometa así parecería quedarse quieto en un punto del cielo durante unas horas.",
+   "t0": 120.24,
+   "img": "esc_17.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "comet over landscape"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y tiene una pista: astrónomos chinos anotaron en el año cinco antes de Cristo una estrella escoba, un cometa, que se vio durante setenta días.",
+   "t0": 126.32,
+   "img": "esc_18.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "ancient Chinese astronomy",
+     "Dunhuang star chart"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Entonces, ¿qué guió a los Reyes Magos? Dos mil años después, la ciencia todavía no se pone de acuerdo.",
+   "t0": 136.11,
+   "img": "esc_19.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Three Kings painting",
+     "Magi journey"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "¿Tú qué crees que era esa luz? Déjalo en los comentarios y sigue a Ridmer para más historias reales.",
+   "t0": 143.31,
+   "img": "esc_20.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Bethlehem star night"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  }
+ ],
+ "palabras": [
+  [
+   0.08,
+   0.5,
+   "Un"
+  ],
+  [
+   0.5,
+   1.26,
+   "científico"
+  ],
+  [
+   1.26,
+   1.76,
+   "revisó"
+  ],
+  [
+   1.76,
+   3.3,
+   "529"
+  ],
+  [
+   3.3,
+   3.74,
+   "millones"
+  ],
+  [
+   3.74,
+   4.16,
+   "de"
+  ],
+  [
+   4.16,
+   5.2,
+   "órbitas"
+  ],
+  [
+   5.2,
+   5.52,
+   "para"
+  ],
+  [
+   5.52,
+   6.06,
+   "encontrar"
+  ],
+  [
+   6.06,
+   6.38,
+   "la"
+  ],
+  [
+   6.38,
+   6.96,
+   "estrella"
+  ],
+  [
+   6.96,
+   7.07,
+   "de"
+  ],
+  [
+   7.15,
+   7.85,
+   "Y"
+  ],
+  [
+   7.85,
+   7.95,
+   "lo"
+  ],
+  [
+   7.95,
+   8.07,
+   "que"
+  ],
+  [
+   8.07,
+   8.57,
+   "encontró"
+  ],
+  [
+   8.57,
+   9.31,
+   "está"
+  ],
+  [
+   9.31,
+   9.55,
+   "dando"
+  ],
+  [
+   9.55,
+   9.71,
+   "la"
+  ],
+  [
+   9.71,
+   10.09,
+   "vuelta"
+  ],
+  [
+   10.09,
+   10.35,
+   "al"
+  ],
+  [
+   10.35,
+   10.59,
+   "mundo"
+  ],
+  [
+   10.59,
+   10.87,
+   "esta"
+  ],
+  [
+   10.87,
+   11.31,
+   "Navidad."
+  ],
+  [
+   12.37,
+   12.99,
+   "Según"
+  ],
+  [
+   12.99,
+   13.13,
+   "el"
+  ],
+  [
+   13.13,
+   13.69,
+   "Evangelio"
+  ],
+  [
+   13.69,
+   13.81,
+   "de"
+  ],
+  [
+   13.81,
+   14.25,
+   "Mateo,"
+  ],
+  [
+   14.85,
+   15.03,
+   "unos"
+  ],
+  [
+   15.03,
+   15.49,
+   "sabios"
+  ],
+  [
+   15.49,
+   15.67,
+   "de"
+  ],
+  [
+   15.67,
+   16.07,
+   "Oriente"
+  ],
+  [
+   16.07,
+   16.37,
+   "vieron"
+  ],
+  [
+   16.37,
+   16.65,
+   "una"
+  ],
+  [
+   16.65,
+   17.15,
+   "estrella"
+  ],
+  [
+   17.15,
+   17.31,
+   "y"
+  ],
+  [
+   17.31,
+   17.41,
+   "la"
+  ],
+  [
+   17.41,
+   17.89,
+   "siguieron"
+  ],
+  [
+   17.89,
+   18.15,
+   "hasta"
+  ],
+  [
+   18.15,
+   18.51,
+   "Belén."
+  ],
+  [
+   19.27,
+   19.57,
+   "Y"
+  ],
+  [
+   19.57,
+   19.67,
+   "el"
+  ],
+  [
+   19.67,
+   19.89,
+   "texto"
+  ],
+  [
+   19.89,
+   20.15,
+   "dice"
+  ],
+  [
+   20.15,
+   20.49,
+   "algo"
+  ],
+  [
+   20.49,
+   20.97,
+   "muy"
+  ],
+  [
+   20.97,
+   21.41,
+   "preciso,"
+  ],
+  [
+   22.29,
+   22.51,
+   "que"
+  ],
+  [
+   22.51,
+   22.63,
+   "la"
+  ],
+  [
+   22.63,
+   23.07,
+   "estrella"
+  ],
+  [
+   23.07,
+   23.33,
+   "iba"
+  ],
+  [
+   23.33,
+   23.79,
+   "delante"
+  ],
+  [
+   23.79,
+   23.91,
+   "de"
+  ],
+  [
+   23.91,
+   24.19,
+   "ellos"
+  ],
+  [
+   24.19,
+   25.01,
+   "y"
+  ],
+  [
+   25.01,
+   25.11,
+   "que"
+  ],
+  [
+   25.11,
+   25.27,
+   "se"
+  ],
+  [
+   25.27,
+   25.53,
+   "detuvo"
+  ],
+  [
+   25.53,
+   26.01,
+   "justo"
+  ],
+  [
+   26.01,
+   26.57,
+   "encima"
+  ],
+  [
+   26.57,
+   26.81,
+   "del"
+  ],
+  [
+   26.81,
+   27.15,
+   "lugar"
+  ],
+  [
+   27.15,
+   27.43,
+   "donde"
+  ],
+  [
+   27.43,
+   27.77,
+   "estaba"
+  ],
+  [
+   27.77,
+   27.95,
+   "el"
+  ],
+  [
+   27.95,
+   28.19,
+   "niño."
+  ],
+  [
+   29.33,
+   29.85,
+   "Durante"
+  ],
+  [
+   29.85,
+   30.25,
+   "siglos,"
+  ],
+  [
+   30.89,
+   30.93,
+   "los"
+  ],
+  [
+   30.93,
+   31.41,
+   "astrónomos"
+  ],
+  [
+   31.41,
+   31.69,
+   "han"
+  ],
+  [
+   31.69,
+   32.19,
+   "intentado"
+  ],
+  [
+   32.19,
+   32.57,
+   "explicar"
+  ],
+  [
+   32.57,
+   32.85,
+   "que"
+  ],
+  [
+   32.85,
+   33.17,
+   "fue"
+  ],
+  [
+   33.17,
+   33.47,
+   "esa"
+  ],
+  [
+   33.47,
+   33.67,
+   "luz."
+  ],
+  [
+   33.67,
+   34.93,
+   "Johannes"
+  ],
+  [
+   34.93,
+   35.43,
+   "Kepler"
+  ],
+  [
+   35.43,
+   35.85,
+   "hace"
+  ],
+  [
+   35.85,
+   36.09,
+   "más"
+  ],
+  [
+   36.09,
+   36.25,
+   "de"
+  ],
+  [
+   36.25,
+   36.63,
+   "400"
+  ],
+  [
+   36.63,
+   37.35,
+   "años"
+  ],
+  [
+   37.35,
+   38.29,
+   "pensó"
+  ],
+  [
+   38.29,
+   38.37,
+   "que"
+  ],
+  [
+   38.37,
+   38.51,
+   "fue"
+  ],
+  [
+   38.51,
+   38.63,
+   "un"
+  ],
+  [
+   38.63,
+   39.07,
+   "encuentro"
+  ],
+  [
+   39.07,
+   39.17,
+   "de"
+  ],
+  [
+   39.17,
+   39.29,
+   "los"
+  ],
+  [
+   39.29,
+   39.75,
+   "planetas"
+  ],
+  [
+   39.75,
+   40.17,
+   "Júpiter"
+  ],
+  [
+   40.17,
+   40.59,
+   "y"
+  ],
+  [
+   40.59,
+   40.97,
+   "Saturno."
+  ],
+  [
+   41.87,
+   42.39,
+   "Otros"
+  ],
+  [
+   42.39,
+   42.79,
+   "dijeron"
+  ],
+  [
+   42.79,
+   42.91,
+   "que"
+  ],
+  [
+   42.91,
+   43.03,
+   "fue"
+  ],
+  [
+   43.03,
+   43.21,
+   "una"
+  ],
+  [
+   43.21,
+   43.81,
+   "supernova,"
+  ],
+  [
+   44.83,
+   45.17,
+   "otros,"
+  ],
+  [
+   45.83,
+   45.93,
+   "el"
+  ],
+  [
+   45.93,
+   46.25,
+   "cometa"
+  ],
+  [
+   46.25,
+   46.63,
+   "Halley,"
+  ],
+  [
+   47.29,
+   47.45,
+   "y"
+  ],
+  [
+   47.45,
+   47.57,
+   "hay"
+  ],
+  [
+   47.57,
+   47.73,
+   "quienes"
+  ],
+  [
+   47.73,
+   48.27,
+   "hablaron"
+  ],
+  [
+   48.27,
+   48.45,
+   "de"
+  ],
+  [
+   48.45,
+   48.61,
+   "un"
+  ],
+  [
+   48.61,
+   48.89,
+   "ovni."
+  ],
+  [
+   50.09,
+   50.51,
+   "Ahora,"
+  ],
+  [
+   51.03,
+   51.27,
+   "el"
+  ],
+  [
+   51.27,
+   51.71,
+   "físico"
+  ],
+  [
+   51.71,
+   52.15,
+   "Aaron"
+  ],
+  [
+   52.15,
+   52.61,
+   "Adair"
+  ],
+  [
+   52.61,
+   53.27,
+   "lo"
+  ],
+  [
+   53.27,
+   53.51,
+   "puso"
+  ],
+  [
+   53.51,
+   53.63,
+   "a"
+  ],
+  [
+   53.63,
+   53.89,
+   "prueba"
+  ],
+  [
+   53.89,
+   54.17,
+   "con"
+  ],
+  [
+   54.17,
+   54.73,
+   "matemáticas"
+  ],
+  [
+   54.73,
+   55.45,
+   "en"
+  ],
+  [
+   55.45,
+   55.55,
+   "un"
+  ],
+  [
+   55.55,
+   55.83,
+   "estudio"
+  ],
+  [
+   55.83,
+   56.01,
+   "de"
+  ],
+  [
+   56.01,
+   56.11,
+   "la"
+  ],
+  [
+   56.11,
+   56.49,
+   "revista"
+  ],
+  [
+   56.49,
+   56.95,
+   "Heritage"
+  ],
+  [
+   56.95,
+   57.53,
+   "Science."
+  ],
+  [
+   58.41,
+   59.13,
+   "Primero,"
+  ],
+  [
+   59.49,
+   59.85,
+   "tomó"
+  ],
+  [
+   59.85,
+   60.19,
+   "todas"
+  ],
+  [
+   60.19,
+   60.49,
+   "las"
+  ],
+  [
+   60.49,
+   60.83,
+   "fechas"
+  ],
+  [
+   60.83,
+   61.33,
+   "propuestas,"
+  ],
+  [
+   61.91,
+   62.21,
+   "entre"
+  ],
+  [
+   62.21,
+   62.33,
+   "el"
+  ],
+  [
+   62.33,
+   62.45,
+   "año"
+  ],
+  [
+   62.45,
+   62.77,
+   "12"
+  ],
+  [
+   62.77,
+   63.11,
+   "y"
+  ],
+  [
+   63.11,
+   63.21,
+   "el"
+  ],
+  [
+   63.21,
+   63.33,
+   "año"
+  ],
+  [
+   63.33,
+   63.69,
+   "1"
+  ],
+  [
+   63.69,
+   64.05,
+   "antes"
+  ],
+  [
+   64.05,
+   64.21,
+   "de"
+  ],
+  [
+   64.21,
+   64.47,
+   "Cristo."
+  ],
+  [
+   65.27,
+   65.59,
+   "Después,"
+  ],
+  [
+   66.05,
+   66.53,
+   "simuló"
+  ],
+  [
+   66.53,
+   66.91,
+   "todas"
+  ],
+  [
+   66.91,
+   67.23,
+   "las"
+  ],
+  [
+   67.23,
+   67.73,
+   "órbitas"
+  ],
+  [
+   67.73,
+   68.19,
+   "posibles,"
+  ],
+  [
+   68.89,
+   69.55,
+   "cometas,"
+  ],
+  [
+   70.03,
+   70.53,
+   "planetas,"
+  ],
+  [
+   71.03,
+   71.47,
+   "estrellas"
+  ],
+  [
+   71.47,
+   71.69,
+   "nuevas,"
+  ],
+  [
+   72.61,
+   73.67,
+   "529"
+  ],
+  [
+   73.67,
+   74.27,
+   "millones"
+  ],
+  [
+   74.27,
+   74.61,
+   "de"
+  ],
+  [
+   74.61,
+   75.23,
+   "combinaciones."
+  ],
+  [
+   76.37,
+   76.57,
+   "Y"
+  ],
+  [
+   76.57,
+   76.89,
+   "buscó"
+  ],
+  [
+   76.89,
+   77.33,
+   "una"
+  ],
+  [
+   77.33,
+   77.77,
+   "sola"
+  ],
+  [
+   77.77,
+   78.19,
+   "que"
+  ],
+  [
+   78.19,
+   78.47,
+   "guiara"
+  ],
+  [
+   78.47,
+   78.59,
+   "a"
+  ],
+  [
+   78.59,
+   78.73,
+   "unos"
+  ],
+  [
+   78.73,
+   79.25,
+   "viajeros"
+  ],
+  [
+   79.25,
+   79.43,
+   "por"
+  ],
+  [
+   79.43,
+   79.53,
+   "un"
+  ],
+  [
+   79.53,
+   79.83,
+   "camino,"
+  ],
+  [
+   80.37,
+   80.51,
+   "y"
+  ],
+  [
+   80.51,
+   80.79,
+   "luego"
+  ],
+  [
+   80.79,
+   81.17,
+   "se"
+  ],
+  [
+   81.17,
+   81.49,
+   "quedara"
+  ],
+  [
+   81.49,
+   82.13,
+   "quieta"
+  ],
+  [
+   82.13,
+   82.41,
+   "sobre"
+  ],
+  [
+   82.41,
+   82.59,
+   "un"
+  ],
+  [
+   82.59,
+   82.83,
+   "pueblo."
+  ],
+  [
+   82.83,
+   83.61,
+   "El"
+  ],
+  [
+   83.61,
+   84.43,
+   "resultado"
+  ],
+  [
+   84.43,
+   84.73,
+   "fue"
+  ],
+  [
+   84.73,
+   85.55,
+   "cero,"
+  ],
+  [
+   86.05,
+   86.37,
+   "ni"
+  ],
+  [
+   86.37,
+   86.65,
+   "una"
+  ],
+  [
+   86.65,
+   86.97,
+   "sola."
+  ],
+  [
+   88.05,
+   88.35,
+   "Por"
+  ],
+  [
+   88.35,
+   88.55,
+   "como"
+  ],
+  [
+   88.55,
+   88.71,
+   "se"
+  ],
+  [
+   88.71,
+   88.99,
+   "mueven"
+  ],
+  [
+   88.99,
+   89.15,
+   "los"
+  ],
+  [
+   89.15,
+   89.47,
+   "astros,"
+  ],
+  [
+   89.93,
+   90.13,
+   "ningún"
+  ],
+  [
+   90.13,
+   90.49,
+   "objeto"
+  ],
+  [
+   90.49,
+   90.69,
+   "del"
+  ],
+  [
+   90.69,
+   90.95,
+   "cielo"
+  ],
+  [
+   90.95,
+   91.21,
+   "puede"
+  ],
+  [
+   91.21,
+   91.49,
+   "guiar"
+  ],
+  [
+   91.49,
+   91.59,
+   "a"
+  ],
+  [
+   91.59,
+   91.95,
+   "alguien"
+  ],
+  [
+   91.95,
+   92.33,
+   "hasta"
+  ],
+  [
+   92.33,
+   92.57,
+   "una"
+  ],
+  [
+   92.57,
+   92.93,
+   "casa"
+  ],
+  [
+   92.93,
+   93.19,
+   "y"
+  ],
+  [
+   93.19,
+   93.71,
+   "detenerse"
+  ],
+  [
+   93.71,
+   94.09,
+   "encima."
+  ],
+  [
+   95.03,
+   95.23,
+   "Su"
+  ],
+  [
+   95.23,
+   95.71,
+   "conclusión,"
+  ],
+  [
+   96.23,
+   96.35,
+   "la"
+  ],
+  [
+   96.35,
+   96.79,
+   "estrella,"
+  ],
+  [
+   97.19,
+   97.31,
+   "tal"
+  ],
+  [
+   97.31,
+   97.51,
+   "como"
+  ],
+  [
+   97.51,
+   97.65,
+   "la"
+  ],
+  [
+   97.65,
+   97.83,
+   "cuenta"
+  ],
+  [
+   97.83,
+   98.31,
+   "Mateo,"
+  ],
+  [
+   98.81,
+   98.97,
+   "no"
+  ],
+  [
+   98.97,
+   99.15,
+   "es"
+  ],
+  [
+   99.15,
+   99.27,
+   "un"
+  ],
+  [
+   99.27,
+   99.53,
+   "objeto"
+  ],
+  [
+   99.53,
+   99.95,
+   "natural."
+  ],
+  [
+   100.65,
+   100.93,
+   "Se"
+  ],
+  [
+   100.93,
+   101.27,
+   "explica"
+  ],
+  [
+   101.27,
+   101.59,
+   "mejor"
+  ],
+  [
+   101.59,
+   101.81,
+   "como"
+  ],
+  [
+   101.81,
+   102.19,
+   "un"
+  ],
+  [
+   102.19,
+   102.75,
+   "relato."
+  ],
+  [
+   103.47,
+   103.77,
+   "Pero"
+  ],
+  [
+   103.77,
+   104.03,
+   "ojo,"
+  ],
+  [
+   104.55,
+   104.69,
+   "un"
+  ],
+  [
+   104.69,
+   105.07,
+   "cometa"
+  ],
+  [
+   105.07,
+   105.35,
+   "o"
+  ],
+  [
+   105.35,
+   105.53,
+   "una"
+  ],
+  [
+   105.53,
+   106.01,
+   "supernova"
+  ],
+  [
+   106.01,
+   106.35,
+   "sí"
+  ],
+  [
+   106.35,
+   106.81,
+   "pudieron"
+  ],
+  [
+   106.81,
+   107.33,
+   "inspirar"
+  ],
+  [
+   107.33,
+   107.45,
+   "la"
+  ],
+  [
+   107.45,
+   107.71,
+   "historia."
+  ],
+  [
+   107.71,
+   108.63,
+   "Y"
+  ],
+  [
+   108.63,
+   108.97,
+   "no"
+  ],
+  [
+   108.97,
+   109.19,
+   "todos"
+  ],
+  [
+   109.19,
+   109.45,
+   "están"
+  ],
+  [
+   109.45,
+   109.55,
+   "de"
+  ],
+  [
+   109.55,
+   109.79,
+   "acuerdo."
+  ],
+  [
+   110.35,
+   110.63,
+   "Mark"
+  ],
+  [
+   110.63,
+   111.03,
+   "Madney,"
+  ],
+  [
+   111.35,
+   111.75,
+   "científico"
+  ],
+  [
+   111.75,
+   111.83,
+   "de"
+  ],
+  [
+   111.83,
+   111.95,
+   "la"
+  ],
+  [
+   111.95,
+   112.15,
+   "NASA,"
+  ],
+  [
+   112.75,
+   113.01,
+   "propuso"
+  ],
+  [
+   113.01,
+   113.27,
+   "hace"
+  ],
+  [
+   113.27,
+   113.45,
+   "un"
+  ],
+  [
+   113.45,
+   113.63,
+   "año"
+  ],
+  [
+   113.63,
+   114.05,
+   "otra"
+  ],
+  [
+   114.05,
+   114.35,
+   "idea."
+  ],
+  [
+   115.19,
+   115.33,
+   "Un"
+  ],
+  [
+   115.33,
+   115.69,
+   "cometa"
+  ],
+  [
+   115.69,
+   115.87,
+   "que"
+  ],
+  [
+   115.87,
+   116.09,
+   "pasó"
+  ],
+  [
+   116.09,
+   116.49,
+   "muy"
+  ],
+  [
+   116.49,
+   116.83,
+   "cerca"
+  ],
+  [
+   116.83,
+   117.01,
+   "de"
+  ],
+  [
+   117.01,
+   117.11,
+   "la"
+  ],
+  [
+   117.11,
+   117.43,
+   "Tierra,"
+  ],
+  [
+   117.95,
+   118.09,
+   "más"
+  ],
+  [
+   118.09,
+   118.27,
+   "o"
+  ],
+  [
+   118.27,
+   118.47,
+   "menos"
+  ],
+  [
+   118.47,
+   118.69,
+   "a"
+  ],
+  [
+   118.69,
+   118.75,
+   "la"
+  ],
+  [
+   118.75,
+   119.15,
+   "distancia"
+  ],
+  [
+   119.15,
+   119.31,
+   "de"
+  ],
+  [
+   119.31,
+   119.43,
+   "la"
+  ],
+  [
+   119.43,
+   119.59,
+   "Luna."
+  ],
+  [
+   120.49,
+   120.75,
+   "Visto"
+  ],
+  [
+   120.75,
+   120.93,
+   "desde"
+  ],
+  [
+   120.93,
+   121.11,
+   "el"
+  ],
+  [
+   121.11,
+   121.33,
+   "suelo,"
+  ],
+  [
+   121.75,
+   121.87,
+   "un"
+  ],
+  [
+   121.87,
+   122.21,
+   "cometa"
+  ],
+  [
+   122.21,
+   122.41,
+   "así"
+  ],
+  [
+   122.41,
+   122.93,
+   "parecería"
+  ],
+  [
+   122.93,
+   123.27,
+   "quedarse"
+  ],
+  [
+   123.27,
+   123.83,
+   "quieto"
+  ],
+  [
+   123.83,
+   123.95,
+   "en"
+  ],
+  [
+   123.95,
+   124.03,
+   "un"
+  ],
+  [
+   124.03,
+   124.31,
+   "punto"
+  ],
+  [
+   124.31,
+   124.47,
+   "del"
+  ],
+  [
+   124.47,
+   124.75,
+   "cielo"
+  ],
+  [
+   124.75,
+   125.05,
+   "durante"
+  ],
+  [
+   125.05,
+   125.33,
+   "unas"
+  ],
+  [
+   125.33,
+   125.57,
+   "horas."
+  ],
+  [
+   126.57,
+   126.67,
+   "Y"
+  ],
+  [
+   126.67,
+   126.83,
+   "tiene"
+  ],
+  [
+   126.83,
+   126.97,
+   "una"
+  ],
+  [
+   126.97,
+   127.19,
+   "pista."
+  ],
+  [
+   127.79,
+   128.29,
+   "Astronomos"
+  ],
+  [
+   128.29,
+   128.71,
+   "chinos"
+  ],
+  [
+   128.71,
+   129.15,
+   "anotaron"
+  ],
+  [
+   129.15,
+   129.31,
+   "en"
+  ],
+  [
+   129.31,
+   129.41,
+   "el"
+  ],
+  [
+   129.41,
+   129.57,
+   "año"
+  ],
+  [
+   129.57,
+   129.93,
+   "5"
+  ],
+  [
+   129.93,
+   130.21,
+   "antes"
+  ],
+  [
+   130.21,
+   130.39,
+   "de"
+  ],
+  [
+   130.39,
+   130.57,
+   "Cristo"
+  ],
+  [
+   130.57,
+   130.87,
+   "una"
+  ],
+  [
+   130.87,
+   131.69,
+   "estrella"
+  ],
+  [
+   131.69,
+   132.15,
+   "escova."
+  ],
+  [
+   132.61,
+   132.73,
+   "Un"
+  ],
+  [
+   132.73,
+   133.05,
+   "cometa"
+  ],
+  [
+   133.05,
+   133.65,
+   "que"
+  ],
+  [
+   133.65,
+   133.79,
+   "se"
+  ],
+  [
+   133.79,
+   133.95,
+   "vio"
+  ],
+  [
+   133.95,
+   134.31,
+   "durante"
+  ],
+  [
+   134.31,
+   134.76,
+   "70"
+  ],
+  [
+   134.84,
+   135.4,
+   "Entonces,"
+  ],
+  [
+   136.36,
+   136.62,
+   "¿qué"
+  ],
+  [
+   136.62,
+   137.0,
+   "guió"
+  ],
+  [
+   137.0,
+   137.14,
+   "a"
+  ],
+  [
+   137.14,
+   137.28,
+   "los"
+  ],
+  [
+   137.28,
+   137.58,
+   "reyes"
+  ],
+  [
+   137.58,
+   138.04,
+   "magos?"
+  ],
+  [
+   138.98,
+   139.26,
+   "2000"
+  ],
+  [
+   139.26,
+   139.64,
+   "años"
+  ],
+  [
+   139.64,
+   140.0,
+   "después,"
+  ],
+  [
+   140.58,
+   140.78,
+   "la"
+  ],
+  [
+   140.78,
+   141.12,
+   "ciencia"
+  ],
+  [
+   141.12,
+   141.64,
+   "todavía"
+  ],
+  [
+   141.64,
+   141.9,
+   "no"
+  ],
+  [
+   141.9,
+   142.02,
+   "se"
+  ],
+  [
+   142.02,
+   142.2,
+   "pone"
+  ],
+  [
+   142.2,
+   142.36,
+   "de"
+  ],
+  [
+   142.36,
+   142.58,
+   "acuerdo."
+  ],
+  [
+   143.56,
+   143.78,
+   "¿Tú"
+  ],
+  [
+   143.78,
+   143.9,
+   "qué"
+  ],
+  [
+   143.9,
+   144.16,
+   "crees"
+  ],
+  [
+   144.16,
+   144.32,
+   "que"
+  ],
+  [
+   144.32,
+   144.54,
+   "era"
+  ],
+  [
+   144.54,
+   144.72,
+   "esa"
+  ],
+  [
+   144.72,
+   144.92,
+   "luz?"
+  ],
+  [
+   146.02,
+   146.48,
+   "Déjanlo"
+  ],
+  [
+   146.48,
+   146.52,
+   "en"
+  ],
+  [
+   146.52,
+   146.6,
+   "los"
+  ],
+  [
+   146.6,
+   147.0,
+   "comentarios"
+  ],
+  [
+   147.0,
+   147.68,
+   "y"
+  ],
+  [
+   147.68,
+   147.94,
+   "sigue"
+  ],
+  [
+   147.94,
+   148.12,
+   "a"
+  ],
+  [
+   148.12,
+   148.48,
+   "Rhythmer"
+  ],
+  [
+   148.48,
+   148.66,
+   "para"
+  ],
+  [
+   148.66,
+   148.84,
+   "más"
+  ],
+  [
+   148.84,
+   149.3,
+   "historias"
+  ],
+  [
+   149.3,
+   149.76,
+   "reales."
+  ]
+ ]
+}

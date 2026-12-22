@@ -1,0 +1,2102 @@
+{
+ "eid": "fb3",
+ "hook_fin": 5.57,
+ "duracion_voz": 134.649,
+ "segmentos": [
+  {
+   "texto": "Una niña de diez años vio algo raro en el mar. Y salvó a cien personas.",
+   "t0": 0.0,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Mai Khao Beach"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Era la mañana del veintiséis de diciembre de dos mil cuatro.",
+   "t0": 5.57,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "desde": 2,
+    "dur": 6,
+    "buscar_video": [
+     "Phuket beach",
+     "beach waves Thailand"
+    ],
+    "buscar": [
+     "Phuket beach"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Tilly Smith, una niña inglesa, estaba de vacaciones en Tailandia con sus padres y su hermanita de siete años.",
+   "t0": 9.08,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Phuket"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Esa mañana bajaron a la playa de Mai Khao, en la isla de Phuket, frente a su hotel.",
+   "t0": 16.5,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Mai Khao Beach Phuket"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Nadie lo sabía, pero a las ocho menos dos minutos, lejos de ahí, había pasado algo enorme.",
+   "t0": 22.92,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "2004 Indian Ocean earthquake map"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Un terremoto de magnitud nueve punto uno sacudió el fondo del mar frente a la isla de Sumatra, en Indonesia.",
+   "t0": 30.18,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "2004 Indian Ocean earthquake"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El fondo del océano se movió de golpe, y empujó toda esa agua hacia arriba.",
+   "t0": 37.12,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "desde": 2,
+    "dur": 6,
+    "buscar_video": [
+     "2004 Indian Ocean earthquake tsunami animation",
+     "tsunami animation"
+    ],
+    "buscar": [
+     "tsunami animation"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "En la playa, Tilly notó que el agua se estaba poniendo rara.",
+   "t0": 42.14,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "beach Thailand sea"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Había burbujas, espuma. Y de repente, el mar empezó a retirarse.",
+   "t0": 48.7,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "tsunami receding water 2004"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Los turistas se acercaban a mirar. Pero Tilly reconoció lo que estaba viendo.",
+   "t0": 52.24,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "tourists beach Thailand"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Dos semanas antes, en Inglaterra, su profesor de geografía, Andrew Kearney, les había enseñado qué es un tsunami.",
+   "t0": 57.5,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "school classroom England"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y les explicó la señal: antes de la ola gigante, el mar se retira.",
+   "t0": 65.06,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "1946 Hilo tsunami"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Tilly le dijo a su mamá: va a venir un tsunami.",
+   "t0": 70.32,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "beach family"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Su mamá no le creyó. Le dijo que solo era un día de playa.",
+   "t0": 73.96,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "beach umbrella Thailand"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Entonces su papá fue a hablar con un guardia del hotel, que acababa de recibir un mensaje: había un tsunami en Indonesia.",
+   "t0": 78.16,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "JW Marriott Phuket"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Tilly también avisó al cocinero, que era japonés y conocía muy bien esa palabra.",
+   "t0": 86.24,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "hotel Phuket"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El cocinero y el personal de seguridad empezaron a sacar a todos de la playa.",
+   "t0": 90.76,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "tsunami evacuation route sign"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Unas cien personas subieron hacia el hotel. La familia se refugió en el tercer piso.",
+   "t0": 95.4,
+   "img": "esc_17.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "tsunami evacuation"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Minutos después, el mar llegó con toda su fuerza.",
+   "t0": 101.1,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "desde": 2,
+    "dur": 6,
+    "buscar_video": [
+     "2004 Indian Ocean tsunami",
+     "tsunami wave"
+    ],
+    "buscar": [
+     "2004 tsunami Thailand"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "La playa de Mai Khao fue una de las pocas de Phuket donde nadie murió ni resultó gravemente herido.",
+   "t0": 105.18,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Mai Khao Beach"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "En toda la región, el tsunami dejó más de doscientos veintisiete mil muertos.",
+   "t0": 111.2,
+   "img": "esc_20.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "2004 tsunami aftermath Thailand"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Menos de un año después, Tilly se reunió con Bill Clinton para pedir que en todas las escuelas enseñen qué hacer ante un tsunami.",
+   "t0": 116.12,
+   "img": "esc_21.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Bill Clinton 2005"
+    ],
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bill_Clinton.jpg?width=1600"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Si el mar se retira de golpe, corre a un lugar alto. ¿Tú habrías reconocido la señal? Sigue a Ridmer para más historias reales.",
+   "t0": 123.54,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "tsunami warning sign"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  }
+ ],
+ "palabras": [
+  [
+   0.08,
+   0.4,
+   "Una"
+  ],
+  [
+   0.4,
+   0.82,
+   "niña"
+  ],
+  [
+   0.82,
+   0.96,
+   "de"
+  ],
+  [
+   0.96,
+   1.24,
+   "10"
+  ],
+  [
+   1.24,
+   1.62,
+   "años"
+  ],
+  [
+   1.62,
+   2.16,
+   "vio"
+  ],
+  [
+   2.16,
+   2.42,
+   "algo"
+  ],
+  [
+   2.42,
+   2.8,
+   "raro"
+  ],
+  [
+   2.8,
+   2.94,
+   "en"
+  ],
+  [
+   2.94,
+   3.06,
+   "el"
+  ],
+  [
+   3.06,
+   3.26,
+   "mar"
+  ],
+  [
+   3.26,
+   4.36,
+   "y"
+  ],
+  [
+   4.36,
+   4.94,
+   "salvó"
+  ],
+  [
+   4.94,
+   5.48,
+   "a"
+  ],
+  [
+   5.48,
+   5.57,
+   "100"
+  ],
+  [
+   5.65,
+   5.87,
+   "Era"
+  ],
+  [
+   5.87,
+   6.03,
+   "la"
+  ],
+  [
+   6.03,
+   6.31,
+   "mañana"
+  ],
+  [
+   6.31,
+   6.61,
+   "del"
+  ],
+  [
+   6.61,
+   7.07,
+   "26"
+  ],
+  [
+   7.07,
+   7.29,
+   "de"
+  ],
+  [
+   7.29,
+   7.71,
+   "diciembre"
+  ],
+  [
+   7.71,
+   7.93,
+   "de"
+  ],
+  [
+   7.93,
+   8.43,
+   "2004."
+  ],
+  [
+   9.33,
+   9.59,
+   "Tilly"
+  ],
+  [
+   9.59,
+   9.85,
+   "Smith,"
+  ],
+  [
+   10.35,
+   10.49,
+   "una"
+  ],
+  [
+   10.49,
+   10.81,
+   "niña"
+  ],
+  [
+   10.81,
+   11.37,
+   "inglesa,"
+  ],
+  [
+   11.69,
+   11.93,
+   "estaba"
+  ],
+  [
+   11.93,
+   12.07,
+   "de"
+  ],
+  [
+   12.07,
+   12.59,
+   "vacaciones"
+  ],
+  [
+   12.59,
+   12.87,
+   "en"
+  ],
+  [
+   12.87,
+   13.33,
+   "Tailandia"
+  ],
+  [
+   13.33,
+   13.49,
+   "con"
+  ],
+  [
+   13.49,
+   13.69,
+   "sus"
+  ],
+  [
+   13.69,
+   13.99,
+   "padres"
+  ],
+  [
+   13.99,
+   14.27,
+   "y"
+  ],
+  [
+   14.27,
+   14.37,
+   "su"
+  ],
+  [
+   14.37,
+   14.83,
+   "hermanita"
+  ],
+  [
+   14.83,
+   14.97,
+   "de"
+  ],
+  [
+   14.97,
+   15.27,
+   "siete"
+  ],
+  [
+   15.27,
+   15.63,
+   "años."
+  ],
+  [
+   16.75,
+   17.27,
+   "Esa"
+  ],
+  [
+   17.27,
+   17.47,
+   "mañana"
+  ],
+  [
+   17.47,
+   18.33,
+   "bajaron"
+  ],
+  [
+   18.33,
+   18.49,
+   "a"
+  ],
+  [
+   18.49,
+   18.55,
+   "la"
+  ],
+  [
+   18.55,
+   18.89,
+   "playa"
+  ],
+  [
+   18.89,
+   19.01,
+   "de"
+  ],
+  [
+   19.01,
+   19.45,
+   "Maikau,"
+  ],
+  [
+   19.93,
+   20.01,
+   "en"
+  ],
+  [
+   20.01,
+   20.13,
+   "la"
+  ],
+  [
+   20.13,
+   20.39,
+   "isla"
+  ],
+  [
+   20.39,
+   20.53,
+   "de"
+  ],
+  [
+   20.53,
+   20.91,
+   "Fuket,"
+  ],
+  [
+   21.41,
+   21.63,
+   "frente"
+  ],
+  [
+   21.63,
+   21.81,
+   "a"
+  ],
+  [
+   21.81,
+   21.91,
+   "su"
+  ],
+  [
+   21.91,
+   22.15,
+   "hotel."
+  ],
+  [
+   23.17,
+   23.59,
+   "Nadie"
+  ],
+  [
+   23.59,
+   23.73,
+   "lo"
+  ],
+  [
+   23.73,
+   24.07,
+   "sabía,"
+  ],
+  [
+   24.79,
+   24.97,
+   "pero"
+  ],
+  [
+   24.97,
+   25.09,
+   "a"
+  ],
+  [
+   25.09,
+   25.17,
+   "las"
+  ],
+  [
+   25.17,
+   25.59,
+   "8"
+  ],
+  [
+   25.59,
+   25.81,
+   "menos"
+  ],
+  [
+   25.81,
+   26.11,
+   "2"
+  ],
+  [
+   26.11,
+   26.55,
+   "minutos,"
+  ],
+  [
+   27.03,
+   27.47,
+   "lejos"
+  ],
+  [
+   27.47,
+   27.63,
+   "de"
+  ],
+  [
+   27.63,
+   27.81,
+   "ahí,"
+  ],
+  [
+   28.41,
+   28.65,
+   "había"
+  ],
+  [
+   28.65,
+   29.01,
+   "pasado"
+  ],
+  [
+   29.01,
+   29.31,
+   "algo"
+  ],
+  [
+   29.31,
+   29.69,
+   "enorme."
+  ],
+  [
+   30.43,
+   30.55,
+   "Un"
+  ],
+  [
+   30.55,
+   31.01,
+   "terremoto"
+  ],
+  [
+   31.01,
+   31.19,
+   "de"
+  ],
+  [
+   31.19,
+   31.61,
+   "magnitud"
+  ],
+  [
+   31.61,
+   31.89,
+   "9"
+  ],
+  [
+   31.89,
+   32.53,
+   ".1"
+  ],
+  [
+   32.53,
+   33.05,
+   "sacudió"
+  ],
+  [
+   33.05,
+   33.17,
+   "el"
+  ],
+  [
+   33.17,
+   33.47,
+   "fondo"
+  ],
+  [
+   33.47,
+   33.69,
+   "del"
+  ],
+  [
+   33.69,
+   33.89,
+   "mar"
+  ],
+  [
+   33.89,
+   34.39,
+   "frente"
+  ],
+  [
+   34.39,
+   34.61,
+   "a"
+  ],
+  [
+   34.61,
+   34.67,
+   "la"
+  ],
+  [
+   34.67,
+   34.99,
+   "isla"
+  ],
+  [
+   34.99,
+   35.13,
+   "de"
+  ],
+  [
+   35.13,
+   35.53,
+   "Sumatra,"
+  ],
+  [
+   35.93,
+   35.97,
+   "en"
+  ],
+  [
+   35.97,
+   36.31,
+   "Indonesia."
+  ],
+  [
+   37.37,
+   37.55,
+   "El"
+  ],
+  [
+   37.55,
+   37.81,
+   "fondo"
+  ],
+  [
+   37.81,
+   37.99,
+   "del"
+  ],
+  [
+   37.99,
+   38.37,
+   "océano"
+  ],
+  [
+   38.37,
+   38.57,
+   "se"
+  ],
+  [
+   38.57,
+   38.91,
+   "movió"
+  ],
+  [
+   38.91,
+   39.03,
+   "de"
+  ],
+  [
+   39.03,
+   39.29,
+   "golpe"
+  ],
+  [
+   39.29,
+   39.85,
+   "y"
+  ],
+  [
+   39.85,
+   40.31,
+   "empujó"
+  ],
+  [
+   40.31,
+   40.63,
+   "toda"
+  ],
+  [
+   40.63,
+   40.95,
+   "esa"
+  ],
+  [
+   40.95,
+   41.23,
+   "agua"
+  ],
+  [
+   41.23,
+   41.41,
+   "hacia"
+  ],
+  [
+   41.41,
+   41.67,
+   "arriba."
+  ],
+  [
+   42.39,
+   42.49,
+   "En"
+  ],
+  [
+   42.49,
+   42.61,
+   "la"
+  ],
+  [
+   42.61,
+   43.29,
+   "playa,"
+  ],
+  [
+   43.51,
+   43.69,
+   "Tilly"
+  ],
+  [
+   43.69,
+   44.05,
+   "notó"
+  ],
+  [
+   44.05,
+   44.17,
+   "que"
+  ],
+  [
+   44.17,
+   44.29,
+   "el"
+  ],
+  [
+   44.29,
+   44.43,
+   "agua"
+  ],
+  [
+   44.43,
+   44.59,
+   "se"
+  ],
+  [
+   44.59,
+   44.93,
+   "estaba"
+  ],
+  [
+   44.93,
+   45.41,
+   "poniendo"
+  ],
+  [
+   45.41,
+   45.75,
+   "rara."
+  ],
+  [
+   46.41,
+   46.77,
+   "Había"
+  ],
+  [
+   46.77,
+   47.51,
+   "burbujas,"
+  ],
+  [
+   47.81,
+   48.23,
+   "espuma."
+  ],
+  [
+   48.95,
+   49.11,
+   "Y"
+  ],
+  [
+   49.11,
+   49.21,
+   "de"
+  ],
+  [
+   49.21,
+   49.61,
+   "repente,"
+  ],
+  [
+   50.11,
+   50.29,
+   "el"
+  ],
+  [
+   50.29,
+   50.41,
+   "mar"
+  ],
+  [
+   50.41,
+   50.95,
+   "empezó"
+  ],
+  [
+   50.95,
+   51.03,
+   "a"
+  ],
+  [
+   51.03,
+   51.59,
+   "retirarse."
+  ],
+  [
+   52.49,
+   52.65,
+   "Los"
+  ],
+  [
+   52.65,
+   53.03,
+   "turistas"
+  ],
+  [
+   53.03,
+   53.19,
+   "se"
+  ],
+  [
+   53.19,
+   53.69,
+   "acercaban"
+  ],
+  [
+   53.69,
+   53.79,
+   "a"
+  ],
+  [
+   53.79,
+   54.13,
+   "mirar,"
+  ],
+  [
+   54.65,
+   55.01,
+   "pero"
+  ],
+  [
+   55.01,
+   55.25,
+   "Tilly"
+  ],
+  [
+   55.25,
+   55.87,
+   "reconoció"
+  ],
+  [
+   55.87,
+   56.03,
+   "lo"
+  ],
+  [
+   56.03,
+   56.13,
+   "que"
+  ],
+  [
+   56.13,
+   56.43,
+   "estaba"
+  ],
+  [
+   56.43,
+   56.77,
+   "viendo."
+  ],
+  [
+   57.75,
+   57.99,
+   "Dos"
+  ],
+  [
+   57.99,
+   58.23,
+   "semanas"
+  ],
+  [
+   58.23,
+   58.67,
+   "antes,"
+  ],
+  [
+   58.99,
+   59.05,
+   "en"
+  ],
+  [
+   59.05,
+   59.57,
+   "Inglaterra,"
+  ],
+  [
+   60.13,
+   60.23,
+   "su"
+  ],
+  [
+   60.23,
+   60.65,
+   "profesor"
+  ],
+  [
+   60.65,
+   60.73,
+   "de"
+  ],
+  [
+   60.73,
+   61.25,
+   "geografía,"
+  ],
+  [
+   61.55,
+   61.75,
+   "Andrew"
+  ],
+  [
+   61.75,
+   62.13,
+   "Kearney,"
+  ],
+  [
+   62.63,
+   62.75,
+   "les"
+  ],
+  [
+   62.75,
+   63.01,
+   "había"
+  ],
+  [
+   63.01,
+   63.55,
+   "enseñado"
+  ],
+  [
+   63.55,
+   63.85,
+   "qué"
+  ],
+  [
+   63.85,
+   64.07,
+   "es"
+  ],
+  [
+   64.07,
+   64.19,
+   "un"
+  ],
+  [
+   64.19,
+   64.53,
+   "tsunami."
+  ],
+  [
+   65.31,
+   65.53,
+   "Y"
+  ],
+  [
+   65.53,
+   65.65,
+   "les"
+  ],
+  [
+   65.65,
+   66.15,
+   "explicó"
+  ],
+  [
+   66.15,
+   66.27,
+   "la"
+  ],
+  [
+   66.27,
+   66.63,
+   "señal."
+  ],
+  [
+   67.35,
+   67.63,
+   "Antes"
+  ],
+  [
+   67.63,
+   67.81,
+   "de"
+  ],
+  [
+   67.81,
+   67.93,
+   "la"
+  ],
+  [
+   67.93,
+   68.11,
+   "ola"
+  ],
+  [
+   68.11,
+   68.59,
+   "gigante,"
+  ],
+  [
+   68.99,
+   69.11,
+   "el"
+  ],
+  [
+   69.11,
+   69.27,
+   "mar"
+  ],
+  [
+   69.27,
+   69.49,
+   "se"
+  ],
+  [
+   69.49,
+   69.91,
+   "retira."
+  ],
+  [
+   70.57,
+   70.89,
+   "Tilly"
+  ],
+  [
+   70.89,
+   71.07,
+   "le"
+  ],
+  [
+   71.07,
+   71.31,
+   "dijo"
+  ],
+  [
+   71.31,
+   71.41,
+   "a"
+  ],
+  [
+   71.41,
+   71.51,
+   "su"
+  ],
+  [
+   71.51,
+   71.83,
+   "mamá,"
+  ],
+  [
+   71.83,
+   72.59,
+   "va"
+  ],
+  [
+   72.59,
+   72.69,
+   "a"
+  ],
+  [
+   72.69,
+   72.87,
+   "venir"
+  ],
+  [
+   72.87,
+   73.05,
+   "un"
+  ],
+  [
+   73.05,
+   73.37,
+   "tsunami."
+  ],
+  [
+   74.21,
+   74.41,
+   "Su"
+  ],
+  [
+   74.41,
+   74.67,
+   "mamá"
+  ],
+  [
+   74.67,
+   74.87,
+   "no"
+  ],
+  [
+   74.87,
+   75.01,
+   "le"
+  ],
+  [
+   75.01,
+   75.37,
+   "creyó."
+  ],
+  [
+   75.93,
+   76.15,
+   "Le"
+  ],
+  [
+   76.15,
+   76.33,
+   "dijo"
+  ],
+  [
+   76.33,
+   76.47,
+   "que"
+  ],
+  [
+   76.47,
+   76.71,
+   "solo"
+  ],
+  [
+   76.71,
+   76.91,
+   "era"
+  ],
+  [
+   76.91,
+   77.07,
+   "un"
+  ],
+  [
+   77.07,
+   77.27,
+   "día"
+  ],
+  [
+   77.27,
+   77.39,
+   "de"
+  ],
+  [
+   77.39,
+   78.03,
+   "playa."
+  ],
+  [
+   78.41,
+   78.89,
+   "Entonces"
+  ],
+  [
+   78.89,
+   79.17,
+   "su"
+  ],
+  [
+   79.17,
+   79.43,
+   "papá"
+  ],
+  [
+   79.43,
+   79.57,
+   "fue"
+  ],
+  [
+   79.57,
+   79.65,
+   "a"
+  ],
+  [
+   79.65,
+   79.81,
+   "hablar"
+  ],
+  [
+   79.81,
+   79.99,
+   "con"
+  ],
+  [
+   79.99,
+   80.15,
+   "un"
+  ],
+  [
+   80.15,
+   80.45,
+   "guardia"
+  ],
+  [
+   80.45,
+   80.61,
+   "del"
+  ],
+  [
+   80.61,
+   80.83,
+   "hotel,"
+  ],
+  [
+   81.37,
+   81.57,
+   "que"
+  ],
+  [
+   81.57,
+   81.89,
+   "acababa"
+  ],
+  [
+   81.89,
+   82.05,
+   "de"
+  ],
+  [
+   82.05,
+   82.39,
+   "recibir"
+  ],
+  [
+   82.39,
+   82.79,
+   "un"
+  ],
+  [
+   82.79,
+   83.31,
+   "mensaje."
+  ],
+  [
+   83.87,
+   84.19,
+   "Había"
+  ],
+  [
+   84.19,
+   84.35,
+   "un"
+  ],
+  [
+   84.35,
+   84.77,
+   "tsunami"
+  ],
+  [
+   84.77,
+   85.23,
+   "en"
+  ],
+  [
+   85.23,
+   85.55,
+   "Indonesia."
+  ],
+  [
+   86.49,
+   86.69,
+   "Tilly"
+  ],
+  [
+   86.69,
+   86.97,
+   "también"
+  ],
+  [
+   86.97,
+   87.39,
+   "avisó"
+  ],
+  [
+   87.39,
+   87.51,
+   "al"
+  ],
+  [
+   87.51,
+   87.95,
+   "cocinero,"
+  ],
+  [
+   88.21,
+   88.29,
+   "que"
+  ],
+  [
+   88.29,
+   88.39,
+   "era"
+  ],
+  [
+   88.39,
+   88.87,
+   "japonés"
+  ],
+  [
+   88.87,
+   89.05,
+   "y"
+  ],
+  [
+   89.05,
+   89.37,
+   "conocía"
+  ],
+  [
+   89.37,
+   89.59,
+   "muy"
+  ],
+  [
+   89.59,
+   89.81,
+   "bien"
+  ],
+  [
+   89.81,
+   90.01,
+   "esa"
+  ],
+  [
+   90.01,
+   90.27,
+   "palabra."
+  ],
+  [
+   91.01,
+   91.27,
+   "El"
+  ],
+  [
+   91.27,
+   91.71,
+   "cocinero"
+  ],
+  [
+   91.71,
+   91.81,
+   "y"
+  ],
+  [
+   91.81,
+   91.91,
+   "el"
+  ],
+  [
+   91.91,
+   92.23,
+   "personal"
+  ],
+  [
+   92.23,
+   92.39,
+   "de"
+  ],
+  [
+   92.39,
+   92.89,
+   "seguridad"
+  ],
+  [
+   92.89,
+   93.73,
+   "empezaron"
+  ],
+  [
+   93.73,
+   93.85,
+   "a"
+  ],
+  [
+   93.85,
+   94.05,
+   "sacar"
+  ],
+  [
+   94.05,
+   94.21,
+   "a"
+  ],
+  [
+   94.21,
+   94.45,
+   "todos"
+  ],
+  [
+   94.45,
+   94.65,
+   "de"
+  ],
+  [
+   94.65,
+   94.75,
+   "la"
+  ],
+  [
+   94.75,
+   95.21,
+   "playa."
+  ],
+  [
+   95.65,
+   96.01,
+   "Unas"
+  ],
+  [
+   96.01,
+   96.15,
+   "100"
+  ],
+  [
+   96.15,
+   96.71,
+   "personas"
+  ],
+  [
+   96.71,
+   97.07,
+   "subieron"
+  ],
+  [
+   97.07,
+   97.31,
+   "hacia"
+  ],
+  [
+   97.31,
+   97.47,
+   "el"
+  ],
+  [
+   97.47,
+   97.65,
+   "hotel."
+  ],
+  [
+   98.39,
+   98.59,
+   "La"
+  ],
+  [
+   98.59,
+   98.95,
+   "familia"
+  ],
+  [
+   98.95,
+   99.41,
+   "se"
+  ],
+  [
+   99.41,
+   99.85,
+   "refugió"
+  ],
+  [
+   99.85,
+   99.95,
+   "en"
+  ],
+  [
+   99.95,
+   100.05,
+   "el"
+  ],
+  [
+   100.05,
+   100.27,
+   "tercer"
+  ],
+  [
+   100.27,
+   100.69,
+   "piso."
+  ],
+  [
+   101.35,
+   101.75,
+   "Minutos"
+  ],
+  [
+   101.75,
+   102.09,
+   "después,"
+  ],
+  [
+   102.85,
+   103.01,
+   "el"
+  ],
+  [
+   103.01,
+   103.13,
+   "mar"
+  ],
+  [
+   103.13,
+   103.35,
+   "llegó"
+  ],
+  [
+   103.35,
+   103.63,
+   "con"
+  ],
+  [
+   103.63,
+   103.95,
+   "toda"
+  ],
+  [
+   103.95,
+   104.15,
+   "su"
+  ],
+  [
+   104.15,
+   104.45,
+   "fuerza."
+  ],
+  [
+   105.43,
+   105.63,
+   "La"
+  ],
+  [
+   105.63,
+   105.95,
+   "playa"
+  ],
+  [
+   105.95,
+   106.05,
+   "de"
+  ],
+  [
+   106.05,
+   106.47,
+   "Maikau"
+  ],
+  [
+   106.47,
+   106.79,
+   "fue"
+  ],
+  [
+   106.79,
+   106.95,
+   "una"
+  ],
+  [
+   106.95,
+   107.07,
+   "de"
+  ],
+  [
+   107.07,
+   107.19,
+   "las"
+  ],
+  [
+   107.19,
+   107.51,
+   "pocas"
+  ],
+  [
+   107.51,
+   107.65,
+   "de"
+  ],
+  [
+   107.65,
+   107.95,
+   "Fouquet"
+  ],
+  [
+   107.95,
+   108.29,
+   "donde"
+  ],
+  [
+   108.29,
+   108.59,
+   "nadie"
+  ],
+  [
+   108.59,
+   108.99,
+   "murió"
+  ],
+  [
+   108.99,
+   109.39,
+   "ni"
+  ],
+  [
+   109.39,
+   109.87,
+   "resultó"
+  ],
+  [
+   109.87,
+   110.31,
+   "gravemente"
+  ],
+  [
+   110.31,
+   110.63,
+   "herido."
+  ],
+  [
+   111.45,
+   111.59,
+   "En"
+  ],
+  [
+   111.59,
+   111.75,
+   "toda"
+  ],
+  [
+   111.75,
+   111.95,
+   "la"
+  ],
+  [
+   111.95,
+   112.25,
+   "región,"
+  ],
+  [
+   112.85,
+   112.93,
+   "el"
+  ],
+  [
+   112.93,
+   113.17,
+   "tsunami"
+  ],
+  [
+   113.17,
+   113.53,
+   "dejó"
+  ],
+  [
+   113.53,
+   113.67,
+   "más"
+  ],
+  [
+   113.67,
+   113.81,
+   "de"
+  ],
+  [
+   113.81,
+   114.91,
+   "227"
+  ],
+  [
+   114.91,
+   115.11,
+   "mil"
+  ],
+  [
+   115.11,
+   115.51,
+   "muertos."
+  ],
+  [
+   116.37,
+   116.63,
+   "Menos"
+  ],
+  [
+   116.63,
+   116.77,
+   "de"
+  ],
+  [
+   116.77,
+   116.87,
+   "un"
+  ],
+  [
+   116.87,
+   117.01,
+   "año"
+  ],
+  [
+   117.01,
+   117.39,
+   "después,"
+  ],
+  [
+   118.07,
+   118.29,
+   "Tilly"
+  ],
+  [
+   118.29,
+   118.49,
+   "se"
+  ],
+  [
+   118.49,
+   118.81,
+   "reunió"
+  ],
+  [
+   118.81,
+   119.01,
+   "con"
+  ],
+  [
+   119.01,
+   119.13,
+   "Bill"
+  ],
+  [
+   119.13,
+   119.51,
+   "Clinton"
+  ],
+  [
+   119.51,
+   120.13,
+   "para"
+  ],
+  [
+   120.13,
+   120.39,
+   "pedir"
+  ],
+  [
+   120.39,
+   120.55,
+   "que"
+  ],
+  [
+   120.55,
+   120.71,
+   "en"
+  ],
+  [
+   120.71,
+   120.89,
+   "todas"
+  ],
+  [
+   120.89,
+   121.11,
+   "las"
+  ],
+  [
+   121.11,
+   121.65,
+   "escuelas"
+  ],
+  [
+   121.65,
+   122.31,
+   "enseñen"
+  ],
+  [
+   122.31,
+   122.51,
+   "qué"
+  ],
+  [
+   122.51,
+   122.91,
+   "hacer"
+  ],
+  [
+   122.91,
+   123.43,
+   "ante"
+  ],
+  [
+   123.43,
+   123.52,
+   "un"
+  ],
+  [
+   123.6,
+   123.96,
+   "Si"
+  ],
+  [
+   123.96,
+   124.12,
+   "el"
+  ],
+  [
+   124.12,
+   124.32,
+   "mar"
+  ],
+  [
+   124.32,
+   124.58,
+   "se"
+  ],
+  [
+   124.58,
+   125.02,
+   "retira"
+  ],
+  [
+   125.02,
+   125.16,
+   "de"
+  ],
+  [
+   125.16,
+   125.48,
+   "golpe,"
+  ],
+  [
+   126.02,
+   126.48,
+   "corre"
+  ],
+  [
+   126.48,
+   126.72,
+   "a"
+  ],
+  [
+   126.72,
+   126.82,
+   "un"
+  ],
+  [
+   126.82,
+   127.14,
+   "lugar"
+  ],
+  [
+   127.14,
+   127.62,
+   "alto."
+  ],
+  [
+   128.82,
+   129.1,
+   "¿Tú"
+  ],
+  [
+   129.1,
+   129.62,
+   "habrías"
+  ],
+  [
+   129.62,
+   130.26,
+   "reconocido"
+  ],
+  [
+   130.26,
+   130.4,
+   "la"
+  ],
+  [
+   130.4,
+   130.78,
+   "señal?"
+  ],
+  [
+   131.66,
+   132.0,
+   "Sigue"
+  ],
+  [
+   132.0,
+   132.46,
+   "arrisme"
+  ],
+  [
+   132.46,
+   132.9,
+   "para"
+  ],
+  [
+   132.9,
+   133.08,
+   "más"
+  ],
+  [
+   133.08,
+   133.56,
+   "historias"
+  ],
+  [
+   133.56,
+   134.08,
+   "reales."
+  ]
+ ]
+}
