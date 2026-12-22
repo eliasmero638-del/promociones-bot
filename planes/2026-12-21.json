@@ -5562,7 +5562,7 @@
      "escena": {
       "tipo": "contador",
       "n": 2649,
-      "texto": "CASOS DE MERS DESDE 2012",
+      "texto": "CASOS DESDE 2012",
       "sub": "967 muertes · OMS, 20-dic-2026"
      }
     },
@@ -5571,7 +5571,7 @@
      "escena": {
       "tipo": "fecha",
       "texto": "≈ 37 %",
-      "sub": "Cifra histórica 2012-2026 · no es un brote nuevo"
+      "sub": "Cifra histórica desde 2012, no de un brote nuevo"
      }
     },
     {
@@ -5595,23 +5595,17 @@
     {
      "texto": "Son tres casos, y la OMS dice que hasta hoy no se ha visto transmisión sostenida entre personas.",
      "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "World Health Organization headquarters Geneva"
-      ]
+      "tipo": "fecha",
+      "texto": "SIN TRANSMISIÓN SOSTENIDA",
+      "sub": "OMS · 20 de diciembre de 2026"
      }
     },
     {
      "texto": "¿Y el video del hospital lleno? No hay prueba de que sea de MERS. Suelen ser de olas de gripe u otros virus comunes.",
      "escena": {
-      "tipo": "video",
-      "buscar_video": [
-       "hospital ward",
-       "hospital corridor"
-      ],
-      "buscar": [
-       "hospital ward"
-      ]
+      "tipo": "fecha",
+      "texto": "¿VIDEO DE MERS?",
+      "sub": "No hay prueba de que ese video sea de MERS"
      }
     },
     {
@@ -5660,24 +5654,17 @@
     {
      "texto": "¿Por qué preocupa a la OMS? Porque no se sabe de dónde salió, y es grave en mayores y enfermos crónicos.",
      "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "World Health Organization",
-       "WHO headquarters"
-      ]
+      "tipo": "fecha",
+      "texto": "ORIGEN: DESCONOCIDO",
+      "sub": "Por eso preocupa a la OMS"
      }
     },
     {
      "texto": "¿Qué hacer? Lávate las manos seguido. Si tienes fiebre y tos tras un viaje, ve al médico y cuéntaselo.",
      "escena": {
-      "tipo": "video",
-      "buscar_video": [
-       "hand washing",
-       "washing hands soap"
-      ],
-      "buscar": [
-       "hand washing"
-      ]
+      "tipo": "fecha",
+      "texto": "LÁVATE LAS MANOS",
+      "sub": "Fiebre y tos tras un viaje → ve al médico"
      }
     },
     {
