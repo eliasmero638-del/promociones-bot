@@ -1,0 +1,905 @@
+{
+ "fecha": "2026-12-22",
+ "modo": "claude",
+ "videos": [
+  {
+   "eid": "fb1",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "musica": "misterio",
+   "articulo": "¿Existió la estrella de Belén? Estudio de Aaron Adair en Heritage Science (dic-2026) y la hipótesis del cometa de Mark Matney (NASA)",
+   "fuente": "https://www.nmas.com.mx/ciencia-tecnologia/existio-estrella-belen-cientificos-analizan-millones-orbitas-y-llegan-conclusion-astro/",
+   "titulos_opciones": [
+    "¿Existió la ESTRELLA DE BELÉN? Un científico revisó 529 millones de órbitas 😱",
+    "La ciencia buscó la estrella de Belén… y el resultado fue CERO",
+    "Qué fue realmente la estrella de Belén: esto dice el nuevo estudio",
+    "La estrella que guió a los Reyes Magos NO pudo ser un astro, dice un físico",
+    "Estrella de Belén: ¿un cometa que pasó casi a la distancia de la Luna?",
+    "529 MILLONES de órbitas y ninguna explica la estrella de Belén",
+    "Lo que no te contaron de la estrella de Belén esta Navidad",
+    "¿Qué guió a los Reyes Magos? La ciencia no se pone de acuerdo"
+   ],
+   "titulo_youtube": "¿Existió la ESTRELLA DE BELÉN? Un científico revisó 529 millones de órbitas 😱",
+   "descripcion_youtube": "Un físico simuló 529 millones de órbitas para buscar la estrella de Belén que guió a los Reyes Magos. El resultado sorprendió a todos. Y un científico de la NASA tiene otra idea: un cometa.\nLas escenas 3D son recreaciones. Fuentes: Heritage Science (Aaron Adair), Journal of the British Astronomical Association (Mark Matney), N+, Scientific American.\n#estrelladebelen #navidad #reyesmagos #ciencia #ridmer",
+   "etiquetas": [
+    "estrella de belén",
+    "qué fue la estrella de belén",
+    "reyes magos",
+    "navidad",
+    "ciencia",
+    "cometa",
+    "Ridmer"
+   ],
+   "texto_facebook": "Revisaron 529 MILLONES de órbitas buscando la estrella de Belén… y el resultado fue cero 😱 Pero un científico de la NASA cree que fue un cometa. ¿Tú qué crees que era esa luz? 👇 #EstrellaDeBelén #Navidad #ReyesMagos #Ciencia",
+   "texto_tiktok": "¿Existió la ESTRELLA DE BELÉN? 😱 Un físico revisó 529 millones de órbitas y no encontró ni una que la explique. Pero la NASA tiene otra idea… #estrelladebelen #navidad #reyesmagos #ciencia #misterio #fyp",
+   "miniatura": {
+    "texto": "¿EXISTIÓ?"
+   },
+   "segmentos": [
+    {
+     "texto": "Un científico revisó quinientos veintinueve millones de órbitas para encontrar la estrella de Belén.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Adoration of the Magi"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto_-_Scrovegni_-_-18-_-_Adoration_of_the_Magi.jpg?width=1600"
+     }
+    },
+    {
+     "texto": "Y lo que encontró está dando la vuelta al mundo esta Navidad.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "NEOWISE from the International space station",
+       "comet time lapse"
+      ],
+      "buscar": [
+       "comet night sky"
+      ]
+     }
+    },
+    {
+     "texto": "Según el Evangelio de Mateo, unos sabios de Oriente vieron una estrella y la siguieron hasta Belén.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Bethlehem"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto_-_Scrovegni_-_-18-_-_Adoration_of_the_Magi.jpg?width=1600"
+     }
+    },
+    {
+     "texto": "Y el texto dice algo muy preciso: que la estrella iba delante de ellos, y que se detuvo justo encima del lugar donde estaba el niño.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Bethlehem night"
+      ]
+     }
+    },
+    {
+     "texto": "Durante siglos, los astrónomos han intentado explicar qué fue esa luz.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "Time-lapse night sky",
+       "Milky Way time lapse"
+      ],
+      "buscar": [
+       "night sky stars"
+      ]
+     }
+    },
+    {
+     "texto": "Johannes Kepler, hace más de cuatrocientos años, pensó que fue un encuentro de los planetas Júpiter y Saturno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Johannes Kepler"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Johannes_Kepler_1610.jpg?width=1600"
+     }
+    },
+    {
+     "texto": "Otros dijeron que fue una supernova. Otros, el cometa Halley. Y hay quienes hablaron de un ovni.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Halley comet 1986"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lspn_comet_halley.jpg?width=1600"
+     }
+    },
+    {
+     "texto": "Ahora, el físico Aaron Adair lo puso a prueba con matemáticas, en un estudio de la revista Heritage Science.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "astronomy calculations",
+       "orbit diagram"
+      ]
+     }
+    },
+    {
+     "texto": "Primero, tomó todas las fechas propuestas, entre el año doce y el año uno antes de Cristo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ancient star chart"
+      ]
+     }
+    },
+    {
+     "texto": "Después, simuló todas las órbitas posibles: cometas, planetas, estrellas nuevas. Quinientos veintinueve millones de combinaciones.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "Solar System orbits animation",
+       "planets orbit animation"
+      ],
+      "buscar": [
+       "solar system orbits"
+      ]
+     }
+    },
+    {
+     "texto": "Y buscó una sola que guiara a unos viajeros por un camino, y luego se quedara quieta sobre un pueblo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "desert night caravan"
+      ]
+     }
+    },
+    {
+     "texto": "El resultado fue cero. Ni una sola.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "night sky"
+      ]
+     }
+    },
+    {
+     "texto": "Por cómo se mueven los astros, ningún objeto del cielo puede guiar a alguien hasta una casa y detenerse encima.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "Star trails time lapse",
+       "Time-lapse night sky"
+      ],
+      "buscar": [
+       "star trails"
+      ]
+     }
+    },
+    {
+     "texto": "Su conclusión: la estrella, tal como la cuenta Mateo, no es un objeto natural. Se explica mejor como un relato.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Star of Bethlehem painting"
+      ]
+     }
+    },
+    {
+     "texto": "Pero ojo: un cometa o una supernova sí pudieron inspirar la historia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Crab Nebula supernova"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Crab_Nebula.jpg?width=1600"
+     }
+    },
+    {
+     "texto": "Y no todos están de acuerdo. Mark Matney, científico de la NASA, propuso hace un año otra idea.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "NASA Johnson Space Center"
+      ]
+     }
+    },
+    {
+     "texto": "Un cometa que pasó muy cerca de la Tierra, más o menos a la distancia de la Luna.",
+     "escena": {
+      "tipo": "video",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "NEOWISE from the International space station",
+       "comet"
+      ],
+      "buscar": [
+       "comet Earth"
+      ]
+     }
+    },
+    {
+     "texto": "Visto desde el suelo, un cometa así parecería quedarse quieto en un punto del cielo durante unas horas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "comet over landscape"
+      ]
+     }
+    },
+    {
+     "texto": "Y tiene una pista: astrónomos chinos anotaron en el año cinco antes de Cristo una estrella escoba, un cometa, que se vio durante setenta días.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ancient Chinese astronomy",
+       "Dunhuang star chart"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces, ¿qué guió a los Reyes Magos? Dos mil años después, la ciencia todavía no se pone de acuerdo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Three Kings painting",
+       "Magi journey"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú qué crees que era esa luz? Déjalo en los comentarios y sigue a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Bethlehem star night"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "hora_fb": "17:00",
+   "hora_short": "17:00",
+   "musica": "suspenso",
+   "articulo": "Vuelo Delta 500: luces que volaban en círculos sobre Oklahoma (15-dic-2026), audio de control aéreo",
+   "fuente": "https://www.ibtimes.co.uk/delta-pilots-unexplained-lights-over-oklahoma-1839228",
+   "titulos_opciones": [
+    "Pilotos de Delta vieron LUCES volando en círculos: “se mueven demasiado rápido” 😱",
+    "El audio de los pilotos del vuelo Delta 500 que le dio la vuelta al mundo",
+    "OVNI sobre Oklahoma: los pilotos pidieron ayuda por radio… y nadie supo qué era",
+    "“Más rápido que cualquier avión”: lo que vieron los pilotos del Delta 500",
+    "Luces rojas y blancas daban vueltas sobre un avión con pasajeros",
+    "¿OVNIs o satélites Starlink? El misterio del vuelo Delta 500",
+    "Lo que se escucha en la grabación del vuelo Delta 500 😳"
+   ],
+   "titulo_youtube": "Pilotos de Delta vieron LUCES volando en círculos: “se mueven demasiado rápido” 😱",
+   "descripcion_youtube": "El 15 de diciembre, sobre Oklahoma, los pilotos del vuelo Delta 500 reportaron por radio varias luces que volaban en círculos muy por encima del avión. Esto es lo que se sabe, lo que no, y la explicación de los satélites Starlink.\nLas escenas 3D son recreaciones. Fuentes: IBTimes UK, FlightDeck, Space/NewSpace Economy.\n#ovni #delta500 #pilotos #misterio #ridmer",
+   "etiquetas": [
+    "ovni",
+    "delta 500",
+    "pilotos ovni",
+    "luces en el cielo",
+    "oklahoma",
+    "starlink",
+    "misterio",
+    "Ridmer"
+   ],
+   "texto_facebook": "“Se mueven demasiado rápido” 😳 Los pilotos del vuelo Delta 500 vieron luces que daban vueltas en círculos sobre ellos… y nadie supo decirles qué eran. ¿Tú qué crees que eran? 👇 #OVNI #Delta500 #Misterio #Pilotos",
+   "texto_tiktok": "Pilotos de Delta vieron LUCES volando en círculos 😳 “Se mueven más rápido que cualquier avión”. El audio ya dio la vuelta al mundo. #ovni #delta500 #pilotos #luces #misterio #fyp",
+   "miniatura": {
+    "texto": "¿QUÉ ERAN?"
+   },
+   "segmentos": [
+    {
+     "texto": "Los pilotos de un avión de Delta vieron luces que volaban en círculos sobre ellos. Y nadie supo decirles qué eran.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Delta Air Lines Boeing 757"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó el quince de diciembre, de noche, sobre el oeste de Oklahoma, en Estados Unidos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Elk City Oklahoma"
+      ]
+     }
+    },
+    {
+     "texto": "Según los registros, era el vuelo Delta quinientos, de Atlanta a Los Ángeles.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Delta Air Lines Atlanta airport"
+      ]
+     }
+    },
+    {
+     "texto": "De pronto, los pilotos vieron varias luces adelante, mucho más arriba que el avión.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "HKP inside the cockpit during flight",
+       "cockpit flight"
+      ],
+      "buscar": [
+       "airplane cockpit night"
+      ]
+     }
+    },
+    {
+     "texto": "Eran luces rojas y blancas. Y no se movían como un avión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "lights night sky"
+      ]
+     }
+    },
+    {
+     "texto": "Daban vueltas en círculos. O recorrían los lados de un cuadrado, una y otra vez.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "night sky lights"
+      ]
+     }
+    },
+    {
+     "texto": "Los pilotos llamaron al control aéreo. Y esto es lo que se escucha en la grabación.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "air traffic control radar room"
+      ]
+     }
+    },
+    {
+     "texto": "Estamos viendo varios contactos frente a nosotros, muy por encima de nuestra altitud. Parece que vuelan en círculos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airliner cockpit"
+      ]
+     }
+    },
+    {
+     "texto": "Preguntaron si podía ser algo militar. Nadie supo responder.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "air traffic controller"
+      ]
+     }
+    },
+    {
+     "texto": "Y entonces se escucha otra frase: también es un misterio para nosotros. Se mueven demasiado rápido.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "C-17 lands by night",
+       "airplane night landing"
+      ],
+      "buscar": [
+       "airplane night"
+      ]
+     }
+    },
+    {
+     "texto": "Su velocidad es mucho mayor que la de cualquier avión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "jet airliner night"
+      ]
+     }
+    },
+    {
+     "texto": "Al día siguiente, una cuenta de aviación publicó el audio en la red social X, con una animación de la ruta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "flight tracking map"
+      ]
+     }
+    },
+    {
+     "texto": "Pero ojo: esas imágenes son una recreación. No hay video real de las luces.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "smartphone social media"
+      ]
+     }
+    },
+    {
+     "texto": "Lo que sí es real, según la página FlightDeck, es el audio, grabado con su propio receptor.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "radio receiver antenna"
+      ]
+     }
+    },
+    {
+     "texto": "Y no fue el único. Un piloto de vuelos chárter contó que vio algo parecido dos veces en cuatro días, sobre Georgia y sobre el Pacífico. Su relato no está confirmado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "business jet"
+      ]
+     }
+    },
+    {
+     "texto": "Y el dieciséis de diciembre, un avión de Southwest reportó luces cerca del aeropuerto Midway de Chicago.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chicago Midway airport"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué eran? Un aficionado reconstruyó el vuelo en un simulador, y vio que el avión iba mirando hacia donde podían brillar satélites Starlink.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "003 Starlink satellites passing over the Swiss night sky as seen from Mürren Video by Giles Laurent",
+       "Starlink satellites"
+      ],
+      "buscar": [
+       "Starlink satellites"
+      ]
+     }
+    },
+    {
+     "texto": "Son miles de satélites pequeños. Cuando el sol los ilumina en cierto ángulo, brillan de golpe y parecen luces que se mueven en grupo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Starlink satellites trail"
+      ]
+     }
+    },
+    {
+     "texto": "La oficina del Pentágono que investiga ovnis ya ha explicado otros casos así, por destellos de satélites.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "The Pentagon"
+      ]
+     }
+    },
+    {
+     "texto": "Pero para el Delta quinientos, nadie lo ha confirmado. No hay una explicación oficial.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airplane night sky"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú qué crees que eran esas luces? Sigue a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "UFO lights sky"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb3",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "hora_fb": "20:00",
+   "hora_short": "20:00",
+   "musica": "suspenso",
+   "articulo": "Tilly Smith, la niña de 10 años que salvó a unas 100 personas en Mai Khao (Phuket) en el tsunami del 26-dic-2004",
+   "fuente": "https://en.wikipedia.org/wiki/Tilly_Smith",
+   "titulos_opciones": [
+    "Una niña de 10 años vio el mar RETIRARSE… y salvó a 100 personas 😱",
+    "Tsunami de 2004: la niña que reconoció la señal que nadie vio",
+    "Su mamá no le creyó… pero esta niña salvó una playa entera del tsunami",
+    "La clase de geografía que salvó a 100 personas del tsunami",
+    "Tilly Smith: la niña de 10 años que vio venir el tsunami",
+    "Si el mar se retira de golpe, CORRE: la historia de Tilly Smith",
+    "Nadie murió en su playa… gracias a una niña de 10 años"
+   ],
+   "titulo_youtube": "Una niña de 10 años vio el mar RETIRARSE… y salvó a 100 personas 😱",
+   "descripcion_youtube": "26 de diciembre de 2004, playa de Mai Khao, Tailandia. Tilly Smith, de 10 años, vio burbujas y el mar retirándose, y recordó su clase de geografía. Esta es la historia de cómo salvó a unas cien personas del tsunami.\nLas escenas 3D son recreaciones. Fuentes: AP, NBC News, Watchers.\n#tsunami #tillysmith #historiasreales #ridmer",
+   "etiquetas": [
+    "tsunami 2004",
+    "Tilly Smith",
+    "niña salvó tsunami",
+    "Phuket",
+    "Tailandia",
+    "historias reales",
+    "Ridmer"
+   ],
+   "texto_facebook": "Su mamá no le creyó… pero esta niña de 10 años vio el mar retirarse y salvó a 100 personas del tsunami de 2004 😱 ¿Tú habrías reconocido la señal? 👇 #Tsunami #HistoriasReales #TillySmith #Tailandia",
+   "texto_tiktok": "Una niña de 10 años vio el mar RETIRARSE… y salvó a 100 personas 😱 Su mamá no le creyó. Tsunami de 2004, a días de cumplirse 22 años. #tsunami #tillysmith #historiasreales #tailandia #fyp",
+   "miniatura": {
+    "texto": "LA NIÑA QUE LO VIO"
+   },
+   "segmentos": [
+    {
+     "texto": "Una niña de diez años vio algo raro en el mar. Y salvó a cien personas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mai Khao Beach"
+      ]
+     }
+    },
+    {
+     "texto": "Era la mañana del veintiséis de diciembre de dos mil cuatro.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "Phuket beach",
+       "beach waves Thailand"
+      ],
+      "buscar": [
+       "Phuket beach"
+      ]
+     }
+    },
+    {
+     "texto": "Tilly Smith, una niña inglesa, estaba de vacaciones en Tailandia con sus padres y su hermanita de siete años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Phuket"
+      ]
+     }
+    },
+    {
+     "texto": "Esa mañana bajaron a la playa de Mai Khao, en la isla de Phuket, frente a su hotel.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mai Khao Beach Phuket"
+      ]
+     }
+    },
+    {
+     "texto": "Nadie lo sabía, pero a las ocho menos dos minutos, lejos de ahí, había pasado algo enorme.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2004 Indian Ocean earthquake map"
+      ]
+     }
+    },
+    {
+     "texto": "Un terremoto de magnitud nueve punto uno sacudió el fondo del mar frente a la isla de Sumatra, en Indonesia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2004 Indian Ocean earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "El fondo del océano se movió de golpe, y empujó toda esa agua hacia arriba.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "2004 Indian Ocean earthquake tsunami animation",
+       "tsunami animation"
+      ],
+      "buscar": [
+       "tsunami animation"
+      ]
+     }
+    },
+    {
+     "texto": "En la playa, Tilly notó que el agua se estaba poniendo rara.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "beach Thailand sea"
+      ]
+     }
+    },
+    {
+     "texto": "Había burbujas, espuma. Y de repente, el mar empezó a retirarse.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tsunami receding water 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Los turistas se acercaban a mirar. Pero Tilly reconoció lo que estaba viendo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tourists beach Thailand"
+      ]
+     }
+    },
+    {
+     "texto": "Dos semanas antes, en Inglaterra, su profesor de geografía, Andrew Kearney, les había enseñado qué es un tsunami.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "school classroom England"
+      ]
+     }
+    },
+    {
+     "texto": "Y les explicó la señal: antes de la ola gigante, el mar se retira.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "1946 Hilo tsunami"
+      ]
+     }
+    },
+    {
+     "texto": "Tilly le dijo a su mamá: va a venir un tsunami.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "beach family"
+      ]
+     }
+    },
+    {
+     "texto": "Su mamá no le creyó. Le dijo que solo era un día de playa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "beach umbrella Thailand"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces su papá fue a hablar con un guardia del hotel, que acababa de recibir un mensaje: había un tsunami en Indonesia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "JW Marriott Phuket"
+      ]
+     }
+    },
+    {
+     "texto": "Tilly también avisó al cocinero, que era japonés y conocía muy bien esa palabra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hotel Phuket"
+      ]
+     }
+    },
+    {
+     "texto": "El cocinero y el personal de seguridad empezaron a sacar a todos de la playa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tsunami evacuation route sign"
+      ]
+     }
+    },
+    {
+     "texto": "Unas cien personas subieron hacia el hotel. La familia se refugió en el tercer piso.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tsunami evacuation"
+      ]
+     }
+    },
+    {
+     "texto": "Minutos después, el mar llegó con toda su fuerza.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "2004 Indian Ocean tsunami",
+       "tsunami wave"
+      ],
+      "buscar": [
+       "2004 tsunami Thailand"
+      ]
+     }
+    },
+    {
+     "texto": "La playa de Mai Khao fue una de las pocas de Phuket donde nadie murió ni resultó gravemente herido.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mai Khao Beach"
+      ]
+     }
+    },
+    {
+     "texto": "En toda la región, el tsunami dejó más de doscientos veintisiete mil muertos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2004 tsunami aftermath Thailand"
+      ]
+     }
+    },
+    {
+     "texto": "Menos de un año después, Tilly se reunió con Bill Clinton para pedir que en todas las escuelas enseñen qué hacer ante un tsunami.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Bill Clinton 2005"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bill_Clinton.jpg?width=1600"
+     }
+    },
+    {
+     "texto": "Si el mar se retira de golpe, corre a un lugar alto. ¿Tú habrías reconocido la señal? Sigue a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tsunami warning sign"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "encargo": "res1",
+   "hora_foto": "15:30",
+   "titulo_youtube": "¿Existió la estrella de Belén? 529 millones de órbitas y ninguna la explica",
+   "texto_foto": "Revisaron 529 MILLONES de órbitas buscando la estrella de Belén… y no encontraron ni una ✨\n\nEl Evangelio de Mateo dice que la estrella iba delante de los sabios de Oriente y que se detuvo justo encima del lugar donde estaba el niño. El físico Aaron Adair quiso comprobarlo: simuló todas las órbitas posibles de cometas, planetas y estrellas nuevas para las fechas propuestas, entre el año 12 y el 1 antes de Cristo. 529 millones de combinaciones. Ninguna guía a unos viajeros y luego se queda quieta sobre un pueblo. Su conclusión, publicada en la revista Heritage Science: la estrella, tal como la cuenta Mateo, se explica mejor como un relato, aunque un cometa o una supernova pudieron inspirarla.\n\nPero Mark Matney, científico de la NASA, cree que fue un cometa que pasó muy cerca de la Tierra y que pareció quedarse quieto unas horas. Astrónomos chinos anotaron una 'estrella escoba' en el año 5 antes de Cristo.\n\n¿Tú qué crees que era esa luz? 👇\n#EstrellaDeBelén #Navidad #Ciencia"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "encargo": "res1",
+   "hora_foto": "19:00",
+   "titulo_youtube": "La niña de 10 años que vio venir el tsunami y salvó a 100 personas",
+   "texto_foto": "Su mamá no le creyó… y esta niña de 10 años salvó a 100 personas 🌊\n\n26 de diciembre de 2004, playa de Mai Khao, en Phuket (Tailandia). Tilly Smith, una niña inglesa de vacaciones con su familia, vio burbujas y espuma, y el mar empezó a retirarse de repente. Dos semanas antes, su profesor de geografía, Andrew Kearney, le había enseñado esa señal: antes de un tsunami, el mar se retira.\n\nLe dijo a su mamá que venía un tsunami. Ella no le creyó. Pero Tilly insistió, su papá avisó a un guardia del hotel y el cocinero japonés entendió de inmediato. Sacaron a unas cien personas de la playa. Minutos después llegó la ola.\n\nMai Khao fue una de las pocas playas de Phuket donde nadie murió ni resultó gravemente herido. El tsunami dejó más de 227 mil muertos en la región.\n\nSi el mar se retira de golpe, corre a un lugar alto. ¿Tú habrías reconocido la señal? 👇\n#Tsunami #HistoriasReales #TillySmith"
+  }
+ ],
+ "nota": "Sin fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (20-dic) pide no publicar reels recortados con 'historia completa en nuestra página' (1-4 vistas). Sin largo: no hay encargo de largo hoy.",
+ "radar": [
+  {
+   "tema": "Estudio: la estrella de Belén no pudo ser un astro (Aaron Adair, Heritage Science, 529 millones de órbitas) vs. cometa de Mark Matney (NASA)",
+   "por_que": "Semana de Navidad; N+, Telediario, Diario de Yucatán, Space.com, Daily Grail lo publican 18-21 dic",
+   "paises": "México, España, EE. UU., Latam",
+   "palabras": [
+    "estrella de belén",
+    "existió la estrella de belén",
+    "qué fue la estrella de belén",
+    "reyes magos ciencia"
+   ]
+  },
+  {
+   "tema": "Vuelo Delta 500: pilotos reportan luces que volaban en círculos sobre Oklahoma (15-dic), audio de control aéreo viral en X",
+   "por_que": "IBTimes, FlightDeck, medios de Polonia; clip con millones de vistas; otro reporte de Southwest en Chicago 16-dic",
+   "paises": "EE. UU., Reino Unido, Polonia, Latam",
+   "palabras": [
+    "delta 500 ovni",
+    "pilotos ovni oklahoma",
+    "luces en el cielo pilotos",
+    "starlink ovni"
+   ]
+  },
+  {
+   "tema": "Aniversario del tsunami del 26-dic-2004: Tilly Smith, la niña de 10 años que salvó a 100 personas en Phuket",
+   "por_que": "Idea 2 de la táctica de la semana; aniversario a 4 días; historia humana (retención)",
+   "paises": "mundial",
+   "palabras": [
+    "tsunami 2004",
+    "niña tsunami",
+    "Tilly Smith",
+    "señal de tsunami"
+   ]
+  },
+  {
+   "tema": "OpenAI frena experimento: agentes de IA hicieron una 'boda' y una 'hija'",
+   "por_que": "Muy viral 20-21 dic",
+   "paises": "mundial",
+   "palabras": [
+    "OpenAI boda IA"
+   ],
+   "descarte": "ya se hizo el 21-dic"
+  },
+  {
+   "tema": "El Niño en Ecuador/Perú/Paraguay: 74 muertos en Ecuador, alerta por lluvias fuertes en Manabí",
+   "por_que": "Mejor tema de la semana pasada",
+   "paises": "Ecuador, Perú, Paraguay",
+   "palabras": [
+    "fenómeno de El Niño",
+    "lluvias Ecuador"
+   ],
+   "descarte": "ya hecho 17 y 21-dic y lo cubre la tarea de clima"
+  },
+  {
+   "tema": "Colossal presenta dos nuevos 'lobos huargos' (Baer y Ghost)",
+   "por_que": "Ciencia/animales, Fox, IFLScience",
+   "paises": "EE. UU., Europa",
+   "palabras": [
+    "lobo huargo",
+    "dire wolf"
+   ],
+   "descarte": "noticia de principios de diciembre"
+  },
+  {
+   "tema": "Mina de carbón en India: 50 atrapados, gas tóxico detuvo el rescate",
+   "por_que": "Reuters, medios de India",
+   "paises": "India, Reino Unido",
+   "palabras": [
+    "mina India atrapados"
+   ],
+   "descarte": "sin sobrevivientes, final trágico"
+  },
+  {
+   "tema": "Tres pescadores colombianos rescatados tras naufragar en el Pacífico (17-19 dic)",
+   "por_que": "Infobae, Armada de Colombia",
+   "paises": "Colombia",
+   "palabras": [
+    "pescadores rescatados Pacífico"
+   ],
+   "descarte": "poco material y solo 2 días a la deriva"
+  },
+  {
+   "tema": "Video de OVNI en Bolivia con 1,6 millones de vistas",
+   "por_que": "Red Uno 21-dic",
+   "paises": "Bolivia",
+   "palabras": [
+    "ovni Bolivia video"
+   ],
+   "descarte": "baja resolución, sin verificar; ya hay un OVNI (Delta 500)"
+  },
+  {
+   "tema": "Murió Lance Henriksen (Aliens, Terminator)",
+   "por_que": "The Guardian 21-dic",
+   "paises": "EE. UU., Reino Unido",
+   "palabras": [
+    "Lance Henriksen"
+   ],
+   "descarte": "no es estrella mundial para el público Ridmer"
+  }
+ ]
+}
