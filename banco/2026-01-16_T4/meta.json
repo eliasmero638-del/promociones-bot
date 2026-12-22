@@ -1,0 +1,26 @@
+{
+ "fecha": "2026-01-16",
+ "eid": "T4",
+ "tipo": "terror",
+ "titulo": "[BORRADOR SIN VOZ] La POLICÍA de Madrid entró a este piso… y no pudo explicar lo que vio",
+ "titulos_opciones": [
+  "La POLICÍA de Madrid entró a este piso… y no pudo explicar lo que vio",
+  "El único informe policial de España que habla de lo INEXPLICABLE 😱",
+  "Un armario se abrió solo delante de cuatro policías (caso Vallecas)",
+  "Jugó a la Ouija en el colegio… y su casa nunca volvió a ser igual",
+  "La madrugada en que la policía entró al piso de Vallecas",
+  "“Situación de misterio y rareza”: lo que escribió el inspector Negri",
+  "La historia real detrás de Verónica: Vallecas, 1992"
+ ],
+ "texto": "Cuatro policías entraron de madrugada a un piso de Vallecas… y un armario cerrado se abrió de golpe frente a ellos 😱 Lo escribieron en su informe. ¿Tú habrías dormido en esa casa? Cuéntanos 👇 #Terror #HistoriasReales #Vallecas",
+ "tema": "Casas y lugares: caso Vallecas (Madrid, 1992) — el informe policial de la madrugada del 27-nov",
+ "fuentes": [
+  "https://www.esdiario.com/nacional/251111/172006/expediente-vallecas-historia-unico-caso-portergeist-informe-policial-espana.html",
+  "https://www.idealista.com/news/node/778193",
+  "https://creepycatalog.com/the-real-case-behind-the-horror-film-veronica-still-divides-estefanias-family-and-one-brother-admits-what-he-did-during-the-police-visit/",
+  "https://www.airedesantafe.com.ar/estilo-vida/expediente-vallecas-el-unico-informe-policial-la-historia-que-admite-fenomenos-paranormales-n655133"
+ ],
+ "duracion": 242,
+ "borrador_sin_voz": true,
+ "nota": "BORRADOR SIN VOZ: el servidor no entregó la voz (info.json y voz.flac de T3/T4 fallaron al bajar). Escenas 3D finales + subtítulos del guion + música propia. Con la voz se arma igual con tools/editar.py (escenas en escenas/: copiar casas.js y tN.js a app/tres_d)."
+}

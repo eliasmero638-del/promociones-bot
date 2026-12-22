@@ -1,0 +1,25 @@
+{
+ "fecha": "2026-01-16",
+ "eid": "T3",
+ "tipo": "terror",
+ "titulo": "[BORRADOR SIN VOZ] Una POLICÍA vio moverse sola una silla… y lo firmó 😱",
+ "titulos_opciones": [
+  "Una POLICÍA vio moverse sola una silla… y lo firmó 😱",
+  "La casa de Londres donde los muebles se movían solos (caso real)",
+  "Una niña de 11 años habló con la voz de un hombre muerto",
+  "1:00 AM: la policía llegó… y la silla se movió frente a ella",
+  "El caso de terror más documentado de Inglaterra: Enfield 1977",
+  "Nadie ha podido explicar lo que vio esta agente en 1977",
+  "La voz dijo: “morí en una silla, en la esquina, abajo”"
+ ],
+ "texto": "Una policía llegó a la 1:00 AM… y vio cómo una silla se deslizaba sola por la sala 😱 Lo firmó en su declaración. ¿Tú habrías dormido en esa casa? Cuéntanos 👇 #Terror #HistoriasReales #Enfield",
+ "tema": "Casas y lugares: poltergeist de Enfield (Londres, 1977) — la policía que vio moverse una silla",
+ "fuentes": [
+  "https://psi-encyclopedia.spr.ac.uk/articles/enfield-poltergeist/",
+  "https://en.wikipedia.org/wiki/Enfield_poltergeist",
+  "https://www.teletica.com/bbc-news-mundo/el-inquietante-caso-del-fantasma-de-enfield-fenomeno-paranormal-mejor-documentado-en-reino-unido_197582"
+ ],
+ "duracion": 244,
+ "borrador_sin_voz": true,
+ "nota": "BORRADOR SIN VOZ: el servidor no entregó la voz (info.json y voz.flac de T3/T4 fallaron al bajar). Escenas 3D finales + subtítulos del guion + música propia. Con la voz se arma igual con tools/editar.py (escenas en escenas/: copiar casas.js y tN.js a app/tres_d)."
+}
