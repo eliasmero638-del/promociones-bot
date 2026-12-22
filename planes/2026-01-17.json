@@ -3334,6 +3334,437 @@
      }
     }
    ]
+  },
+  {
+   "eid": "T5",
+   "tipo": "fb",
+   "intro": false,
+   "gancho": 1,
+   "musica": "terror",
+   "articulo": "La bruja de Guadalupe: el policía Leonardo Samaniego (Guadalupe, Nuevo León, 16-ene-2004)",
+   "fuente": "https://abcnoticias.mx/tendencia/2022/10/26/la-bruja-de-guadalupe-el-caso-que-estremecio-nuevo-leon-149961.html",
+   "titulo_video": " ",
+   "titulo_youtube": "Un policía vio CAER algo de un árbol… y no tocó el suelo 😱",
+   "titulos_opciones": [
+    "Un policía vio CAER algo de un árbol… y no tocó el suelo 😱",
+    "«Ojos negros, sin pupilas»: lo que vio este policía a las afueras de Monterrey",
+    "Pidió refuerzos por radio… y cuando llegaron, estaba inconsciente",
+    "La BRUJA de Guadalupe: el caso real que asustó a Nuevo León en 2004",
+    "Le hicieron todos los exámenes… y salió NORMAL. ¿Entonces qué vio?",
+    "Lo encontraron con las botas desamarradas… y no recordaba nada",
+    "«Todas las noches sigo soñando con esos ojos»: el policía que nunca cambió su historia",
+    "Algo FLOTABA frente a su patrulla… y se escondía de la luz"
+   ],
+   "descripcion_youtube": "Madrugada del 16 de enero de 2004, Guadalupe, Nuevo León. El policía Leonardo Samaniego contó que algo cayó de un árbol frente a su patrulla… y no tocó el suelo 😱 Su testimonio real.\n#historiasdeterror #terrorreal #historiasreales #miedo #ridmer",
+   "etiquetas": [
+    "bruja de Guadalupe",
+    "Leonardo Samaniego",
+    "historias de terror reales",
+    "Nuevo León",
+    "Ridmer"
+   ],
+   "texto_facebook": "Un policía contó que algo cayó de un árbol frente a su patrulla… y se quedó FLOTANDO 😱 Lo que pasó esa madrugada en Guadalupe, Nuevo León, nadie lo ha podido explicar. ¿A ti te ha pasado algo así? Cuéntanos 👇 #historiasdeterror #terrorreal #historiasreales #miedo #ridmer",
+   "texto_tiktok": "Algo cayó de un árbol frente a su patrulla… y no tocó el suelo 😱 La bruja de Guadalupe (2004). #historiasdeterror #terrorreal #historiasreales #miedo #ridmer",
+   "segmentos": [
+    {
+     "texto": "Algo cayó de un árbol frente a su patrulla. Y no tocó el suelo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "16 ENE 2004",
+      "sub": "Guadalupe · Nuevo León"
+     }
+    },
+    {
+     "texto": "Guadalupe, Nuevo León, México. Madrugada del dieciséis de enero de dos mil cuatro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MADRUGADA",
+      "sub": "16 de enero de 2004"
+     }
+    },
+    {
+     "texto": "El policía Leonardo Samaniego hacía su ronda solo, en la patrulla, por las calles de la colonia Valle de la Silla.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Guadalupe Nuevo León",
+       "Cerro de la Silla"
+      ]
+     }
+    },
+    {
+     "texto": "Casas a oscuras. Perros callados. Ni un alma en la banqueta. Solo el motor de la patrulla y la radio con estática. Una noche como cualquier otra en su turno. Hasta que dobló por una calle llena de árboles.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA RONDA",
+      "sub": "Turno de noche"
+     }
+    },
+    {
+     "texto": "Según contó después, vio caer algo pesado desde las ramas. Una figura negra, con algo parecido a una túnica y una capa.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "UNA FIGURA NEGRA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Pero en vez de caer al pavimento, se quedó ahí. Flotando. A unos metros del carro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "FLOTANDO",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Leonardo frenó. Pensó que era una persona. Le apuntó con las luces de la patrulla. Y entonces la figura hizo algo que él nunca pudo olvidar: se escondía de la luz.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LAS LUCES",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Él mismo lo contó así: «Ella se escondía de la luz y cerraba los ojos. Ojos negros.»",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "OJOS NEGROS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y la describió con estas palabras: «Era una mujer de ojos muy grandes, sin pupilas, completamente negros. Y me veía amenazante.»",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SIN PUPILAS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "La figura empezó a acercarse. Flotando, despacio, directo hacia la patrulla. Leonardo metió reversa. Pero ella seguía ahí, frente al parabrisas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "REVERSA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Según su relato, la figura puso las manos sobre el vidrio. Diana Perla Chapa, una investigadora que lo entrevistó, contó que él pudo ver hasta las líneas de esas manos. La patrulla se sacudía. Y algo arañaba el parabrisas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL PARABRISAS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Leonardo agarró la radio y pidió refuerzos a gritos. Aceleró sin mirar. En medio del pánico, la patrulla terminó chocando. Y él perdió el conocimiento.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "REFUERZOS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Esa madrugada, el reportero Alberto Vázquez estaba escuchando la frecuencia de la policía. Y oyó algo que lo hizo salir corriendo: unos agentes pedían una ambulancia.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA FRECUENCIA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Había un compañero inconsciente. Y decían que, antes de desmayarse, había visto a una bruja.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "UNA BRUJA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Cuando el reportero llegó, los paramédicos lo estaban atendiendo. Contó que tenía la piel pálida, muy blanca, y que no dejaba de temblar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "PÁLIDO",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Leonardo apenas podía hablar. Y lo primero que dijo fue esto: «Una persona cayó encima de mí, desde arriba. Vestida de negro. Me siguió.»",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ME SIGUIÓ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Hubo un detalle que nadie supo explicar. Lo encontraron dentro de la patrulla, con el cinturón y el chaleco puestos. Pero con la ropa desabotonada y las botas desamarradas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LAS BOTAS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y había un hueco en su memoria. Él recordaba haber pedido ayuda por la radio. Pero no lo que pasó después. Minutos enteros que simplemente no estaban.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL HUECO",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "En el hospital le hicieron exámenes toxicológicos y psicológicos, buscando alcohol, drogas o alucinaciones. Todo salió normal.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "TODO NORMAL",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y no fue el único. Otro policía de Guadalupe, Manuel Sifuentes, contó que días antes, el cinco de enero, vio a alguien volando. Dijo que sintió un frío intenso, como si algo le atravesara el cuerpo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "5 DE ENERO",
+      "sub": "Manuel Sifuentes"
+     }
+    },
+    {
+     "texto": "Un guardia de una caseta de vigilancia, Gerardo Garza, aseguró que vio a dos mujeres vestidas de negro. Y un vecino de Monterrey grabó algo con forma humana volando sobre los cerros cercanos. Esas semanas, en Guadalupe, mucha gente ya no quería salir de noche.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA CASETA",
+      "sub": "Gerardo Garza"
+     }
+    },
+    {
+     "texto": "El caso dio la vuelta a México y llegó hasta documentales de televisión. Los escépticos hablan de cansancio, de miedo, de una noche muy larga. Pero las pruebas no encontraron nada raro en él.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL CASO",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Leonardo Samaniego dejó la policía y se dedicó a otra cosa. Pero nunca cambió su historia. Años después seguía repitiendo lo mismo: «Todas las noches sigo soñando con esos ojos.»",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ESOS OJOS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Nadie ha podido explicar qué vio esa madrugada. ¿Tú te habrías bajado de la patrulla? Síguenos para más historias reales de terror.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "¿QUÉ VIO?",
+      "sub": ""
+     }
+    }
+   ]
+  },
+  {
+   "eid": "T6",
+   "tipo": "fb",
+   "intro": false,
+   "gancho": 1,
+   "musica": "terror",
+   "articulo": "Los guardias del antiguo Hospital Militar de Quito (Centro de Arte Contemporáneo)",
+   "fuente": "https://www.elcomercio.com/tendencias/entretenimiento/quito-fenomeno-sobrenatural-fantasmas-muerte/",
+   "titulo_video": " ",
+   "titulo_youtube": "Las computadoras se ENCIENDEN SOLAS… en un hospital donde no hay nadie 😱",
+   "titulos_opciones": [
+    "Las computadoras se ENCIENDEN SOLAS… en un hospital donde no hay nadie 😱",
+    "Lo que cuentan los guardias del antiguo Hospital Militar de Quito",
+    "«Estoy jugando con mi amigo»… pero a su lado no había NADIE",
+    "Una voz de mujer en la grabación decía una sola palabra: «MÍRAME»",
+    "4 guardias, un hospital viejo y un teclado que suena solo de noche",
+    "Taparon la entrada porque la VOZ no se callaba",
+    "El pasillo que unía la capilla… con la morgue 😨",
+    "¿El edificio más embrujado de Quito? Esto cuentan los que trabajan ahí de noche"
+   ],
+   "descripcion_youtube": "Quito, Ecuador. En el antiguo Hospital Militar, hoy Centro de Arte Contemporáneo, los guardias del turno de noche cuentan que las computadoras se encienden solas 😱 Testimonios reales publicados por El Comercio y Extra.\n#historiasdeterror #terrorreal #historiasreales #miedo #ridmer #quito #ecuador",
+   "etiquetas": [
+    "Quito",
+    "antiguo Hospital Militar",
+    "Centro de Arte Contemporáneo",
+    "historias de terror reales",
+    "Ecuador",
+    "Ridmer"
+   ],
+   "texto_facebook": "Los guardias del antiguo Hospital Militar de Quito cuentan que, de noche, las computadoras se ENCIENDEN SOLAS… y se oye a alguien escribiendo 😱 ¿A ti te ha pasado algo así? Cuéntanos 👇 #historiasdeterror #terrorreal #historiasreales #miedo #ridmer #quito #ecuador",
+   "texto_tiktok": "Las computadoras se encienden solas… y en el edificio no hay nadie 😱 El antiguo Hospital Militar de Quito. #historiasdeterror #terrorreal #historiasreales #miedo #ridmer",
+   "segmentos": [
+    {
+     "texto": "Las computadoras se encendían solas. Y en el edificio no había nadie.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "QUITO",
+      "sub": "Ecuador"
+     }
+    },
+    {
+     "texto": "Quito, Ecuador. En el barrio San Juan, en lo alto del centro histórico, hay un edificio enorme de paredes claras. Hoy es el Centro de Arte Contemporáneo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Centro de Arte Contemporáneo Quito",
+       "Antiguo Hospital Militar Quito"
+      ]
+     }
+    },
+    {
+     "texto": "Pero durante casi un siglo fue otra cosa. Se construyó alrededor de mil novecientos, como sanatorio para enfermos de tuberculosis. Después fue cuartel. Y luego, el Hospital Militar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1900",
+      "sub": "Sanatorio · Cuartel · Hospital Militar"
+     }
+    },
+    {
+     "texto": "Según el diario Extra, por esa zona pasaron enfermos de fiebre amarilla, de tuberculosis y de la gripe española.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL SANATORIO",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Los trabajadores hablan de un pasillo. Un pasillo que, en el siglo pasado, unía cuidados intensivos, la capilla… y la morgue.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL PASILLO",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Desde dos mil ocho es un museo de arte. De día hay visitantes, exposiciones, risas, niños de escuela corriendo por los corredores. Pero cuando se cierran las puertas, en el edificio solo quedan los guardias.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2008",
+      "sub": "Museo"
+     }
+    },
+    {
+     "texto": "Y los guardias cuentan cosas. Cuatro de ellos le contaron al diario El Comercio lo que pasa en sus turnos de noche.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "4 GUARDIAS",
+      "sub": "Turno de noche"
+     }
+    },
+    {
+     "texto": "Cuentan que las computadoras de las oficinas se encienden solas, de noche. Las pantallas se iluminan en salas vacías, con las sillas en su sitio. Y a veces se escucha algo peor: el sonido de alguien escribiendo en un teclado.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LAS PANTALLAS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Imagina la ronda, pasada la medianoche, con la linterna en la mano. Uno llama por radio: «¿Quién está en la oficina?». Y el otro contesta: «Nadie. Ya se fueron todos». Pero el teclado sigue sonando.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA RONDA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Uno de los guardias contó que un compañero vio una sombra negra en el edificio. Una sombra que no era de ninguna persona.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA SOMBRA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Los visitantes también tienen lo suyo. Según el diario Extra, algunos aseguran haber visto el fantasma de una monja.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA MONJA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "En dos mil ocho, el investigador paranormal Ricardo Mera hizo grabaciones dentro del edificio. Dice que en una de ellas se oye una voz de mujer que dice una sola palabra: «Mírame».",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "«MÍRAME»",
+      "sub": "Ricardo Mera · 2008"
+     }
+    },
+    {
+     "texto": "Hay más. Personas que dormían en la calle, junto al antiguo hospital, taparon uno de los accesos del edificio. Decían que de ahí salía una voz. Y que la voz no se callaba.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA VOZ",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y José Jiménez, del equipo educativo del museo, cuenta lo que pasó en una visita escolar. Un niño estaba conversando solo, en una sala. Le preguntaron con quién hablaba.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA VISITA",
+      "sub": "José Jiménez"
+     }
+    },
+    {
+     "texto": "Y el niño respondió, tranquilo, como si fuera lo más normal del mundo: «Estoy jugando con mi amigo». Pero a su lado no había nadie.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "«MI AMIGO»",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "En dos mil dieciséis, un grupo espiritual hizo una limpia en el edificio. Y ese mismo año, el museo armó recorridos de noche con los testimonios de trabajadores, guardias y visitantes. Los llamaron Ecos de un Edificio.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2016",
+      "sub": "Ecos de un Edificio"
+     }
+    },
+    {
+     "texto": "Según el diario Extra, en dos mil diecinueve cayó una viga en la sala de los espejos. Y esa sala sigue cerrada.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA SALA DE LOS ESPEJOS",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Y no es el único edificio de Quito con historias así. En el mismo reportaje, René Zurita, que llevaba diecinueve años trabajando en el Palacio de Carondelet, contó que una noche de mil novecientos noventa y siete escuchó subir el ascensor. Las puertas se abrieron. Y adentro no había nadie.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "CARONDELET",
+      "sub": "1997"
+     }
+    },
+    {
+     "texto": "Y en el Centro de Salud Número Uno, una doctora contó que, una noche, en un pasillo oscuro, una voz llamó a su compañera por su nombre. Y en ese pasillo no había nadie.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "¿EXPLICACIÓN?",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Los escépticos dicen que son edificios viejos: cables, corrientes de aire, ruidos que viajan por los pasillos vacíos. Puede ser. Pero cada noche, los guardias del antiguo hospital siguen haciendo la ronda. Y siguen encontrando pantallas encendidas en oficinas donde no hay nadie.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "CADA NOCHE",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Si alguna noche pasas por el barrio San Juan y ves una luz prendida en una ventana del antiguo hospital, no te quedes mirando. Síguenos para más historias reales de terror.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SAN JUAN",
+      "sub": "Quito"
+     }
+    }
+   ]
   }
  ]
 }
