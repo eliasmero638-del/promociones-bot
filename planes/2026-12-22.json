@@ -58,12 +58,13 @@
       "desde": 2,
       "dur": 6,
       "buscar_video": [
-       "NEOWISE from the International space station",
-       "comet time lapse"
+       "comet",
+       "night sky timelapse"
       ],
       "buscar": [
-       "comet night sky"
-      ]
+       "comet"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NEOWISE_from_the_International_space_station.webm"
      }
     },
     {
@@ -71,18 +72,24 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "Bethlehem"
-      ],
-      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Giotto_-_Scrovegni_-_-18-_-_Adoration_of_the_Magi.jpg?width=1600"
+       "Bethlehem",
+       "Church of the Nativity"
+      ]
      }
     },
     {
      "texto": "Y el texto dice algo muy preciso: que la estrella iba delante de ellos, y que se detuvo justo encima del lugar donde estaba el niño.",
      "escena": {
-      "tipo": "foto",
+      "tipo": "video",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Bethlehem"
+      ],
       "buscar": [
-       "Bethlehem night"
-      ]
+       "Bethlehem"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethlehem_in_1933.ogv"
      }
     },
     {
@@ -92,11 +99,12 @@
       "desde": 2,
       "dur": 6,
       "buscar_video": [
-       "Time-lapse night sky",
-       "Milky Way time lapse"
+       "night sky timelapse",
+       "Milky Way timelapse",
+       "star trails"
       ],
       "buscar": [
-       "night sky stars"
+       "night sky"
       ]
      }
     },
@@ -125,8 +133,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "astronomy calculations",
-       "orbit diagram"
+       "orbit",
+       "astronomy"
       ]
      }
     },
@@ -135,7 +143,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "ancient star chart"
+       "star chart",
+       "celestial map"
       ]
      }
     },
@@ -146,11 +155,11 @@
       "desde": 2,
       "dur": 6,
       "buscar_video": [
-       "Solar System orbits animation",
-       "planets orbit animation"
+       "solar system animation",
+       "planets orbit"
       ],
       "buscar": [
-       "solar system orbits"
+       "solar system"
       ]
      }
     },
@@ -168,7 +177,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "night sky"
+       "night sky",
+       "starry sky"
       ]
      }
     },
@@ -179,8 +189,8 @@
       "desde": 2,
       "dur": 6,
       "buscar_video": [
-       "Star trails time lapse",
-       "Time-lapse night sky"
+       "star trails",
+       "timelapse stars"
       ],
       "buscar": [
        "star trails"
@@ -192,7 +202,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "Star of Bethlehem painting"
+       "Star of Bethlehem",
+       "Adoration of the Magi"
       ]
      }
     },
@@ -211,7 +222,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "NASA Johnson Space Center"
+       "NASA",
+       "Johnson Space Center"
       ]
      }
     },
@@ -219,15 +231,15 @@
      "texto": "Un cometa que pasó muy cerca de la Tierra, más o menos a la distancia de la Luna.",
      "escena": {
       "tipo": "video",
-      "desde": 10,
+      "desde": 12,
       "dur": 6,
       "buscar_video": [
-       "NEOWISE from the International space station",
        "comet"
       ],
       "buscar": [
-       "comet Earth"
-      ]
+       "comet"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NEOWISE_from_the_International_space_station.webm"
      }
     },
     {
@@ -314,7 +326,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "Delta Air Lines Boeing 757"
+       "Delta Air Lines",
+       "Boeing 757"
       ]
      }
     },
@@ -323,7 +336,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "Elk City Oklahoma"
+       "Oklahoma",
+       "Elk City"
       ]
      }
     },
@@ -332,7 +346,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "Delta Air Lines Atlanta airport"
+       "Delta Air Lines Boeing",
+       "Hartsfield-Jackson Atlanta International Airport"
       ]
      }
     },
@@ -340,24 +355,31 @@
      "texto": "De pronto, los pilotos vieron varias luces adelante, mucho más arriba que el avión.",
      "escena": {
       "tipo": "video",
-      "desde": 2,
+      "desde": 3,
       "dur": 6,
       "buscar_video": [
-       "HKP inside the cockpit during flight",
-       "cockpit flight"
+       "cockpit",
+       "airplane cockpit"
       ],
       "buscar": [
-       "airplane cockpit night"
-      ]
+       "cockpit"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HKP_inside_the_cockpit_during_flight.webm"
      }
     },
     {
      "texto": "Eran luces rojas y blancas. Y no se movían como un avión.",
      "escena": {
-      "tipo": "foto",
+      "tipo": "video",
+      "desde": 3,
+      "dur": 6,
+      "buscar_video": [
+       "airplane night sky"
+      ],
       "buscar": [
-       "lights night sky"
-      ]
+       "night sky"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Air_traffic_in_the_Swiss_night_sky_as_seen_from_Oeschinensee_Video_by_Giles_Laurent.webm"
      }
     },
     {
@@ -374,7 +396,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "air traffic control radar room"
+       "air traffic control",
+       "air traffic controller"
       ]
      }
     },
@@ -383,7 +406,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "airliner cockpit"
+       "cockpit",
+       "flight deck"
       ]
      }
     },
@@ -400,15 +424,15 @@
      "texto": "Y entonces se escucha otra frase: también es un misterio para nosotros. Se mueven demasiado rápido.",
      "escena": {
       "tipo": "video",
-      "desde": 2,
+      "desde": 3,
       "dur": 6,
       "buscar_video": [
-       "C-17 lands by night",
-       "airplane night landing"
+       "airplane night"
       ],
       "buscar": [
        "airplane night"
-      ]
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C-17_lands_by_night.webm"
      }
     },
     {
@@ -416,7 +440,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "jet airliner night"
+       "airliner",
+       "jet aircraft"
       ]
      }
     },
@@ -425,7 +450,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "flight tracking map"
+       "flight tracking",
+       "flightradar"
       ]
      }
     },
@@ -434,7 +460,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "smartphone social media"
+       "smartphone",
+       "social media"
       ]
      }
     },
@@ -443,7 +470,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "radio receiver antenna"
+       "radio receiver",
+       "antenna"
       ]
      }
     },
@@ -452,7 +480,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "business jet"
+       "business jet",
+       "Gulfstream"
       ]
      }
     },
@@ -461,7 +490,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "Chicago Midway airport"
+       "Chicago Midway International Airport",
+       "Southwest Airlines"
       ]
      }
     },
@@ -470,14 +500,14 @@
      "escena": {
       "tipo": "video",
       "desde": 2,
-      "dur": 6,
+      "dur": 7,
       "buscar_video": [
-       "003 Starlink satellites passing over the Swiss night sky as seen from Mürren Video by Giles Laurent",
-       "Starlink satellites"
+       "Starlink"
       ],
       "buscar": [
-       "Starlink satellites"
-      ]
+       "Starlink"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/003_Starlink_satellites_passing_over_the_Swiss_night_sky_as_seen_from_M%C3%BCrren_Video_by_Giles_Laurent.webm"
      }
     },
     {
@@ -494,7 +524,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "The Pentagon"
+       "The Pentagon",
+       "Pentagon"
       ]
      }
     },
@@ -503,7 +534,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "airplane night sky"
+       "night sky",
+       "airplane"
       ]
      }
     },
@@ -512,7 +544,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "UFO lights sky"
+       "UFO",
+       "lights in the sky"
       ]
      }
     }
@@ -572,12 +605,13 @@
       "desde": 2,
       "dur": 6,
       "buscar_video": [
-       "Phuket beach",
-       "beach waves Thailand"
+       "beach waves",
+       "sea waves"
       ],
       "buscar": [
-       "Phuket beach"
-      ]
+       "Phuket"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mesa_del_Mar_waves_2.webm"
      }
     },
     {
@@ -585,7 +619,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "Phuket"
+       "Phuket",
+       "Thailand beach"
       ]
      }
     },
@@ -594,7 +629,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "Mai Khao Beach Phuket"
+       "Mai Khao",
+       "Phuket beach"
       ]
      }
     },
@@ -603,7 +639,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "2004 Indian Ocean earthquake map"
+       "2004 Indian Ocean earthquake",
+       "Sumatra"
       ]
      }
     },
@@ -612,7 +649,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "2004 Indian Ocean earthquake"
+       "2004 Indian Ocean earthquake and tsunami",
+       "Banda Aceh"
       ]
      }
     },
@@ -620,15 +658,16 @@
      "texto": "El fondo del océano se movió de golpe, y empujó toda esa agua hacia arriba.",
      "escena": {
       "tipo": "video",
-      "desde": 2,
-      "dur": 6,
+      "desde": 30,
+      "dur": 5,
       "buscar_video": [
-       "2004 Indian Ocean earthquake tsunami animation",
+       "tsunami",
        "tsunami animation"
       ],
       "buscar": [
-       "tsunami animation"
-      ]
+       "tsunami"
+      ],
+      "url": "https://www.dailymotion.com/video/x25o3sf"
      }
     },
     {
@@ -636,7 +675,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "beach Thailand sea"
+       "Andaman Sea",
+       "beach Thailand"
       ]
      }
     },
@@ -654,7 +694,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "tourists beach Thailand"
+       "Patong Beach",
+       "tourists beach"
       ]
      }
     },
@@ -663,7 +704,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "school classroom England"
+       "classroom",
+       "geography lesson"
       ]
      }
     },
@@ -672,7 +714,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "1946 Hilo tsunami"
+       "tsunami warning",
+       "tsunami hazard zone"
       ]
      }
     },
@@ -690,7 +733,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "beach umbrella Thailand"
+       "beach umbrella",
+       "Phuket"
       ]
      }
     },
@@ -699,7 +743,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "JW Marriott Phuket"
+       "hotel Phuket",
+       "resort Thailand"
       ]
      }
     },
@@ -708,7 +753,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "hotel Phuket"
+       "hotel kitchen",
+       "chef"
       ]
      }
     },
@@ -717,7 +763,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "tsunami evacuation route sign"
+       "tsunami evacuation route",
+       "evacuation"
       ]
      }
     },
@@ -726,7 +773,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "tsunami evacuation"
+       "tsunami evacuation sign",
+       "Thailand tsunami"
       ]
      }
     },
@@ -734,15 +782,15 @@
      "texto": "Minutos después, el mar llegó con toda su fuerza.",
      "escena": {
       "tipo": "video",
-      "desde": 2,
-      "dur": 6,
+      "desde": 60,
+      "dur": 5,
       "buscar_video": [
-       "2004 Indian Ocean tsunami",
-       "tsunami wave"
+       "tsunami"
       ],
       "buscar": [
-       "2004 tsunami Thailand"
-      ]
+       "tsunami"
+      ],
+      "url": "https://www.dailymotion.com/video/x25o3sf"
      }
     },
     {
@@ -750,7 +798,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "Mai Khao Beach"
+       "Mai Khao Beach",
+       "Phuket"
       ]
      }
     },
@@ -759,7 +808,8 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "2004 tsunami aftermath Thailand"
+       "2004 tsunami",
+       "tsunami damage"
       ]
      }
     },
