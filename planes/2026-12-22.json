@@ -2233,10 +2233,293 @@
       ]
      }
     }
+   ],
+   "omitir": true
+  },
+  {
+   "eid": "fb9",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "hora_fb": "17:00",
+   "hora_short": "17:00",
+   "musica": "suspenso",
+   "articulo": "Vuelo Delta 500: luces que volaban en círculos sobre Oklahoma (15-dic-2026), audio de control aéreo",
+   "fuente": "https://www.ibtimes.co.uk/delta-pilots-unexplained-lights-over-oklahoma-1839228",
+   "titulos_opciones": [
+    "Pilotos de Delta vieron LUCES volando en círculos: “se mueven demasiado rápido” 😱",
+    "El audio de los pilotos del vuelo Delta 500 que le dio la vuelta al mundo",
+    "OVNI sobre Oklahoma: los pilotos pidieron ayuda por radio… y nadie supo qué era",
+    "“Más rápido que cualquier avión”: lo que vieron los pilotos del Delta 500",
+    "Luces rojas y blancas daban vueltas sobre un avión con pasajeros",
+    "¿OVNIs o satélites Starlink? El misterio del vuelo Delta 500",
+    "Lo que se escucha en la grabación del vuelo Delta 500 😳"
+   ],
+   "titulo_youtube": "Pilotos de Delta vieron LUCES volando en círculos: “se mueven demasiado rápido” 😱",
+   "descripcion_youtube": "El 15 de diciembre, sobre Oklahoma, los pilotos del vuelo Delta 500 reportaron por radio varias luces que volaban en círculos muy por encima del avión. Esto es lo que se sabe, lo que no, y la explicación de los satélites Starlink.\nLas escenas 3D son recreaciones. Fuentes: IBTimes UK, FlightDeck, Space/NewSpace Economy.\n#ovni #delta500 #pilotos #misterio #ridmer",
+   "etiquetas": [
+    "ovni",
+    "delta 500",
+    "pilotos ovni",
+    "luces en el cielo",
+    "oklahoma",
+    "starlink",
+    "misterio",
+    "Ridmer"
+   ],
+   "texto_facebook": "“Se mueven demasiado rápido” 😳 Los pilotos del vuelo Delta 500 vieron luces que daban vueltas en círculos sobre ellos… y nadie supo decirles qué eran. ¿Tú qué crees que eran? 👇 #OVNI #Delta500 #Misterio #Pilotos",
+   "texto_tiktok": "Pilotos de Delta vieron LUCES volando en círculos 😳 “Se mueven más rápido que cualquier avión”. El audio ya dio la vuelta al mundo. #ovni #delta500 #pilotos #luces #misterio #fyp",
+   "miniatura": {
+    "texto": "¿QUÉ ERAN?"
+   },
+   "segmentos": [
+    {
+     "texto": "Los pilotos de un avión de Delta vieron luces que volaban en círculos sobre ellos. Y nadie supo decirles qué eran.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Delta Air Lines",
+       "Boeing 757"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó el quince de diciembre, de noche, sobre el oeste de Oklahoma, en Estados Unidos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Oklahoma",
+       "Elk City"
+      ]
+     }
+    },
+    {
+     "texto": "Según los registros, era el vuelo Delta quinientos, de Atlanta a Los Ángeles.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Delta Air Lines Boeing",
+       "Hartsfield-Jackson Atlanta International Airport"
+      ]
+     }
+    },
+    {
+     "texto": "De pronto, los pilotos vieron varias luces adelante, mucho más arriba que el avión.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 6,
+      "buscar_video": [
+       "cockpit",
+       "airplane cockpit",
+       "flight deck"
+      ],
+      "buscar": [
+       "cockpit"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HKP_inside_the_cockpit_during_flight.webm"
+     }
+    },
+    {
+     "texto": "Eran luces rojas y blancas. Y no se movían como un avión.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C-17_lands_by_night.webm",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "airplane night"
+      ],
+      "buscar": [
+       "airplane night"
+      ]
+     }
+    },
+    {
+     "texto": "Daban vueltas en círculos. O recorrían los lados de un cuadrado, una y otra vez.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "night sky lights"
+      ]
+     }
+    },
+    {
+     "texto": "Los pilotos llamaron al control aéreo. Y esto es lo que se escucha en la grabación.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "air traffic control",
+       "air traffic controller"
+      ]
+     }
+    },
+    {
+     "texto": "Estamos viendo varios contactos frente a nosotros, muy por encima de nuestra altitud. Parece que vuelan en círculos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "cockpit",
+       "flight deck"
+      ]
+     }
+    },
+    {
+     "texto": "Preguntaron si podía ser algo militar. Nadie supo responder.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "air traffic controller"
+      ]
+     }
+    },
+    {
+     "texto": "Y entonces se escucha otra frase: también es un misterio para nosotros. Se mueven demasiado rápido.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 6,
+      "buscar_video": [
+       "airplane landing night",
+       "aircraft night"
+      ],
+      "buscar": [
+       "airplane night"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/C-17_lands_by_night.webm"
+     }
+    },
+    {
+     "texto": "Su velocidad es mucho mayor que la de cualquier avión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airliner",
+       "jet aircraft"
+      ]
+     }
+    },
+    {
+     "texto": "Al día siguiente, una cuenta de aviación publicó el audio en la red social X, con una animación de la ruta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "flight tracking",
+       "flightradar"
+      ]
+     }
+    },
+    {
+     "texto": "Pero ojo: esas imágenes son una recreación. No hay video real de las luces.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/HKP_inside_the_cockpit_during_flight.webm",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "cockpit"
+      ],
+      "buscar": [
+       "cockpit"
+      ]
+     }
+    },
+    {
+     "texto": "Lo que sí es real, según la página FlightDeck, es el audio, grabado con su propio receptor.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "radio receiver",
+       "antenna"
+      ]
+     }
+    },
+    {
+     "texto": "Y no fue el único. Un piloto de vuelos chárter contó que vio algo parecido dos veces en cuatro días, sobre Georgia y sobre el Pacífico. Su relato no está confirmado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "business jet",
+       "Gulfstream"
+      ]
+     }
+    },
+    {
+     "texto": "Y el dieciséis de diciembre, un avión de Southwest reportó luces cerca del aeropuerto Midway de Chicago.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chicago Midway International Airport",
+       "Southwest Airlines"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué eran? Un aficionado reconstruyó el vuelo en un simulador, y vio que el avión iba mirando hacia donde podían brillar satélites Starlink.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://vimeo.com/711420424",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "Starlink"
+      ],
+      "buscar": [
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "Son miles de satélites pequeños. Cuando el sol los ilumina en cierto ángulo, brillan de golpe y parecen luces que se mueven en grupo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://vimeo.com/711420424",
+      "desde": 12,
+      "dur": 6,
+      "buscar_video": [
+       "Starlink"
+      ],
+      "buscar": [
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "La oficina del Pentágono que investiga ovnis ya ha explicado otros casos así, por destellos de satélites.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "The Pentagon",
+       "Pentagon"
+      ]
+     }
+    },
+    {
+     "texto": "Pero para el Delta quinientos, nadie lo ha confirmado. No hay una explicación oficial.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "night sky",
+       "airplane"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú qué crees que eran esas luces? Sigue a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "UFO",
+       "lights in the sky"
+      ]
+     }
+    }
    ]
   }
  ],
- "nota": "Sin fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (20-dic) pide no publicar reels recortados con 'historia completa en nuestra página' (1-4 vistas). Sin largo: no hay encargo de largo hoy. fb1/fb2/fb3 quedaron con material pobre (sin video); se rehicieron como fb4/fb5/fb6 (mismas historias y horas: 14:00, 17:00, 20:00). fb5 se trabó (archivos enormes al bajar videos); la historia del Delta 500 va como fb7 (17:00). fb7 llegó sin videos: el Delta 500 va como fb8 (17:00) con videos de Commons livianos.",
+ "nota": "Sin fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (20-dic) pide no publicar reels recortados con 'historia completa en nuestra página' (1-4 vistas). Sin largo: no hay encargo de largo hoy. fb1/fb2/fb3 quedaron con material pobre (sin video); se rehicieron como fb4/fb5/fb6 (mismas historias y horas: 14:00, 17:00, 20:00). fb5 se trabó (archivos enormes al bajar videos); la historia del Delta 500 va como fb7 (17:00). fb7 llegó sin videos: el Delta 500 va como fb8 (17:00) con videos de Commons livianos. fb8 salió con la voz dañada (534 s); va fb9.",
  "radar": [
   {
    "tema": "Estudio: la estrella de Belén no pudo ser un astro (Aaron Adair, Heritage Science, 529 millones de órbitas) vs. cometa de Mark Matney (NASA)",
