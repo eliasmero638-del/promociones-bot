@@ -1,0 +1,137 @@
+  // ---------- personajes ----------
+  const llave = new THREE.PointLight('#bcd0ff', 0, 4, 2); scene.add(llave);
+  const rojo = new THREE.PointLight('#ff2020', 0, 4, 2); scene.add(rojo);
+  const janet = personaje({ ropa: '#d8a0c8', peinado: 'coletas' });
+  const johnny = personaje({ ropa: '#8fb6e0', peinado: 'corto', pelo: '#5a3a1e', liso: true });
+  const peggy = personaje({ adulto: true, piel: '#efc4a0', pelo: '#3a2414', ojos: '#3d5a2a', ropa: '#8a4a5e', peinado: 'mono' });
+  const vic = personaje({ adulto: true, piel: '#e8b890', pelo: '#2a1a10', ojos: '#3a2a1a', ropa: '#5a6a48', peinado: 'corto', bigote: true });
+  const heeps = personaje({ adulto: true, piel: '#f0c8a8', pelo: '#6a4422', ojos: '#2a4a6a', ropa: '#121a30', peinado: 'mono', gorra: true, liso: true });
+  const comp = personaje({ adulto: true, piel: '#e8bc98', pelo: '#2a1a10', ojos: '#3a2a1a', ropa: '#121a30', peinado: 'corto', gorra: true, liso: true });
+  const grosse = personaje({ adulto: true, piel: '#e6b892', pelo: '#b8b8b8', ojos: '#3a2a1a', ropa: '#4a4038', peinado: 'corto', lentes: true });
+  const todos = [janet, johnny, peggy, vic, heeps, comp, grosse];
+  todos.forEach(p => { scene.add(p.g); p.g.visible = false; });
+  const cinta = new THREE.Mesh(new THREE.BoxGeometry(0.3 * 0.55, 0.3 * 0.18, 0.02), fis({ color: '#d8d0b8', roughness: 0.6 }));
+  cinta.position.set(0, -0.3 * 0.42, 0.3 * 0.97); cinta.visible = false; janet.cab.add(cinta);
+  const linterna = new THREE.SpotLight('#fff4d8', 0, 8, 0.32, 0.5, 1.5); linterna.castShadow = true; scene.add(linterna, linterna.target);
+  const flash = new THREE.PointLight('#ffffff', 0, 8, 2); scene.add(flash);
+
+  // ---------- línea de tiempo (la arma el script con los tiempos reales de la voz) ----------
+  const D = DATOS;
+  const habla = (spk, t) => { for (const sg of D.segs) { if (sg.spk !== spk || t < sg.t0 || t > sg.t0 + sg.dur) continue;
+      for (const [a, b] of sg.words) if (t >= sg.t0 + a && t <= sg.t0 + b) { const k = (t - sg.t0 - a) / Math.max(0.08, b - a) * Math.max(1, Math.round((b - a) / 0.16));
+        return 0.18 + 0.62 * Math.abs(Math.sin(k * Math.PI)); } } return 0; };
+  const parp = (t, fase) => { const x = (t + fase) % 3.3; return x < 0.13 ? Math.sin(x / 0.13 * Math.PI) : 0; };
+  const k3 = Math.min(W, H) / 720;
+  const subHTML = (txt, key) => `<div style="position:absolute;left:5%;right:5%;top:${vert ? 66 : 74}%;text-align:center;font-family:Osw;font-weight:700;` +
+    `font-size:${k3 * 64}px;line-height:1.06;color:#fff;text-transform:uppercase;-webkit-text-stroke:${k3 * 3}px #000;paint-order:stroke fill;` +
+    `text-shadow:0 6px 18px rgba(0,0,0,.9)">${key ? txt.replace(key, `<span style="color:#ffd21a">${key}</span>`) : txt}</div>`;
+  const horaHTML = (h) => h ? `<div style="position:absolute;top:${vert ? 8.5 : 6}%;left:0;right:0;text-align:center;font-family:monospace;font-weight:700;` +
+    `font-size:${k3 * 64}px;color:#ff2b2b;text-shadow:0 0 18px #ff0000,0 0 4px #ff6060;letter-spacing:4px">${h}</div>` : '';
+  const cabHTML = (a, b) => `<div style="position:absolute;top:${vert ? 15.5 : 13}%;left:0;right:0;text-align:center;font-family:Osw;text-transform:uppercase;text-shadow:0 3px 12px #000">` +
+    `<div style="color:#fff;font-size:${k3 * 24}px;letter-spacing:2px">${b}</div><div style="color:#f28c28;font-weight:700;font-size:${k3 * 50}px;line-height:1.05">${a}</div></div>`;
+  const notaHTML = (txt) => `<div style="position:absolute;left:12%;right:12%;top:30%;background:#f4f1e8;padding:${k3 * 26}px;transform:rotate(-2.5deg);box-shadow:0 25px 50px rgba(0,0,0,.6);` +
+    `font-family:Maq;font-size:${k3 * 30}px;color:#1a1a2a;line-height:1.3"><div style="font-size:${k3 * 20}px;color:#7a1a1a;margin-bottom:8px">DECLARACIÓN — AGENTE C. HEEPS · 1977</div>${txt}<div style="margin-top:14px;font-family:Mar;font-size:${k3 * 34}px;color:#1a2a6a">C. Heeps</div></div>`;
+  const toc = (n) => `<div style="position:absolute;left:0;right:0;top:34%;text-align:center;font-family:Osw;font-weight:700;font-size:${k3 * 110}px;color:#fff;letter-spacing:6px;-webkit-text-stroke:${k3 * 4}px #000;paint-order:stroke fill;text-shadow:0 0 30px #f00">${'TOC '.repeat(n).trim()}</div>`;
+
+  const mostrar = (...ps) => todos.forEach(p => { p.g.visible = ps.includes(p); });
+  const pon = (p, x, y, z, ry = 0) => { p.g.position.set(x, y, z); p.g.rotation.set(0, ry, 0); };
+  const caraCam = (p, dist, dx = 0.4, fov = 30, dy = 0.04, ly = -0.12) => { const h = p.cab.getWorldPosition(new THREE.Vector3()); const dir = new THREE.Vector3(Math.sin(p.g.rotation.y), 0, Math.cos(p.g.rotation.y));
+    const lado = new THREE.Vector3(dir.z, 0, -dir.x); cam.fov = vert ? fov : fov * 0.8;
+    cam.position.copy(h).addScaledVector(dir, dist).addScaledVector(lado, dx).add(new THREE.Vector3(0, dy, 0)); cam.lookAt(h.x, h.y + ly, h.z);
+    llave.position.copy(h).addScaledVector(dir, 1.0).add(new THREE.Vector3(0.3, 0.5, 0)); llave.intensity = 2.6; };
+  const expre = (p, t, f, { miedo = 0.6, mirar = [0, 0], spk = null, fase = 0 } = {}) => { p.parpado(parp(t, fase)); p.miedo(miedo + Math.sin(t * 6) * 0.03); p.mirar(...mirar); p.abrir(spk ? habla(spk, t) : 0.02, 0.95);
+    p.cab.rotation.set(Math.sin(t * 1.1 + fase) * 0.03, Math.sin(t * 0.7 + fase) * 0.05, Math.sin(t * 0.9) * 0.02); };
+  const salaModo = (s) => { dorm.visible = s === 'dorm'; sala.visible = s === 'sala'; };
+  let ultHora = '';
+
+  return t0 => { const t = t0 + OFF;
+    let sh = D.shots[0]; for (const s of D.shots) if (t >= s.t) sh = s;
+    const ti = t - sh.t_ini, dur = sh.dur_tot, k = Math.min(1, ti / dur);
+    let sub = null; for (const s of D.subs) if (t >= s.t0 && t < s.t1) sub = s;
+    let extra = ''; llave.intensity = 0; rojo.intensity = 0; linterna.intensity = 0; flash.intensity = 0; cinta.visible = false;
+    piezas.forEach(p => p.visible = false); ext.userData.auto.visible = false; ext.userData.luzSirena.intensity = 0;
+    const hora = sh.hora || '';
+    if (hora && hora.includes(':')) pintarReloj(hora.split(' ')[0]);
+    todos.forEach(p => p.g.position.y = p.g.position.y);
+    switch (sh.n) {
+      case 'gancho': { salaModo('sala'); mostrar(heeps); pon(heeps, 1.2, 1.62, 1.5, -2.6); expre(heeps, t, 0, { miedo: 0.9, mirar: [-0.5, -0.2] });
+        silla.position.set(0.4 + Math.min(1, k * 1.2) * 0.6, Math.abs(Math.sin(t * 40)) * 0.01, 0.3);
+        cam.fov = vert ? 46 : 36; cam.position.set(0.2 + k * 0.2, 1.45, 3.6 - k * 0.3); cam.lookAt(0.9, 1.05, 0.9); llave.position.set(0.8, 2.2, 2.4); llave.intensity = 2.4; break; }
+      case 'casa': case 'final': case 'huyen': case 'llegan': { salaModo('x'); const E = ext.position;
+        if (sh.n === 'huyen') { mostrar(peggy, janet, johnny); pon(peggy, E.x - 1.6 + k * 2.2, 1.6, 1.0 + k * 1.2, 0.8); pon(janet, E.x - 2.2 + k * 2.3, 1.22, 1.4 + k * 1.1, 0.8); pon(johnny, E.x - 1.0 + k * 2.1, 1.22, 0.6 + k * 1.3, 0.8);
+          [peggy, janet, johnny].forEach((p, i) => { expre(p, t, 0, { miedo: 1, mirar: [0.3, 0], fase: i }); p.g.position.y += Math.abs(Math.sin(t * 9 + i)) * 0.05; p.abrir(0.5); });
+          cam.fov = vert ? 46 : 36; cam.position.set(E.x + 2.5, 1.5, 6.5); cam.lookAt(E.x - 0.5, 1.2, 1.0);
+        } else if (sh.n === 'llegan') { mostrar(heeps, comp); ext.userData.auto.visible = true; ext.userData.luzSirena.intensity = 6 + Math.sin(t * 14) * 6;
+          ext.userData.sirena.material.color.set(Math.sin(t * 14) > 0 ? '#3a7bff' : '#0a1a40');
+          pon(heeps, E.x + 1.2 - k * 1.8, 1.62, 3.2 - k * 1.0, -2.4); pon(comp, E.x + 2.0 - k * 1.8, 1.62, 3.4 - k * 1.0, -2.4);
+          [heeps, comp].forEach((p, i) => { expre(p, t, 0, { miedo: 0.3, mirar: [0, 0.1], fase: i }); p.g.position.y += Math.abs(Math.sin(t * 7 + i)) * 0.03; });
+          cam.fov = vert ? 50 : 40; cam.position.set(E.x - 1.0, 2.6, 8.0); cam.lookAt(E.x + 0.8, 1.2, 2.0);
+        } else { mostrar(); cam.fov = vert ? 52 : 40; const a = sh.n === 'final' ? k : 0;
+          cam.position.set(E.x + 3.0 - k * 1.5, 1.6 + k * 0.6, 11 - k * 2.5 + a * 1.0); cam.lookAt(E.x - 0.8, 3.0, -1); }
+        break; }
+      case 'cuarto': { salaModo('dorm'); mostrar(janet, johnny); pon(janet, -1.6, 1.22, -1.55, 0.4); pon(johnny, 1.0, 1.05, -1.6, -0.3);
+        expre(janet, t, 0, { miedo: 0.5 + k * 0.4, mirar: [-0.6, -0.1] }); expre(johnny, t, 0, { miedo: 0.6, mirar: [-0.5, -0.1], fase: 1.3 });
+        [janet, johnny].forEach((p, i) => p.brazos.forEach((b, j) => { b.rotation.x = -1.1; b.rotation.z = (j ? 1 : -1) * 0.35; }));
+        cam.fov = vert ? 50 : 40; cam.position.set(0.2 + k * 0.4, 2.0, 3.0 - k * 0.6); cam.lookAt(-0.6, 0.9, -1.2); break; }
+      case 'janet_habla': case 'bill': case 'cinta': case 'diciembre': { const silla2 = sh.n !== 'janet_habla';
+        salaModo(silla2 ? 'sala' : 'dorm'); mostrar(janet);
+        if (silla2) { pon(janet, -1.6, 1.05, -2.0, 0.1); } else pon(janet, -1.6, 1.22, -1.55, 0.4);
+        const spk = sh.n === 'janet_habla' ? 'J' : (sh.n === 'bill' ? 'B' : null);
+        expre(janet, t, 0, { miedo: sh.n === 'janet_habla' ? 0.9 : 0.2, mirar: sh.n === 'bill' || sh.n === 'cinta' ? [0, 0.35] : [0.5, 0], spk });
+        if (sh.n === 'bill' || sh.n === 'cinta') { janet.parpado(0.55); janet.enojo(0.5); rojo.intensity = 3 + Math.sin(t * 3) * 1; const h = janet.cab.getWorldPosition(new THREE.Vector3()); rojo.position.set(h.x - 0.4, h.y - 0.3, h.z + 0.5);
+          janet.cab.rotation.z = Math.sin(t * 2) * 0.06; }
+        if (sh.n === 'cinta') { cinta.visible = true; janet.abrir(0.02); }
+        if (sh.n === 'diciembre') { caraCam(janet, 2.6 - k * 0.6, 0.2, 40, 0.1, -0.3); llave.intensity = 1.2; rojo.intensity = 2; rojo.position.set(-1.2, 1.2, -1.2); }
+        else caraCam(janet, 2.25 - k * 0.15, sh.n === 'janet_habla' ? 0.6 : 0.15, 30, 0.08, -0.2);
+        if (sh.n === 'bill') llave.intensity = 0.8;
+        break; }
+      case 'mama_entra': case 'comoda': case 'empuja': { salaModo('dorm'); mostrar(peggy, janet, johnny);
+        pon(janet, -1.6, 1.22, -1.55, 0.6); pon(johnny, 1.0, 1.05, -1.6, -0.5); expre(janet, t, 0, { miedo: 1, mirar: [-0.6, 0] }); expre(johnny, t, 0, { miedo: 1, mirar: [-0.6, 0], fase: 1 });
+        const avance = sh.n === 'mama_entra' ? 0 : (sh.n === 'comoda' ? Math.min(1, k * 1.4) * 0.5 : 0.5 - Math.min(1, k * 2) * 0.5 + Math.max(0, k - 0.6) * 1.2);
+        comoda.position.x = -3.1 + avance; comoda.position.y = Math.abs(Math.sin(t * 35)) * 0.006 * (sh.n !== 'mama_entra');
+        if (sh.n === 'mama_entra') { pon(peggy, 2.6 - k * 0.9, 1.6, 1.2, -1.9); expre(peggy, t, 0, { miedo: 0, mirar: [0, 0] }); peggy.enojo(0.5);
+          cam.fov = vert ? 44 : 34; cam.position.set(-0.6, 1.7, 2.4); cam.lookAt(2.0, 1.2, 1.2); }
+        else if (sh.n === 'comoda') { pon(peggy, 1.4, 1.6, 1.2, -1.7); expre(peggy, t, 0, { miedo: 1, mirar: [-0.3, -0.2] }); peggy.abrir(0.4);
+          cam.fov = vert ? 40 : 32; cam.position.set(-1.0, 0.9, 2.6); cam.lookAt(-2.7, 0.6, 1.0); luzPasillo.intensity = 4; }
+        else { pon(peggy, -2.0 + avance, 1.6, 1.0, -1.57); expre(peggy, t, 0, { miedo: 0.8, mirar: [0, -0.2] }); peggy.brazos.forEach(b => { b.rotation.x = -1.4; });
+          cam.fov = vert ? 42 : 34; cam.position.set(-0.4, 1.4, 3.0); cam.lookAt(-2.3, 1.0, 1.0); luzPasillo.intensity = 4; }
+        if (sh.n === 'mama_entra') luzPasillo.intensity = 30;
+        break; }
+      case 'peggy_habla': { salaModo('dorm'); mostrar(peggy); pon(peggy, -1.6, 1.6, 1.0, 1.2); expre(peggy, t, 0, { miedo: 0.9, mirar: [-0.4, -0.1], spk: 'P' }); caraCam(peggy, 1.85, 0.35, 30, 0.06, -0.18); break; }
+      case 'pared': { salaModo('dorm'); mostrar(); const n = 1 + Math.floor(ti / 0.9) % 3; extra = toc(n);
+        cam.fov = vert ? 34 : 26; cam.position.set(-1.8 + Math.sin(t * 50) * 0.01 * (ti % 0.9 < 0.15), 1.6, -0.6); cam.lookAt(-3.5, 1.5, -0.5); break; }
+      case 'vic': { salaModo('sala'); mostrar(vic); pon(vic, 2.2 - k * 2.0, 1.62, 1.4 - k * 0.6, -1.9); expre(vic, t, 0, { miedo: 0.5, mirar: [Math.sin(t * 0.8) * 0.6, 0] });
+        vic.brazos[1].rotation.set(-1.2, 0, -0.2); const v = vic.g.position; linterna.intensity = 25; linterna.position.set(v.x - 0.3, v.y - 0.45, v.z + 0.2);
+        linterna.target.position.set(v.x - 2.5, 0.6 + Math.sin(t) * 0.3, v.z - 1.5 + Math.sin(t * 0.7)); luzPasillo.intensity = 3;
+        cam.fov = vert ? 44 : 34; cam.position.set(-1.8, 1.5, 2.6); cam.lookAt(v.x, 1.1, v.z); break; }
+      case 'sala': { salaModo('sala'); mostrar(heeps, comp); pon(heeps, 1.9, 1.62, 1.4, -2.3); pon(comp, 2.4, 1.62, 0.6, -2.0);
+        expre(heeps, t, 0, { miedo: 0.4 + k * 0.6, mirar: [-0.5, -0.3] }); expre(comp, t, 0, { miedo: 0.4 + k * 0.6, mirar: [-0.5, -0.3], fase: 1 });
+        const mueve = sh.mueve ? Math.max(0, (k - 0.25) / 0.75) : 0; silla.position.set(0.4 + mueve * 1.1, Math.abs(Math.sin(t * 40)) * 0.012 * (sh.mueve ? 1 : 0), 0.3 - mueve * 0.1);
+        silla.rotation.y = -0.6 + Math.sin(t * 30) * 0.01 * (sh.mueve ? 1 : 0);
+        cam.fov = vert ? 46 : 36; cam.position.set(-1.3 + k * 0.3, 1.3, 2.9); cam.lookAt(0.9, 0.7, 0.3); luzPasillo.intensity = 12; break; }
+      case 'comp_habla': case 'heeps_habla': case 'declaracion': { salaModo('sala'); const yo = sh.n === 'comp_habla' ? comp : heeps; mostrar(heeps, comp);
+        pon(heeps, 1.9, 1.62, 1.4, -2.3); pon(comp, 2.4, 1.62, 0.6, -2.0);
+        expre(heeps, t, 0, { miedo: 0.9, mirar: sh.n === 'comp_habla' ? [0.6, 0] : [-0.2, -0.1], spk: 'H' }); expre(comp, t, 0, { miedo: 1, mirar: [-0.6, 0], spk: 'C', fase: 1 });
+        if (sh.n === 'declaracion') { heeps.brazos.forEach(b => b.rotation.x = -0.9); extra = notaHTML(D.nota || ''); caraCam(heeps, 2.2, 0.6, 40, 0.2, -0.35); }
+        else caraCam(yo, 1.85, 0.4, 30, 0.06, -0.18);
+        luzPasillo.intensity = 12; break; }
+      case 'lego': { salaModo('dorm'); mostrar(janet, johnny); pon(janet, -1.6, 1.22, -1.55, 0.6); pon(johnny, 1.0, 1.05, -1.6, -0.5);
+        expre(janet, t, 0, { miedo: 1, mirar: [Math.sin(t * 2) * 0.5, 0.3] }); expre(johnny, t, 0, { miedo: 1, mirar: [Math.cos(t * 2) * 0.5, 0.3], fase: 1 }); janet.abrir(0.55); johnny.abrir(0.5);
+        piezas.forEach((p, i) => { const u = p.userData; p.visible = true; const a = u.a + t * u.v; p.position.set(-0.3 + Math.cos(a) * u.r, u.h + Math.sin(t * 2 + i) * 0.3, -0.2 + Math.sin(a) * u.r * 0.6); p.rotation.set(t * 3 + i, t * 2, i); });
+        if (ti % 2.2 < 0.12) flash.intensity = 40; flash.position.set(1.5, 1.8, 2.0);
+        cam.fov = vert ? 50 : 40; cam.position.set(0.8, 1.7, 2.9 - k * 0.4); cam.lookAt(-0.4, 1.1, -0.8); break; }
+      case 'investigadores': { salaModo('sala'); mostrar(grosse); pon(grosse, -0.6, 1.62, -0.4, 0.6); expre(grosse, t, 0, { miedo: 0.3, mirar: [0.4, -0.2] });
+        grosse.brazos[0].rotation.x = -0.8; cam.fov = vert ? 42 : 34; cam.position.set(1.2, 1.5, 2.2 - k * 0.3); cam.lookAt(-0.8, 1.1, -0.6); llave.intensity = 1.6; llave.position.set(0.6, 2.2, 1.4); luzPasillo.intensity = 12; break; }
+      case 'grosse_habla': { salaModo('sala'); mostrar(grosse); pon(grosse, -0.6, 1.62, -0.4, 0.3); expre(grosse, t, 0, { miedo: 0.7, mirar: [-0.3, -0.1], spk: 'G' }); caraCam(grosse, 1.85, 0.35, 30, 0.06, -0.18); rojo.intensity = 1; rojo.position.set(-1.2, 1.2, -1.0); break; }
+      case 'rincon': { salaModo('sala'); mostrar(); silla.position.set(-2.8, 0, -0.6); silla.rotation.y = 0.7;
+        cam.fov = vert ? 40 : 30; cam.position.set(0.2 - k * 0.6, 1.4 - k * 0.2, 1.8 - k * 0.6); cam.lookAt(-2.8, 0.6, -0.6); rojo.intensity = 1.5; rojo.position.set(-2.4, 1.0, 0); break; }
+    }
+    if (sh.v % 3 === 1) cam.fov *= 0.7; else if (sh.v % 3 === 2) { cam.fov *= 0.85; cam.position.y += 0.18; cam.position.x += 0.25; }
+    if (sh.n !== 'gancho' && sh.n !== 'sala' && sh.n !== 'rincon') { silla.position.set(0.4, 0, 0.3); silla.rotation.y = -0.6; if (sh.n === 'comp_habla' || sh.n === 'heeps_habla' || sh.n === 'declaracion') silla.position.x = 1.5; }
+    if (sh.n !== 'comoda' && sh.n !== 'empuja' && sh.n !== 'mama_entra') comoda.position.x = -3.1;
+    if (!['mama_entra', 'comoda', 'empuja', 'vic', 'sala', 'comp_habla', 'heeps_habla', 'declaracion', 'investigadores'].includes(sh.n)) luzPasillo.intensity = 2;
+    const cab = sh.cab ? cabHTML(sh.cab[0], sh.cab[1]) : '';
+    texto(null, null, horaHTML(hora) + cab + extra + (sub ? subHTML(sub.txt, sub.key) : ''));
+    renderer.render(scene, cam);
+  };
+}
