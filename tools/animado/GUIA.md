@@ -38,6 +38,16 @@ Ejemplos terminados: rama `banco`, carpetas `banco/2026-01-16_T3` (Enfield) y `b
   `nohup bash tools/animado/render.sh CARPETA > CARPETA/render.log 2>&1 &` y vigila con `ls /tmp/t3dc_*/ | wc -l` cada pocos
   minutos (en foreground, con sleep); no termines tu sesión mientras renderiza.
 
+## SI LA VOZ NO LLEGA (orden del dueño 22-dic, 23:05)
+"Haz todos los videos, que es lo que más cuesta; si la voz no alcanza, hazlos igual y mañana se les pone la voz."
+- NO te quedes esperando la voz del servidor más de 45 minutos. Si a los 45 min de pedirla no hay `info.json`, haz el video
+  SIN VOZ: arma `segs.json` con tiempos estimados (`python3 tools/animado/estimar.py guion.txt dialogos.json CARPETA`),
+  luego `armar.py`, `audio.py` (sale solo con música y golpes) y `render.sh`. En meta.json pon `"sin_voz": true` y el
+  título SIN el prefijo de borrador.
+- Guarda SIEMPRE el proyecto completo en `banco/<fecha>_<eid>/proyecto/` (guion.txt, dialogos.json, escena.part, tomas.py,
+  segs.json, nota.txt) para que mañana se genere la voz (ElevenLabs) y se vuelva a armar y renderizar solo.
+- Si la voz llega después de que ya guardaste el video sin voz y todavía estás en tu sesión, rehazlo con la voz.
+
 ## Pasos
 1. `python3 tools/tres_d.py preparar`. Lee este archivo, `ejemplo_vallecas.part` y `personaje.part`.
 2. Investiga y escribe el guion. Agrégalo al plan de tu fecha (`planes/<fecha>.json`, tipo "fb", tu eid, `guion`,

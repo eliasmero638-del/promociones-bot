@@ -10,7 +10,7 @@ if os.path.exists(os.path.join(C, 'voz.json')):
     v = json.load(open(os.path.join(C, 'voz.json'))); ms = int(v['inicio'] * 1000)
     ins += ['-i', os.path.join(C, v['voz_unica'])]; flt.append(f'[0:a]aresample=44100,aformat=channel_layouts=stereo,adelay={ms}|{ms},volume=1.2[v0]'); lab.append('[v0]')
 else:
-    for i, s in enumerate(json.load(open(os.path.join(C, 'pistas.json')))):
+    for i, s in enumerate(x for x in json.load(open(os.path.join(C, 'pistas.json'))) if x.get('archivo')):
         ms = int(s['t0'] * 1000); ins += ['-i', os.path.join(C, s['archivo'])]
         flt.append(f'[{i}:a]aresample=44100,aformat=channel_layouts=stereo,adelay={ms}|{ms},volume=1.25[v{i}]'); lab.append(f'[v{i}]')
 n = len(lab)
