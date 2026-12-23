@@ -1,0 +1,29 @@
+{
+ "fecha": "2026-01-15",
+ "eid": "T10",
+ "tipo": "terror",
+ "estilo": "animado",
+ "titulo": "Bailó toda la noche con ella… y desapareció frente a un CEMENTERIO 😱",
+ "titulos_opciones": [
+  "Bailó toda la noche con ella… y desapareció frente a un CEMENTERIO 😱",
+  "«Tengo que bajarme aquí. Y tú no puedes seguirme» 😱 Resurrection Mary",
+  "El taxista volteó… y el asiento estaba VACÍO. La puerta nunca se abrió",
+  "Su piel estaba FRÍA… y él la llevó a casa por la avenida Archer",
+  "La muchacha de vestido blanco que siempre se baja en el mismo cementerio",
+  "Barrotes doblados y marcas de manos: lo que encontró la policía en 1976",
+  "3 docenas de testigos, la misma historia: el fantasma más famoso de Chicago",
+  "¿Tú la habrías llevado? Resurrection Mary, en versión animada"
+ ],
+ "texto": "Bailó toda la noche con una muchacha de vestido blanco. Su piel estaba fría. La llevó por la avenida Archer y, frente al cementerio, ella le dijo: «Tengo que bajarme aquí. Y tú no puedes seguirme» 😱 ¿Tú habrías parado? Cuéntanos 👇 #HistoriasDeTerror #ResurrectionMary #HistoriasReales",
+ "tema": "Carreteras: Resurrection Mary, la autoestopista de la avenida Archer (Chicago) — versión animada de T2",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Resurrection_Mary",
+  "https://www.worldofthesupernatural.com/ghosts-of-chicago/resurrection-mary-and-haunted-archer-avenue",
+  "https://www.dreadcentral.com/cold-spots/5024/resurrection-mary/",
+  "https://www.wbez.org/stories/chicagos-favorite-ghost-resurrection-mary/ed26b8ca-2439-4c19-9e3a-882621c82d0b",
+  "https://www.shawlocal.com/the-herald-news/news/local/2023/10/17/in-search-of-resurrection-mary-chicagos-most-famous-ghost"
+ ],
+ "duracion": 305,
+ "sin_voz": true,
+ "nota": "Hecho sin voz (la voz del servidor no llegó en 45 min). Proyecto completo en proyecto/ para ponerle voz y re-renderizar."
+}
