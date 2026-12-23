@@ -3623,3 +3623,119 @@ export function arbustoDesierto(sc, x = 0, z = 0, { r = 1.1, noche = false, semi
   for (let i = 0; i < 8; i++) { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.04, r * 1.2, 5), rama); m.position.set((az() - 0.5) * r, r * 0.45, (az() - 0.5) * r); m.rotation.set((az() - 0.5) * 1.2, 0, (az() - 0.5) * 1.2); g.add(m); }
   g.position.set(x, 0, z); sc.add(g); return g;
 }
+
+// ===================== 23-dic: cancha de fútbol bajo tormenta, rayo, luna gigante, túnel de hielo (Camp Century) =====================
+/** Cancha de fútbol de pueblo bajo tormenta (tarde oscura): pasto con barro y charcos que brillan, líneas, dos arcos, casas y
+ *  palmeras alrededor (Java / Latinoamérica), cielo de tormenta, lluvia. Centro de la cancha en (0,0), largo en X (±24), ancho en Z (±15).
+ *  c.llover(t, centro); c.relampago(k 0..1) ilumina todo. c.balon = pelota. */
+export function canchaLluvia(sc, { semilla = 6, casas = true } = {}) {
+  const az = _azar(semilla);
+  M.cielo(sc, '#1a1f28', '#4a5260'); sc.fog = new THREE.Fog(0x3a414c, 25, 120);
+  const hemi = new THREE.HemisphereLight(0x8a96a8, 0x2a2a22, 0.9); sc.add(hemi);
+  const sol = new THREE.DirectionalLight(0xb8c4d8, 0.9); sol.position.set(-15, 30, 10); sol.castShadow = true; sol.shadow.mapSize.set(2048, 2048);
+  Object.assign(sol.shadow.camera, { left: -30, right: 30, top: 30, bottom: -30, near: 1, far: 90 }); sc.add(sol);
+  const fl = new THREE.DirectionalLight(0xe8f0ff, 0); fl.position.set(5, 40, -10); sc.add(fl);
+  // pasto con manchas de barro
+  const c = document.createElement('canvas'); c.width = c.height = 1024; const g = c.getContext('2d');
+  g.fillStyle = '#3f5a2c'; g.fillRect(0, 0, 1024, 1024);
+  for (let i = 0; i < 900; i++) { g.fillStyle = `rgba(${40 + az() * 30},${70 + az() * 40},${25 + az() * 20},0.5)`; g.fillRect(az() * 1024, az() * 1024, 2 + az() * 8, 2 + az() * 8); }
+  for (let i = 0; i < 70; i++) { g.fillStyle = `rgba(${95 + az() * 30},${72 + az() * 20},${48},${0.35 + az() * 0.4})`; g.beginPath(); g.ellipse(az() * 1024, az() * 1024, 20 + az() * 70, 10 + az() * 40, az() * 3, 0, 6.283); g.fill(); }
+  const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; tx.wrapS = tx.wrapT = THREE.RepeatWrapping; tx.repeat.set(3, 2);
+  const piso = new THREE.Mesh(new THREE.PlaneGeometry(240, 240), new THREE.MeshStandardMaterial({ map: tx, roughness: 0.75 })); piso.rotation.x = -Math.PI / 2; piso.receiveShadow = true; sc.add(piso);
+  const blanco = M.mat(0xe8e8e0, { roughness: 0.6 }), L = (w, d, x, z) => M.caja(sc, w, 0.02, d, x, 0.012, z, blanco, false);
+  L(48, 0.12, 0, 15); L(48, 0.12, 0, -15); L(0.12, 30, 24, 0); L(0.12, 30, -24, 0); L(0.12, 30, 0, 0);
+  const circ = new THREE.Mesh(new THREE.RingGeometry(4.4, 4.55, 48), new THREE.MeshBasicMaterial({ color: 0xe0e0d8 })); circ.rotation.x = -Math.PI / 2; circ.position.y = 0.015; sc.add(circ);
+  for (const s of [-1, 1]) { L(0.12, 14, s * 18, 0); L(6, 0.12, s * 21, 7); L(6, 0.12, s * 21, -7);
+    const poste = M.mat(0xf2f2ee, { roughness: 0.4 }); M.caja(sc, 0.12, 2.4, 0.12, s * 24, 1.2, 3.6, poste); M.caja(sc, 0.12, 2.4, 0.12, s * 24, 1.2, -3.6, poste); M.caja(sc, 0.12, 0.12, 7.3, s * 24, 2.4, 0, poste);
+    const red = new THREE.Mesh(new THREE.PlaneGeometry(7.2, 2.4), new THREE.MeshStandardMaterial({ color: 0xffffff, transparent: true, opacity: 0.25, side: THREE.DoubleSide })); red.position.set(s * 25, 1.2, 0); red.rotation.y = Math.PI / 2; sc.add(red); }
+  // charcos que reflejan (brillan con el relámpago)
+  const agua = new THREE.MeshStandardMaterial({ color: 0x7a8490, roughness: 0.15, metalness: 0.35, transparent: true, opacity: 0.6 }), charcos = [];
+  for (let i = 0; i < 26; i++) { const m = new THREE.Mesh(new THREE.CircleGeometry(0.8 + az() * 2.2, 20), agua); m.scale.set(1, 0.5 + az() * 0.6, 1); m.rotation.x = -Math.PI / 2; m.rotation.z = az() * 3; m.position.set((az() - 0.5) * 44, 0.02, (az() - 0.5) * 26); sc.add(m); charcos.push(m); }
+  if (casas) {
+    const col = [0xd8c8a8, 0xb8c8c0, 0xe0d0b0, 0xc8a890, 0xa8b8c8], techo = M.mat(0x8a3a28, { roughness: 0.8 });
+    for (let i = 0; i < 12; i++) { const lado = i % 2 ? 1 : -1, x = -40 + (i >> 1) * 15 + az() * 4, z = lado * (24 + az() * 6);
+      const w = 6 + az() * 3; M.caja(sc, w, 3.2, 5, x, 1.6, z, M.mat(col[i % col.length]));
+      const t = new THREE.Mesh(new THREE.ConeGeometry(w * 0.8, 2.2, 4), techo); t.rotation.y = Math.PI / 4; t.scale.z = 0.7; t.position.set(x, 4.3, z); t.castShadow = true; sc.add(t);
+      M.caja(sc, 1.2, 0.9, 0.05, x - 1.2, 1.9, z - lado * 2.53, emis(0xffd890, 0.9), false); }
+    for (let i = 0; i < 18; i++) palmera(sc, -60 + az() * 120, (az() > 0.5 ? 1 : -1) * (32 + az() * 20), 7 + az() * 5, az);
+  }
+  const balon = new THREE.Mesh(new THREE.SphereGeometry(0.11, 16, 12), M.mat(0xf4f4f0, { roughness: 0.5 })); balon.position.set(0, 0.11, 0); balon.castShadow = true; sc.add(balon);
+  const ll = lluvia(sc, { n: 3500, ancho: 40, alto: 22, op: 0.45 });
+  return { balon, charcos, llover(t, centro = { x: 0, y: 0, z: 0 }) { ll.mover(t, centro); },
+    relampago(k) { fl.intensity = 9 * k; hemi.intensity = 0.9 + 3 * k; agua.emissive = new THREE.Color(0x8890a0).multiplyScalar(k); } };
+}
+/** Rayo: línea quebrada blanca-azul con ramas y brillo, de (x, alto, z) hasta el suelo en (x, 0, z). r.poner(k 0..1) lo muestra
+ *  (k = intensidad); r.nuevo(semilla) cambia la forma. Incluye una luz puntual fuerte en el punto de impacto. */
+export function rayoBolt(sc, x = 0, z = 0, { alto = 60, semilla = 3 } = {}) {
+  const g = new THREE.Group(); g.position.set(x, 0, z); sc.add(g);
+  const mN = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 1, fog: false });
+  const mG = new THREE.MeshBasicMaterial({ color: 0x9ab8ff, transparent: true, opacity: 0.35, blending: THREE.AdditiveBlending, depthWrite: false, fog: false });
+  const luz = new THREE.PointLight(0xdfe8ff, 0, 80, 1.2); luz.position.set(0, 1.5, 0); g.add(luz);
+  const tramo = (a, b, r) => { const d = new THREE.Vector3().subVectors(b, a), L = d.length();
+    for (const [m, rr] of [[mN, r], [mG, r * 3]]) { const c = new THREE.Mesh(new THREE.CylinderGeometry(rr, rr, L, 6), m); c.position.copy(a).addScaledVector(d, 0.5); c.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.clone().normalize()); g.add(c); } };
+  const hacer = s => { while (g.children.length > 1) g.remove(g.children[1]); const az = _azar(s);
+    let p = new THREE.Vector3((az() - 0.5) * 8, alto, (az() - 0.5) * 4); const n = 22;
+    for (let i = 1; i <= n; i++) { const q = new THREE.Vector3(p.x * 0.8 + (az() - 0.5) * 3.2, alto * (1 - i / n), p.z * 0.8 + (az() - 0.5) * 2); if (i === n) q.set(0, 0, 0);
+      tramo(p, q, 0.06); if (az() < 0.28 && i < n - 3) { let b = q.clone(); for (let k = 0; k < 4; k++) { const b2 = b.clone().add(new THREE.Vector3((az() - 0.3) * 3, -2 - az() * 2, (az() - 0.5) * 2)); tramo(b, b2, 0.04); b = b2; } } p = q; } };
+  hacer(semilla);
+  return { g, luz, nuevo: hacer, poner(k) { g.visible = k > 0.02; mN.opacity = Math.min(1, k); mG.opacity = 0.35 * k; luz.intensity = 3000 * k; } };
+}
+/** Luna llena enorme con cráteres y halo (sprite + esfera emisiva). pos [x,y,z], r radio. Devuelve {g, halo}. */
+export function lunaGigante(sc, pos = [0, 20, -200], r = 18, { color = 0xfff4dc, halo = 1 } = {}) {
+  const c = document.createElement('canvas'); c.width = 1024; c.height = 512; const gx = c.getContext('2d'); const az = _azar(21);
+  gx.fillStyle = '#e8e2d2'; gx.fillRect(0, 0, 1024, 512);
+  for (const [x, y, rx, ry] of [[300, 180, 150, 90], [420, 260, 110, 70], [560, 200, 90, 60], [250, 300, 80, 60], [640, 300, 70, 50], [470, 140, 60, 40]]) { gx.fillStyle = 'rgba(120,118,112,0.55)'; gx.beginPath(); gx.ellipse(x, y, rx, ry, 0.3, 0, 6.283); gx.fill(); }
+  for (let i = 0; i < 260; i++) { const x = az() * 1024, y = az() * 512, rr = 2 + az() * 14; gx.fillStyle = `rgba(90,88,82,${0.15 + az() * 0.25})`; gx.beginPath(); gx.arc(x, y, rr, 0, 6.283); gx.fill(); gx.strokeStyle = 'rgba(255,255,250,0.25)'; gx.beginPath(); gx.arc(x - 1, y - 1, rr, 0, 6.283); gx.stroke(); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
+  const g = new THREE.Group(); g.position.set(...pos); sc.add(g);
+  const m = new THREE.Mesh(new THREE.SphereGeometry(r, 64, 40), new THREE.MeshBasicMaterial({ map: t, color, fog: false })); m.rotation.y = -1.9; g.add(m);
+  const hc = document.createElement('canvas'); hc.width = hc.height = 256; const hg = hc.getContext('2d'); const gr = hg.createRadialGradient(128, 128, 40, 128, 128, 128);
+  gr.addColorStop(0, 'rgba(255,245,220,0.55)'); gr.addColorStop(0.5, 'rgba(255,235,200,0.15)'); gr.addColorStop(1, 'rgba(255,235,200,0)'); hg.fillStyle = gr; hg.fillRect(0, 0, 256, 256);
+  const h = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(hc), transparent: true, opacity: halo, depthWrite: false, fog: false, blending: THREE.AdditiveBlending })); h.scale.set(r * 5, r * 5, 1); g.add(h);
+  return { g, esfera: m, halo: h };
+}
+/** Persona tendida boca arriba en el suelo (cabeza hacia -X), en (x, z). giro gira el cuerpo en el suelo (grados). */
+export async function tendido(sc, quien, x = 0, z = 0, giro = 0, nino = false) {
+  const p = nino ? await personaNino(sc, quien, 'm_idle_neutral_01.max.fbx') : await persona(sc, quien, 'm_idle_neutral_01.max.fbx');
+  const m = new THREE.Matrix4().makeBasis(new THREE.Vector3(0, 0, -1), new THREE.Vector3(-1, 0, 0), new THREE.Vector3(0, 1, 0));
+  const q = new THREE.Quaternion().setFromRotationMatrix(m); p.quaternion.copy(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), giro * Math.PI / 180).multiply(q));
+  p.position.set(x, 0.1, z); return p;
+}
+/** Túnel de Camp Century: zanja cavada en el hielo con techo en arco (nieve compacta), piso de tablas, barracas prefabricadas
+ *  de madera adentro con ventanas encendidas, focos colgantes, cables. Eje del túnel en Z (de +10 a -largo). t.apretar(k 0..1) cierra las
+ *  paredes y baja el techo (el hielo aplasta el túnel). */
+export function tunelHielo(sc, { largo = 60, ancho = 8, alto = 7, barracas = true } = {}) {
+  sc.background = new THREE.Color(0x0a0e14); sc.fog = new THREE.Fog(0x1a2230, 8, largo * 0.9);
+  sc.add(new THREE.HemisphereLight(0xcfe0ff, 0x302a24, 0.6));
+  const nieve = M.matTex(M.TEX.concreto(), [6, 2], 0xf4f8ff, { roughness: 0.95, emissive: new THREE.Color(0x1a2430) });
+  const arco = new THREE.Mesh(new THREE.CylinderGeometry(ancho / 2, ancho / 2, largo, 32, 1, true), nieve.clone());
+  arco.material.side = THREE.BackSide; arco.rotation.x = Math.PI / 2; arco.position.set(0, alto - ancho / 2, -largo / 2 + 10); arco.receiveShadow = true;
+  const paredes = new THREE.Group(); sc.add(paredes);
+  const pi = M.caja(paredes, 0.6, alto - ancho / 2, largo, -ancho / 2 - 0.3, (alto - ancho / 2) / 2, -largo / 2 + 10, nieve), pd = M.caja(paredes, 0.6, alto - ancho / 2, largo, ancho / 2 + 0.3, (alto - ancho / 2) / 2, -largo / 2 + 10, nieve);
+  const techo = new THREE.Group(); techo.add(arco); sc.add(techo);
+  M.caja(sc, ancho + 2, 0.1, largo, 0, 0.05, -largo / 2 + 10, M.matTex(M.TEX.concreto(), [2, 20], 0x5a5048));
+  const focos = [];
+  for (let z = 6; z > -largo + 10; z -= 7) { const b = new THREE.Mesh(new THREE.SphereGeometry(0.12, 10, 8), emis(0xffe2a8, 4)); b.position.set(0, alto - 0.6, z); sc.add(b);
+    const l = new THREE.PointLight(0xfff0dc, 18, 14, 1.4); l.position.set(0, alto - 0.8, z); sc.add(l); focos.push(l); M.caja(sc, 0.02, 0.5, 0.02, 0, alto - 0.3, z, M.mat(0x222222), false); }
+  M.caja(sc, 0.05, 0.05, largo, ancho / 2 - 0.4, alto - 1.6, -largo / 2 + 10, M.mat(0x1a1a1a), false); M.caja(sc, 0.05, 0.05, largo, ancho / 2 - 0.45, alto - 1.75, -largo / 2 + 10, M.mat(0x3a2a1a), false);
+  if (barracas) { const madera = M.mat(0x6a4a2e, { roughness: 0.8 }), verde = M.mat(0x4a5a3a, { roughness: 0.8 });
+    for (let z = 2; z > -largo + 14; z -= 11) { const lado = -1; const x = lado * (ancho / 2 - 1.6);
+      M.caja(sc, 2.6, 2.8, 8, x, 1.4, z, (z / 11) % 2 ? madera : verde); M.caja(sc, 2.8, 0.15, 8.2, x, 2.85, z, M.mat(0x3a3a3a));
+      for (const dz of [-2.4, 0, 2.4]) M.caja(sc, 0.04, 0.6, 0.9, x + 1.31, 1.7, z + dz, emis(0xffd890, 1.3), false);
+      M.caja(sc, 0.05, 2, 0.9, x + 1.31, 1, z + 3.4, M.mat(0x2a1e14), false); } }
+  const P0 = paredes.position.clone();
+  return { focos, techo, paredes: [pi, pd], apretar(k) { pi.position.x = -ancho / 2 - 0.3 + k * 1.6; pd.position.x = ancho / 2 + 0.3 - k * 1.6; techo.position.y = -k * 0.9; techo.scale.x = 1 - k * 0.15; } };
+}
+/** Misil tipo "Iceman" acostado en un carro de riel (para túneles): cuerpo blanco con punta negra, sobre plataforma con ruedas.
+ *  Eje en Z. Devuelve el grupo. */
+export function misilRiel(sc, x = 0, z = 0, { largo = 10 } = {}) {
+  const g = new THREE.Group(); g.position.set(x, 0, z); sc.add(g);
+  const b = M.mat(0xe8e8e4, { roughness: 0.4, metalness: 0.3 }), n = M.mat(0x1a1a1a, { roughness: 0.5 });
+  const cu = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.55, largo, 24), b); cu.rotation.x = Math.PI / 2; cu.position.set(0, 1.3, 0); cu.castShadow = true; g.add(cu);
+  const pu = new THREE.Mesh(new THREE.ConeGeometry(0.55, 1.8, 24), n); pu.rotation.x = -Math.PI / 2; pu.position.set(0, 1.3, -largo / 2 - 0.9); g.add(pu);
+  for (let i = 0; i < 4; i++) { const al = new THREE.Mesh(new THREE.BoxGeometry(0.05, 1.0, 1.0), n); const a = i * Math.PI / 2; al.position.set(Math.cos(a) * 0.75, 1.3 + Math.sin(a) * 0.75, largo / 2 - 0.5); al.rotation.z = a; g.add(al); }
+  M.caja(g, 1.6, 0.3, largo + 1, 0, 0.55, 0, M.mat(0x3a3f44, { metalness: 0.6, roughness: 0.4 }));
+  for (const zz of [-largo / 2 + 0.5, largo / 2 - 0.5]) for (const xx of [-0.7, 0.7]) { const r = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.3, 0.15, 16), M.mat(0x222222)); r.rotation.z = Math.PI / 2; r.position.set(xx, 0.3, zz); g.add(r); }
+  for (const xx of [-0.7, 0.7]) M.caja(sc, 0.08, 0.08, 120, x + xx, 0.06, z - 40, M.mat(0x6a6a6a, { metalness: 0.7 }), false);
+  return g;
+}
