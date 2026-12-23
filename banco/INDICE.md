@@ -27,3 +27,4 @@ carpeta | título | duración
 2026-01-15_T2 | Bailó toda la noche con ella… y la muchacha desapareció frente a un CEMENTERIO | 4:23 | voz provisional (falta la voz del servidor)
 2026-01-15_T10 | Bailó toda la noche con ella… y desapareció frente a un CEMENTERIO 😱 | 5:05 | animado SIN VOZ (proyecto/ listo para ponerle voz)
 2026-01-16_T13 | Un CARABINERO entró a esta casa… y un cuchillo voló hacia su espalda 😱 | 5:16 | SIN VOZ (proyecto/ listo para ponerle voz)
+2026-01-15_T9 | Atropelló a una niña en la carretera… y cuando volvió con la policía, solo quedaba la MANTA 😱 | 5:00 | animado · SIN VOZ (falta la voz del servidor; proyecto/ listo)
