@@ -18,6 +18,7 @@ carpeta | título | duración
 2026-01-15_b5 | Su cabaña se QUEMÓ en pleno invierno de Alaska… y escribió SOS en la nieve | 2:55
 
 ## Terror (22-dic)
+2026-01-16_T20 | 62 niños vieron bajar ALGO en el recreo… y todos dibujaron lo mismo 😱 | 5:01 | SIN VOZ (falta la voz; proyecto en proyecto/)
 2026-01-15_T17 | La niña entró sola al cementerio… y le preguntó al sepulturero: «¿Por qué no se va?» 😱 | 5:32 | SIN VOZ (falta la voz del servidor; proyecto en proyecto/)
 2026-01-15_T18 | Un soldado CLAVÓ su bayoneta en un fantasma… y lo juzgaron por eso 😱 | 4:59 | SIN VOZ (falta la voz del servidor; proyecto/ listo)
 2026-01-17_T16 | Apagaban las máquinas… y se ENCENDÍAN SOLAS sin nadie en la sala 😱 | 5:07 | sin voz (falta la voz del servidor; proyecto/ listo)
