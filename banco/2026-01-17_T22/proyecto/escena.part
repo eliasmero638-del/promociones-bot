@@ -1,0 +1,269 @@
+  // ---------- T22: las caras de Bélmez (Jaén, 1971) ----------
+  const llave = new THREE.PointLight('#bcd0ff', 0, 4, 2); scene.add(llave);
+  const rojo = new THREE.PointLight('#ff2020', 0, 4, 2); scene.add(rojo);
+  const calida = new THREE.PointLight('#ffb060', 0, 7, 2); calida.position.set(0.5, 2.4, 0.5); scene.add(calida);
+  const maria = personaje({ adulto: true, piel: '#e6b48e', pelo: '#9a948c', ojos: '#3a2a1a', ropa: '#24242a', peinado: 'mono', liso: true });
+  const miguel = personaje({ adulto: true, piel: '#e0aa80', pelo: '#1a120c', ojos: '#2a1a10', ropa: '#6a5a3a', peinado: 'corto' });
+  const alcalde = personaje({ adulto: true, piel: '#eabc98', pelo: '#3a3632', ojos: '#2a1a10', ropa: '#34343e', peinado: 'corto', bigote: true, lentes: true, liso: true });
+  const perio = personaje({ adulto: true, piel: '#efc29e', pelo: '#4a2a14', ojos: '#3a2a1a', ropa: '#8a6a3a', peinado: 'corto', lentes: true });
+  const vecina = personaje({ adulto: true, piel: '#e8b890', pelo: '#2a1810', ojos: '#3a2a1a', ropa: '#8a3a3a', peinado: 'largo', liso: true });
+  const argu = personaje({ adulto: true, piel: '#e9c09c', pelo: '#c8c4bc', ojos: '#2a3a4a', ropa: '#4a3a2a', peinado: 'corto', bigote: true, lentes: true });
+  const bender = personaje({ adulto: true, piel: '#f2cdb0', pelo: '#d8d4cc', ojos: '#3a5a7a', ropa: '#2a3a4a', peinado: 'corto', lentes: true, liso: true });
+  const notario = personaje({ adulto: true, piel: '#e2b48e', pelo: '#2a1a10', ojos: '#2a1a10', ropa: '#1a1a22', peinado: 'corto', lentes: true, liso: true });
+  const v1 = personaje({ adulto: true, piel: '#e0b088', pelo: '#2a2a2a', ojos: '#2a1a10', ropa: '#4a5a6a', peinado: 'corto', gorra: true });
+  const v2 = personaje({ adulto: true, piel: '#f0c4a0', pelo: '#6a3a1a', ojos: '#2a4a3a', ropa: '#5a8a6a', peinado: 'mono', liso: true });
+  const v3 = personaje({ adulto: true, piel: '#d8a07a', pelo: '#1a120c', ojos: '#2a1a10', ropa: '#9a8a6a', peinado: 'corto', bigote: true });
+  const v4 = personaje({ piel: '#f2c8a6', pelo: '#3a2210', ojos: '#4a2a14', ropa: '#c8a050', peinado: 'coletas', liso: true });
+  const todos = [maria, miguel, alcalde, perio, vecina, argu, bender, notario, v1, v2, v3, v4];
+  todos.forEach(p => { scene.add(p.g); p.g.visible = false; });
+  const gente = [v1, v2, v3, v4, vecina, perio];
+  const linterna = new THREE.SpotLight('#fff4d8', 0, 9, 0.3, 0.5, 1.5); linterna.castShadow = true; scene.add(linterna, linterna.target);
+  const linterna2 = new THREE.SpotLight('#fff4d8', 0, 9, 0.3, 0.5, 1.5); scene.add(linterna2, linterna2.target);
+
+  // ---- caras pintadas en canvas (transparentes) ----
+  const caraTex = (sem, { calvo = false, grande = false } = {}) => { let s = sem; const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
+    return lienzo(256, 320, (c, w, h) => {
+      const cx = w / 2, cy = h * 0.5, rx = w * 0.36, ry = h * 0.4;
+      for (let i = 0; i < 260; i++) { const a = r() * 6.28, d = Math.sqrt(r()); const x = cx + Math.cos(a) * rx * d * 1.05, y = cy + Math.sin(a) * ry * d * 1.05;
+        const g = c.createRadialGradient(x, y, 0, x, y, 10 + r() * 22); g.addColorStop(0, `rgba(58,36,20,${0.05 + r() * 0.07})`); g.addColorStop(1, 'rgba(58,36,20,0)'); c.fillStyle = g; c.fillRect(x - 40, y - 40, 80, 80); }
+      if (!calvo) { c.fillStyle = 'rgba(30,18,10,0.16)'; c.beginPath(); c.ellipse(cx, cy - ry * 0.82, rx * 0.95, ry * 0.32, 0, Math.PI, 0); c.fill(); }
+      const oj = (x) => { const g = c.createRadialGradient(x, cy - ry * 0.18, 2, x, cy - ry * 0.18, rx * 0.3); g.addColorStop(0, 'rgba(10,5,2,0.95)'); g.addColorStop(0.55, 'rgba(25,14,6,0.8)'); g.addColorStop(1, 'rgba(40,24,12,0)');
+        c.fillStyle = g; c.beginPath(); c.ellipse(x, cy - ry * 0.18, rx * 0.3, rx * (grande ? 0.3 : 0.24), 0, 0, 7); c.fill(); };
+      oj(cx - rx * 0.42); oj(cx + rx * 0.42);
+      c.strokeStyle = 'rgba(20,10,4,0.75)'; c.lineWidth = 7; c.lineCap = 'round';
+      for (const sg of [-1, 1]) { c.beginPath(); c.moveTo(cx + sg * rx * 0.15, cy - ry * 0.36); c.quadraticCurveTo(cx + sg * rx * 0.45, cy - ry * 0.5 + r() * 8, cx + sg * rx * 0.72, cy - ry * 0.4); c.stroke(); }
+      c.lineWidth = 6; c.beginPath(); c.moveTo(cx, cy - ry * 0.1); c.lineTo(cx - 8, cy + ry * 0.2); c.lineTo(cx + 8, cy + ry * 0.24); c.stroke();
+      const g = c.createRadialGradient(cx, cy + ry * 0.5, 2, cx, cy + ry * 0.5, rx * 0.32); g.addColorStop(0, 'rgba(8,4,2,0.95)'); g.addColorStop(0.7, 'rgba(25,14,6,0.7)'); g.addColorStop(1, 'rgba(40,24,12,0)');
+      c.fillStyle = g; c.beginPath(); c.ellipse(cx, cy + ry * 0.5, rx * 0.26, rx * (grande ? 0.3 : 0.2), 0, 0, 7); c.fill();
+      for (let i = 0; i < 1500; i++) { c.fillStyle = `rgba(30,18,8,${r() * 0.18})`; const a = r() * 6.28, d = Math.sqrt(r()); c.fillRect(cx + Math.cos(a) * rx * d, cy + Math.sin(a) * ry * d, 2, 2); } }); };
+  const matCara = (tex) => new THREE.MeshStandardMaterial({ map: tex, transparent: true, depthWrite: false, roughness: 0.9, polygonOffset: true, polygonOffsetFactor: -2 });
+  const texPava = caraTex(11, { grande: true }), texPrimera = caraTex(5), texPelao = caraTex(23, { calvo: true, grande: true });
+
+  // ---- cocina (grupo propio) ----
+  const cocina = new THREE.Group(); scene.add(cocina);
+  const texCem = lienzo(512, 512, (c, w, h) => { c.fillStyle = '#7a776f'; c.fillRect(0, 0, w, h);
+    for (let i = 0; i < 9000; i++) { const l = 90 + rnd() * 60; c.fillStyle = `rgba(${l},${l * 0.97},${l * 0.9},${rnd() * 0.25})`; c.fillRect(rnd() * w, rnd() * h, 2, 2); }
+    c.strokeStyle = 'rgba(40,38,34,0.35)'; c.lineWidth = 2; for (let i = 0; i < 6; i++) { c.beginPath(); let x = rnd() * w, y = rnd() * h; c.moveTo(x, y); for (let j = 0; j < 5; j++) { x += (rnd() - 0.5) * 80; y += (rnd() - 0.5) * 80; c.lineTo(x, y); } c.stroke(); } });
+  texCem.wrapS = texCem.wrapT = THREE.RepeatWrapping; texCem.repeat.set(2, 2);
+  const suelo = new THREE.Mesh(new THREE.PlaneGeometry(7, 6.2), fis({ map: texCem, roughness: 0.85 })); suelo.rotation.x = -Math.PI / 2; suelo.position.set(0, 0.004, 0.1); suelo.receiveShadow = true; cocina.add(suelo);
+  const parche = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 1.0), fis({ color: '#8a867c', roughness: 0.8 })); parche.rotation.x = -Math.PI / 2; parche.position.set(-0.6, 0.006, -0.6); cocina.add(parche);
+  // fogón
+  { const f = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.9, 0.62), fis({ color: '#e8e4da', roughness: 0.35, clearcoat: 0.6 })); f.position.set(-2.5, 0.45, -2.6); f.castShadow = true; cocina.add(f);
+    for (const [x, z] of [[-0.25, -0.13], [0.25, -0.13], [-0.25, 0.14], [0.25, 0.14]]) { const q = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.1, 0.02, 24), fis({ color: '#161616', roughness: 0.4 })); q.position.set(-2.5 + x, 0.91, -2.6 + z); cocina.add(q); }
+    const olla = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.14, 0.22, 28), fis({ color: '#9aa0a8', metalness: 0.8, roughness: 0.3 })); olla.position.set(-2.75, 1.03, -2.73); cocina.add(olla);
+    const est = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.04, 0.3), matMadera); est.position.set(-0.4, 1.75, -2.85); cocina.add(est);
+    for (let i = 0; i < 6; i++) { const pl = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.015, 24), fis({ color: ['#f0ece0', '#3a6aa8', '#e8d8a0'][i % 3], roughness: 0.3, clearcoat: 1 })); pl.rotation.x = Math.PI / 2 - 0.15; pl.position.set(-1.0 + i * 0.24, 1.89, -2.84); cocina.add(pl); } }
+  // mesa con silla
+  const mesaK = new THREE.Group(); mesaK.position.set(1.8, 0, -0.9); cocina.add(mesaK);
+  { const t = new THREE.Mesh(new THREE.BoxGeometry(1.2, 0.05, 0.8), matMadera); t.position.y = 0.75; t.castShadow = true; mesaK.add(t);
+    for (const [x, z] of [[-0.55, -0.35], [0.55, -0.35], [-0.55, 0.35], [0.55, 0.35]]) { const p = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.75), matMadera); p.position.set(x, 0.375, z); mesaK.add(p); }
+    const mantel = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.5), fis({ color: '#d8e0f0', roughness: 0.9 })); mantel.rotation.x = -Math.PI / 2; mantel.position.y = 0.777; mesaK.add(mantel); }
+  // grabadora de cinta sobre la mesa
+  const grab = new THREE.Group(); grab.position.set(1.7, 0.78, -0.85); cocina.add(grab); grab.visible = false;
+  const bobinas = [];
+  { const b = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.1, 0.32), fis({ color: '#2a2a2a', roughness: 0.4, clearcoat: 0.8 })); b.position.y = 0.05; grab.add(b);
+    for (const x of [-0.11, 0.11]) { const r = new THREE.Group(); r.position.set(x, 0.11, -0.02); grab.add(r); bobinas.push(r);
+      const d = new THREE.Mesh(new THREE.CylinderGeometry(0.085, 0.085, 0.012, 32), fis({ color: '#8a8a8a', metalness: 0.8, roughness: 0.3 })); r.add(d);
+      for (let k = 0; k < 3; k++) { const h = new THREE.Mesh(new THREE.BoxGeometry(0.02, 0.014, 0.12), fis({ color: '#1a1a1a' })); h.rotation.y = k * 2.09; h.position.y = 0.002; r.add(h); } }
+    const led = new THREE.Mesh(new THREE.SphereGeometry(0.012, 10, 8), new THREE.MeshBasicMaterial({ color: '#ff2020' })); led.position.set(0.18, 0.1, 0.12); grab.add(led); }
+  // puerta precintada (pared izquierda)
+  const pta = new THREE.Group(); pta.position.set(-3.46, 0, 0.9); pta.rotation.y = Math.PI / 2; cocina.add(pta);
+  const hojaP = new THREE.Group(); hojaP.position.set(-0.48, 0, 0.03); pta.add(hojaP);
+  { const marcoP = new THREE.Mesh(new THREE.BoxGeometry(1.15, 2.25, 0.04), fis({ color: '#e8e2d6', roughness: 0.6 })); marcoP.position.y = 1.12; pta.add(marcoP);
+    const hu = new THREE.Mesh(new THREE.PlaneGeometry(0.96, 2.1), new THREE.MeshBasicMaterial({ color: '#060606' })); hu.position.set(0, 1.05, 0.025); pta.add(hu);
+    const h = new THREE.Mesh(new THREE.BoxGeometry(0.96, 2.1, 0.05), fis({ color: '#6a4a2a', roughness: 0.5, clearcoat: 0.4 })); h.position.set(0.48, 1.05, 0); h.castShadow = true; hojaP.add(h);
+    const pomo = new THREE.Mesh(new THREE.SphereGeometry(0.035, 12, 8), fis({ color: '#d8b060', metalness: 1, roughness: 0.3 })); pomo.position.set(0.86, 1.0, 0.05); hojaP.add(pomo); }
+  const texSello = lienzo(512, 64, (c, w, h) => { c.fillStyle = '#f4f1e2'; c.fillRect(0, 0, w, h); c.fillStyle = '#8a1a1a'; c.font = 'bold 30px serif'; c.textAlign = 'center'; c.fillText('PRECINTO NOTARIAL · NO ABRIR', w / 2, 43);
+    c.strokeStyle = '#8a1a1a'; c.lineWidth = 3; c.strokeRect(4, 4, w - 8, h - 8); });
+  const sellos = [];
+  for (const [rz, y] of [[0.75, 1.15], [-0.75, 1.15], [0, 1.6]]) { const s = new THREE.Mesh(new THREE.PlaneGeometry(1.25, 0.14), fis({ map: texSello, roughness: 0.8, side: THREE.DoubleSide })); s.position.set(0, y, 0.09); s.rotation.z = rz; pta.add(s); sellos.push(s); }
+  const lacre = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 0.02, 24), fis({ color: '#9a1010', roughness: 0.3, clearcoat: 1 })); lacre.rotation.x = Math.PI / 2; lacre.position.set(0, 1.15, 0.1); pta.add(lacre);
+  // caras: la del suelo, las de las paredes
+  const F = new THREE.Vector3(-0.6, 0, -0.6);
+  const caraSuelo = new THREE.Mesh(new THREE.PlaneGeometry(0.62, 0.78), matCara(texPava)); caraSuelo.rotation.x = -Math.PI / 2; caraSuelo.position.set(F.x, 0.009, F.z); cocina.add(caraSuelo);
+  const corte = new THREE.Group(); corte.position.set(F.x, 0.012, F.z); cocina.add(corte);
+  for (const [w, d, x, z] of [[0.95, 0.025, 0, -0.5], [0.95, 0.025, 0, 0.5], [0.025, 1.0, -0.47, 0], [0.025, 1.0, 0.47, 0]]) { const m = new THREE.Mesh(new THREE.BoxGeometry(w, 0.01, d), new THREE.MeshBasicMaterial({ color: '#1a1612' })); m.position.set(x, 0, z); corte.add(m); }
+  const extras = [];
+  const ponCara = (tex, x, y, z, rx, ry, s) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.62 * s, 0.78 * s), matCara(tex)); m.position.set(x, y, z); m.rotation.set(rx, ry, 0); cocina.add(m); extras.push(m); return m; };
+  ponCara(caraTex(31), 0.9, 0.009, 0.5, -Math.PI / 2, 0, 0.7); ponCara(caraTex(41, { calvo: true }), -1.9, 0.009, 0.3, -Math.PI / 2, 0.6, 0.5);
+  ponCara(caraTex(53), 0.4, 0.009, -1.7, -Math.PI / 2, -0.4, 0.45); ponCara(caraTex(61, { grande: true }), -1.2, 1.3, -2.97, 0, 0, 1.6);
+  ponCara(caraTex(71), 0.5, 2.3, -2.97, 0, 0, 0.9); ponCara(caraTex(83), -3.47, 1.6, -1.2, 0, Math.PI / 2, 1.1); ponCara(caraTex(97, { calvo: true }), 2.6, 1.0, -2.97, 0, 0, 0.8);
+  const pelao = ponCara(texPelao, 1.2, 0.009, -0.3, -Math.PI / 2, 0.25, 1.0);
+  // hoyo con huesos
+  const hoyo = new THREE.Group(); hoyo.position.set(F.x, 0.01, F.z); cocina.add(hoyo);
+  { const g = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 1.2), new THREE.MeshBasicMaterial({ transparent: true, map: lienzo(256, 220, (c, w, h) => { const gr = c.createRadialGradient(w / 2, h / 2, 5, w / 2, h / 2, w * 0.5);
+      gr.addColorStop(0, '#050302'); gr.addColorStop(0.6, '#1e140c'); gr.addColorStop(0.85, '#3a2a1a'); gr.addColorStop(1, 'rgba(58,42,26,0)'); c.fillStyle = gr; c.fillRect(0, 0, w, h); }) }));
+    g.rotation.x = -Math.PI / 2; hoyo.add(g);
+    for (let i = 0; i < 9; i++) { const a = i / 9 * 6.28; const m = new THREE.Mesh(new THREE.SphereGeometry(0.11 + rnd() * 0.05, 14, 10), fis({ color: '#6a5440', roughness: 1 })); m.scale.y = 0.4; m.position.set(Math.cos(a) * 0.78, 0.03, Math.sin(a) * 0.62); hoyo.add(m); }
+    const matH = fis({ color: '#b0a68c', roughness: 0.8 });
+    for (const [x, z, ry, l] of [[-0.2, 0.05, 0.4, 0.34], [0.15, -0.1, -0.9, 0.28], [0.05, 0.2, 1.6, 0.22], [-0.3, -0.2, 2.2, 0.18], [0.3, 0.15, 0.2, 0.3]]) {
+      const b = new THREE.Mesh(new THREE.CapsuleGeometry(0.022, l, 6, 10), matH); b.rotation.set(Math.PI / 2, 0, ry); b.position.set(x, 0.02, z); hoyo.add(b);
+      for (const e of [-1, 1]) { const n = new THREE.Mesh(new THREE.SphereGeometry(0.035, 10, 8), matH); n.position.set(x + Math.sin(ry) * e * l / 2, 0.02, z + Math.cos(ry) * e * l / 2); hoyo.add(n); } }
+    const pala = new THREE.Group(); pala.position.set(0.7, 0, 0.5); pala.rotation.set(0, 0.6, -1.2); hoyo.add(pala);
+    const mg = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 1.1), matMadera); mg.position.y = 0.55; pala.add(mg);
+    const hj = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.28, 0.02), fis({ color: '#6a6a6a', metalness: 0.7, roughness: 0.5 })); hj.position.y = -0.05; pala.add(hj); }
+  // pico en la mano de Miguel
+  const pico = new THREE.Group(); pico.position.set(0, -0.34, 0); miguel.brazos[1].add(pico);
+  { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.022, 0.8), matMadera); m.rotation.x = Math.PI / 2; m.position.z = 0.3; pico.add(m);
+    const c = new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.5, 0.05), fis({ color: '#5a5a60', metalness: 0.8, roughness: 0.4 })); c.position.z = 0.68; pico.add(c); }
+  pico.visible = false;
+  const polvo = []; for (let i = 0; i < 30; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.03 + rnd() * 0.04, 8, 6), new THREE.MeshBasicMaterial({ color: '#b8b0a0', transparent: true, opacity: 0.6 })); m.userData = { a: rnd() * 6.28, v: 0.5 + rnd(), f: rnd() }; m.visible = false; cocina.add(m); polvo.push(m); }
+
+  // ---- exterior encalado + autobús ----
+  const cal = lienzo(512, 512, (c, w, h) => { c.fillStyle = '#e6e2d6'; c.fillRect(0, 0, w, h); for (let i = 0; i < 5000; i++) { c.fillStyle = `rgba(120,110,90,${rnd() * 0.08})`; c.fillRect(rnd() * w, rnd() * h, 3, 3); }
+    c.fillStyle = '#6a5a4a'; c.fillRect(0, h - 40, w, 40); });
+  ext.traverse(o => { if (o.geometry && o.geometry.type === 'BoxGeometry' && o.geometry.parameters.width === 6.2 && o.geometry.parameters.height === 5.2) o.material = fis({ map: cal, roughness: 0.9 }); });
+  { const n5 = new THREE.Mesh(new THREE.PlaneGeometry(0.5, 0.2), new THREE.MeshBasicMaterial({ map: lienzo(128, 48, (c) => { c.fillStyle = '#d8c89a'; c.fillRect(0, 0, 128, 48); c.fillStyle = '#222'; c.font = 'bold 36px serif'; c.textAlign = 'center'; c.fillText('5', 64, 38); }) })); n5.position.set(-1.6, 2.3, 0.115); ext.add(n5); }
+  matPared.map = cal; matPared.color.set('#d8d4c8'); matPared.needsUpdate = true;
+  const bus = new THREE.Group(); bus.position.set(-7.5, 0, 6.2); ext.add(bus);
+  { const c = new THREE.Mesh(new THREE.BoxGeometry(5.5, 2.2, 2.0), fis({ color: '#d8d0b8', roughness: 0.4, clearcoat: 0.8 })); c.position.y = 1.5; bus.add(c);
+    const f = new THREE.Mesh(new THREE.BoxGeometry(5.52, 0.35, 2.02), fis({ color: '#2a5a9a', roughness: 0.4 })); f.position.y = 1.0; bus.add(f);
+    for (let i = 0; i < 6; i++) { const v = new THREE.Mesh(new THREE.PlaneGeometry(0.7, 0.6), new THREE.MeshBasicMaterial({ color: '#ffc070' })); v.position.set(-2.2 + i * 0.85, 1.95, 1.01); bus.add(v); }
+    for (const x of [-1.8, 1.8]) for (const z of [-1, 1]) { const r = new THREE.Mesh(new THREE.CylinderGeometry(0.4, 0.4, 0.25, 20), fis({ color: '#111' })); r.rotation.x = Math.PI / 2; r.position.set(x, 0.4, z); bus.add(r); } }
+  // despacho (análisis / informes)
+  const despacho = new THREE.Group(); despacho.position.set(0, 0, -40); scene.add(despacho);
+  { const p = new THREE.Mesh(new THREE.PlaneGeometry(12, 12), fis({ color: '#3a3a3e', roughness: 0.9 })); p.rotation.x = -Math.PI / 2; despacho.add(p);
+    const pa = new THREE.Mesh(new THREE.PlaneGeometry(12, 5), fis({ color: '#6a7a6a', roughness: 0.9 })); pa.position.set(0, 2.5, -2); despacho.add(pa);
+    const esc = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.06, 0.8), matMadera); esc.position.set(0, 0.75, 0); despacho.add(esc);
+    for (let i = 0; i < 4; i++) { const fr = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.18, 16), fis({ color: '#ffffff', transmission: 0.8, roughness: 0.1, thickness: 0.02 })); fr.position.set(-0.6 + i * 0.13, 0.87, -0.2); despacho.add(fr);
+      const tr = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.04, 0.06), fis({ color: '#5a4a3a' })); tr.position.set(-0.6 + i * 0.13, 0.8, -0.2); despacho.add(tr); }
+    const mic = new THREE.Group(); mic.position.set(0.45, 0.78, -0.1); despacho.add(mic);
+    { const b = new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.04, 0.25), fis({ color: '#e8e8e8' })); mic.add(b); const a = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.35), fis({ color: '#e8e8e8' })); a.position.set(0, 0.18, -0.08); mic.add(a);
+      const t = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.025, 0.16), fis({ color: '#222' })); t.position.set(0, 0.3, 0.02); t.rotation.x = 0.4; mic.add(t); }
+    const hoja = new THREE.Mesh(new THREE.PlaneGeometry(0.22, 0.3), fis({ color: '#f4f1e8' })); hoja.rotation.x = -Math.PI / 2; hoja.position.set(0.05, 0.785, 0.15); despacho.add(hoja);
+    const lamp = new THREE.PointLight('#ffd8a0', 4, 5, 2); lamp.position.set(0.5, 1.6, 0.4); despacho.add(lamp); }
+
+  // ---------- línea de tiempo ----------
+  const D = DATOS;
+  const habla = (spk, t) => { for (const sg of D.segs) { if (sg.spk !== spk || t < sg.t0 || t > sg.t0 + sg.dur) continue;
+      for (const [a, b] of sg.words) if (t >= sg.t0 + a && t <= sg.t0 + b) { const k = (t - sg.t0 - a) / Math.max(0.08, b - a) * Math.max(1, Math.round((b - a) / 0.16));
+        return 0.18 + 0.62 * Math.abs(Math.sin(k * Math.PI)); } } return 0; };
+  const parp = (t, fase) => { const x = (t + fase) % 3.3; return x < 0.13 ? Math.sin(x / 0.13 * Math.PI) : 0; };
+  const k3 = Math.min(W, H) / 720;
+  const subHTML = (txt, key) => `<div style="position:absolute;left:5%;right:5%;top:${vert ? 66 : 74}%;text-align:center;font-family:Osw;font-weight:700;` +
+    `font-size:${k3 * 64}px;line-height:1.06;color:#fff;text-transform:uppercase;-webkit-text-stroke:${k3 * 3}px #000;paint-order:stroke fill;` +
+    `text-shadow:0 6px 18px rgba(0,0,0,.9)">${key ? txt.replace(key, `<span style="color:#ffd21a">${key}</span>`) : txt}</div>`;
+  const horaHTML = (h) => h ? `<div style="position:absolute;top:${vert ? 8.5 : 6}%;left:0;right:0;text-align:center;font-family:monospace;font-weight:700;` +
+    `font-size:${k3 * 60}px;color:#ff2b2b;text-shadow:0 0 18px #ff0000,0 0 4px #ff6060;letter-spacing:4px">${h}</div>` : '';
+  const cabHTML = (a, b) => `<div style="position:absolute;top:${vert ? 15.5 : 13}%;left:0;right:0;text-align:center;font-family:Osw;text-transform:uppercase;text-shadow:0 3px 12px #000">` +
+    `<div style="color:#fff;font-size:${k3 * 24}px;letter-spacing:2px">${b}</div><div style="color:#f28c28;font-weight:700;font-size:${k3 * 50}px;line-height:1.05">${a}</div></div>`;
+  const docHTML = (cab, txt, firma = '') => `<div style="position:absolute;left:12%;right:12%;top:27%;background:#f4f1e8;padding:${k3 * 26}px;transform:rotate(-2deg);box-shadow:0 25px 50px rgba(0,0,0,.6);` +
+    `font-family:Maq;font-size:${k3 * 28}px;color:#1a1a2a;line-height:1.3"><div style="font-size:${k3 * 20}px;color:#7a1a1a;margin-bottom:8px">${cab}</div>${txt}${firma ? `<div style="margin-top:14px;font-family:Mar;font-size:${k3 * 30}px;color:#1a2a6a">${firma}</div>` : ''}</div>`;
+  const periodico = () => `<div style="position:absolute;left:10%;right:10%;top:26%;background:#ebe4d0;padding:${k3 * 22}px;transform:rotate(2deg);box-shadow:0 25px 50px rgba(0,0,0,.6);font-family:serif;color:#1a1a1a">` +
+    `<div style="font-size:${k3 * 18}px;border-bottom:3px double #1a1a1a;padding-bottom:6px;letter-spacing:3px;text-align:center">PRENSA · JAÉN · 1971</div>` +
+    `<div style="font-weight:900;font-size:${k3 * 54}px;line-height:1.0;margin:10px 0;text-align:center">LA CASA<br>DE LAS CARAS</div>` +
+    `<div style="font-size:${k3 * 20}px;text-align:center">Bélmez de la Moraleda: rostros en el suelo de una cocina</div>` +
+    `<div style="margin:12px auto 0;width:60%;height:${k3 * 120}px;background:#6a6258;filter:grayscale(1)"></div></div>`;
+  const golpe = (txt) => `<div style="position:absolute;left:0;right:0;top:34%;text-align:center;font-family:Osw;font-weight:700;font-size:${k3 * 100}px;color:#fff;letter-spacing:6px;-webkit-text-stroke:${k3 * 4}px #000;paint-order:stroke fill;text-shadow:0 0 30px #f00">${txt}</div>`;
+  const mostrar = (...ps) => todos.forEach(p => { p.g.visible = ps.includes(p); });
+  const pon = (p, x, y, z, ry = 0) => { p.g.position.set(x, y, z); p.g.rotation.set(0, ry, 0); };
+  const caraCam = (p, dist, dx = 0.4, fov = 30, dy = 0.1, ly = -0.1) => { const h = p.cab.getWorldPosition(new THREE.Vector3()); const dir = new THREE.Vector3(Math.sin(p.g.rotation.y), 0, Math.cos(p.g.rotation.y));
+    const lado = new THREE.Vector3(dir.z, 0, -dir.x); cam.fov = vert ? fov : fov * 0.8;
+    cam.position.copy(h).addScaledVector(dir, dist).addScaledVector(lado, dx).add(new THREE.Vector3(0, dy, 0)); cam.lookAt(h.x, h.y + ly, h.z);
+    llave.position.copy(h).addScaledVector(dir, 1.0).add(new THREE.Vector3(0.3, 0.5, 0)); llave.intensity = 2.6; };
+  const expre = (p, t, f, { miedo = 0.6, mirar = [0, 0], spk = null, fase = 0 } = {}) => { p.parpado(parp(t, fase)); p.miedo(miedo + Math.sin(t * 6) * 0.03); p.mirar(...mirar); p.abrir(spk ? habla(spk, t) : 0.02, 0.95);
+    p.cab.rotation.set(Math.sin(t * 1.1 + fase) * 0.03, Math.sin(t * 0.7 + fase) * 0.05, Math.sin(t * 0.9) * 0.02); };
+  const modo = (s) => { dorm.visible = false; sala.visible = false; cocina.visible = s === 'cocina'; };
+  const E = ext.position;
+  const brazosAbajo = (p) => p.brazos.forEach((b, j) => b.rotation.set(0, 0, (j ? 1 : -1) * 0.25));
+  const camSuelo = (x, z, alto, fov, ti) => { cam.fov = vert ? fov : fov * 0.8; cam.position.set(x + Math.sin(ti * 0.3) * 0.04, alto - ti * 0.02, z + 0.32); cam.lookAt(x, 0, z - 0.02); };
+
+  return t0 => { const t = t0 + OFF;
+    let sh = D.shots[0]; for (const s of D.shots) if (t >= s.t) sh = s;
+    const ti = t - sh.t_ini, dur = sh.dur_tot, k = Math.min(1, ti / dur);
+    let sub = null; for (const s of D.subs) if (t >= s.t0 && t < s.t1) sub = s;
+    let extra = ''; llave.intensity = 0; rojo.intensity = 0; linterna.intensity = 0; linterna2.intensity = 0; calida.intensity = 0;
+    ext.userData.auto.visible = false; ext.userData.luzSirena.intensity = 0; luzPasillo.intensity = 3;
+    // estado de la cocina según la etapa de la historia
+    const et = sh.et || 0;   // 0 suelo limpio · 1 primera cara · 2 cemento nuevo/La Pava · 3 recortada · 4 hoyo · 5 muchas caras
+    caraSuelo.visible = et >= 1 && et !== 3 && et !== 4; caraSuelo.material.map = et === 1 ? texPrimera : texPava; caraSuelo.material.opacity = 1;
+    parche.visible = et >= 2; corte.visible = et === 3; hoyo.visible = et === 4; extras.forEach(m => { m.visible = et >= 5; m.material.opacity = 1; });
+    pelao.visible = et >= 6; grab.visible = false; pico.visible = false; polvo.forEach(m => m.visible = false);
+    hojaP.rotation.y = 0; sellos.forEach(s => s.visible = true); lacre.visible = true; bus.visible = false;
+    todos.forEach(p => { brazosAbajo(p); p.g.rotation.x = 0; });
+    const linternas = (a, b, tx, ty, tz) => { linterna.intensity = 22; linterna.position.copy(a.g.position).add(new THREE.Vector3(0, -0.4, 0.2)); linterna.target.position.set(tx + Math.sin(t) * 0.3, ty, tz);
+      if (b) { linterna2.intensity = 18; linterna2.position.copy(b.g.position).add(new THREE.Vector3(0, -0.4, 0.2)); linterna2.target.position.set(tx - Math.sin(t * 0.8) * 0.3, ty, tz + 0.2); } };
+    switch (sh.n) {
+      case 'gancho': { modo('cocina'); mostrar(maria); pon(maria, F.x - 0.1, 1.62, F.z - 1.15 + Math.max(0, 0.5 - ti) * 0.6, 0);
+        expre(maria, t, 0, { miedo: 0.4 + k * 0.6, mirar: [0, -0.7] }); maria.cab.rotation.x = 0.35; if (ti > 2.5) maria.abrir(0.35);
+        caraSuelo.material.opacity = Math.min(1, ti / 3.5); calida.intensity = 1.2;
+        cam.fov = vert ? 50 : 40; cam.position.set(F.x + 1.2, 1.95 - k * 0.2, F.z + 2.7 - k * 0.3); cam.lookAt(F.x - 0.1, 0.8, F.z - 0.6); break; }
+      case 'cara': { modo('cocina'); mostrar(); calida.intensity = 1.0; if (sh.fade) caraSuelo.material.opacity = Math.min(1, ti / 3);
+        const tg = sh.pelao ? pelao.position : F; camSuelo(tg.x, tg.z, 1.25 - k * 0.25, sh.pelao ? 40 : 44, ti); llave.intensity = 1.2; llave.position.set(tg.x + 0.3, 0.9, tg.z + 0.4);
+        if (sh.ojos) { rojo.intensity = 0.8 + Math.sin(t * 3) * 0.3; rojo.position.set(tg.x, 0.4, tg.z); } break; }
+      case 'pueblo': case 'final': { modo('x'); mostrar(); if (sh.n === 'final') { cam.fov = vert ? 52 : 40; cam.position.set(E.x + 2.5 - k * 1.2, 1.7 + k * 0.8, 10.5 + k * 2); cam.lookAt(E.x - 1.2, 2.6, -1); }
+        else { cam.fov = vert ? 50 : 40; cam.position.set(E.x + 3.2 - k * 1.6, 1.4 + k * 0.5, 10 - k * 2.5); cam.lookAt(E.x - 1.0, 2.4, -1); } break; }
+      case 'puerta5': { modo('x'); mostrar(); cam.fov = vert ? 34 : 28; cam.position.set(E.x - 1.2, 1.7, 3.2 - k * 0.5); cam.lookAt(E.x - 1.6, 1.5, 0); break; }
+      case 'fogon': { modo('cocina'); mostrar(maria); pon(maria, -2.4, 1.62, -1.85, Math.PI - 0.2); expre(maria, t, 0, { miedo: 0.1, mirar: [0, -0.3] });
+        maria.brazos.forEach(b => b.rotation.x = -0.9); calida.intensity = 1.4; if (ti > dur * 0.6) { maria.g.rotation.y = Math.PI * 0.75 + 0.6; maria.cab.rotation.x = 0.35; maria.miedo(0.7); }
+        cam.fov = vert ? 46 : 36; cam.position.set(-0.4, 1.6, 0.9 - k * 0.3); cam.lookAt(-2.3, 1.0, -2.0); break; }
+      case 'agacha': case 'trapo': { modo('cocina'); mostrar(maria); pon(maria, F.x, 1.05, F.z - 0.62, 0); maria.g.rotation.x = 0.35;
+        expre(maria, t, 0, { miedo: 0.9, mirar: [0, -0.8] }); maria.cab.rotation.x = 0.45; maria.abrir(0.3); calida.intensity = 1.0;
+        if (sh.n === 'trapo') { maria.brazos[1].rotation.set(-1.25, 0, 0.3 + Math.sin(t * 9) * 0.25); }
+        cam.fov = vert ? 50 : 40; cam.position.set(F.x + 0.55, 1.35, F.z + 1.5 - k * 0.2); cam.lookAt(F.x, 0.55, F.z - 0.45); break; }
+      case 'maria_habla': case 'maria2': case 'maria3': { modo('cocina'); mostrar(maria); pon(maria, F.x - 0.2, 1.62, F.z - 1.1, 0.5);
+        const sp = sh.n === 'maria_habla'; expre(maria, t, 0, { miedo: sh.n === 'maria3' ? 0.5 : 1, mirar: sp ? [0.5, 0] : [0.2, -0.3], spk: sp ? 'M' : null });
+        if (sh.n === 'maria3') { maria.parpado(0.35 + parp(t, 0) * 0.6); } calida.intensity = 0.8; if (sh.n === 'maria2') { rojo.intensity = 0.6; rojo.position.set(F.x + 0.6, 1.0, F.z); }
+        caraCam(maria, 2.2, 0.35, 30); break; }
+      case 'miguel_habla': { modo('cocina'); mostrar(miguel); pon(miguel, F.x + 0.9, 1.62, F.z - 0.7, -0.9); expre(miguel, t, 0, { miedo: 0.9, mirar: [-0.2, -0.4], spk: 'H' }); calida.intensity = 0.8; caraCam(miguel, 2.2, 0.35, 30); break; }
+      case 'pico': { modo('cocina'); mostrar(miguel, maria); pon(miguel, F.x + 0.35, 1.62, F.z + 0.1, -1.6); pon(maria, F.x - 1.1, 1.62, F.z - 1.2, 0.7);
+        expre(miguel, t, 0, { miedo: 0.2, mirar: [0, -0.5] }); miguel.enojo(0.5); expre(maria, t, 0, { miedo: 1, mirar: [0.3, -0.4], fase: 1 }); maria.brazos.forEach(b => b.rotation.x = -0.8);
+        pico.visible = true; const ciclo = (ti % 1.3) / 1.3, sube = ciclo < 0.6 ? ciclo / 0.6 : 1 - (ciclo - 0.6) / 0.4;
+        miguel.brazos[1].rotation.set(-0.6 - sube * 2.2, 0, 0); miguel.brazos[0].rotation.set(-0.6 - sube * 2.0, 0, 0.3);
+        if (ciclo > 0.95 || ciclo < 0.12) { extra = golpe('¡CRAC!'); cam.position.x += 0; }
+        polvo.forEach(m => { m.visible = true; const f = (m.userData.f + ti * 0.6) % 1; m.position.set(F.x + Math.cos(m.userData.a) * f * 0.6, f * 0.5 * m.userData.v, F.z + Math.sin(m.userData.a) * f * 0.6); m.material.opacity = 0.6 * (1 - f); });
+        calida.intensity = 1.2; cam.fov = vert ? 54 : 42; cam.position.set(F.x - 0.2 + Math.sin(t * 60) * 0.01 * (ti % 1.3 > 1.2), 1.9, F.z + 3.6 - k * 0.3); cam.lookAt(F.x - 0.25, 0.9, F.z - 0.4); break; }
+      case 'cemento': { modo('cocina'); mostrar(); caraSuelo.material.opacity = Math.max(0, Math.min(1, (ti - 1.0) / Math.max(2, dur - 1.5)));
+        camSuelo(F.x, F.z, 1.35 - k * 0.3, 46, ti); calida.intensity = 0.7; llave.intensity = 1.0; llave.position.set(F.x + 0.3, 0.9, F.z + 0.4); break; }
+      case 'noche': { modo('cocina'); mostrar(maria); pon(maria, 2.2, 1.62, 0.6, -2.2); expre(maria, t, 0, { miedo: 1, mirar: [-0.5, -0.4] }); maria.brazos.forEach(b => b.rotation.x = -0.7);
+        rojo.intensity = 0.5; rojo.position.set(F.x, 0.4, F.z); cam.fov = vert ? 48 : 38; cam.position.set(F.x - 0.6, 1.9, F.z - 1.6 + k * 0.3); cam.lookAt(1.0, 0.8, 0.2); break; }
+      case 'prensa': { modo('cocina'); mostrar(); camSuelo(F.x, F.z, 1.4, 46, ti); if (ti > 0.4) extra = periodico(); break; }
+      case 'cola': { modo('x'); mostrar(...gente); bus.visible = true; gente.forEach((p, i) => { pon(p, E.x - 1.6 + 0.15 * Math.sin(i), p === v4 ? 1.22 : 1.62, 1.4 + i * 0.85, Math.PI + 0.2 * Math.sin(i * 3));
+          expre(p, t, 0, { miedo: 0.3, mirar: [0, 0.1], fase: i }); p.g.position.y += Math.abs(Math.sin(t * 2 + i)) * 0.015; });
+        cam.fov = vert ? 50 : 40; cam.position.set(E.x + 3.0 - k * 1.0, 2.2, 8.4); cam.lookAt(E.x - 1.6, 1.3, 2.0); break; }
+      case 'visitas': { modo('cocina'); const g4 = [v1, v2, v3, vecina, perio]; mostrar(...g4);
+        const pos = [[-1.5, -1.3, 0.8], [0.3, -1.4, -0.6], [-1.4, 0.2, 2.4], [0.35, 0.1, -2.4], [-0.6, 0.55, Math.PI]];
+        g4.forEach((p, i) => { pon(p, F.x + pos[i][0] + 0.6, 1.62, F.z + pos[i][1] + 0.6, pos[i][2]); expre(p, t, 0, { miedo: 0.7, mirar: [0, -0.7], fase: i }); p.cab.rotation.x = 0.35; });
+        calida.intensity = 1.6; cam.fov = vert ? 50 : 40; cam.position.set(F.x + 1.6, 2.6, F.z + 2.6 - k * 0.3); cam.lookAt(F.x, 0.6, F.z); break; }
+      case 'perio_habla': { modo('cocina'); mostrar(perio); pon(perio, F.x + 1.0, 1.62, F.z + 0.4, -1.3); expre(perio, t, 0, { miedo: 0.3, mirar: [-0.3, 0], spk: 'P' }); perio.brazos[1].rotation.x = -1.2; calida.intensity = 1.2; caraCam(perio, 2.2, 0.35, 30); break; }
+      case 'vecina_habla': { modo('cocina'); mostrar(vecina); pon(vecina, F.x - 0.8, 1.62, F.z + 0.5, 1.0); expre(vecina, t, 0, { miedo: 1, mirar: [0.4, -0.1], spk: 'V' }); calida.intensity = 1.2; caraCam(vecina, 2.2, 0.35, 30); break; }
+      case 'alcalde': { modo('cocina'); mostrar(alcalde, miguel); pon(alcalde, F.x + 0.38, 1.62, F.z - 0.85, -0.35); pon(miguel, F.x - 0.45, 1.62, F.z - 1.05, 0.3);
+        expre(alcalde, t, 0, { miedo: 0.2, mirar: [0, -0.6] }); alcalde.enojo(0.4); alcalde.brazos[1].rotation.set(-1.3, 0, 0.2); alcalde.abrir(habla('N', t) * 0.6);
+        expre(miguel, t, 0, { miedo: 0.6, mirar: [0, -0.6], fase: 1 }); miguel.cab.rotation.x = 0.3; calida.intensity = 1.4;
+        cam.fov = vert ? 54 : 42; cam.position.set(F.x + 0.1, 1.9, F.z + 2.6 - k * 0.3); cam.lookAt(F.x, 0.85, F.z - 0.4); break; }
+      case 'hoyo': { modo('cocina'); mostrar(miguel, alcalde); pon(miguel, F.x + 0.42, 1.62, F.z - 1.0, -0.3); pon(alcalde, F.x - 0.45, 1.62, F.z - 1.15, 0.3);
+        [miguel, alcalde].forEach((p, i) => { expre(p, t, 0, { miedo: 1, mirar: [0, -0.8], fase: i }); p.cab.rotation.x = 0.4; p.brazos[1].rotation.set(-1.1, 0, 0); p.abrir(0.35); });
+        linternas(miguel, alcalde, F.x, 0, F.z); cam.fov = vert ? 56 : 44; cam.position.set(F.x + 0.2, 2.2 - k * 0.2, F.z + 2.9); cam.lookAt(F.x, 0.75, F.z - 0.5); break; }
+      case 'paredes': { modo('cocina'); mostrar(); extras.forEach((m, i) => m.material.opacity = Math.min(1, Math.max(0, ti * 1.2 - i * 0.35)));
+        calida.intensity = 2.2; rojo.intensity = 2.5; rojo.position.set(-1.0, 1.6, -2.0); llave.intensity = 2; llave.position.set(-2.4, 1.6, -0.8);
+        cam.fov = vert ? 54 : 42; cam.position.set(1.8 - k * 0.6, 1.6, 2.6); cam.lookAt(-1.4, 1.0, -1.6); break; }
+      case 'investigan': { modo('cocina'); mostrar(argu, bender); pon(argu, F.x + 0.4, 1.62, F.z - 0.85, -0.3); pon(bender, F.x - 0.45, 1.62, F.z - 1.05, 0.3);
+        [argu, bender].forEach((p, i) => { expre(p, t, 0, { miedo: 0.4, mirar: [0, -0.6], fase: i }); p.cab.rotation.x = 0.3; }); argu.brazos[1].rotation.set(-1.0, 0, 0.2);
+        calida.intensity = 1.4; cam.fov = vert ? 54 : 42; cam.position.set(F.x + 0.1, 1.9, F.z + 2.6 - k * 0.3); cam.lookAt(F.x, 0.85, F.z - 0.4); break; }
+      case 'grabadora': { modo('cocina'); mostrar(); grab.visible = true; bobinas.forEach((b, i) => b.rotation.y = -t * 2.2 * (i ? 1.2 : 1));
+        rojo.intensity = 0.5; rojo.position.set(1.9, 1.0, -0.6); cam.fov = vert ? 40 : 30; cam.position.set(1.0, 1.25, 0.3 - k * 0.2); cam.lookAt(1.7, 0.82, -0.85);
+        if (sh.ancho) { cam.fov = vert ? 52 : 40; cam.position.set(2.8, 1.8, 2.4); cam.lookAt(0.2, 0.7, -1.0); } break; }
+      case 'argu_habla': { modo('cocina'); mostrar(argu); pon(argu, 1.0, 1.62, 0.3, -0.5); expre(argu, t, 0, { miedo: 0.7, mirar: [0.3, 0], spk: 'G' }); argu.brazos[1].rotation.x = -1.1;
+        calida.intensity = 0.8; caraCam(argu, 2.2, 0.35, 30); break; }
+      case 'precinto': { modo('cocina'); mostrar(notario); pon(notario, -2.5, 1.62, 1.9, -2.3); expre(notario, t, 0, { miedo: 0.1, mirar: [-0.4, 0] }); notario.enojo(0.2); notario.brazos[1].rotation.x = -1.0;
+        sellos.forEach((s, i) => s.visible = ti > 0.6 + i * 0.5); calida.intensity = 1.2;
+        cam.fov = vert ? 52 : 40; cam.position.set(-0.3, 1.6, 2.8 - k * 0.3); cam.lookAt(-3.0, 1.2, 1.1); if (sh.acta && k > 0.4) extra = docHTML('ACTA NOTARIAL · BÉLMEZ DE LA MORALEDA · 1973', 'Se precinta la cocina de la casa. Nadie podrá entrar durante tres meses.'); break; }
+      case 'sellos': { modo('cocina'); mostrar(notario, alcalde); pon(notario, -2.2, 1.62, 0.2, 0.7); pon(alcalde, -1.4, 1.62, 0.8, 0.3);
+        sellos.forEach(s => s.visible = false); lacre.visible = false; hojaP.rotation.y = -Math.min(1.4, ti * 0.8);
+        [notario, alcalde].forEach((p, i) => { expre(p, t, 0, { miedo: 1, mirar: [0, -0.6], fase: i }); p.cab.rotation.x = 0.3; p.abrir(0.3); });
+        calida.intensity = 1.0; cam.fov = vert ? 56 : 44; cam.position.set(0.6, 1.8, 3.4); cam.lookAt(-2.2, 1.0, 0.5); break; }
+      case 'notaria': { modo('cocina'); mostrar(); sellos.forEach(s => s.visible = true); cam.fov = vert ? 36 : 28; cam.position.set(-2.2, 1.35, 1.0); cam.lookAt(-3.46, 1.25, 0.9);
+        extra = horaHTML(''); break; }
+      case 'informe': case 'lab': { modo('x'); mostrar(sh.n === 'lab' ? bender : alcalde); const P = despacho.position; const p = sh.n === 'lab' ? bender : alcalde;
+        pon(p, P.x, 1.35, P.z - 0.6, 0); expre(p, t, 0, { miedo: 0.3, mirar: [0, -0.4] }); p.brazos.forEach(b => b.rotation.x = -1.0);
+        if (sh.doc && k > 0.3) extra = sh.doc === 1 ? docHTML('INFORME · COMISIÓN DEL MINISTERIO DEL INTERIOR · 1971', '…posible fraude: pigmentación con una sustancia oscura, de tono pardo…')
+          : sh.doc === 2 ? docHTML('ANÁLISIS DE MUESTRAS · BÉLMEZ', 'Muestra A: posibles restos de pintura.<br>Muestra B: no se hallan pigmentos.') : docHTML('LIBRO · 2007', 'Acusa a Diego Pereira, hijo de María, de ser el autor de las caras.');
+        cam.fov = vert ? 46 : 36; cam.position.set(P.x + 0.7, 1.55, P.z + 2.0 - k * 0.3); cam.lookAt(P.x, 1.05, P.z - 0.2); break; }
+    }
+    const hora = sh.hora || '';
+    if (sh.v % 3 === 1) cam.fov *= 0.7; else if (sh.v % 3 === 2) { cam.fov *= 0.85; cam.position.y += 0.18; cam.position.x += 0.25; }
+    const cab = sh.cab ? cabHTML(sh.cab[0], sh.cab[1]) : '';
+    texto(null, null, horaHTML(hora) + cab + extra + (sub ? subHTML(sub.txt, sub.key) : ''));
+    renderer.render(scene, cam);
+  };
+}
