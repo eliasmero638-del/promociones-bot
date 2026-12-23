@@ -22,6 +22,7 @@ carpeta | título | duración
 2026-01-16_T20 | 62 niños vieron bajar ALGO en el recreo… y todos dibujaron lo mismo 😱 | 5:01 | SIN VOZ (falta la voz; proyecto en proyecto/)
 2026-01-15_T17 | La niña entró sola al cementerio… y le preguntó al sepulturero: «¿Por qué no se va?» 😱 | 5:32 | SIN VOZ (falta la voz del servidor; proyecto en proyecto/)
 2026-01-15_T18 | Un soldado CLAVÓ su bayoneta en un fantasma… y lo juzgaron por eso 😱 | 4:59 | SIN VOZ (falta la voz del servidor; proyecto/ listo)
+2026-01-17_T24 | Le preguntó al taxista: «¿Ya estoy muerta?»… y el asiento quedó VACÍO 😱 | 5:04 | SIN VOZ (falta la voz; proyecto en proyecto/)
 2026-01-17_T16 | Apagaban las máquinas… y se ENCENDÍAN SOLAS sin nadie en la sala 😱 | 5:07 | sin voz (falta la voz del servidor; proyecto/ listo)
 2026-01-17_T14 | Las lámparas de esta oficina se movían SOLAS… y la policía lo vio 😱 | 5:16 | SIN VOZ (falta la voz; proyecto en proyecto/)
 2026-01-16_T12 | Colgó MILES de muñecas en su isla… para que una niña lo dejara en paz 😱 | 4:59 | SIN VOZ (falta la voz; proyecto en proyecto/)

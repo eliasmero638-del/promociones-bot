@@ -1,0 +1,27 @@
+{
+ "fecha": "2026-01-17",
+ "eid": "T24",
+ "tipo": "terror",
+ "estilo": "animado",
+ "titulo": "Le preguntó al taxista: «¿Ya estoy muerta?»… y el asiento quedó VACÍO 😱",
+ "titulos_opciones": [
+  "Le preguntó al taxista: «¿Ya estoy muerta?»… y el asiento quedó VACÍO 😱",
+  "Más de 100 taxistas japoneses entrevistados… y 7 contaron lo MISMO 😱",
+  "Subió al taxi con abrigo en pleno verano… y pidió ir a un barrio que YA NO EXISTÍA",
+  "El taxímetro seguía corriendo… pero en el asiento de atrás no había NADIE",
+  "Los pasajeros fantasma de Ishinomaki: lo que una universidad japonesa documentó",
+  "«A Hiyoriyama», dijo el muchacho… y al llegar el taxi estaba vacío 😱",
+  "Después del tsunami de Japón, los taxistas empezaron a guardar un SECRETO"
+ ],
+ "texto": "Una mujer subió a un taxi en Japón y le preguntó al chofer: «¿Ya estoy muerta?»… y el asiento quedó vacío 😱 Lo que contaron 7 taxistas de Ishinomaki después del tsunami de 2011. ¿Tú te habrías dado vuelta? Cuéntanos 👇 #historiasdeterror #terrorreal #historiasreales #miedo #ridmer",
+ "tema": "Los pasajeros fantasma de Ishinomaki (Miyagi, Japón): tras el tsunami del 11-mar-2011, la estudiante de sociología Yuka Kudo (Universidad Tohoku Gakuin) entrevistó a más de 100 taxistas; 7 contaron haber llevado pasajeros que desaparecían (Asahi Shimbun, enero 2016). Explicación escéptica: psiquiatra Keizo Hara, alucinaciones del duelo, leyenda del autoestopista fantasma.",
+ "fuentes": [
+  "https://www.foxnews.com/science/taxi-drivers-in-japan-report-ghost-passengers-in-tsunami-ravaged-area",
+  "https://www.ibtimes.co.uk/japan-taxi-drivers-pick-ghost-passengers-tsunami-hit-towns-1539387",
+  "https://www.thedrive.com/news/2053/after-japans-tsunami-taxi-drivers-carry-ghosts-trying-to-get-home",
+  "https://theghostinmymachine.com/2016/02/08/are-taxi-drivers-in-japan-really-picking-up-the-ghosts-of-the-2011-tsunami-a-look-at-the-legend-of-the-vanishing-hitchhiker/"
+ ],
+ "duracion": 304.4,
+ "sin_voz": true,
+ "nota": "Sin voz: la voz del servidor no llegó en 45 min (ElevenLabs con menos de 5000 créditos). Proyecto completo en proyecto/ para ponerle voz y re-renderizar. Los papeles en pantalla (periódico y registro) llevan la marca RECREACIÓN."
+}
