@@ -18,6 +18,7 @@ carpeta | título | duración
 2026-01-15_b5 | Su cabaña se QUEMÓ en pleno invierno de Alaska… y escribió SOS en la nieve | 2:55
 
 ## Terror (22-dic)
+2026-01-17_T23 | Tres chicas vieron ALGO agachado junto a un muro… y tenía los ojos ROJOS 😱 | 5:04 | SIN VOZ (falta la voz; proyecto en proyecto/)
 2026-01-17_T22 | Una CARA apareció en el suelo de su cocina… y volvía cada vez que la borraban 😱 | 5:08 | SIN VOZ (falta la voz; proyecto en proyecto/)
 2026-01-16_T20 | 62 niños vieron bajar ALGO en el recreo… y todos dibujaron lo mismo 😱 | 5:01 | SIN VOZ (falta la voz; proyecto en proyecto/)
 2026-01-15_T17 | La niña entró sola al cementerio… y le preguntó al sepulturero: «¿Por qué no se va?» 😱 | 5:32 | SIN VOZ (falta la voz del servidor; proyecto en proyecto/)
