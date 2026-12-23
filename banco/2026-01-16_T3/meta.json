@@ -2,7 +2,7 @@
  "fecha": "2026-01-16",
  "eid": "T3",
  "tipo": "terror",
- "titulo": "[BORRADOR SIN VOZ] Una POLICÍA vio moverse sola una silla… y lo firmó 😱",
+ "titulo": "Una POLICÍA vio moverse sola una silla… y lo firmó 😱",
  "titulos_opciones": [
   "Una POLICÍA vio moverse sola una silla… y lo firmó 😱",
   "La casa de Londres donde los muebles se movían solos (caso real)",
@@ -19,7 +19,16 @@
   "https://en.wikipedia.org/wiki/Enfield_poltergeist",
   "https://www.teletica.com/bbc-news-mundo/el-inquietante-caso-del-fantasma-de-enfield-fenomeno-paranormal-mejor-documentado-en-reino-unido_197582"
  ],
- "duracion": 244,
- "borrador_sin_voz": true,
- "nota": "BORRADOR SIN VOZ: el servidor no entregó la voz (info.json y voz.flac de T3/T4 fallaron al bajar). Escenas 3D finales + subtítulos del guion + música propia. Con la voz se arma igual con tools/editar.py (escenas en escenas/: copiar casas.js y tN.js a app/tres_d)."
+ "duracion": 274,
+ "version": 2,
+ "estilo": "animado (caricatura 3D)",
+ "voces": {
+  "narrador": "Lautaro - Strong Host",
+  "Janet": "Betty",
+  "Peggy": "Guadalupe",
+  "agente Heeps": "Luisa",
+  "compañero / Grosse": "Berni",
+  "Bill": "Abuelo Ramon"
+ },
+ "nota_voces": "Voces de ElevenLabs (cuenta gratis: confirmar licencia antes de monetizar)"
 }
