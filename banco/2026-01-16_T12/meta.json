@@ -22,7 +22,15 @@
   "https://guinnessworldrecords.com/news/2022/10/the-haunting-story-of-the-man-who-built-the-island-of-dolls-723402",
   "https://www.atlasobscura.com/places/la-isla-de-las-munecas"
  ],
- "duracion": 299,
- "sin_voz": true,
- "nota": "Sin voz: la voz del servidor no llegó en 45 min. Proyecto completo en proyecto/ (segs.json con tiempos estimados; música 'tension', golpes en golpes.txt) para generar la voz y volver a armar/renderizar."
+ "duracion": 277,
+ "nota": "Sin voz: la voz del servidor no llegó en 45 min. Proyecto completo en proyecto/ (segs.json con tiempos estimados; música 'tension', golpes en golpes.txt) para generar la voz y volver a armar/renderizar.",
+ "version": 2,
+ "voces": {
+  "narrador": "Lautaro - Strong Host",
+  "don Julián": "Abuelo Ramon",
+  "sobrino Anastasio": "Eloy",
+  "remero": "Berni",
+  "turista": "Dylan Arony"
+ },
+ "nota_voces": "Voces de ElevenLabs (cuenta gratis: confirmar licencia antes de monetizar)"
 }
