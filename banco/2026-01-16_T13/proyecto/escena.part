@@ -1,0 +1,212 @@
+  // ---------- T13: casa de Alerce, Puerto Montt (2017) ----------
+  const llave = new THREE.PointLight('#bcd0ff', 0, 4, 2); scene.add(llave);
+  const rojo = new THREE.PointLight('#ff2020', 0, 4, 2); scene.add(rojo);
+  const diego = personaje({ adulto: true, piel: '#d9a87e', pelo: '#1a120c', ojos: '#2a1a10', ropa: '#3a5a7a', peinado: 'corto' });
+  const mujer = personaje({ adulto: true, piel: '#d8a47c', pelo: '#1e140e', ojos: '#3a2a1a', ropa: '#8a3a4a', peinado: 'mono' });
+  const juan = personaje({ adulto: true, piel: '#d4a078', pelo: '#9a948c', ojos: '#2a1a10', ropa: '#5a4a3a', peinado: 'corto', bigote: true });
+  const olav = personaje({ adulto: true, piel: '#dcaa82', pelo: '#1a120c', ojos: '#2a1a10', ropa: '#3c5a34', peinado: 'corto', gorra: true, liso: true });
+  const comp = personaje({ adulto: true, piel: '#e0b28c', pelo: '#2a1a10', ojos: '#3a2a1a', ropa: '#3c5a34', peinado: 'corto', gorra: true, liso: true, bigote: true });
+  const alexis = personaje({ adulto: true, piel: '#e2b48e', pelo: '#3a2414', ojos: '#3a2a1a', ropa: '#2a2a30', peinado: 'corto', lentes: true });
+  const arturo = personaje({ adulto: true, piel: '#e6b894', pelo: '#4a3a2e', ojos: '#2a1a10', ropa: '#2e3a52', peinado: 'corto', lentes: true, bigote: true });
+  const cecilia = personaje({ adulto: true, piel: '#e4b48e', pelo: '#3a2416', ojos: '#4a2a14', ropa: '#6a5a8a', peinado: 'largo', liso: true });
+  const vanessa = personaje({ adulto: true, piel: '#eec4a0', pelo: '#6a2a1a', ojos: '#2a4a3a', ropa: '#4a1a4a', peinado: 'largo', liso: true });
+  const vec1 = personaje({ adulto: true, piel: '#d0a07a', pelo: '#2a1a10', ojos: '#2a1a10', ropa: '#7a6a3a', peinado: 'corto', liso: true });
+  const vec2 = personaje({ adulto: true, piel: '#e0b090', pelo: '#3a2a1a', ojos: '#2a1a10', ropa: '#3a6a6a', peinado: 'mono', liso: true });
+  const vec3 = personaje({ adulto: true, piel: '#c8946c', pelo: '#1a1010', ojos: '#2a1a10', ropa: '#6a2a2a', peinado: 'corto', liso: true });
+  const todos = [diego, mujer, juan, olav, comp, alexis, arturo, cecilia, vanessa, vec1, vec2, vec3];
+  todos.forEach(p => { scene.add(p.g); p.g.visible = false; });
+  // gorras verdes de Carabineros
+  [olav, comp].forEach(p => p.cab.traverse(o => { if (o.material && o.material.color && o.material.color.getHexString() === '141a2e') o.material.color.set('#26371f');
+    if (o.material && o.material.map && o.geometry && o.geometry.type === 'CylinderGeometry' && o.geometry.parameters.height < 0.05) { o.material.map = null; o.material.color = new THREE.Color('#d8c060'); o.material.needsUpdate = true; } }));
+  const linterna = new THREE.SpotLight('#fff4d8', 0, 9, 0.3, 0.5, 1.5); linterna.castShadow = true; scene.add(linterna, linterna.target);
+  const linterna2 = new THREE.SpotLight('#fff4d8', 0, 9, 0.3, 0.5, 1.5); scene.add(linterna2, linterna2.target);
+  // patrulla de Carabineros (verde y blanco)
+  { const a = ext.userData.auto; a.children.forEach(o => { if (o.material && o.material.color && o.material.color.getHexString() === '1b2d6a') o.material.color.set('#1f4a2a'); }); }
+  // fuego (llamas + luz que parpadea)
+  const fuegos = [];
+  const hacerFuego = (padre, x, y, z, s) => { const g = new THREE.Group(); g.position.set(x, y, z); g.scale.setScalar(s); padre.add(g);
+    const ll = [];
+    for (let i = 0; i < 7; i++) { const m = new THREE.Mesh(new THREE.ConeGeometry(0.05 + rnd() * 0.04, 0.22 + rnd() * 0.18, 12), new THREE.MeshBasicMaterial({ color: i % 2 ? '#ff7a1a' : '#ffc040', transparent: true, opacity: 0.85, toneMapped: false }));
+      m.position.set((rnd() - 0.5) * 0.22, 0.12, (rnd() - 0.5) * 0.18); m.userData.f = rnd() * 6; g.add(m); ll.push(m); }
+    const luz = new THREE.PointLight('#ff8a30', 0, 4, 2); luz.position.y = 0.3; g.add(luz);
+    g.userData = { ll, luz }; g.visible = false; fuegos.push(g); return g; };
+  const animFuego = (g, t, fuerza = 1) => { g.visible = true; g.userData.luz.intensity = (3 + Math.sin(t * 23) * 0.8 + Math.sin(t * 37) * 0.5) * fuerza;
+    g.userData.ll.forEach(m => { const a = Math.sin(t * 14 + m.userData.f); m.scale.set(1 + a * 0.15, 1 + a * 0.35, 1 + a * 0.15); }); };
+  // olla en la mesita (cocina improvisada)
+  const olla = new THREE.Group(); olla.position.set(-1.5, 0.45, -1.0); sala.add(olla); olla.visible = false;
+  { const c = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.14, 0.16, 28, 1, true), fis({ color: '#9aa0a8', metalness: 0.9, roughness: 0.3, side: THREE.DoubleSide })); c.position.y = 0.08; olla.add(c);
+    for (let i = 0; i < 6; i++) { const p = new THREE.Mesh(new THREE.SphereGeometry(0.045, 12, 10), fis({ color: '#d8b070', roughness: 0.8 })); p.position.set((rnd() - 0.5) * 0.18, 0.15, (rnd() - 0.5) * 0.18); olla.add(p); } }
+  const fOlla = hacerFuego(sala, -1.5, 0.6, -1.0, 1.0);
+  const fSofa = hacerFuego(sala, -1.9, 0.5, -2.15, 2.2);
+  const fCama = hacerFuego(dorm, -1.6, 0.64, -0.9, 1.8);
+  // colchón quemado
+  const quemado = new THREE.Mesh(new THREE.CircleGeometry(0.42, 28), fis({ color: '#0a0605', roughness: 1, transparent: true, opacity: 0.92 }));
+  quemado.rotation.x = -Math.PI / 2; quemado.position.set(-1.5, 0.705, -0.75); quemado.scale.set(1, 1.4, 1); dorm.add(quemado); quemado.visible = false;
+  // humo
+  const humo = []; const humoG = new THREE.Group(); scene.add(humoG);
+  for (let i = 0; i < 45; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.08 + rnd() * 0.08, 10, 8), new THREE.MeshBasicMaterial({ color: '#1a1a1e', transparent: true, opacity: 0.4, depthWrite: false }));
+    m.userData = { f: rnd(), a: rnd() * 6.28, r: rnd() }; humoG.add(m); humo.push(m); }
+  humoG.visible = false;
+  const animHumo = (x, y, z, t, ancho = 0.4) => { humoG.visible = true; humo.forEach(m => { const f = (m.userData.f + t * 0.12) % 1;
+    m.position.set(x + Math.sin(m.userData.a + t * 0.6) * ancho * (0.3 + f), y + f * 2.0, z + Math.cos(m.userData.a) * ancho * 0.6); m.scale.setScalar(0.6 + f * 2.2); m.material.opacity = 0.42 * (1 - f); }); };
+  // objetos que caen del entretecho
+  const caen = [];
+  for (let i = 0; i < 14; i++) { const col = ['#c8b090', '#8a4a2a', '#d0d0d0', '#5a6a8a', '#e0c060'][i % 5];
+    const m = i % 2 ? new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.05, 0.12), fis({ color: col, roughness: 0.6 })) : new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.035, 0.1, 14), fis({ color: col, roughness: 0.3, clearcoat: 0.8 }));
+    m.userData = { x: (rnd() - 0.5) * 3, z: (rnd() - 0.5) * 2, f: rnd(), v: 0.7 + rnd() * 0.6 }; m.visible = false; scene.add(m); caen.push(m); }
+  const animCaen = (cx, cz, ti) => caen.forEach(m => { m.visible = true; const f = ((m.userData.f + ti * 0.35 * m.userData.v) % 1);
+    const y = Math.max(0.03, 3.2 - f * f * 6); m.position.set(cx + m.userData.x, y, cz + m.userData.z); m.rotation.set(ti * 4 * m.userData.v, ti * 3, 0); });
+  // vaso sobre la mesita
+  const vaso = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.032, 0.11, 20, 1, true), fis({ color: '#ffffff', transmission: 0.9, roughness: 0.05, thickness: 0.02, side: THREE.DoubleSide }));
+  sala.add(vaso);
+  // cepillo de dientes
+  const cepillo = new THREE.Group(); sala.add(cepillo); cepillo.visible = false;
+  { const m = new THREE.Mesh(new THREE.CapsuleGeometry(0.012, 0.16, 6, 10), fis({ color: '#30a0e0', roughness: 0.3, clearcoat: 1 })); m.rotation.z = Math.PI / 2; cepillo.add(m);
+    const c = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.025, 0.02), fis({ color: '#ffffff', roughness: 0.8 })); c.position.set(0.09, 0.018, 0); cepillo.add(c); }
+  // lámpara de techo del dormitorio
+  const lamparaT = new THREE.Group(); dorm.add(lamparaT);
+  { const cable = new THREE.Mesh(new THREE.CylinderGeometry(0.008, 0.008, 0.8), fis({ color: '#111' })); cable.position.y = 0.4; lamparaT.add(cable);
+    const pan = new THREE.Mesh(new THREE.ConeGeometry(0.22, 0.2, 24, 1, true), fis({ color: '#e8d8b0', side: THREE.DoubleSide, roughness: 0.6 })); lamparaT.add(pan);
+    const foco = new THREE.Mesh(new THREE.SphereGeometry(0.05, 12, 10), new THREE.MeshBasicMaterial({ color: '#fff2c0' })); foco.position.y = -0.06; lamparaT.add(foco); }
+  // cuchillo
+  const cuchillo = new THREE.Group(); scene.add(cuchillo); cuchillo.visible = false;
+  { const h = new THREE.Mesh(new THREE.BoxGeometry(0.15, 0.03, 0.006), fis({ color: '#e0e4ea', metalness: 1, roughness: 0.15 })); h.position.x = 0.075; cuchillo.add(h);
+    const m = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.03, 0.022), fis({ color: '#2a1a10', roughness: 0.5 })); m.position.x = -0.05; cuchillo.add(m); }
+  // cámara de TV con luz REC
+  const camara = new THREE.Group(); sala.add(camara); camara.visible = false; camara.position.set(1.4, 0, 1.2);
+  { const c = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.2, 0.42), fis({ color: '#1a1a1c', roughness: 0.3, clearcoat: 1 })); c.position.y = 1.45; camara.add(c);
+    const lente = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 0.12, 20), fis({ color: '#0a0a0a', roughness: 0.1, clearcoat: 1 })); lente.rotation.x = Math.PI / 2; lente.position.set(0, 1.45, -0.26); camara.add(lente);
+    for (const a of [0, 2.1, 4.2]) { const p = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 1.4), fis({ color: '#333' })); p.position.set(Math.sin(a) * 0.18, 0.68, Math.cos(a) * 0.18); p.rotation.set(Math.cos(a) * 0.13, 0, -Math.sin(a) * 0.13); camara.add(p); }
+    const rec = new THREE.Mesh(new THREE.SphereGeometry(0.02, 10, 8), new THREE.MeshBasicMaterial({ color: '#ff1010', toneMapped: false })); rec.position.set(0.06, 1.57, -0.15); camara.add(rec); camara.userData.rec = rec; }
+  // vela de la vidente
+  const velaV = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.15, 16), fis({ color: '#f0e8d0' })); velaV.position.set(-1.35, 0.52, -0.95); sala.add(velaV); velaV.visible = false;
+  const llamaV = new THREE.PointLight('#ffa040', 0, 3, 2); llamaV.position.set(-1.35, 0.68, -0.95); sala.add(llamaV);
+  grabadora.visible = false; sala.children.forEach(o => { if (o.geometry && o.geometry.parameters && o.geometry.parameters.radiusTop === 0.045) o.visible = false; });
+
+  // ---------- línea de tiempo ----------
+  const D = DATOS;
+  const habla = (spk, t) => { for (const sg of D.segs) { if (sg.spk !== spk || t < sg.t0 || t > sg.t0 + sg.dur) continue;
+      for (const [a, b] of sg.words) if (t >= sg.t0 + a && t <= sg.t0 + b) { const k = (t - sg.t0 - a) / Math.max(0.08, b - a) * Math.max(1, Math.round((b - a) / 0.16));
+        return 0.18 + 0.62 * Math.abs(Math.sin(k * Math.PI)); } } return 0; };
+  const parp = (t, fase) => { const x = (t + fase) % 3.3; return x < 0.13 ? Math.sin(x / 0.13 * Math.PI) : 0; };
+  const k3 = Math.min(W, H) / 720;
+  const subHTML = (txt, key) => `<div style="position:absolute;left:5%;right:5%;top:${vert ? 66 : 74}%;text-align:center;font-family:Osw;font-weight:700;` +
+    `font-size:${k3 * 64}px;line-height:1.06;color:#fff;text-transform:uppercase;-webkit-text-stroke:${k3 * 3}px #000;paint-order:stroke fill;` +
+    `text-shadow:0 6px 18px rgba(0,0,0,.9)">${key ? txt.replace(key, `<span style="color:#ffd21a">${key}</span>`) : txt}</div>`;
+  const horaHTML = (h) => h ? `<div style="position:absolute;top:${vert ? 8.5 : 6}%;left:0;right:0;text-align:center;font-family:monospace;font-weight:700;` +
+    `font-size:${k3 * 60}px;color:#ff2b2b;text-shadow:0 0 18px #ff0000,0 0 4px #ff6060;letter-spacing:4px">${h}</div>` : '';
+  const cabHTML = (a, b) => `<div style="position:absolute;top:${vert ? 15.5 : 13}%;left:0;right:0;text-align:center;font-family:Osw;text-transform:uppercase;text-shadow:0 3px 12px #000">` +
+    `<div style="color:#fff;font-size:${k3 * 24}px;letter-spacing:2px">${b}</div><div style="color:#f28c28;font-weight:700;font-size:${k3 * 50}px;line-height:1.05">${a}</div></div>`;
+  const notaHTML = (txt) => `<div style="position:absolute;left:12%;right:12%;top:30%;background:#f4f1e8;padding:${k3 * 26}px;transform:rotate(-2deg);box-shadow:0 25px 50px rgba(0,0,0,.6);` +
+    `font-family:Maq;font-size:${k3 * 28}px;color:#1a1a2a;line-height:1.3"><div style="font-size:${k3 * 20}px;color:#7a1a1a;margin-bottom:8px">LA VIDENTE, SEMANAS DESPUÉS · MARZO 2017</div>${txt}<div style="margin-top:14px;font-family:Mar;font-size:${k3 * 32}px;color:#1a2a6a">Vanessa Daroch</div></div>`;
+  const golpe = (txt) => `<div style="position:absolute;left:0;right:0;top:34%;text-align:center;font-family:Osw;font-weight:700;font-size:${k3 * 100}px;color:#fff;letter-spacing:6px;-webkit-text-stroke:${k3 * 4}px #000;paint-order:stroke fill;text-shadow:0 0 30px #f00">${txt}</div>`;
+  const mostrar = (...ps) => todos.forEach(p => { p.g.visible = ps.includes(p); });
+  const pon = (p, x, y, z, ry = 0) => { p.g.position.set(x, y, z); p.g.rotation.set(0, ry, 0); };
+  const caraCam = (p, dist, dx = 0.4, fov = 30, dy = 0.06, ly = -0.18) => { const h = p.cab.getWorldPosition(new THREE.Vector3()); const dir = new THREE.Vector3(Math.sin(p.g.rotation.y), 0, Math.cos(p.g.rotation.y));
+    const lado = new THREE.Vector3(dir.z, 0, -dir.x); cam.fov = vert ? fov : fov * 0.8;
+    cam.position.copy(h).addScaledVector(dir, dist).addScaledVector(lado, dx).add(new THREE.Vector3(0, dy, 0)); cam.lookAt(h.x, h.y + ly, h.z);
+    llave.position.copy(h).addScaledVector(dir, 1.0).add(new THREE.Vector3(0.3, 0.5, 0)); llave.intensity = 2.6; };
+  const expre = (p, t, f, { miedo = 0.6, mirar = [0, 0], spk = null, fase = 0 } = {}) => { p.parpado(parp(t, fase)); p.miedo(miedo + Math.sin(t * 6) * 0.03); p.mirar(...mirar); p.abrir(spk ? habla(spk, t) : 0.02, 0.95);
+    p.cab.rotation.set(Math.sin(t * 1.1 + fase) * 0.03, Math.sin(t * 0.7 + fase) * 0.05, Math.sin(t * 0.9) * 0.02); };
+  const salaModo = (s) => { dorm.visible = s === 'dorm'; sala.visible = s === 'sala'; };
+  const E = ext.position;
+  const brazosAbajo = () => todos.forEach(p => p.brazos.forEach((b, j) => b.rotation.set(0, 0, (j ? 1 : -1) * 0.25)));
+
+  return t0 => { const t = t0 + OFF;
+    let sh = D.shots[0]; for (const s of D.shots) if (t >= s.t) sh = s;
+    const ti = t - sh.t_ini, dur = sh.dur_tot, k = Math.min(1, ti / dur);
+    let sub = null; for (const s of D.subs) if (t >= s.t0 && t < s.t1) sub = s;
+    let extra = ''; llave.intensity = 0; rojo.intensity = 0; linterna.intensity = 0; linterna2.intensity = 0; brazosAbajo();
+    ext.userData.auto.visible = false; ext.userData.luzSirena.intensity = 0; fuegos.forEach(f => { f.visible = false; f.userData.luz.intensity = 0; });
+    humoG.visible = false; caen.forEach(m => m.visible = false); cuchillo.visible = false; cepillo.visible = false; camara.visible = false; olla.visible = false; quemado.visible = false;
+    velaV.visible = false; llamaV.intensity = 0; luzPasillo.intensity = 3;
+    vaso.position.set(-1.3, 0.5, -0.9); vaso.rotation.set(0, 0, 0); lamparaT.position.set(0.2, 2.55, -0.2); lamparaT.rotation.set(0, 0, 0);
+    const linternas = (a, b, tx, ty, tz) => { linterna.intensity = 22; linterna.position.copy(a.g.position).add(new THREE.Vector3(0, -0.4, 0.2)); linterna.target.position.set(tx + Math.sin(t) * 0.4, ty, tz);
+      if (b) { linterna2.intensity = 18; linterna2.position.copy(b.g.position).add(new THREE.Vector3(0, -0.4, 0.2)); linterna2.target.position.set(tx - Math.sin(t * 0.8) * 0.5, ty, tz + 0.4); } };
+    const patrulla = () => { ext.userData.auto.visible = true; ext.userData.luzSirena.intensity = 6 + Math.sin(t * 14) * 6; ext.userData.sirena.material.color.set(Math.sin(t * 14) > 0 ? '#3a7bff' : '#0a1a40'); };
+    switch (sh.n) {
+      case 'gancho': case 'cuchillo': { salaModo('sala'); mostrar(olav); const avance = Math.min(1, ti / dur);
+        pon(olav, 0.6 + avance * 1.6, 1.62, 0.6 + avance * 0.4, 1.35); expre(olav, t, 0, { miedo: ti > 1.6 ? 1 : 0.5, mirar: [ti > 1.8 ? -0.6 : 0, 0] });
+        olav.g.position.y += Math.abs(Math.sin(t * 6)) * 0.02; olav.brazos[1].rotation.set(-0.9, 0, -0.2);
+        linterna.intensity = 20; linterna.position.copy(olav.g.position).add(new THREE.Vector3(0.2, -0.4, 0)); linterna.target.position.set(3.4, 1.0, 1.2);
+        const fc = Math.min(1, Math.max(0, (ti - 0.6) / 1.1)); cuchillo.visible = fc < 1;
+        const desde = new THREE.Vector3(-2.2, 1.5, -1.6), hasta = olav.g.position.clone().add(new THREE.Vector3(-0.15, -0.35, -0.12));
+        cuchillo.position.lerpVectors(desde, hasta, fc); cuchillo.rotation.set(0, -0.6, fc * 14);
+        if (fc > 0.92 && ti < 2.4) extra = golpe('¡ZAS!');
+        animHumo(-1.5, 0.5, -1.0, t, 0.6);
+        const O = olav.g.position; cam.fov = vert ? 52 : 42; cam.position.set(O.x - 0.7, 1.6, O.z + 3.6 - k * 0.3); cam.lookAt(O.x - 0.2, 1.15, O.z - 0.2); llave.intensity = 1.2; llave.position.set(0.5, 2.2, 2.0); break; }
+      case 'exterior': case 'domingo': case 'final': case 'pregunta': { salaModo('x'); mostrar();
+        cam.fov = vert ? 52 : 40; cam.position.set(E.x + 2.4 - k * 1.2, 1.7 + k * 0.5, 11 - k * 2.0); cam.lookAt(E.x - 0.8, 2.6, -1); break; }
+      case 'vaso': { salaModo('sala'); mostrar(); const f = Math.min(1, Math.max(0, (ti - 1.2) / 1.2));
+        if (f < 0.5) vaso.position.x = -1.3 + f * 2 * 0.25; else { vaso.position.x = -1.05 - (f - 0.5) * 0.2; vaso.position.y = Math.max(0.06, 0.5 - (f - 0.5) * 2 * 0.44); vaso.rotation.z = (f - 0.5) * 6; }
+        cam.fov = vert ? 34 : 26; cam.position.set(-0.4, 0.9, 0.4); cam.lookAt(-1.25, 0.45, -0.95); llave.intensity = 1.4; llave.position.set(-0.8, 1.4, -0.3); break; }
+      case 'techo': case 'rezo': { const rezo = sh.n === 'rezo'; salaModo('sala'); mostrar(diego, mujer, juan);
+        pon(mujer, -0.6, rezo ? 1.25 : 1.6, 0.3, 0.3); pon(diego, 0.3, rezo ? 1.27 : 1.62, 0.5, -0.2); pon(juan, -1.3, rezo ? 1.27 : 1.62, 0.6, 0.5);
+        [mujer, diego, juan].forEach((p, i) => { expre(p, t, 0, { miedo: rezo ? 0.7 : 1, mirar: rezo ? [0, -0.3] : [0.1, 0.8], fase: i }); if (rezo) { p.parpado(0.85); p.brazos.forEach((b, j) => b.rotation.set(-1.25, 0, (j ? -1 : 1) * 0.35)); } });
+        if (rezo) { velaV.visible = true; llamaV.intensity = 2 + Math.sin(t * 23) * 0.4; if (ti > dur * 0.5) animCaen(-0.4, -0.6, ti); }
+        cam.fov = vert ? 58 : 46; cam.position.set(-0.5 + k * 0.2, rezo ? 1.6 : 1.1, 4.6 - k * 0.4); cam.lookAt(-0.5, rezo ? 1.0 : 1.4, 0.4); llave.intensity = 1.6; llave.position.set(-0.4, 2.2, 2.0); break; }
+      case 'mujer_habla': { salaModo('sala'); mostrar(mujer); pon(mujer, -0.6, 1.6, 0.3, 0.3); expre(mujer, t, 0, { miedo: 1, mirar: [0.2, 0.7], spk: 'M' }); caraCam(mujer, 2.6, 0.3, 30, 0.1, -0.12); break; }
+      case 'diego_habla': case 'diego2': { salaModo('sala'); mostrar(diego); pon(diego, 0.3, 1.62, 0.5, -0.2); expre(diego, t, 0, { miedo: 1, mirar: sh.n === 'diego2' ? [0.3, 0] : [-0.1, 0.8], spk: 'D' }); caraCam(diego, 2.6, 0.3, 30, 0.1, -0.12); break; }
+      case 'quemado': { salaModo('dorm'); mostrar(); quemado.visible = true; const fl = Math.min(1, Math.max(0, (ti - 1.5) / 0.6));
+        lamparaT.position.y = 2.55 - fl * fl * 2.0; lamparaT.rotation.z = fl * 1.2; if (fl > 0.95 && ti < 2.6) extra = golpe('¡CRAC!');
+        animHumo(-1.5, 0.7, -0.75, t, 0.3);
+        cam.fov = vert ? 46 : 36; cam.position.set(1.0 + k * 0.2, 2.0, 2.0 - k * 0.3); cam.lookAt(-1.1, 0.8, -0.8); rojo.intensity = 1.0; rojo.position.set(-1.2, 1.2, -0.4); break; }
+      case 'juan': { salaModo('sala'); mostrar(juan); pon(juan, -1.0, 1.62, 0.2, 0.4); expre(juan, t, 0, { miedo: 0.9, mirar: [0.4, -0.2] }); juan.abrir(0.1); caraCam(juan, 2.6, 0.3, 30, 0.1, -0.12); break; }
+      case 'patrulla': case 'vereda': { salaModo('x'); patrulla(); const v = sh.n === 'vereda';
+        mostrar(olav, comp, diego, mujer, juan);
+        pon(mujer, E.x - 2.6, 1.6, 3.0, 0.5); pon(diego, E.x - 3.3, 1.62, 3.2, 0.6); pon(juan, E.x - 3.9, 1.62, 2.9, 0.6);
+        pon(olav, E.x + 2.2 - k * 1.6, 1.62, 4.4 - k * 0.6, -2.3); pon(comp, E.x + 3.0 - k * 1.6, 1.62, 4.6 - k * 0.6, -2.3);
+        [mujer, diego, juan, olav, comp].forEach((p, i) => { expre(p, t, 0, { miedo: i < 3 ? 1 : 0.3, mirar: [0.3, 0], fase: i }); p.g.position.x += Math.sin(t * 9 + i) * (i < 3 ? 0.01 : 0); });
+        [mujer, diego].forEach(p => p.brazos.forEach((b, j) => b.rotation.set(-0.5, 0, (j ? 1 : -1) * 0.6)));
+        if (v) { cam.fov = vert ? 40 : 32; cam.position.set(E.x - 1.3, 1.7, 7.0); cam.lookAt(E.x - 3.2, 1.45, 3.0); }
+        else { cam.fov = vert ? 56 : 44; cam.position.set(E.x + 0.8, 2.2, 10.5); cam.lookAt(E.x + 2.4, 1.2, 4.0); } break; }
+      case 'entra': case 'caen': { salaModo('sala'); mostrar(olav, comp); pon(olav, 2.4 - k * 0.8, 1.62, 1.0, -1.9); pon(comp, 2.7 - k * 0.8, 1.62, 1.8, -2.1);
+        [olav, comp].forEach((p, i) => { expre(p, t, 0, { miedo: sh.n === 'caen' ? 1 : 0.4, mirar: sh.n === 'caen' ? [0, 0.6] : [-0.2, 0], fase: i }); p.brazos[1].rotation.set(-1.2, 0, -0.2); if (sh.n === 'caen') p.abrir(0.45); });
+        linternas(olav, comp, -1.0, sh.n === 'caen' ? 2.4 : 1.0, -1.0); luzPasillo.intensity = 2;
+        if (sh.n === 'caen') { animCaen(0.2, -0.6, ti); animHumo(-1.6, 0.5, -1.8, t, 0.7); if ((ti % 1.7) < 0.18) extra = golpe('¡PUM!'); }
+        cam.fov = vert ? 50 : 40; cam.position.set(0.6 + k * 0.3, 1.6, 5.4); cam.lookAt(2.0, 1.3, 1.3); llave.intensity = 1.2; llave.position.set(0.5, 2.2, 2.4); break; }
+      case 'comp_habla': { salaModo('sala'); mostrar(comp); pon(comp, 1.6, 1.62, 1.4, -1.6); expre(comp, t, 0, { miedo: 0.9, mirar: [-0.4, 0.3], spk: 'C' }); comp.brazos[1].rotation.set(-1.2, 0, -0.2);
+        linterna.intensity = 20; linterna.position.copy(comp.g.position).add(new THREE.Vector3(0, -0.4, 0)); linterna.target.position.set(-2, 1.2, -1.5); caraCam(comp, 2.6, 0.3, 30, 0.1, -0.12); break; }
+      case 'olav_habla': case 'olav2': { salaModo('sala'); mostrar(olav); pon(olav, 1.2, 1.62, 1.1, -1.5); expre(olav, t, 0, { miedo: 1, mirar: [-0.4, 0.4], spk: 'O' }); if (sh.n === 'olav2') olav.enojo(0.4);
+        olav.brazos[1].rotation.set(-1.2, 0, -0.2); linterna.intensity = 20; linterna.position.copy(olav.g.position).add(new THREE.Vector3(0, -0.4, 0)); linterna.target.position.set(-2, 1.4, -1.5);
+        if (sh.n === 'olav2') animHumo(-1.0, 0.4, -1.2, t, 0.8); caraCam(olav, 2.6, 0.3, 30, 0.1, -0.12); break; }
+      case 'vecinos': { salaModo('x'); patrulla(); mostrar(alexis, vec1, vec2, vec3, juan);
+        pon(alexis, E.x - 0.4, 1.62, 3.6, Math.PI); pon(vec1, E.x - 2.0, 1.62, 4.0, Math.PI - 0.2); pon(vec2, E.x + 1.0, 1.6, 4.2, Math.PI + 0.2); pon(vec3, E.x - 3.2, 1.62, 4.4, Math.PI - 0.3); pon(juan, E.x + 2.3, 1.62, 3.9, Math.PI + 0.3);
+        [alexis, vec1, vec2, vec3, juan].forEach((p, i) => { expre(p, t, 0, { miedo: 0.6, mirar: [0, 0.2], fase: i }); p.brazos[1].rotation.set(-1.7, 0, -0.1); });
+        cam.fov = vert ? 50 : 40; cam.position.set(E.x - 0.6 + k * 0.6, 2.2, -1.2 + 0); cam.lookAt(E.x - 0.6, 1.4, 4.2);
+        cam.fov = vert ? 58 : 46; cam.position.set(E.x - 0.8 + k * 0.6, 2.6, 10.0); cam.lookAt(E.x - 0.5, 1.5, 2.0); break; }
+      case 'olla': case 'quema': { salaModo('sala'); mostrar(alexis, mujer); olla.visible = true; animFuego(fOlla, t, 1.4); animHumo(-1.5, 0.8, -1.0, t, 0.25);
+        pon(alexis, -0.85, 1.62, -1.2, -1.2); pon(mujer, -2.15, 1.6, -1.15, 1.2);
+        [alexis, mujer].forEach((p, i) => { expre(p, t, 0, { miedo: 1, mirar: [-0.5, -0.4], fase: i, spk: sh.n === 'quema' ? (i ? 'M' : 'R') : null }); p.brazos.forEach((b, j) => b.rotation.set(-0.8, 0, (j ? 1 : -1) * 0.5)); });
+        const fl = Math.min(1, Math.max(0, (ti - 2.0) / 0.7)); if (sh.n === 'olla' && fl > 0 && fl < 1) { cuchillo.visible = true; cuchillo.position.set(-0.9 + fl * 1.1, 2.4 - fl * 1.2, 0.4); cuchillo.rotation.set(0, 0, fl * 10); }
+        cam.fov = vert ? 50 : 40; cam.position.set(-1.5, 1.5, 2.6 - k * 0.3); cam.lookAt(-1.5, 1.05, -1.1); break; }
+      case 'sillon': { salaModo('sala'); mostrar(); animFuego(fSofa, t, 1.6); animHumo(-1.9, 0.9, -2.15, t, 0.4);
+        cam.fov = vert ? 40 : 32; cam.position.set(-0.2 + k * 0.2, 1.2, 0.6); cam.lookAt(-1.8, 0.6, -2.2); break; }
+      case 'arturo': case 'arturo_habla': { salaModo('x'); patrulla(); mostrar(arturo); pon(arturo, E.x + 0.4, 1.62, 3.4, 0.2);
+        expre(arturo, t, 0, { miedo: sh.n === 'arturo' ? 0.4 : 0.8, mirar: [0.2, 0], spk: sh.n === 'arturo_habla' ? 'S' : null }); if (sh.n === 'arturo') arturo.abrir(0.06); caraCam(arturo, 2.6, 0.3, 30, 0.1, -0.12); break; }
+      case 'cepillo': { salaModo('sala'); mostrar(); cepillo.visible = true; const sx = (ti % 1.4) / 1.4, salto = Math.sin(sx * Math.PI) * 0.45 * (ti > 1.0);
+        cepillo.position.set(-1.5 + Math.min(1, ti / dur) * 0.1, 0.46 + salto, -0.95); cepillo.rotation.set(0, 0.4, salto * 6);
+        cam.fov = vert ? 30 : 24; cam.position.set(-0.7, 0.95, 0.3); cam.lookAt(-1.5, 0.65, -0.95); llave.intensity = 1.4; llave.position.set(-1.0, 1.4, -0.3); break; }
+      case 'sede': { salaModo('x'); mostrar(diego, mujer, juan);
+        [mujer, diego, juan].forEach((p, i) => { pon(p, E.x - 1.0 - i * 0.8 - k * 3.0, i ? 1.62 : 1.6, 3.1 + i * 0.15, -Math.PI / 2); expre(p, t, 0, { miedo: 0.8, mirar: [0, 0], fase: i }); p.g.position.y += Math.abs(Math.sin(t * 6 + i)) * 0.03; });
+        cam.fov = vert ? 50 : 40; cam.position.set(E.x - 1.2, 2.0, 9.0); cam.lookAt(E.x - 2.6, 1.4, 2.4); break; }
+      case 'vidente': { salaModo('sala'); mostrar(vanessa); pon(vanessa, -0.6, 1.6, 0.2, 0.2); expre(vanessa, t, 0, { miedo: 0.3, mirar: [0, -0.2] }); vanessa.parpado(0.8);
+        vanessa.brazos.forEach((b, j) => b.rotation.set(-1.3, 0, (j ? -1 : 1) * 0.5)); velaV.visible = true; llamaV.intensity = 2.2 + Math.sin(t * 23) * 0.4;
+        cam.fov = vert ? 44 : 34; cam.position.set(0.6 + k * 0.2, 1.6, 2.8 - k * 0.3); cam.lookAt(-0.6, 1.3, 0.2); llave.intensity = 1.3; llave.position.set(-0.2, 2.0, 1.4); break; }
+      case 'memes': case 'olav_triste': { salaModo('dorm'); mostrar(olav); pon(olav, 0.6, 1.62, 0.6, 0.3); expre(olav, t, 0, { miedo: 0.9, mirar: [0.3, -0.4] }); olav.parpado(0.35);
+        if (sh.n === 'olav_triste') olav.brazos[1].rotation.set(-0.4, 0, 0.9);
+        if (sh.n === 'memes') { cam.fov = vert ? 44 : 34; cam.position.set(1.6, 1.7, 3.0 - k * 0.4); cam.lookAt(0.4, 1.3, 0.4); } else caraCam(olav, 2.6, 0.3, 30, 0.1, -0.12); break; }
+      case 'cecilia': { salaModo('dorm'); mostrar(cecilia); pon(cecilia, -0.2, 1.6, 0.6, 0.2); expre(cecilia, t, 0, { miedo: 0.9, mirar: [0.3, 0], spk: 'E' }); caraCam(cecilia, 2.6, 0.3, 30, 0.1, -0.12); break; }
+      case 'giro': case 'revista': { salaModo('sala'); mostrar(vanessa); camara.visible = true; pon(vanessa, -0.3, 1.6, -0.2, 0.6);
+        expre(vanessa, t, 0, { miedo: 0.4, mirar: [0.5, 0] }); const rec = (ti % 2.4) < 1.2; camara.userData.rec.visible = rec;
+        if (sh.n === 'giro') { if (!rec) { animCaen(-0.8, -0.8, ti); } cam.fov = vert ? 48 : 38; cam.position.set(2.4, 1.7, 3.2); cam.lookAt(0.2, 1.2, -0.2); extra = rec ? `<div style="position:absolute;top:${vert ? 9 : 6}%;right:7%;font-family:monospace;font-weight:700;font-size:${k3 * 44}px;color:#ff2020">● REC</div>` : ''; }
+        else { cam.fov = vert ? 44 : 34; cam.position.set(1.2, 1.6, 2.4); cam.lookAt(-0.3, 1.3, -0.2); if (k > 0.25) extra = notaHTML('Cuando las cámaras grababan, no pasaba nada. Cuando no había cámaras, las cosas volaban... Fue una jugarreta.'); }
+        break; }
+    }
+    const hora = sh.hora || '';
+    if (sh.v % 3 === 1) cam.fov *= 0.7; else if (sh.v % 3 === 2) { cam.fov *= 0.85; cam.position.y += 0.18; cam.position.x += 0.25; }
+    const cab = sh.cab ? cabHTML(sh.cab[0], sh.cab[1]) : '';
+    texto(null, null, horaHTML(hora) + cab + extra + (sub ? subHTML(sub.txt, sub.key) : ''));
+    renderer.render(scene, cam);
+  };
+}
