@@ -1479,6 +1479,183 @@
      }
     }
    ]
+  },
+  {
+   "eid": "urg1",
+   "tipo": "fb",
+   "encargo": "urg1",
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "articulo": "Clint Eastwood",
+   "fuente": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96",
+   "musica": "triste",
+   "titulo_youtube": "Murió CLINT EASTWOOD, la leyenda de Hollywood, a los 96 años",
+   "titulos_opciones": [
+    "Murió CLINT EASTWOOD, la leyenda de Hollywood, a los 96 años",
+    "Adiós a Clint Eastwood: el Harry el Sucio del cine muere a los 96 años",
+    "Muere Clint Eastwood, el hombre de los CUATRO Óscar",
+    "Se fue el último vaquero de Hollywood: muere Clint Eastwood",
+    "Clint Eastwood (1930–2026): de El bueno, el malo y el feo a Los imperdonables",
+    "Murió Clint Eastwood 🕊️ Spielberg: «Lo extrañaré cada vez más»"
+   ],
+   "descripcion_youtube": "Clint Eastwood, actor y director ganador de cuatro premios Óscar, murió este martes 22 de diciembre de 2026 a los 96 años en su rancho de Carmel, California, por causas naturales, según la vocera de su familia.\nFuentes: Al Jazeera, CBS News, NPR, Variety, RFI, teleSUR, El Nuevo Día.\n#ClintEastwood #Hollywood #ridmer",
+   "etiquetas": [
+    "Clint Eastwood",
+    "muere Clint Eastwood",
+    "Harry el sucio",
+    "El bueno el malo y el feo",
+    "Los imperdonables",
+    "Million Dollar Baby",
+    "Hollywood",
+    "noticias",
+    "Ridmer"
+   ],
+   "texto_facebook": "🕊️ Murió Clint Eastwood, leyenda de Hollywood, a los 96 años. Falleció este martes en su rancho de Carmel, California.\nCuatro Óscar y más de cien películas en siete décadas.\n¿Cuál es tu película favorita de Clint Eastwood? 👇\n#ClintEastwood #Hollywood #DescansaEnPaz",
+   "texto_tiktok": "Murió Clint Eastwood, leyenda de Hollywood, a los 96 años. #ClintEastwood #Hollywood #cine #noticias",
+   "miniatura": {
+    "img": 1,
+    "texto": "ADIÓS, CLINT EASTWOOD"
+   },
+   "segmentos": [
+    {
+     "texto": "Murió Clint Eastwood, la leyenda de Hollywood.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Clint Eastwood",
+       "Clint Eastwood Cannes"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Tenía noventa y seis años. Falleció este martes, en paz, en su rancho de Carmel, California.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "22 DE DICIEMBRE DE 2026",
+      "sub": "Carmel, California · 96 años"
+     },
+     "short": true
+    },
+    {
+     "texto": "Según la vocera de su familia, murió por causas naturales.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Carmel-by-the-Sea",
+       "Carmel beach California"
+      ],
+      "buscar": [
+       "Carmel-by-the-Sea"
+      ]
+     }
+    },
+    {
+     "texto": "Había nacido en San Francisco, el treinta y uno de mayo de mil novecientos treinta.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Clint Eastwood",
+      "sub": "1930 – 2026 · San Francisco",
+      "buscar": [
+       "Clint Eastwood portrait",
+       "Clint Eastwood"
+      ]
+     }
+    },
+    {
+     "texto": "Se hizo famoso en los westerns, como el Rubio de El bueno, el malo y el feo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Clint Eastwood The Good the Bad and the Ugly",
+       "Clint Eastwood 1960s western"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Y como el inspector Harry Callahan, en Harry el sucio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Clint Eastwood Dirty Harry",
+       "Clint Eastwood 1970s"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "En mil novecientos setenta y uno empezó a dirigir sus propias películas.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "film camera",
+       "vintage movie camera"
+      ],
+      "buscar": [
+       "Clint Eastwood directing"
+      ]
+     }
+    },
+    {
+     "texto": "Ganó cuatro premios Óscar: dos por Los imperdonables y dos por Million Dollar Baby, como director y productor.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Clint Eastwood Academy Award",
+       "Clint Eastwood Oscar"
+      ]
+     },
+     "rotulo": "4 ÓSCAR",
+     "short": true
+    },
+    {
+     "texto": "Hizo más de cien películas en siete décadas, y hasta fue alcalde de Carmel en mil novecientos ochenta y seis.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Clint Eastwood 1980s",
+       "Carmel-by-the-Sea city hall"
+      ]
+     }
+    },
+    {
+     "texto": "En junio, a los noventa y seis años, su hijo confirmó que se había retirado del cine.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Hollywood sign",
+       "Hollywood Walk of Fame"
+      ],
+      "buscar": [
+       "Clint Eastwood 2010s"
+      ]
+     }
+    },
+    {
+     "texto": "Steven Spielberg lo despidió así: Con el paso del tiempo, lo extrañaré cada vez más.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Con el paso del tiempo, lo extrañaré cada vez más.",
+      "autor": "Steven Spielberg"
+     },
+     "short": true
+    },
+    {
+     "texto": "Descansa en paz, Clint Eastwood. Comparte esta noticia y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Clint Eastwood Hollywood Walk of Fame",
+       "Clint Eastwood"
+      ]
+     },
+     "short": true
+    }
+   ]
   }
  ],
  "radar": [
