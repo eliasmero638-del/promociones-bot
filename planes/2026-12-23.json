@@ -1656,6 +1656,265 @@
      "short": true
     }
    ]
+  },
+  {
+   "eid": "clima1",
+   "tipo": "fb",
+   "encargo": "clima1",
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "articulo": "Pronóstico INAMHI jueves 24 de diciembre de 2026",
+   "fuente": "https://www.primicias.ec/sociedad/clima-nochebuena-navidad-ecuador-lluvias-elnino-inmahi-24y25diciembre-140140/",
+   "fuentes": [
+    "https://www.extra.ec/noticia/ecuador/llovera-nochebuena-navidad-asi-estara-clima-ecuador-24-25-diciembre-171738.html",
+    "https://www.primicias.ec/sociedad/lluvias-ecuador-23y24diciembre-inamhi-clima-loja-pronostico-elnino-140160/",
+    "https://www.eluniverso.com/comunidad/ecuador/lluvias-fuertes-y-tormentas-hasta-navidad-inamhi-emite-nueva-advertencia-meteorologica-para-ecuador-nota/",
+    "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/12/SitRep_No_160_Lluvias_29082026_al_22122026_09h38.pdf",
+    "https://www.gestionderiesgos.gob.ec/niveles-de-alertas-y-declaratorias-vigentes-establecidas-por-la-sgr/"
+   ],
+   "titulo_youtube": "⚠️ MAÑANA JUEVES 24: lluvias INTENSAS en Manabí y la Costa en Nochebuena",
+   "titulos_opciones": [
+    "⚠️ MAÑANA JUEVES 24: lluvias INTENSAS en Manabí y la Costa en Nochebuena",
+    "¿Llueve en Nochebuena? Esto dice el INAMHI para mañana jueves 24",
+    "NOCHEBUENA en rojo: 6 provincias de la Costa con lluvias intensas mañana",
+    "Mañana jueves 24: tormentas en Manabí, Guayas, Los Ríos y Santo Domingo",
+    "Lluvia + aguaje: mañana 24 la marea en Guayaquil llega a 4,57 metros",
+    "19 ríos desbordados… y el INAMHI anuncia lluvias intensas para Nochebuena",
+    "Advertencia 94 del INAMHI: lluvias y tormentas hasta Navidad (jueves 24 y viernes 25)"
+   ],
+   "descripcion_youtube": "Pronóstico para el jueves 24 de diciembre de 2026 (Nochebuena) según el INAMHI: lluvias intensas en Esmeraldas, Manabí, Santa Elena, Guayas, Santo Domingo, Los Ríos, norte y sur de El Oro e isla Isabela; tormentas en Manabí, Guayas, Los Ríos y Santo Domingo. Advertencia N.º 94 vigente hasta el viernes 25 a las 16:00. Ríos desbordados según la SGR y aguaje del INOCAR.\n#Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "etiquetas": [
+    "clima Ecuador",
+    "INAMHI",
+    "El Niño",
+    "Manabí",
+    "lluvias",
+    "pronóstico",
+    "Nochebuena",
+    "Ecuador",
+    "Ridmer"
+   ],
+   "texto_facebook": "⚠️ PRONÓSTICO PARA MAÑANA, JUEVES 24 DE DICIEMBRE (NOCHEBUENA)\nSegún el INAMHI (Advertencia Meteorológica N.º 94, vigente hasta el viernes 25 a las 16:00, y mapa del miércoles 23):\n🔴 Lluvias intensas: Esmeraldas, Manabí, Santa Elena, Guayas, Santo Domingo, Los Ríos, sectores del norte y sur de El Oro e isla Isabela (Galápagos).\n⛈️ Tormentas: Manabí, Guayas, Los Ríos y Santo Domingo. Lo más intenso, sobre todo en la tarde, la noche y la madrugada.\n🏔️ Sierra: zonas del occidente de Cotopaxi, Bolívar, Azuay y Loja. 🌿 Amazonía: humedad moderada, lluvias de menor intensidad.\n🌊 Riesgo de crecidas y desbordamientos: Esmeraldas, Santo Domingo, Guayas, Santa Elena, Los Ríos, El Oro y cordillera occidental de Pichincha, Cotopaxi, Bolívar, Cañar, Azuay y Loja.\n🌊 INOCAR: pleamar en Guayaquil mañana a las 19:46 (4,57 m).\n📊 SGR (SitRep 160, martes 22, 09:38): 19 cuerpos de agua desbordados y 29 con tendencia a subir. Manabí: 34 fallecidos en la temporada. Alerta roja nacional por El Niño.\n✅ No cruces ríos crecidos ni calles inundadas, ten lista tu mochila de emergencia y sigue solo alertas oficiales. Si las autoridades ordenan evacuar, hazlo. Emergencias: ECU 911.\nFuentes: INAMHI, Secretaría de Gestión de Riesgos e INOCAR (vía Primicias, Extra y El Universo).\n¿Cómo está el clima en tu ciudad? 👇\n#Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "texto_tiktok": "⚠️ Mañana jueves 24 (Nochebuena): lluvias intensas en Manabí y la Costa de Ecuador, tormentas en Manabí, Guayas, Los Ríos y Santo Domingo (INAMHI, advertencia 94 hasta el 25). ¿Cómo está el clima en tu ciudad? #Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "miniatura": {
+    "texto": "NOCHEBUENA CON LLUVIA"
+   },
+   "segmentos": [
+    {
+     "texto": "Mañana jueves veinticuatro, Nochebuena, lluvias intensas y tormentas en la Costa de Ecuador.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "heavy rain night street",
+       "tropical rain storm"
+      ],
+      "buscar": [
+       "heavy rain night"
+      ]
+     }
+    },
+    {
+     "texto": "Según el INAMHI, la advertencia meteorológica noventa y cuatro sigue vigente hasta las cuatro de la tarde del viernes veinticinco, día de Navidad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ADVERTENCIA N.º 94",
+      "sub": "INAMHI · vigente hasta el viernes 25, 16:00"
+     }
+    },
+    {
+     "texto": "En su mapa de este miércoles, el INAMHI pinta de rojo, por lluvias intensas, a Esmeraldas, Manabí, Santa Elena, Guayas, Santo Domingo y Los Ríos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LLUVIAS INTENSAS",
+      "sub": "Mapa INAMHI · 23 de diciembre"
+     }
+    },
+    {
+     "texto": "También a sectores del norte y del sur de El Oro, y a la isla Isabela, en Galápagos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL ORO E ISABELA",
+      "sub": "Mapa INAMHI · 23 de diciembre"
+     }
+    },
+    {
+     "texto": "Y en gris, por tormentas, a Manabí, Guayas, Los Ríos y Santo Domingo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "TORMENTAS",
+      "sub": "Manabí · Guayas · Los Ríos · Santo Domingo"
+     }
+    },
+    {
+     "texto": "Según el INAMHI, lo más intenso llegaría sobre todo en la tarde, la noche y la madrugada.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PNvtxNfYFpI",
+      "desde": 15,
+      "dur": 5,
+      "buscar_video": [
+       "heavy rain street flood",
+       "rain night city"
+      ],
+      "buscar": [
+       "lluvia Chone Manabí"
+      ]
+     }
+    },
+    {
+     "texto": "Manabí vuelve a estar en rojo. Y es la provincia con más fallecidos en esta temporada de lluvias: treinta y cuatro, según la Secretaría de Gestión de Riesgos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=eGq3u1XbrfA",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "flooded street",
+       "flood water town"
+      ],
+      "buscar": [
+       "inundación Manabí Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "En Guayaquil, el aguaje se suma a la lluvia. Según el INOCAR, mañana la marea alta llegará a cuatro metros con cincuenta y siete, a las siete y cuarenta y seis de la noche.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "19:46 · 4,57 m",
+      "sub": "Pleamar en Guayaquil · jueves 24 · INOCAR"
+     }
+    },
+    {
+     "texto": "En la Sierra, el INAMHI marca en rojo zonas del occidente de Cotopaxi, Bolívar, Azuay y Loja.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SIERRA",
+      "sub": "Occidente de Cotopaxi, Bolívar, Azuay y Loja"
+     }
+    },
+    {
+     "texto": "En la Amazonía se espera humedad moderada, con lluvias de menor intensidad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "AMAZONÍA",
+      "sub": "Lluvias de menor intensidad · INAMHI"
+     }
+    },
+    {
+     "texto": "El INAMHI advierte riesgo de crecidas y desbordamientos de ríos en Esmeraldas, Santo Domingo, Guayas, Santa Elena, Los Ríos y El Oro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=iusj1BtodwM",
+      "desde": 60,
+      "dur": 5,
+      "buscar_video": [
+       "river flood",
+       "flooded river"
+      ],
+      "buscar": [
+       "río desbordado Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "Y también en la cordillera occidental de Pichincha, Cotopaxi, Bolívar, Cañar, Azuay y Loja.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "río crecido Ecuador",
+       "Andes Ecuador lluvia",
+       "landslide road Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "Los ríos ya están altos. En su reporte del martes, a las nueve y treinta y ocho de la mañana, la Secretaría de Gestión de Riesgos contaba diecinueve cuerpos de agua desbordados.",
+     "escena": {
+      "tipo": "contador",
+      "n": 19,
+      "texto": "CUERPOS DE AGUA DESBORDADOS",
+      "sub": "SGR · martes 22, 09:38"
+     }
+    },
+    {
+     "texto": "Entre ellos el Daule, el Milagro y el Mache. Y otros veintinueve con tendencia a subir, como el Babahoyo, el Vinces y el Quinindé.",
+     "escena": {
+      "tipo": "contador",
+      "n": 29,
+      "texto": "CON TENDENCIA A SUBIR",
+      "sub": "SGR · martes 22, 09:38"
+     }
+    },
+    {
+     "texto": "Desde finales de agosto, las lluvias ya dejan más de trescientas cincuenta mil personas afectadas o damnificadas en el país.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PHXzgOkkBug",
+      "desde": 30,
+      "dur": 4,
+      "buscar_video": [
+       "flooded town aerial",
+       "flood aerial"
+      ],
+      "buscar": [
+       "inundación Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "Y todo el territorio nacional sigue en alerta roja por El Niño.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ALERTA ROJA NACIONAL",
+      "sub": "El Niño · Secretaría de Gestión de Riesgos"
+     }
+    },
+    {
+     "texto": "¿Qué hacer? No cruces ríos crecidos ni calles inundadas.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "flooded street",
+       "river flood water"
+      ],
+      "buscar": [
+       "flooded street"
+      ]
+     }
+    },
+    {
+     "texto": "Ten lista tu mochila de emergencia y sigue solo las alertas oficiales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "emergency kit backpack",
+       "emergency supplies"
+      ]
+     }
+    },
+    {
+     "texto": "Si las autoridades ordenan evacuar, hazlo. Y ante una emergencia, llama al ECU nueve uno uno.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EMERGENCIAS: 911",
+      "sub": "ECU 911 · Secretaría de Gestión de Riesgos"
+     }
+    },
+    {
+     "texto": "Síguenos para el pronóstico de cada día. ¿Cómo está el clima en tu ciudad? Cuéntanos en los comentarios.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rain clouds Ecuador coast",
+       "storm clouds sea"
+      ]
+     }
+    }
+   ]
   }
  ],
  "radar": [
