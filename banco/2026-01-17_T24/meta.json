@@ -21,7 +21,14 @@
   "https://www.thedrive.com/news/2053/after-japans-tsunami-taxi-drivers-carry-ghosts-trying-to-get-home",
   "https://theghostinmymachine.com/2016/02/08/are-taxi-drivers-in-japan-really-picking-up-the-ghosts-of-the-2011-tsunami-a-look-at-the-legend-of-the-vanishing-hitchhiker/"
  ],
- "duracion": 304.4,
- "sin_voz": true,
- "nota": "Sin voz: la voz del servidor no llegó en 45 min (ElevenLabs con menos de 5000 créditos). Proyecto completo en proyecto/ para ponerle voz y re-renderizar. Los papeles en pantalla (periódico y registro) llevan la marca RECREACIÓN."
+ "duracion": 278,
+ "nota": "Sin voz: la voz del servidor no llegó en 45 min (ElevenLabs con menos de 5000 créditos). Proyecto completo en proyecto/ para ponerle voz y re-renderizar. Los papeles en pantalla (periódico y registro) llevan la marca RECREACIÓN.",
+ "version": 2,
+ "voces": {
+  "narrador": "Lautaro - Strong Host",
+  "taxista": "Berni",
+  "pasajera": "Natalia",
+  "muchacho": "Dylan Arony"
+ },
+ "nota_voces": "Voces de ElevenLabs (cuenta gratis: confirmar licencia antes de monetizar)"
 }
