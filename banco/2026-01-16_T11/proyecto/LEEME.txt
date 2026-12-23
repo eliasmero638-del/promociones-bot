@@ -1,0 +1,1 @@
+Proyecto sin voz: segs.json estimado. Para poner voz: desde_material.py (o ElevenLabs) con dialogos.json, luego armar.py, audio.py tension 'GOLPES' y render.sh. Golpes: ding al inicio de la toma 'ding' y TOC cada 1.3 s en la toma 'golpes'.

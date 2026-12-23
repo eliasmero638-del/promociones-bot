@@ -1,0 +1,25 @@
+{
+ "fecha": "2026-01-16",
+ "eid": "T11",
+ "tipo": "terror",
+ "estilo": "animado",
+ "titulo": "Un ascensor SUBIÓ SOLO en el Palacio de Gobierno de Ecuador… y se abrió vacío 😱",
+ "titulos_opciones": [
+  "Un ascensor SUBIÓ SOLO en el Palacio de Gobierno de Ecuador… y se abrió vacío 😱",
+  "“Se me heló el alma”: lo que vio un trabajador de Carondelet de madrugada",
+  "Lo que cuentan los guardias de Quito cuando nadie los escucha 😱",
+  "La monja que una vecina vio frente al hospicio San Lázaro… 10 años después de morir",
+  "Una niña le preguntó por un piso a una doctora… y desapareció (Hospital Eugenio Espejo)",
+  "Quito de madrugada: 4 lugares donde los que trabajan de noche no quieren estar solos",
+  "Terror real en el Centro Histórico de Quito: testimonios con nombre y apellido"
+ ],
+ "texto": "De madrugada, un ascensor subió solo en el Palacio de Gobierno de Ecuador… y se abrió VACÍO 😱 Lo contó el trabajador que lo vio, con su nombre. ¿Tú harías la ronda de noche en el Centro de Quito? 👇 #Terror #HistoriasReales #Quito",
+ "tema": "Quito de madrugada: ascensor de Carondelet (René Zurita, 1997), hospicio San Lázaro, Hospital Eugenio Espejo y Centro de Salud N.º 1",
+ "fuentes": [
+  "https://www.elcomercio.com/tendencias/entretenimiento/quito-fenomeno-sobrenatural-fantasmas-muerte/",
+  "https://www.extra.ec/noticia/actualidad/enigmas-monja-observa-hospicio-san-lazaro-53094.html"
+ ],
+ "duracion": 290,
+ "sin_voz": true,
+ "nota": "Sin voz: la voz del servidor no llegó en 45 min y ElevenLabs tenía ~2200 créditos (< 5000). Proyecto completo en proyecto/ para ponerle voz y re-renderizar."
+}
