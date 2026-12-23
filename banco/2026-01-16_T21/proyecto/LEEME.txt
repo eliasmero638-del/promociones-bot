@@ -1,0 +1,7 @@
+T21 (2026-01-16) · Parque Samanes, Guayaquil · terror real estilo animado.
+Video hecho SIN VOZ (la voz del servidor no llegó en 45 min). segs.json tiene tiempos ESTIMADOS.
+Para ponerle voz: desde la raíz del repo clipero
+  python3 tools/animado/desde_material.py material/2026-01-16/T21 CARPETA proyecto/dialogos.json
+  (copiar escena.part y tomas.py a CARPETA) → python3 tools/animado/armar.py CARPETA
+  python3 tools/animado/audio.py CARPETA tension → bash tools/animado/render.sh CARPETA
+Segmentos esperados: 0 N,1 G(guardia),2 N,3 A(trabajadora),4 N,5 L(Gloria),6 N,7 J(Jenny),8 N,9 W(Wilman),10 N.

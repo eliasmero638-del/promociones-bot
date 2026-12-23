@@ -38,3 +38,4 @@ carpeta | título | duración
 2026-01-16_T11 | Un ascensor SUBIÓ SOLO en el Palacio de Gobierno de Ecuador… y se abrió vacío 😱 | 4:50 | SIN VOZ (falta la voz)
 2026-01-17_T15 | Una azafata miró dentro del horno del avión… y había una CARA 😱 | 5:27 | SIN VOZ (falta la voz; proyecto en proyecto/)
 2026-01-16_T19 | Un hombre de GUANTES BLANCOS entró al metro de Londres… y nunca salió 😱 | 5:20 | SIN VOZ (falta la voz; proyecto en proyecto/)
+2026-01-16_T21 | Las máquinas del parque se movían SOLAS a la 1:25 de la madrugada… y el guardia lo grabó 😱 | 4:56 | animado · SIN VOZ (proyecto/ listo para ponerle voz)
