@@ -34,7 +34,7 @@ Ejemplos terminados: rama `banco`, carpetas `banco/2026-01-16_T3` (Enfield) y `b
   material del servidor; `dialogos.json` = `[["J","mamá la cómoda se está moviendo"], ...]` (frases exactas del guion que
   dice cada personaje, para que se le mueva la boca a él).
 - `audio.py CARPETA tension|misterio|epico [t1,t2,...]` (t = segundos de golpes) → `CARPETA/audio.m4a`.
-- `render.sh CARPETA` → `CARPETA/final.mp4` (tarda 45–70 min; corre en 2 mitades en paralelo). Lánzalo con
+- `render_trozos.sh CARPETA` (recomendado: en trozos de 30 s, si la máquina se reinicia se vuelve a correr y sigue). `render.sh CARPETA` → `CARPETA/final.mp4` (tarda 45–70 min; corre en 2 mitades en paralelo). Lánzalo con
   `nohup bash tools/animado/render.sh CARPETA > CARPETA/render.log 2>&1 &` y vigila con `ls /tmp/t3dc_*/ | wc -l` cada pocos
   minutos (en foreground, con sleep); no termines tu sesión mientras renderiza.
 
@@ -72,5 +72,5 @@ ElevenLabs (narrador "Lautaro - Strong Host" 9ntP1t8nQlNzqDRvAwtk; niña "Betty"
 "Guadalupe" 4SvoAvHFF1wAZU7uCg9D; mujer seria "Luisa" 7EdtzVfCPxiJppwfll1f; hombre maduro "Berni" H9PuY3AusdlQdsZahmpv;
 hombre joven "Dylan Arony" 1liNZqzlKTDkmMmX49Je; anciano ronco "Abuelo Ramon" sRJO39TFBL0JSuZYwaTn), modelo eleven_v4,
 1 generación por segmento, un flow por video; las palabras con tiempos vienen en `creative_get_flow_run_status`
-(`media[].words`); baja los mp3 con curl desde `media[].url` y arma `segs.json` con `archivo` por segmento (no hace falta
+(`media[].words`; si un segmento largo viene sin palabras usa `python3 tools/animado/alinear.py audio.mp3 "texto"`); baja los mp3 con curl desde `media[].url` y arma `segs.json` con `archivo` por segmento (no hace falta
 pedir material al servidor). Si no hay créditos o pide permiso, usa la voz del servidor (pasos 2–4).
