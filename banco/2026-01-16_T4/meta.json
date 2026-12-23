@@ -2,7 +2,7 @@
  "fecha": "2026-01-16",
  "eid": "T4",
  "tipo": "terror",
- "titulo": "[BORRADOR SIN VOZ] La POLICÍA de Madrid entró a este piso… y no pudo explicar lo que vio",
+ "titulo": "La POLICÍA de Madrid entró a este piso… y no pudo explicar lo que vio",
  "titulos_opciones": [
   "La POLICÍA de Madrid entró a este piso… y no pudo explicar lo que vio",
   "El único informe policial de España que habla de lo INEXPLICABLE 😱",
@@ -20,7 +20,14 @@
   "https://creepycatalog.com/the-real-case-behind-the-horror-film-veronica-still-divides-estefanias-family-and-one-brother-admits-what-he-did-during-the-police-visit/",
   "https://www.airedesantafe.com.ar/estilo-vida/expediente-vallecas-el-unico-informe-policial-la-historia-que-admite-fenomenos-paranormales-n655133"
  ],
- "duracion": 242,
- "borrador_sin_voz": true,
- "nota": "BORRADOR SIN VOZ: el servidor no entregó la voz (info.json y voz.flac de T3/T4 fallaron al bajar). Escenas 3D finales + subtítulos del guion + música propia. Con la voz se arma igual con tools/editar.py (escenas en escenas/: copiar casas.js y tN.js a app/tres_d)."
+ "duracion": 278,
+ "version": 2,
+ "estilo": "animado (caricatura 3D)",
+ "voces": {
+  "narrador": "Lautaro - Strong Host",
+  "madre": "Guadalupe",
+  "inspector Negri": "Berni",
+  "agente": "Dylan Arony"
+ },
+ "nota_voces": "Voces de ElevenLabs (cuenta gratis: confirmar licencia antes de monetizar)"
 }
