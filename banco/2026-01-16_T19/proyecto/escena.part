@@ -1,0 +1,303 @@
+  // ---------- T19: estación Covent Garden (Londres, 1955–1972) ----------
+  const llave = new THREE.PointLight('#bcd0ff', 0, 4, 2); scene.add(llave);
+  const frio = new THREE.PointLight('#8fb8ff', 0, 5, 2); scene.add(frio);
+  const UNI = '#1c2540';
+  const hayden = personaje({ adulto: true, piel: '#e9bc98', pelo: '#3a2a1e', ojos: '#3a2a1a', ropa: UNI, peinado: 'corto', bigote: true, liso: true });
+  const bill = personaje({ adulto: true, piel: '#f0c8a6', pelo: '#8a5a2a', ojos: '#2a4a6a', ropa: UNI, peinado: 'corto', lentes: true, liso: true });
+  const locker = personaje({ adulto: true, piel: '#8a5a3a', pelo: '#140c08', ojos: '#2a1a10', ropa: UNI, peinado: 'corto', liso: true });
+  const rose = personaje({ adulto: true, piel: '#f2c8a6', pelo: '#6a3a1a', ojos: '#3a5a3a', ropa: UNI, peinado: 'mono', liso: true });
+  const davey = personaje({ adulto: true, piel: '#e6b48c', pelo: '#9a9a9a', ojos: '#2a3a4a', ropa: '#4a3a2a', peinado: 'corto', lentes: true });
+  const cap72 = personaje({ adulto: true, piel: '#e2b48e', pelo: '#2a1a10', ojos: '#3a2a1a', ropa: UNI, peinado: 'corto', bigote: true, liso: true });
+  const emp72 = personaje({ adulto: true, piel: '#f0c4a0', pelo: '#c89a4a', ojos: '#2a4a6a', ropa: UNI, peinado: 'largo', liso: true });
+  const oper = personaje({ adulto: true, piel: '#d8a47c', pelo: '#2a1a10', ojos: '#2a1a10', ropa: '#2a3a4a', peinado: 'corto', liso: true });
+  const fant = personaje({ adulto: true, piel: '#dfe4ea', pelo: '#2a2a30', ojos: '#1a1e24', ropa: '#7d828c', peinado: 'corto', liso: true });
+  // sombrero de copa y guantes blancos del caballero
+  { const R = fant.R, mh = fis({ color: '#111216', roughness: 0.35, clearcoat: 0.6 }), sg = new THREE.Group(); sg.position.set(0, R * 0.92, -R * 0.02); sg.rotation.x = -0.08; fant.cab.add(sg);
+    const ala = new THREE.Mesh(new THREE.CylinderGeometry(R * 1.32, R * 1.32, R * 0.06, 40), mh); sg.add(ala);
+    const copa = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.86, R * 0.9, R * 1.35, 40), mh); copa.position.y = R * 0.68; sg.add(copa);
+    const cinta = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.91, R * 0.91, R * 0.2, 40), fis({ color: '#3a3a44', roughness: 0.6 })); cinta.position.y = R * 0.15; sg.add(cinta);
+    for (const b of fant.brazos) { const gu = new THREE.Mesh(new THREE.SphereGeometry(R * 0.2, 24, 16), fis({ color: '#ffffff', roughness: 0.6 })); gu.position.y = -R * 1.35; b.add(gu); }
+    const cuello = new THREE.Mesh(new THREE.TorusGeometry(R * 0.26, R * 0.06, 12, 32), fis({ color: '#f4f4f0', roughness: 0.5 })); cuello.rotation.x = Math.PI / 2; cuello.position.y = -R * 0.92; fant.g.add(cuello); }
+  const ojosC = new THREE.Group(); davey.cab.add(ojosC); ojosC.visible = false;
+  { const R = davey.R; for (const sx of [-1, 1]) { const l = new THREE.Mesh(new THREE.SphereGeometry(R * 0.255, 32, 24), fis({ color: '#e6b48c', roughness: 0.5 })); l.position.set(sx * R * 0.36, R * 0.1, R * 0.75); ojosC.add(l);
+    const ls = new THREE.Mesh(new THREE.TorusGeometry(R * 0.2, R * 0.02, 8, 24, Math.PI), fis({ color: '#140a06' })); ls.rotation.z = Math.PI; ls.position.set(sx * R * 0.36, R * 0.06, R * 0.97); ls.scale.y = 0.35; ojosC.add(ls); } }
+  const matsF = []; fant.g.traverse(o => { if (o.isMesh) { o.material.transparent = true; o.material.depthWrite = false; if (o.material.emissive) { o.material.emissive.set('#3a5a80'); o.material.emissiveIntensity = 0.6; } matsF.push(o.material); o.castShadow = false; } });
+  const opac = (a) => matsF.forEach(m => m.opacity = a);
+  const todos = [hayden, bill, locker, rose, davey, cap72, emp72, oper, fant];
+  todos.forEach(p => { scene.add(p.g); p.g.visible = false; });
+  const linterna = new THREE.SpotLight('#fff4d8', 0, 9, 0.32, 0.5, 1.5); linterna.castShadow = true; scene.add(linterna, linterna.target);
+
+  // azulejos
+  const azulejo = (base, borde, n = 8) => { const t = lienzo(512, 512, (c, w, h) => { c.fillStyle = borde; c.fillRect(0, 0, w, h); const s = w / n;
+      for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) { const l = rnd() * 14 - 7; c.fillStyle = base; c.globalAlpha = 1; c.fillRect(x * s + 2, y * s + 2, s - 4, s - 4);
+        c.fillStyle = l > 0 ? `rgba(255,255,255,${l / 60})` : `rgba(0,0,0,${-l / 50})`; c.fillRect(x * s + 2, y * s + 2, s - 4, s - 4); } });
+    t.wrapS = t.wrapT = THREE.RepeatWrapping; return t; };
+  const roundel = (txt) => lienzo(512, 512, (c, w, h) => { c.clearRect(0, 0, w, h); c.strokeStyle = '#d42020'; c.lineWidth = 70; c.beginPath(); c.arc(w / 2, h / 2, 180, 0, 7); c.stroke();
+    c.fillStyle = '#1a2a8a'; c.fillRect(20, h / 2 - 48, w - 40, 96); c.fillStyle = '#fff'; c.font = 'bold 46px sans-serif'; c.textAlign = 'center'; c.fillText(txt, w / 2, h / 2 + 16); });
+  const texRound = roundel('COVENT GARDEN');
+
+  // ===== EXTERIOR DE LA ESTACIÓN (x = -60) =====
+  const estE = new THREE.Group(); estE.position.set(-60, 0, 0); scene.add(estE);
+  { const suelo = new THREE.Mesh(new THREE.PlaneGeometry(40, 30), fis({ color: '#1e2226', roughness: 0.6, clearcoat: 0.5 })); suelo.rotation.x = -Math.PI / 2; suelo.receiveShadow = true; estE.add(suelo);
+    const vereda = new THREE.Mesh(new THREE.BoxGeometry(40, 0.12, 3), fis({ color: '#5a5c60', roughness: 0.9 })); vereda.position.set(0, 0.06, 1.0); vereda.receiveShadow = true; estE.add(vereda);
+    const texRojo = azulejo('#7a1a14', '#3a0a08', 6); texRojo.repeat.set(5, 3);
+    const fach = new THREE.Mesh(new THREE.BoxGeometry(14, 7, 1), fis({ map: texRojo, roughness: 0.25, clearcoat: 1 })); fach.position.set(0, 3.5, -1.0); fach.receiveShadow = true; estE.add(fach);
+    for (const x of [-4.5, 0, 4.5]) { // arcos: puerta central iluminada, ventanas a los lados
+      const enc = x === 0; const ar = new THREE.Mesh(new THREE.CircleGeometry(1.2, 32, 0, Math.PI), new THREE.MeshBasicMaterial({ color: enc ? '#ffcf7a' : '#2a3040' })); ar.position.set(x, 2.6, -0.48); estE.add(ar);
+      const re = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 2.6), new THREE.MeshBasicMaterial({ color: enc ? '#e8b060' : '#1a2030' })); re.position.set(x, 1.3, -0.48); estE.add(re);
+      if (enc) for (let i = -5; i <= 5; i++) { const b = new THREE.Mesh(new THREE.BoxGeometry(0.04, 2.4, 0.04), fis({ color: '#1a1a1a', metalness: 0.8, roughness: 0.4 })); b.position.set(i * 0.2, 1.2, -0.42); b.userData.reja = 1; estE.add(b); }
+      const ki = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.3, 0.2), fis({ color: '#5a1210', roughness: 0.3 })); ki.position.set(x, 3.85, -0.45); estE.add(ki); }
+    const letrero = new THREE.Mesh(new THREE.PlaneGeometry(9, 0.8), new THREE.MeshBasicMaterial({ map: lienzo(1024, 92, (c, w, h) => { c.fillStyle = '#5a0e0a'; c.fillRect(0, 0, w, h);
+      c.fillStyle = '#f4e8c8'; c.font = 'bold 64px serif'; c.textAlign = 'center'; c.fillText('COVENT GARDEN STATION', w / 2, 70); }) })); letrero.position.set(0, 5.0, -0.48); estE.add(letrero);
+    const rd = new THREE.Mesh(new THREE.PlaneGeometry(1.4, 1.4), new THREE.MeshBasicMaterial({ map: texRound, transparent: true })); rd.position.set(6.2, 2.6, -0.45); estE.add(rd);
+    const poste = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.08, 4.5), fis({ color: '#1e2226', metalness: 0.6, roughness: 0.5 })); poste.position.set(-3.2, 2.25, 2.3); estE.add(poste);
+    const foco = new THREE.Mesh(new THREE.SphereGeometry(0.2, 16, 12), new THREE.MeshBasicMaterial({ color: '#ffd9a0' })); foco.position.set(-3.2, 4.5, 2.3); estE.add(foco);
+    const far = new THREE.SpotLight('#ffb870', 70, 14, 0.8, 0.6, 1.4); far.position.set(-63.2, 4.4, 2.3); far.target.position.set(-60, 0, 0); far.castShadow = true; scene.add(far, far.target);
+    const pu = new THREE.PointLight('#ffb060', 6, 7, 2); pu.position.set(-60, 1.6, 0.6); scene.add(pu);
+    const lu = new THREE.DirectionalLight('#7f9ee0', 0.7); lu.position.set(-70, 12, 10); lu.target.position.set(-60, 0, -1); scene.add(lu, lu.target);
+    const cie = new THREE.Mesh(new THREE.PlaneGeometry(80, 30), new THREE.MeshBasicMaterial({ fog: false, map: lienzo(256, 128, (c, w, h) => { const gr = c.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#05081a'); gr.addColorStop(1, '#1c2a4a'); c.fillStyle = gr; c.fillRect(0, 0, w, h);
+      c.fillStyle = '#fff'; for (let i = 0; i < 70; i++) c.fillRect(rnd() * w, rnd() * h * 0.6, 1, 1); c.fillStyle = '#e8eeff'; c.beginPath(); c.arc(60, 26, 11, 0, 7); c.fill(); }) })); cie.position.set(0, 12, -12); estE.add(cie);
+    for (const x of [-11, 11]) { const ed = new THREE.Mesh(new THREE.BoxGeometry(8, 10, 6), fis({ color: '#2a2a30', roughness: 0.9 })); ed.position.set(x, 5, -3); estE.add(ed); } }
+  // niebla baja de la calle
+  const niebla = []; for (let i = 0; i < 26; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.8 + rnd() * 0.8, 12, 8), new THREE.MeshBasicMaterial({ color: '#8a9ab8', transparent: true, opacity: 0.07, depthWrite: false }));
+    m.position.set(-72 + rnd() * 24, 0.3 + rnd() * 0.6, -0.5 + rnd() * 8); m.scale.y = 0.4; scene.add(m); niebla.push(m); }
+
+  // ===== CUARTO DE DESCANSO (z = 40) =====
+  const mess = new THREE.Group(); mess.position.set(0, 0, 40); scene.add(mess);
+  const matMesa = matMadera;
+  const velaM = new THREE.Group(); const llamaS = new THREE.PointLight('#ffa040', 0, 4, 2);
+  const telefono = new THREE.Group();
+  { const p = new THREE.Mesh(new THREE.PlaneGeometry(10, 10), fis({ color: '#3a3430', roughness: 0.8 })); p.rotation.x = -Math.PI / 2; p.receiveShadow = true; mess.add(p);
+    const tc = azulejo('#e8e0c4', '#b8b098', 10); tc.repeat.set(4, 1); const tv = azulejo('#3a6a4a', '#1a3a24', 10); tv.repeat.set(4, 0.4);
+    const pa = new THREE.Mesh(new THREE.PlaneGeometry(10, 2.6), fis({ map: tc, roughness: 0.35, clearcoat: 0.6 })); pa.position.set(0, 2.3, -2.5); pa.receiveShadow = true; mess.add(pa);
+    const zo = new THREE.Mesh(new THREE.PlaneGeometry(10, 1.0), fis({ map: tv, roughness: 0.3, clearcoat: 0.8 })); zo.position.set(0, 0.5, -2.49); mess.add(zo);
+    const pi = new THREE.Mesh(new THREE.PlaneGeometry(8, 3.6), fis({ map: tc, roughness: 0.35 })); pi.position.set(-2.6, 1.8, 0); pi.rotation.y = Math.PI / 2; mess.add(pi);
+    const te = new THREE.Mesh(new THREE.PlaneGeometry(10, 8), fis({ color: '#2a2622', roughness: 1, side: THREE.DoubleSide })); te.rotation.x = Math.PI / 2; te.position.y = 3.6; mess.add(te);
+    // puerta a la habitación de al lado (oscura)
+    const hu = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 2.2), new THREE.MeshBasicMaterial({ color: '#06080c' })); hu.position.set(1.4, 1.1, -2.48); mess.add(hu);
+    for (const [w, h, x, y] of [[1.3, 0.1, 1.4, 2.25], [0.1, 2.25, 0.8, 1.12], [0.1, 2.25, 2.0, 1.12]]) { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.08), fis({ color: '#4a3a24', roughness: 0.5 })); m.position.set(x, y, -2.45); mess.add(m); }
+    const mesa = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.06, 0.9), matMesa); mesa.position.set(-0.6, 0.76, 0); mesa.castShadow = true; mesa.receiveShadow = true; mess.add(mesa);
+    for (const [x, z] of [[-0.7, -0.38], [0.7, -0.38], [-0.7, 0.38], [0.7, 0.38]]) { const pt = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.76), matMesa); pt.position.set(-0.6 + x, 0.38, z); mess.add(pt); }
+    const tetera = new THREE.Mesh(new THREE.SphereGeometry(0.1, 24, 16), fis({ color: '#a8a8b0', metalness: 0.9, roughness: 0.25 })); tetera.scale.y = 0.85; tetera.position.set(-0.9, 0.87, 0.05); mess.add(tetera);
+    const pico = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.025, 0.12), tetera.material); pico.rotation.z = -1.0; pico.position.set(-0.79, 0.9, 0.05); mess.add(pico);
+    for (const [x, z] of [[-0.3, 0.2], [-0.2, -0.22], [-1.1, -0.2]]) { const t = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.035, 0.08, 20), fis({ color: '#f4f0e8', roughness: 0.3, clearcoat: 1 })); t.position.set(x, 0.83, z); mess.add(t);
+      const pl = new THREE.Mesh(new THREE.CylinderGeometry(0.075, 0.075, 0.01, 24), t.material); pl.position.set(x, 0.795, z); mess.add(pl); }
+    for (const [x, z, r] of [[-0.6, 0.75, Math.PI], [-0.6, -0.75, 0], [0.55, 0, -Math.PI / 2], [-1.75, 0, Math.PI / 2]]) { const s = new THREE.Group(); s.position.set(x, 0, z); s.rotation.y = r; mess.add(s);
+      const a = new THREE.Mesh(new THREE.BoxGeometry(0.45, 0.05, 0.45), matMesa); a.position.y = 0.46; s.add(a); const r2 = new THREE.Mesh(new THREE.BoxGeometry(0.45, 0.5, 0.04), matMesa); r2.position.set(0, 0.72, -0.22); s.add(r2);
+      for (const [px, pz] of [[-0.2, -0.2], [0.2, -0.2], [-0.2, 0.2], [0.2, 0.2]]) { const pt = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 0.46), matMesa); pt.position.set(px, 0.23, pz); s.add(pt); } }
+    const cable = new THREE.Mesh(new THREE.CylinderGeometry(0.008, 0.008, 1.0), fis({ color: '#111' })); cable.position.set(-0.6, 3.1, 0); mess.add(cable);
+    const bombilla = new THREE.Mesh(new THREE.SphereGeometry(0.07, 16, 12), new THREE.MeshBasicMaterial({ color: '#ffe0a0' })); bombilla.position.set(-0.6, 2.56, 0); mess.add(bombilla); mess.userData.bombilla = bombilla;
+    const pant = new THREE.Mesh(new THREE.ConeGeometry(0.25, 0.18, 24, 1, true), fis({ color: '#2a4a3a', side: THREE.DoubleSide, roughness: 0.4 })); pant.position.set(-0.6, 2.66, 0); mess.add(pant);
+    const lb = new THREE.PointLight('#ffcf8a', 7, 7, 1.6); lb.position.set(-0.6, 2.45, 40); lb.castShadow = true; scene.add(lb); mess.userData.luz = lb;
+    const tabl = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.6), fis({ roughness: 0.8, map: lienzo(256, 170, (c, w, h) => { c.fillStyle = '#8a6a3a'; c.fillRect(0, 0, w, h); for (let i = 0; i < 5; i++) { c.fillStyle = ['#f4f0e0', '#f0e0a0', '#e8e8f0'][i % 3]; c.fillRect(14 + i * 46, 18 + (i % 2) * 30, 40, 56 + (i % 3) * 14); } }) }));
+    tabl.position.set(-1.4, 1.8, -2.47); mess.add(tabl);
+    telefono.position.set(-2.58, 1.45, -1.2); telefono.rotation.y = Math.PI / 2; mess.add(telefono);
+    { const c = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.3, 0.12), fis({ color: '#111', roughness: 0.3, clearcoat: 1 })); telefono.add(c); const au = new THREE.Mesh(new THREE.CapsuleGeometry(0.03, 0.18, 6, 12), c.material); au.rotation.z = Math.PI / 2; au.position.set(0, 0.17, 0.05); telefono.add(au); telefono.userData.au = au; }
+    velaM.position.set(-0.6, 0.79, 0); mess.add(velaM);
+    { const v = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 0.18, 16), fis({ color: '#f0e8d0' })); v.position.y = 0.09; velaM.add(v); const ll = new THREE.Mesh(new THREE.SphereGeometry(0.02, 10, 8), new THREE.MeshBasicMaterial({ color: '#ffd080' })); ll.scale.y = 1.8; ll.position.y = 0.21; velaM.add(ll); }
+    llamaS.position.set(-0.6, 1.05, 40); scene.add(llamaS); }
+  const hojaDib = lienzo(320, 400, (c, w, h) => { c.fillStyle = '#f2ecd8'; c.fillRect(0, 0, w, h); c.strokeStyle = '#3a3a40'; c.lineWidth = 3; c.lineCap = 'round';
+    c.beginPath(); c.ellipse(w / 2, 175, 70, 92, 0, 0, 7); c.stroke(); c.beginPath(); c.moveTo(w / 2 - 80, 92); c.quadraticCurveTo(w / 2, 40, w / 2 + 80, 92); c.stroke();
+    c.beginPath(); c.moveTo(w / 2 - 30, 160); c.lineTo(w / 2 - 12, 160); c.moveTo(w / 2 + 12, 160); c.lineTo(w / 2 + 30, 160); c.moveTo(w / 2, 168); c.lineTo(w / 2 - 6, 205); c.lineTo(w / 2 + 4, 207); c.moveTo(w / 2 - 22, 228); c.quadraticCurveTo(w / 2, 236, w / 2 + 22, 228); c.stroke();
+    c.beginPath(); c.moveTo(w / 2 - 50, 262); c.lineTo(w / 2 - 110, 330); c.moveTo(w / 2 + 50, 262); c.lineTo(w / 2 + 110, 330); c.moveTo(w / 2 - 30, 280); c.lineTo(w / 2, 310); c.lineTo(w / 2 + 30, 280); c.stroke();
+    for (let i = 0; i < 60; i++) { c.strokeStyle = `rgba(40,40,50,${0.1 + rnd() * 0.2})`; c.beginPath(); const x = w / 2 - 70 + rnd() * 140, y = 100 + rnd() * 160; c.moveTo(x, y); c.lineTo(x + 8, y + 10); c.stroke(); }
+    c.fillStyle = '#3a3a40'; c.font = 'italic 22px serif'; c.fillText('"Ter..."', 20, 380); });
+  const fotoT = lienzo(320, 400, (c, w, h) => { c.fillStyle = '#e8dcc0'; c.fillRect(0, 0, w, h); const gr = c.createRadialGradient(w / 2, h / 2, 30, w / 2, h / 2, 220); gr.addColorStop(0, '#b89a70'); gr.addColorStop(1, '#5a4228');
+    c.fillStyle = gr; c.fillRect(16, 16, w - 32, h - 32); c.fillStyle = '#2a1c10'; c.beginPath(); c.ellipse(w / 2, 400, 120, 130, 0, 0, 7); c.fill();
+    c.fillStyle = '#efe4cc'; c.beginPath(); c.moveTo(w / 2 - 34, 270); c.lineTo(w / 2, 320); c.lineTo(w / 2 + 34, 270); c.fill(); c.fillStyle = '#c8a07a'; c.beginPath(); c.ellipse(w / 2, 180, 64, 84, 0, 0, 7); c.fill();
+    c.fillStyle = '#2a1a10'; c.beginPath(); c.ellipse(w / 2, 118, 70, 40, 0, Math.PI, 0); c.fill(); c.fillRect(w / 2 - 26, 166, 16, 6); c.fillRect(w / 2 + 10, 166, 16, 6); c.fillRect(w / 2 - 22, 214, 44, 7);
+    c.fillStyle = 'rgba(60,40,20,0.25)'; for (let i = 0; i < 400; i++) c.fillRect(rnd() * w, rnd() * h, 2, 2); c.fillStyle = '#3a2a1a'; c.font = 'italic 20px serif'; c.textAlign = 'center'; c.fillText('William Terriss', w / 2, h - 26); });
+  const cuadro = new THREE.Group(); scene.add(cuadro); cuadro.visible = false;
+  const cuadroM = new THREE.Mesh(new THREE.PlaneGeometry(0.32, 0.4), new THREE.MeshBasicMaterial({ map: hojaDib })); cuadro.add(cuadroM);
+  const cuadroB = new THREE.Mesh(new THREE.PlaneGeometry(0.36, 0.44), fis({ color: '#2a1a10', roughness: 0.6 })); cuadroB.position.z = -0.003; cuadro.add(cuadroB);
+
+  // ===== ANDÉN Y TÚNEL (z = -40) =====
+  const tun = new THREE.Group(); tun.position.set(0, 0, -40); scene.add(tun);
+  const tren = new THREE.Group(); const faros = new THREE.PointLight('#fff0c8', 0, 12, 1.5);
+  { const tt = azulejo('#e6dcc0', '#a8a088', 12); tt.repeat.set(10, 3);
+    const tubo = new THREE.Mesh(new THREE.CylinderGeometry(3.2, 3.2, 40, 48, 1, true, Math.PI / 2, Math.PI), fis({ map: tt, roughness: 0.3, clearcoat: 0.7, side: THREE.BackSide }));
+    tubo.rotation.z = Math.PI / 2; tubo.position.set(0, 0.4, 0); tun.add(tubo);
+    const and = new THREE.Mesh(new THREE.BoxGeometry(40, 1.0, 2.6), fis({ color: '#6a625a', roughness: 0.9 })); and.position.set(0, 0.5, -1.7); and.receiveShadow = true; tun.add(and);
+    const bor = new THREE.Mesh(new THREE.BoxGeometry(40, 0.02, 0.25), fis({ color: '#d8c040', roughness: 0.6 })); bor.position.set(0, 1.01, -0.5); tun.add(bor);
+    const fosa = new THREE.Mesh(new THREE.PlaneGeometry(40, 3.5), fis({ color: '#141210', roughness: 1 })); fosa.rotation.x = -Math.PI / 2; fosa.position.set(0, 0.02, 1.3); tun.add(fosa);
+    for (const z of [0.6, 1.9]) { const r = new THREE.Mesh(new THREE.BoxGeometry(40, 0.08, 0.07), fis({ color: '#8a8a90', metalness: 0.9, roughness: 0.3 })); r.position.set(0, 0.1, z); tun.add(r); }
+    for (const x of [-9, 0, 9]) { const r = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 1.5), new THREE.MeshBasicMaterial({ map: texRound, transparent: true })); r.position.set(x, 2.3, -2.86); r.rotation.x = 0.25; tun.add(r); }
+    for (const x of [-4.5, 4.5]) { const ca = new THREE.Mesh(new THREE.PlaneGeometry(1.8, 1.1), fis({ roughness: 0.6, map: lienzo(256, 160, (c, w, h) => { c.fillStyle = '#f0e6c8'; c.fillRect(0, 0, w, h); c.fillStyle = '#1a2a6a'; c.font = 'bold 30px serif'; c.textAlign = 'center'; c.fillText('LONDON', w / 2, 60); c.fillText('TRANSPORT', w / 2, 100); c.fillStyle = '#c82020'; c.fillRect(30, 120, w - 60, 10); }) }));
+      ca.position.set(x, 2.1, -2.95); ca.rotation.x = 0.3; tun.add(ca); }
+    for (let x = -18; x <= 18; x += 6) { const l = new THREE.Mesh(new THREE.BoxGeometry(1.2, 0.06, 0.12), new THREE.MeshBasicMaterial({ color: '#fff4d0' })); l.position.set(x, 3.3, -1.4); tun.add(l); }
+    for (const x of [-20, 20]) { const bo = new THREE.Mesh(new THREE.CircleGeometry(3.2, 40), new THREE.MeshBasicMaterial({ color: '#020203' })); bo.position.set(x * 0.99, 0.4, 0); bo.rotation.y = x < 0 ? Math.PI / 2 : -Math.PI / 2; tun.add(bo); }
+    tren.position.set(-30, 0, 1.25); tun.add(tren);
+    const cu = new THREE.Mesh(new THREE.BoxGeometry(14, 2.4, 2.3), fis({ color: '#c42222', roughness: 0.3, clearcoat: 1 })); cu.position.y = 1.5; tren.add(cu);
+    for (let i = -6; i <= 6; i += 1.5) { const v = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.7), new THREE.MeshBasicMaterial({ color: '#ffeab0' })); v.position.set(i, 1.9, -1.16); v.rotation.y = Math.PI; tren.add(v); }
+    for (const z of [-0.6, 0.6]) { const f = new THREE.Mesh(new THREE.SphereGeometry(0.1, 12, 8), new THREE.MeshBasicMaterial({ color: '#ffffff' })); f.position.set(7.02, 0.9, z); tren.add(f); }
+    faros.position.set(0, 1.2, -40); scene.add(faros);
+    const l1 = new THREE.PointLight('#fff0d0', 9, 14, 1.6); l1.position.set(-6, 3.0, -41.4); scene.add(l1); const l2 = l1.clone(); l2.position.x = 6; scene.add(l2); tun.userData.luces = [l1, l2]; }
+
+  // ===== ESCALERA DE CARACOL (x = -60, z = 40) =====
+  const esc = new THREE.Group(); esc.position.set(-60, 0, 40); scene.add(esc);
+  const reja = new THREE.Group();
+  { const tt = azulejo('#e2d6b4', '#a89c80', 12); tt.repeat.set(6, 4);
+    const pozo = new THREE.Mesh(new THREE.CylinderGeometry(2.6, 2.6, 12, 48, 1, true), fis({ map: tt, roughness: 0.35, clearcoat: 0.6, side: THREE.BackSide })); pozo.position.y = 3; esc.add(pozo);
+    const fr = new THREE.Mesh(new THREE.CylinderGeometry(0.6, 0.6, 12, 32), fis({ map: tt, roughness: 0.35 })); fr.position.y = 3; esc.add(fr);
+    const ps = new THREE.Mesh(new THREE.CircleGeometry(2.6, 40), fis({ color: '#4a4440', roughness: 0.8 })); ps.rotation.x = -Math.PI / 2; ps.position.y = -2.2; esc.add(ps);
+    const mp = fis({ color: '#6a625a', roughness: 0.8 }), mb = fis({ color: '#2a2018', roughness: 0.4, clearcoat: 0.8 });
+    for (let i = 0; i < 46; i++) { const a = i * 0.34, y = -2.0 + i * 0.19; const s = new THREE.Mesh(new THREE.BoxGeometry(2.0, 0.08, 0.6), mp); s.position.set(Math.cos(a) * 1.6, y, Math.sin(a) * 1.6); s.rotation.y = -a; s.castShadow = true; s.receiveShadow = true; esc.add(s);
+      const b = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 0.9), mb); b.position.set(Math.cos(a) * 2.5, y + 0.45, Math.sin(a) * 2.5); esc.add(b);
+      const pa = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.05, 0.85), mb); pa.position.set(Math.cos(a) * 2.5, y + 0.92, Math.sin(a) * 2.5); pa.rotation.set(0, -a, 0.3); esc.add(pa); }
+    for (const y of [0.5, 3.2, 6.0]) { const lb = new THREE.PointLight('#ffd8a0', 5, 6, 1.6); lb.position.set(-60 + 1.9, y, 40); scene.add(lb); }
+    reja.position.set(0.4, -2.2, 2.2); esc.add(reja);
+    for (let i = 0; i < 10; i++) { const b = new THREE.Mesh(new THREE.BoxGeometry(0.03, 2.1, 0.03), fis({ color: '#8a7a40', metalness: 0.8, roughness: 0.35 })); b.position.set(-0.9 + i * 0.2, 1.05, 0); b.rotation.z = (i % 2 ? 1 : -1) * 0.15; reja.add(b); } }
+
+  // ---------- línea de tiempo ----------
+  const D = DATOS;
+  const habla = (spk, t) => { for (const sg of D.segs) { if (sg.spk !== spk || t < sg.t0 || t > sg.t0 + sg.dur) continue;
+      for (const [a, b] of sg.words) if (t >= sg.t0 + a && t <= sg.t0 + b) { const k = (t - sg.t0 - a) / Math.max(0.08, b - a) * Math.max(1, Math.round((b - a) / 0.16));
+        return 0.18 + 0.62 * Math.abs(Math.sin(k * Math.PI)); } } return 0; };
+  const parp = (t, fase) => { const x = (t + fase) % 3.3; return x < 0.13 ? Math.sin(x / 0.13 * Math.PI) : 0; };
+  const k3 = Math.min(W, H) / 720;
+  const subHTML = (txt, key) => `<div style="position:absolute;left:5%;right:5%;top:${vert ? 66 : 74}%;text-align:center;font-family:Osw;font-weight:700;` +
+    `font-size:${k3 * 64}px;line-height:1.06;color:#fff;text-transform:uppercase;-webkit-text-stroke:${k3 * 3}px #000;paint-order:stroke fill;` +
+    `text-shadow:0 6px 18px rgba(0,0,0,.9)">${key ? txt.replace(key, `<span style="color:#ffd21a">${key}</span>`) : txt}</div>`;
+  const horaHTML = (h) => h ? `<div style="position:absolute;top:${vert ? 8.5 : 6}%;left:0;right:0;text-align:center;font-family:monospace;font-weight:700;` +
+    `font-size:${k3 * 60}px;color:#ff2b2b;text-shadow:0 0 18px #ff0000,0 0 4px #ff6060;letter-spacing:4px">${h}</div>` : '';
+  const cabHTML = (a, b) => `<div style="position:absolute;top:${vert ? 15.5 : 13}%;left:0;right:0;text-align:center;font-family:Osw;text-transform:uppercase;text-shadow:0 3px 12px #000">` +
+    `<div style="color:#fff;font-size:${k3 * 24}px;letter-spacing:2px">${b}</div><div style="color:#f28c28;font-weight:700;font-size:${k3 * 50}px;line-height:1.05">${a}</div></div>`;
+  const golpe = (txt) => `<div style="position:absolute;left:0;right:0;top:34%;text-align:center;font-family:Osw;font-weight:700;font-size:${k3 * 100}px;color:#fff;letter-spacing:6px;-webkit-text-stroke:${k3 * 4}px #000;paint-order:stroke fill;text-shadow:0 0 30px #f00">${txt}</div>`;
+  const mostrar = (...ps) => todos.forEach(p => { p.g.visible = ps.includes(p); });
+  const pon = (p, x, y, z, ry = 0) => { p.g.position.set(x, y, z); p.g.rotation.set(0, ry, 0); };
+  const caraCam = (p, dist, dx = 0.4, fov = 30, dy = 0.06, ly = -0.18) => { const h = p.cab.getWorldPosition(new THREE.Vector3()); const dir = new THREE.Vector3(Math.sin(p.g.rotation.y), 0, Math.cos(p.g.rotation.y));
+    const lado = new THREE.Vector3(dir.z, 0, -dir.x); cam.fov = vert ? fov : fov * 0.8;
+    cam.position.copy(h).addScaledVector(dir, dist).addScaledVector(lado, dx).add(new THREE.Vector3(0, dy, 0)); cam.lookAt(h.x, h.y + ly, h.z);
+    llave.position.copy(h).addScaledVector(dir, 1.0).add(new THREE.Vector3(0.3, 0.5, 0)); llave.intensity = 2.6; };
+  const expre = (p, t, f, { miedo = 0.6, mirar = [0, 0], spk = null, fase = 0 } = {}) => { p.parpado(parp(t, fase)); p.miedo(miedo + Math.sin(t * 6) * 0.03); p.mirar(...mirar); p.abrir(spk ? habla(spk, t) : 0.02, 0.95);
+    p.cab.rotation.set(Math.sin(t * 1.1 + fase) * 0.03, Math.sin(t * 0.7 + fase) * 0.05, Math.sin(t * 0.9) * 0.02); };
+  const salaModo = (s) => { dorm.visible = s === 'dorm'; sala.visible = s === 'sala'; };
+  const fantE = (t, a = 0.55) => { fant.g.visible = true; opac(a * (0.85 + Math.sin(t * 9) * 0.1 + Math.sin(t * 23) * 0.05)); fant.parpado(0); fant.miedo(0); fant.enojo(0.15); fant.abrir(0.02); fant.mirar(0, 0);
+    fant.cab.rotation.set(0, Math.sin(t * 0.4) * 0.05, 0); fant.brazos.forEach((b, j) => { b.rotation.set(0, 0, (j ? 1 : -1) * 0.12); }); };
+  const caminar = (p, t, i = 0) => { p.g.position.y += Math.abs(Math.sin(t * 7 + i)) * 0.03; p.brazos.forEach((b, j) => b.rotation.x = Math.sin(t * 7 + i + j * Math.PI) * 0.4); };
+  const fotoHTML = (tex, pie) => `<div style="position:absolute;left:22%;right:22%;top:24%;transform:rotate(2deg);box-shadow:0 25px 50px rgba(0,0,0,.7);background:#f4efe0;padding:${k3 * 14}px">` +
+    `<img src="${tex.image.toDataURL()}" style="width:100%;display:block"><div style="font-family:Osw;text-transform:uppercase;text-align:center;color:#3a2a1a;font-size:${k3 * 26}px;margin-top:6px">${pie}</div></div>`;
+  const ME = mess.position, EX = estE.position, TU = tun.position, ES = esc.position;
+
+  return t0 => { const t = t0 + OFF;
+    let sh = D.shots[0]; for (const s of D.shots) if (t >= s.t) sh = s;
+    const ti = t - sh.t_ini, dur = sh.dur_tot, k = Math.min(1, ti / dur);
+    let sub = null; for (const s of D.subs) if (t >= s.t0 && t < s.t1) sub = s;
+    let extra = ''; llave.intensity = 0; frio.intensity = 0; linterna.intensity = 0; luzPasillo.intensity = 0; llamaS.intensity = 0; velaM.visible = false; cuadro.visible = false;
+    mess.userData.luz.intensity = 7; mess.userData.bombilla.visible = true; faros.intensity = 0; tren.position.x = -30; tun.userData.luces.forEach(l => l.intensity = 9);
+    telefono.userData.au.position.set(0, 0.17, 0.05); reja.position.x = 0.4;
+    niebla.forEach((m, i) => { m.position.x = -72 + ((i * 0.93 + t * 0.15) % 24); });
+    salaModo('x'); mostrar(); opac(0.55); ojosC.visible = false;
+    const ponFant = (x, y, z, ry, a) => { pon(fant, x, y, z, ry); fantE(t, a); };
+    const tren0 = (v) => { tren.position.x = -30 + v; faros.intensity = 6; faros.position.set(TU.x + tren.position.x + 7.5, 1.2, TU.z + 1.25); };
+    const sesion = () => { mess.userData.luz.intensity = 0; mess.userData.bombilla.visible = false; velaM.visible = true; llamaS.intensity = 2.6 + Math.sin(t * 23) * 0.5 + Math.sin(t * 7) * 0.3; };
+    switch (sh.n) {
+      // ----- exterior -----
+      case 'gancho': case 'ext': case 'final': case 'esc_ext': {
+        if (sh.n === 'gancho') { ponFant(EX.x + 2.2 - k * 2.0, 1.72, EX.z + 1.4 - k * 1.2, Math.PI + 0.6, 0.6 * (1 - Math.max(0, (k - 0.8) * 5))); caminar(fant, t);
+          cam.fov = vert ? 46 : 36; cam.position.set(EX.x + 2.6, 1.5, EX.z + 6.5 - k * 0.6); cam.lookAt(EX.x + 0.4, 1.7, EX.z); }
+        else { cam.fov = vert ? 56 : 44; cam.position.set(EX.x - 1.5 + k * 1.5, 2.0 + k * 0.4, EX.z + 11 - k * 1.5); cam.lookAt(EX.x, 3.0, EX.z - 1); }
+        break; }
+      case 'cierra': case 'adios': { mostrar(hayden); if (sh.n === 'cierra') { pon(hayden, EX.x - 1.6, 1.62, EX.z + 0.6, 0.5); expre(hayden, t, 0, { miedo: 0.3 + k * 0.5, mirar: [0.6, 0] });
+          hayden.brazos[1].rotation.set(-1.0, 0, -0.3); ponFant(EX.x + 0.2, 1.72, EX.z + 0.0 - k * 0.6, Math.PI, 0.55 * (1 - k));
+          cam.fov = vert ? 46 : 36; cam.position.set(EX.x - 2.6, 1.7, EX.z + 4.6); cam.lookAt(EX.x - 0.6, 1.4, EX.z); }
+        else { pon(hayden, EX.x + 0.5 + k * 2.5, 1.62, EX.z + 1.5, Math.PI / 2); expre(hayden, t, 0, { miedo: 0.2, mirar: [0.3, -0.1] }); caminar(hayden, t);
+          cam.fov = vert ? 50 : 40; cam.position.set(EX.x - 1.5, 2.0, EX.z + 7); cam.lookAt(EX.x + 1.5, 1.6, EX.z); }
+        break; }
+      case 'calles': { mostrar(); const E = ext.position; cam.fov = vert ? 52 : 40; cam.position.set(E.x + 3.0 - k * 1.5, 1.6 + k * 0.6, 11 - k * 2.5); cam.lookAt(E.x - 0.8, 3.0, -1); luzPasillo.intensity = 0; break; }
+      // ----- primeros planos de diálogo -----
+      case 'h_ext': case 'b_ext': { const p = sh.n === 'h_ext' ? hayden : bill; mostrar(p); pon(p, EX.x - 1.2, 1.62, EX.z + 1.0, 0.35);
+        expre(p, t, 0, { miedo: 0.5, mirar: [0.5, 0], spk: sh.n === 'h_ext' ? 'H' : 'B' }); caraCam(p, 1.85, 0.35, 30); break; }
+      case 'h_mess': case 'h_piensa': case 'h_cuenta': case 'l_mess': case 'r_mess': case 'l_sesion': case 'd_trance': case 'd_habla': {
+        const P = { h_mess: hayden, h_piensa: hayden, h_cuenta: hayden, l_mess: locker, r_mess: rose, l_sesion: locker, d_trance: davey, d_habla: davey }[sh.n];
+        const spk = { h_mess: 'H', h_cuenta: 'H', l_mess: 'L', r_mess: 'R', l_sesion: 'L', d_habla: 'D' }[sh.n] || null;
+        mostrar(P); pon(P, ME.x - 0.6, P === locker && sh.n === 'l_mess' ? 1.62 : 1.38, ME.z + 0.7, 0.5); if (P === davey) pon(P, ME.x - 0.6, 1.38, ME.z - 0.7, Math.PI - 0.3);
+        if (P === locker && sh.n === 'l_mess') pon(P, ME.x + 0.9, 1.62, ME.z + 0.4, -0.9);
+        const osc = sh.n === 'l_sesion' || P === davey; if (osc) sesion();
+        expre(P, t, 0, { miedo: sh.n === 'h_cuenta' ? 0.4 : (P === davey ? 0.2 : 1), mirar: [sh.n === 'l_sesion' ? -0.4 : 0.35, 0.05], spk });
+        if (P === davey) { ojosC.visible = true; P.cab.rotation.x = -0.1 + Math.sin(t * 0.8) * 0.04; }
+        if (sh.n === 'l_mess' || sh.n === 'l_sesion') { P.abrir(Math.max(0.4, habla('L', t))); P.brazos.forEach((b, j) => b.rotation.set(-1.6, 0, (j ? 1 : -1) * 0.5)); }
+        caraCam(P, 1.85, 0.35, 30); if (osc) { llave.intensity = 1.4; llave.position.y -= 0.6; }
+        if (sh.n === 'd_trance' || sh.n === 'd_habla') { const h = davey.cab.getWorldPosition(new THREE.Vector3()); ponFant(h.x - 0.75, 1.72, h.z - 0.8, Math.PI - 0.3, 0.42 + Math.sin(t * 2) * 0.08); frio.intensity = 1.2; frio.position.set(h.x - 0.4, 1.8, h.z - 0.4); }
+        if (sh.n === 'h_cuenta') { mess.userData.luz.intensity = 4; }
+        break; }
+      case 'o_habla': { mostrar(oper); pon(oper, ES.x + 0.4, 1.62 - 2.2, ES.z + 1.6, 0.3); expre(oper, t, 0, { miedo: 1, mirar: [0.4, 0], spk: 'O' }); caraCam(oper, 1.85, 0.35, 30); break; }
+      // ----- escalera -----
+      case 'escalera': case 'esc_vacia': case 'esc_fant': case 'bajar': { const Y = ES.y;
+        if (sh.n === 'escalera') { mostrar(bill); const a = 1.4 - k * 0.9, y = -2.0 + (a / 0.34) * 0.19; pon(bill, ES.x + Math.cos(a) * 1.6, y + 1.7, ES.z + Math.sin(a) * 1.6, -a + Math.PI); expre(bill, t, 0, { miedo: 0.7, mirar: [0, -0.2] }); caminar(bill, t);
+          bill.brazos[1].rotation.set(-1.1, 0, -0.2); linterna.intensity = 25; linterna.position.copy(bill.g.position).add(new THREE.Vector3(0, -0.4, 0)); linterna.target.position.set(ES.x + Math.cos(a - 0.8) * 1.6, y - 0.4, ES.z + Math.sin(a - 0.8) * 1.6);
+          cam.fov = vert ? 50 : 40; cam.position.set(ES.x + Math.cos(a + 1.2) * 1.9, y + 2.4, ES.z + Math.sin(a + 1.2) * 1.9); cam.lookAt(bill.g.position.x, y + 1.1, bill.g.position.z); }
+        else if (sh.n === 'esc_vacia') { cam.fov = vert ? 54 : 42; cam.position.set(ES.x + 1.9, 4.5 - k * 0.5, ES.z + 0.6); cam.lookAt(ES.x + 0.4, -1.5, ES.z - 0.6); }
+        else if (sh.n === 'esc_fant') { const a = 3.0, y = -2.0 + (a / 0.34) * 0.19; ponFant(ES.x + Math.cos(a) * 1.6, y + 1.8, ES.z + Math.sin(a) * 1.6, -a + Math.PI * 0.5 + 0.6, 0.6 * (k < 0.75 ? 1 : 1 - (k - 0.75) * 4));
+          cam.fov = vert ? 48 : 38; cam.position.set(ES.x + 1.8, y + 0.6 - k * 0.2, ES.z + 1.4); cam.lookAt(fant.g.position.x, y + 1.5, fant.g.position.z); frio.intensity = 2; frio.position.set(fant.g.position.x + 0.5, y + 2.2, fant.g.position.z + 0.5); }
+        else { ponFant(ES.x + 0.2, -2.2 + 1.72, ES.z + 1.9, 0.2 + (k > 0.7 ? (k - 0.7) * 2 : 0), 0.35); cam.fov = vert ? 50 : 40; cam.position.set(ES.x + 1.9, 1.3 - k * 0.4, ES.z - 0.3); cam.lookAt(ES.x + 0.2, -0.9, ES.z + 1.9); }
+        break; }
+      case 'ascensor': case 'vuelta': { mostrar(oper); const gira = sh.n === 'vuelta'; pon(oper, ES.x + 0.4, 1.62 - 2.2, ES.z + 2.7, gira ? Math.PI * (1 - Math.min(1, ti * 1.5)) : Math.PI);
+        expre(oper, t, 0, { miedo: gira ? 1 : 0.2, mirar: [0, 0] }); oper.brazos.forEach(b => b.rotation.x = gira ? 0 : -1.2); reja.position.x = 0.4 - (gira ? 0 : Math.min(1, ti * 0.4)) * 0.0;
+        if (!gira) ponFant(ES.x + 1.2, -2.2 + 1.72, ES.z + 1.2, 0.6, 0.5 * Math.min(1, ti * 0.6));
+        cam.fov = vert ? 50 : 40; cam.position.set(ES.x + 0.6, -0.4, ES.z + 5.2 - k * 0.4); cam.lookAt(ES.x + 0.7, -1.0, ES.z + 1.6); break; }
+      // ----- cuarto de descanso -----
+      case 'cuarto': case 'fant_puerta': case 'desaparece': case 'telefono': {
+        mostrar(hayden); pon(hayden, ME.x - 0.6, 1.38, ME.z + 0.7, Math.PI + (sh.n === 'cuarto' ? 0.2 : 0.35)); expre(hayden, t, 0, { miedo: sh.n === 'cuarto' ? 0.1 : 1, mirar: [0, sh.n === 'cuarto' ? -0.4 : 0] });
+        hayden.brazos.forEach(b => b.rotation.x = -0.9);
+        if (sh.n === 'telefono') { pon(hayden, ME.x - 2.1, 1.62, ME.z - 1.2, -Math.PI / 2); hayden.brazos[0].rotation.set(-2.4, 0, 0.4); telefono.userData.au.position.set(0, 0.5, 0.4);
+          expre(hayden, t, 0, { miedo: 0.6, mirar: [0, 0] }); hayden.abrir(0.15 + Math.abs(Math.sin(t * 9)) * 0.3);
+          cam.fov = vert ? 44 : 34; cam.position.set(ME.x - 0.6, 1.8, ME.z + 0.6); cam.lookAt(ME.x - 2.2, 1.45, ME.z - 1.2); break; }
+        if (sh.n !== 'cuarto') ponFant(ME.x + 1.4, 1.72, ME.z - 2.9 + 0.3, 0, sh.n === 'desaparece' ? 0.6 * Math.max(0, 1 - ti * 0.6) : 0.55);
+        if (sh.n !== 'cuarto') { frio.intensity = 2.5; frio.position.set(ME.x + 1.4, 2.0, ME.z - 1.8); }
+        if (sh.n === 'desaparece' && ti > 1.2 && ti < 1.6) extra = golpe('¡SE ESFUMÓ!');
+        if (sh.n === 'cuarto') { cam.fov = vert ? 44 : 34; cam.position.set(ME.x + 0.5 - k * 0.3, 1.75, ME.z - 1.7); cam.lookAt(ME.x - 0.6, 1.15, ME.z + 0.7); }
+        else { cam.fov = vert ? 44 : 34; cam.position.set(ME.x - 0.1, 2.05, ME.z + 2.2 - k * 0.3); cam.lookAt(ME.x + 1.3, 1.3, ME.z - 2.4); }
+        break; }
+      case 'te': case 'grito': case 'entra': {
+        mostrar(hayden, rose); pon(hayden, ME.x - 0.6, 1.38, ME.z + 0.7, Math.PI); pon(rose, ME.x - 0.6, 1.38, ME.z - 0.7, 0);
+        const gr = sh.n !== 'te'; expre(hayden, t, 0, { miedo: gr ? 1 : 0.1, mirar: [gr ? 0.7 : 0, gr ? 0 : -0.3] }); expre(rose, t, 0, { miedo: gr ? 1 : 0.1, mirar: [gr ? -0.7 : 0, -0.2], fase: 1 });
+        [hayden, rose].forEach(p => p.brazos.forEach(b => b.rotation.x = -0.9));
+        if (!gr) { hayden.abrir(Math.abs(Math.sin(t * 3)) * 0.2); hayden.cab.rotation.y = 0.2; }
+        if (sh.n === 'grito') { hayden.abrir(0.5); rose.abrir(0.6); if (ti < 0.5) extra = golpe('¡AAAH!'); }
+        if (sh.n === 'entra') { mostrar(hayden, rose, locker); pon(locker, ME.x + 1.4 - Math.min(1, ti * 0.8) * 0.6, 1.62, ME.z - 2.0 + Math.min(1, ti * 0.8) * 1.6, -0.7); caminar(locker, t * 1.5);
+          expre(locker, t, 0, { miedo: 1, mirar: [0, 0] }); locker.abrir(0.6); locker.brazos.forEach((b, j) => b.rotation.set(-2.6, 0, (j ? 1 : -1) * 0.4)); }
+        cam.fov = vert ? 50 : 40; cam.position.set(ME.x - 2.3 + k * 0.3, 2.3, ME.z + 0.2); cam.lookAt(ME.x - 0.2, 1.0, ME.z - 0.3); break; }
+      case 'sesion': case 'grito2': case 'dibujo': { sesion(); mostrar(hayden, locker, davey);
+        pon(hayden, ME.x - 1.3, 1.38, ME.z + 0.1, Math.PI / 2); pon(locker, ME.x + 0.1, 1.38, ME.z + 0.1, -Math.PI / 2); pon(davey, ME.x - 0.6, 1.38, ME.z - 0.6, 0);
+        const g2 = sh.n === 'grito2'; expre(hayden, t, 0, { miedo: g2 ? 1 : 0.6, mirar: [g2 ? 0.5 : 0.2, -0.2] }); expre(locker, t, 0, { miedo: 1, mirar: [g2 ? -0.5 : -0.2, -0.1], fase: 1 }); expre(davey, t, 0, { miedo: 0.1, fase: 2 }); ojosC.visible = true;
+        [hayden, locker, davey].forEach(p => p.brazos.forEach(b => b.rotation.x = -1.2));
+        if (g2) { locker.abrir(0.6); locker.brazos[0].rotation.set(-1.8, 0, 0.6); if (ti < 0.5) extra = golpe('¡AHÍ!'); ponFant(ME.x - 0.6, 1.72, ME.z - 1.3, 0, 0.3); frio.intensity = 1.5; frio.position.set(ME.x - 0.6, 2.2, ME.z - 0.8); }
+        if (sh.n === 'dibujo') { cuadro.visible = true; cuadroM.material.map = hojaDib; cuadro.position.set(ME.x - 0.6, 0.81, ME.z - 0.2); cuadro.rotation.set(-Math.PI / 2, 0, 0); davey.brazos[1].rotation.set(-1.5, 0, 0.2);
+          cam.fov = vert ? 36 : 28; cam.position.set(ME.x - 0.6, 1.6, ME.z + 0.45); cam.lookAt(ME.x - 0.6, 0.8, ME.z - 0.25); if (k > 0.3) extra = fotoHTML(hojaDib, 'Dibujo de la sesión · 1955'); break; }
+        cam.fov = vert ? 54 : 42; cam.position.set(ME.x - 0.6 + Math.sin(t * 0.3) * 0.2, 2.7, ME.z + 3.7 - k * 0.3); cam.lookAt(ME.x - 0.6, 0.9, ME.z - 0.2); break; }
+      case 'fotos': case 'fotos72': { mostrar(sh.n === 'fotos' ? hayden : oper); const p = sh.n === 'fotos' ? hayden : oper;
+        if (sh.n === 'fotos') { mostrar(hayden, locker); pon(hayden, ME.x - 0.9, 1.62, ME.z + 0.4, Math.PI - 0.2); pon(locker, ME.x - 0.1, 1.62, ME.z + 0.4, Math.PI + 0.2); expre(locker, t, 0, { miedo: 1, mirar: [0, -0.4], fase: 1 }); locker.brazos.forEach(b => b.rotation.x = -0.9); }
+        else pon(oper, ES.x + 0.4, 1.62 - 2.2, ES.z + 2.7, Math.PI);
+        expre(p, t, 0, { miedo: 1, mirar: [0, -0.4] }); p.brazos.forEach(b => b.rotation.x = -0.9);
+        cam.fov = vert ? 46 : 36; const h = p.g.position; cam.position.set(h.x + 0.4, h.y + 0.6, h.z - 1.6); cam.lookAt(h.x + 0.3, h.y - 0.2, h.z);
+        if (k > 0.15) extra = fotoHTML(fotoT, 'William Terriss · actor'); break; }
+      case 'cuarto72': { mostrar(cap72, emp72); pon(cap72, ME.x - 0.6, 1.38, ME.z + 0.7, Math.PI + 0.35); pon(emp72, ME.x + 0.55, 1.38, ME.z, -Math.PI / 2 + 0.6);
+        mess.userData.luz.intensity = 2.5 + (Math.sin(t * 31) > 0.7 ? -2 : 0);
+        expre(cap72, t, 0, { miedo: 1, mirar: [0.4, 0] }); expre(emp72, t, 0, { miedo: 1, mirar: [0.2, 0], fase: 1 }); [cap72, emp72].forEach(p => p.brazos.forEach(b => b.rotation.x = -0.9));
+        ponFant(ME.x + 1.4, 1.72, ME.z - 2.6, 0, 0.45); frio.intensity = 2.2; frio.position.set(ME.x + 1.4, 2.0, ME.z - 1.8);
+        cam.fov = vert ? 48 : 38; cam.position.set(ME.x - 0.1, 2.5, ME.z + 2.9 - k * 0.3); cam.lookAt(ME.x + 0.7, 1.2, ME.z - 1.6); break; }
+      // ----- andén y túnel -----
+      case 'tunel': case 'pasos': case 'esceptico': { cam.fov = vert ? 52 : 40;
+        if (sh.n === 'tunel') { tren0(Math.min(60, ti * 9)); cam.position.set(TU.x + 6, 1.9, TU.z - 2.0); cam.lookAt(TU.x - 8, 1.2, TU.z + 0.8); }
+        else if (sh.n === 'pasos') { tun.userData.luces.forEach(l => l.intensity = 5 + (Math.sin(t * 27) > 0.8 ? -4 : 0)); cam.position.set(TU.x - 6 + k * 1.0, 1.2, TU.z - 2.3); cam.lookAt(TU.x + 6, 1.4, TU.z - 2.0);
+          if (ti % 0.7 < 0.25 && ti > 0.5) extra = golpe('TAC… TAC…'); }
+        else { cam.position.set(TU.x + 8 - k * 3, 2.7, TU.z - 0.9); cam.lookAt(TU.x - 10, 2.0, TU.z - 0.4); }
+        break; }
+      case 'davey': { mostrar(davey); pon(davey, TU.x + 3 - k * 2.5, 1.62 + 1.0, TU.z - 1.8, -Math.PI / 2); expre(davey, t, 0, { miedo: 0.1, mirar: [0, 0] }); caminar(davey, t);
+        cam.fov = vert ? 46 : 36; cam.position.set(TU.x - 1.5, 2.6, TU.z + 1.8); cam.lookAt(davey.g.position.x, 2.2, TU.z - 1.8); break; }
+      case 'traslado': { mostrar(locker); pon(locker, TU.x - 1.0, 2.62, TU.z - 1.5, Math.PI / 2 + 0.4); expre(locker, t, 0, { miedo: 0.8, mirar: [-0.4, -0.2] }); locker.brazos[1].rotation.set(0.1, 0, -0.1);
+        tren0(Math.min(30, ti * 6)); cam.fov = vert ? 48 : 38; cam.position.set(TU.x + 3.5, 2.5, TU.z + 1.4); cam.lookAt(TU.x - 1.5, 2.1, TU.z - 1.0); break; }
+      case 'h_anden': case 'pared': { mostrar(hayden); pon(hayden, TU.x + 1.5, 2.62, TU.z - 1.3, sh.n === 'pared' ? Math.PI * 0.75 : 0.2); expre(hayden, t, 0, { miedo: sh.n === 'pared' ? 0.9 : 0.4, mirar: [0.2, 0] });
+        if (sh.n === 'pared') { ponFant(TU.x - 0.2, 2.72, TU.z - 2.55, 0.3, 0.5 + Math.sin(t * 1.3) * 0.1); frio.intensity = 2; frio.position.set(TU.x - 0.2, 2.8, TU.z - 1.8); cam.fov = vert ? 46 : 36; cam.position.set(TU.x + 0.7, 2.6, TU.z + 1.0); cam.lookAt(TU.x + 0.1, 2.3, TU.z - 2.4); }
+        else { cam.fov = vert ? 46 : 36; cam.position.set(TU.x + 2.2, 2.6, TU.z + 1.6 - k * 0.4); cam.lookAt(TU.x + 1.4, 2.3, TU.z - 1.3); }
+        break; }
+    }
+    const hora = sh.hora || '';
+    if (sh.v % 3 === 1) cam.fov *= 0.72; else if (sh.v % 3 === 2) { cam.fov *= 0.86; cam.position.y += 0.15; cam.position.x += 0.2; }
+    const cab = sh.cab ? cabHTML(sh.cab[0], sh.cab[1]) : '';
+    texto(null, null, horaHTML(hora) + cab + extra + (sub ? subHTML(sub.txt, sub.key) : ''));
+    cam.updateProjectionMatrix && cam.updateProjectionMatrix();
+    renderer.render(scene, cam);
+  };
+}
