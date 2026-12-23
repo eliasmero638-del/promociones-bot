@@ -2658,6 +2658,162 @@
      }
     }
    ]
+  },
+  {
+   "eid": "T9",
+   "tipo": "fb",
+   "estilo": "animado",
+   "intro": false,
+   "gancho": 1,
+   "musica": "terror",
+   "banco_tipo": "terror",
+   "titulo_video": " ",
+   "articulo": "El fantasma de Blue Bell Hill (Kent, Inglaterra): Maurice Goodenough 1974, Ian Sharpe y Chris Dawkins 1992 — versión animada",
+   "fuente": "https://www.assap.ac.uk/articles/detail/blue-bell-hill-phantom-hitch-hiker",
+   "fuentes": [
+    "https://www.assap.ac.uk/articles/detail/blue-bell-hill-phantom-hitch-hiker",
+    "https://www.kentonline.co.uk/kent/news/the-search-for-the-ghost-of-blue-bell-hill-256539/",
+    "https://brian-haughton.com/?p=1626"
+   ],
+   "guion": "Si una noche, bajando la colina de Blue Bell, una niña se cruza delante de tu carro… no te bajes a buscarla.\nPorque eso hizo Maurice Goodenough. Y lo que pasó después se lo contó a la policía, palabra por palabra.\nInglaterra, condado de Kent. Julio de mil novecientos setenta y cuatro. Maurice era albañil en Rochester y esa noche volvía a casa muy tarde.\nLa carretera que baja la colina estaba vacía. Solo sus faros, los árboles… y la neblina.\nEra casi medianoche. Maurice iba cansado, con la radio apagada, pensando solo en llegar.\nY de pronto, de la nada, una figura pequeña salió de la orilla y se quedó parada frente al carro.\nMaurice pisó el freno con todas sus fuerzas. Las llantas chillaron. No alcanzó. Sintió el golpe.\nSe bajó temblando. En el asfalto, bajo la luz roja de las luces traseras, había una niña de unos diez años.\nPelo castaño hasta los hombros. Blusa blanca de encaje, falda y calcetines blancos. Tenía raspones en la frente y en las rodillas… pero estaba viva.\n—¿Me escuchas? ¿Estás bien? —le preguntó Maurice.\nLa niña no contestó. Solo lo miraba. Sin parpadear.\nMaurice la levantó con cuidado, la envolvió en una manta que llevaba en el carro y la acostó en el pasto, a la orilla del camino.\nIntentó parar a otros carros. Ninguno se detuvo. Entonces se agachó junto a ella.\n—Espérame aquí. Ya vuelvo con ayuda.\nManejó lo más rápido que pudo hasta la estación de policía de Rochester.\n—Atropellé a una niña en la colina. Está viva. ¡Vengan rápido!\n—Tranquilo, señor. Vamos con usted.\nLos agentes subieron con él hasta la colina. Iluminaron la orilla con sus linternas.\nLa manta seguía ahí, en el pasto. Doblada. Pero la niña… ya no estaba.\n—Aquí la dejé. ¡Le juro que aquí la dejé!\n—Señor… aquí no hay nadie.\nLos policías se miraron entre ellos. Nadie dijo nada más.\nAl amanecer volvieron con perros rastreadores. Buscaron entre los arbustos, en el bosque y en las casas cercanas.\nNo encontraron sangre en la carretera. Ni una abolladura en el carro. Ni una sola huella de la niña.\nY lo más extraño: ningún hospital, ninguna escuela y ninguna familia reportó a una niña herida o perdida esa noche.\nMaurice nunca cambió su historia. Pero tampoco fue el único.\nEn noviembre de mil novecientos noventa y dos, dieciocho años después, un chofer llamado Ian Sharpe bajaba de noche por la misma colina.\nSegún contó, una mujer joven salió corriendo frente a su carro… y antes del golpe se le quedó mirando directo a los ojos.\nFrenó, se bajó y se arrodilló para mirar debajo del carro.\n—¿Hola? ¿Dónde está?\nNo había nadie. Ni una marca. Fue directo a la policía.\nSemanas después, un muchacho de diecinueve años, Chris Dawkins, contó casi lo mismo: una mujer cruzó corriendo, sintió el golpe en el capó… y al bajarse, no había nada.\nLlamó a su padre y a la policía. Buscaron en las cunetas y entre los árboles. Otra vez, nada.\nEn Kent mucha gente recuerda que en mil novecientos sesenta y cinco, en esa misma colina, un choque le quitó la vida a una joven que iba a casarse al día siguiente.\nPara algunos, ella nunca se fue de esa carretera. Los escépticos dicen que la neblina, el cansancio y una leyenda muy conocida pueden engañar a cualquiera.\nPero nadie ha podido explicar qué fue lo que golpearon esos conductores.\nAsí que si alguna vez bajas de noche por la colina de Blue Bell… y una figura aparece frente a tus faros… ¿tú te detendrías?\nSíguenos para más historias reales de terror.",
+   "segmentos": [
+    {
+     "texto": "Si una noche, bajando la colina de Blue Bell, una niña se cruza delante de tu carro… no te bajes a buscarla."
+    },
+    {
+     "texto": "Porque eso hizo Maurice Goodenough. Y lo que pasó después se lo contó a la policía, palabra por palabra."
+    },
+    {
+     "texto": "Inglaterra, condado de Kent. Julio de mil novecientos setenta y cuatro. Maurice era albañil en Rochester y esa noche volvía a casa muy tarde."
+    },
+    {
+     "texto": "La carretera que baja la colina estaba vacía. Solo sus faros, los árboles… y la neblina."
+    },
+    {
+     "texto": "Era casi medianoche. Maurice iba cansado, con la radio apagada, pensando solo en llegar."
+    },
+    {
+     "texto": "Y de pronto, de la nada, una figura pequeña salió de la orilla y se quedó parada frente al carro."
+    },
+    {
+     "texto": "Maurice pisó el freno con todas sus fuerzas. Las llantas chillaron. No alcanzó. Sintió el golpe."
+    },
+    {
+     "texto": "Se bajó temblando. En el asfalto, bajo la luz roja de las luces traseras, había una niña de unos diez años."
+    },
+    {
+     "texto": "Pelo castaño hasta los hombros. Blusa blanca de encaje, falda y calcetines blancos. Tenía raspones en la frente y en las rodillas… pero estaba viva."
+    },
+    {
+     "texto": "—¿Me escuchas? ¿Estás bien? —le preguntó Maurice."
+    },
+    {
+     "texto": "La niña no contestó. Solo lo miraba. Sin parpadear."
+    },
+    {
+     "texto": "Maurice la levantó con cuidado, la envolvió en una manta que llevaba en el carro y la acostó en el pasto, a la orilla del camino."
+    },
+    {
+     "texto": "Intentó parar a otros carros. Ninguno se detuvo. Entonces se agachó junto a ella."
+    },
+    {
+     "texto": "—Espérame aquí. Ya vuelvo con ayuda."
+    },
+    {
+     "texto": "Manejó lo más rápido que pudo hasta la estación de policía de Rochester."
+    },
+    {
+     "texto": "—Atropellé a una niña en la colina. Está viva. ¡Vengan rápido!"
+    },
+    {
+     "texto": "—Tranquilo, señor. Vamos con usted."
+    },
+    {
+     "texto": "Los agentes subieron con él hasta la colina. Iluminaron la orilla con sus linternas."
+    },
+    {
+     "texto": "La manta seguía ahí, en el pasto. Doblada. Pero la niña… ya no estaba."
+    },
+    {
+     "texto": "—Aquí la dejé. ¡Le juro que aquí la dejé!"
+    },
+    {
+     "texto": "—Señor… aquí no hay nadie."
+    },
+    {
+     "texto": "Los policías se miraron entre ellos. Nadie dijo nada más."
+    },
+    {
+     "texto": "Al amanecer volvieron con perros rastreadores. Buscaron entre los arbustos, en el bosque y en las casas cercanas."
+    },
+    {
+     "texto": "No encontraron sangre en la carretera. Ni una abolladura en el carro. Ni una sola huella de la niña."
+    },
+    {
+     "texto": "Y lo más extraño: ningún hospital, ninguna escuela y ninguna familia reportó a una niña herida o perdida esa noche."
+    },
+    {
+     "texto": "Maurice nunca cambió su historia. Pero tampoco fue el único."
+    },
+    {
+     "texto": "En noviembre de mil novecientos noventa y dos, dieciocho años después, un chofer llamado Ian Sharpe bajaba de noche por la misma colina."
+    },
+    {
+     "texto": "Según contó, una mujer joven salió corriendo frente a su carro… y antes del golpe se le quedó mirando directo a los ojos."
+    },
+    {
+     "texto": "Frenó, se bajó y se arrodilló para mirar debajo del carro."
+    },
+    {
+     "texto": "—¿Hola? ¿Dónde está?"
+    },
+    {
+     "texto": "No había nadie. Ni una marca. Fue directo a la policía."
+    },
+    {
+     "texto": "Semanas después, un muchacho de diecinueve años, Chris Dawkins, contó casi lo mismo: una mujer cruzó corriendo, sintió el golpe en el capó… y al bajarse, no había nada."
+    },
+    {
+     "texto": "Llamó a su padre y a la policía. Buscaron en las cunetas y entre los árboles. Otra vez, nada."
+    },
+    {
+     "texto": "En Kent mucha gente recuerda que en mil novecientos sesenta y cinco, en esa misma colina, un choque le quitó la vida a una joven que iba a casarse al día siguiente."
+    },
+    {
+     "texto": "Para algunos, ella nunca se fue de esa carretera. Los escépticos dicen que la neblina, el cansancio y una leyenda muy conocida pueden engañar a cualquiera."
+    },
+    {
+     "texto": "Pero nadie ha podido explicar qué fue lo que golpearon esos conductores."
+    },
+    {
+     "texto": "Así que si alguna vez bajas de noche por la colina de Blue Bell… y una figura aparece frente a tus faros… ¿tú te detendrías?"
+    },
+    {
+     "texto": "Síguenos para más historias reales de terror."
+    }
+   ],
+   "titulo_youtube": "Atropelló a una niña en la carretera… y cuando volvió con la policía, solo quedaba la MANTA 😱",
+   "titulos_opciones": [
+    "Atropelló a una niña en la carretera… y cuando volvió con la policía, solo quedaba la MANTA 😱",
+    "La envolvió en una manta y fue por ayuda… la niña DESAPARECIÓ",
+    "Ni sangre, ni huellas, ni abolladura: la niña de Blue Bell Hill",
+    "3 conductores, la misma colina: todos atropellaron a alguien… que NO existía",
+    "La carretera más EMBRUJADA de Inglaterra (contado en dibujos animados)",
+    "Se arrodilló a mirar debajo del carro… y no había NADIE",
+    "La policía buscó con perros toda la noche. La niña nunca apareció",
+    "¿Tú te habrías detenido? La niña de la colina de Blue Bell"
+   ],
+   "descripcion_youtube": "Julio de 1974: Maurice Goodenough contó a la policía de Rochester que atropelló a una niña en la colina de Blue Bell y la dejó envuelta en una manta. Cuando volvieron, solo estaba la manta. Historia real contada por los testigos, en versión animada.\n#terror #historiasreales #bluebellhill #animado #ridmer",
+   "etiquetas": [
+    "terror",
+    "historias reales de terror",
+    "Blue Bell Hill",
+    "animado",
+    "carretera embrujada",
+    "Ridmer"
+   ],
+   "texto_facebook": "La envolvió en una manta, la dejó a la orilla de la carretera y fue por la policía… Cuando volvieron, solo quedaba la manta 😱 Y 18 años después otros conductores contaron lo mismo en la colina de Blue Bell. ¿Tú habrías parado? 👇 #HistoriasDeTerror #Misterio #HistoriasReales",
+   "texto_tiktok": "Atropelló a una niña… y cuando volvió con la policía solo quedaba la manta 😱 Historia real de Blue Bell Hill #terror #historiasreales #misterio #animacion"
   }
  ]
 }
