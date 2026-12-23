@@ -306,7 +306,8 @@
       ]
      }
     }
-   ]
+   ],
+   "omitir": true
   },
   {
    "eid": "fb2",
@@ -875,13 +876,14 @@
       ]
      }
     }
-   ]
+   ],
+   "omitir": true
   },
   {
    "eid": "fb1f",
    "tipo": "foto",
    "hora_foto": "15:30",
-   "encargo": "fb1",
+   "encargo": "fb4",
    "titulo_youtube": "Un rayo cayó sobre un niño de 13 años en plena cancha de fútbol… y sobrevivió",
    "texto_foto": "Un rayo cayó sobre un niño de 13 años en plena cancha de fútbol… y una cámara lo grabó todo ⚡\n\nPasó el viernes 18 de diciembre en Banyumas, en la isla de Java (Indonesia). Llovía fuerte y la cancha estaba llena de charcos, pero nadie paró el partido. Haldist Reven Pratikno corría con sus amigos detrás de la pelota cuando un destello blanco cayó justo donde estaba él. Se desplomó sobre el barro.\n\nLos demás chicos se tiraron al piso o huyeron asustados, pero a los pocos segundos volvieron a ayudarlo. El primero en llegar fue su hermano gemelo. Dos vecinos lo atendieron ahí mismo y lo llevaron en un carro particular al hospital, con quemaduras graves en la espalda. Lo trasladaron a cuidados intensivos en Purwokerto… y hoy, poco a poco, está mejorando.\n\nLa policía pidió no hacer deporte al aire libre cuando hay tormenta: si escuchas un trueno, ya estás al alcance del rayo.\n\n¿Tú habrías seguido jugando bajo la lluvia? 👇\n#Rayo #HistoriasReales #Indonesia"
   },
@@ -889,9 +891,594 @@
    "eid": "fb2f",
    "tipo": "foto",
    "hora_foto": "19:00",
-   "encargo": "fb3",
+   "encargo": "fb6",
    "titulo_youtube": "Construyeron una ciudad secreta bajo el hielo de Groenlandia… y su tierra reveló un aviso de 416.000 años",
    "texto_foto": "En plena Guerra Fría, Estados Unidos construyó una ciudad secreta DEBAJO del hielo de Groenlandia 🧊\n\nSe llamaba Camp Century. Desde 1959, el Ejército cavó túneles en el hielo con dormitorios, laboratorios, una biblioteca y unos 200 soldados, y todo funcionaba con un reactor nuclear. Al público le dijeron que era un centro de investigación. Pero había un plan secreto: el Proyecto Iceworm, para esconder hasta 600 misiles nucleares moviéndolos entre 2.100 silos bajo el hielo.\n\nEl plan fracasó: el hielo se movía y aplastaba los túneles. La base se abandonó en los años 60, pero antes perforaron el hielo hasta el fondo y sacaron un poco de tierra. Esa muestra quedó olvidada en un congelador en Dinamarca más de 20 años… hasta 2018.\n\nAhora la Universidad de Buffalo reveló que hace unos 416.000 años ahí no había hielo y los veranos eran 4,7 °C más calientes que hoy.\n\n¿Crees que el hielo de Groenlandia resistirá? 👇\n#Groenlandia #GuerraFria #Misterio"
+  },
+  {
+   "eid": "fb4",
+   "tipo": "fb",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "musica": "suspenso",
+   "titulos_opciones": [
+    "Un RAYO cayó sobre un niño de 13 años en plena cancha… y la cámara lo grabó 😱",
+    "Rayo cae sobre niño jugando fútbol: el VIDEO que da la vuelta al mundo",
+    "Jugaban fútbol bajo la lluvia… y un rayo alcanzó a Haldist, de 13 años",
+    "¿Sobrevivió? El niño alcanzado por un RAYO en plena cancha de fútbol",
+    "Su hermano GEMELO fue el primero en llegar: el niño que sobrevivió a un rayo",
+    "Un destello blanco y cayó al barro: lo que pasó con el niño del rayo en Indonesia",
+    "Nadie paró el partido… y cayó un rayo: la historia completa"
+   ],
+   "titulo_youtube": "Un RAYO cayó sobre un niño de 13 años en plena cancha… y la cámara lo grabó 😱",
+   "descripcion_youtube": "Viernes 18 de diciembre, Banyumas, Indonesia. Un grupo de chicos jugaba fútbol bajo la lluvia cuando un rayo cayó sobre Haldist, de 13 años. Una cámara de seguridad lo grabó todo. Esto es lo que pasó después.\nLas escenas 3D son recreaciones. Fuentes: LM Neuquén, Asianet, Balkanweb, Heraldo de México.\n#rayo #historiasreales #indonesia #ridmer",
+   "etiquetas": [
+    "rayo",
+    "niño alcanzado por rayo",
+    "rayo futbol",
+    "Indonesia",
+    "video viral",
+    "historias reales",
+    "Ridmer"
+   ],
+   "texto_facebook": "Nadie paró el partido bajo la lluvia… y un rayo cayó sobre un niño de 13 años 😱 La cámara de una casa vecina lo grabó todo. ¿Tú habrías seguido jugando bajo la lluvia? 👇 #Rayo #HistoriasReales #VideoViral #Indonesia",
+   "texto_tiktok": "Un RAYO cayó sobre un niño de 13 años en plena cancha… y la cámara lo grabó 😱 Nadie paró el partido bajo la lluvia. Su hermano gemelo fue el primero en llegar. #rayo #futbol #videoviral #indonesia #historiasreales #fyp",
+   "miniatura": {
+    "texto": "CAYÓ UN RAYO"
+   },
+   "segmentos": [
+    {
+     "texto": "Un rayo cayó sobre un niño de trece años, en plena cancha de fútbol. Y una cámara lo grabó todo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "lightning strike"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó el viernes dieciocho de diciembre, a las cuatro menos diez de la tarde, en Indonesia.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "lightning",
+       "thunderstorm"
+      ],
+      "buscar": [
+       "lightning"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cumulonimbus_Lightning_2017-08-29_seen_from_Rende,_Italy.webm"
+     }
+    },
+    {
+     "texto": "En un pueblo de la isla de Java llamado Klapagading Kulon, un grupo de chicos jugaba fútbol en la cancha Krido Sariro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Banyumas Regency",
+       "Central Java village"
+      ]
+     }
+    },
+    {
+     "texto": "Había empezado a llover fuerte. La cancha estaba llena de charcos y de barro.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "heavy rain",
+       "rain puddle"
+      ],
+      "buscar": [
+       "rain puddle"
+      ]
+     }
+    },
+    {
+     "texto": "Pero nadie paró el partido. Todos seguían corriendo detrás de la pelota.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "football rain"
+      ]
+     }
+    },
+    {
+     "texto": "Entre ellos estaba Haldist Reven Pratikno, un estudiante de secundaria de trece años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "children playing football Indonesia",
+       "street football"
+      ]
+     }
+    },
+    {
+     "texto": "En la misma cancha jugaba también su hermano gemelo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "children football field",
+       "football Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Una cámara de seguridad de una casa vecina apuntaba justo hacia la cancha.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 5,
+      "buscar_video": [
+       "rain field"
+      ],
+      "buscar": [
+       "security camera"
+      ],
+      "url": "https://x.com/UnoNoticias/status/2134748536398926042"
+     }
+    },
+    {
+     "texto": "De repente, un destello blanco. El rayo cae justo donde estaba Haldist.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "lightning"
+      ]
+     }
+    },
+    {
+     "texto": "Él cae de golpe sobre el barro. Y ya no se mueve.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://www.balkanweb.com/wp-content/uploads/2026/12/588cfbb6-strike.jpg",
+      "buscar": [
+       "lightning strike ground"
+      ]
+     }
+    },
+    {
+     "texto": "Los demás chicos se tiran al piso o salen corriendo, asustados.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "thunderstorm",
+       "lightning"
+      ],
+      "buscar": [
+       "thunderstorm"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NE_Ohio_Thunderstorm.webm"
+     }
+    },
+    {
+     "texto": "Pero a los pocos segundos, varios regresan a ayudarlo. El primero en llegar es su hermano gemelo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "football"
+      ]
+     }
+    },
+    {
+     "texto": "Los vecinos escucharon los gritos y salieron de sus casas. Dos de ellos, Sukardi y Japan Suwito, lo atienden ahí mismo, en el barro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Wangon",
+       "Banyumas"
+      ]
+     }
+    },
+    {
+     "texto": "Lo suben a un carro particular y lo llevan al hospital An Nimah, en Wangon.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hospital Indonesia",
+       "ambulance Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Los médicos encuentran quemaduras graves en su espalda. Y casi no responde.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "emergency room",
+       "hospital emergency department"
+      ]
+     }
+    },
+    {
+     "texto": "Esa misma tarde lo trasladan al hospital Margono Soekarjo, en la ciudad de Purwokerto, a cuidados intensivos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Purwokerto",
+       "Margono Soekarjo"
+      ]
+     }
+    },
+    {
+     "texto": "El jefe de policía de Wangon, Kuswanto, confirmó cómo pasó todo. Sus agentes revisaron la cancha y fueron al hospital.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Indonesian National Police",
+       "Polri"
+      ]
+     }
+    },
+    {
+     "texto": "El video de la cámara se volvió viral en todo el mundo: de Indonesia a México, Bolivia, Argentina, India y Europa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Banyumas",
+       "Java rice field"
+      ]
+     }
+    },
+    {
+     "texto": "Y luego llegó la noticia que todos esperaban: Haldist sobrevivió, y poco a poco está mejorando.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "storm clouds"
+      ]
+     }
+    },
+    {
+     "texto": "Un rayo puede calentar el aire a casi treinta mil grados. Cinco veces más que la superficie del Sol.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "lightning"
+      ]
+     }
+    },
+    {
+     "texto": "Aun así, cerca de nueve de cada diez personas alcanzadas por un rayo sobreviven.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "lightning",
+       "thunderstorm night"
+      ],
+      "buscar": [
+       "lightning bolt"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NE_Ohio_Thunderstorm.webm"
+     }
+    },
+    {
+     "texto": "Por eso la policía pidió algo urgente: nada de deportes al aire libre cuando hay tormenta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "football field rain",
+       "waterlogged pitch"
+      ]
+     }
+    },
+    {
+     "texto": "Si escuchas un trueno, ya estás al alcance del rayo. Busca un techo de inmediato.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "thunderstorm",
+       "storm clouds"
+      ]
+     }
+    },
+    {
+     "texto": "Haldist tuvo una segunda oportunidad. ¿Tú habrías seguido jugando bajo la lluvia? Sigue a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "football ball rain",
+       "football"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb6",
+   "tipo": "fb",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "hora_fb": "20:00",
+   "hora_short": "20:00",
+   "musica": "misterio",
+   "titulos_opciones": [
+    "Bajo una CIUDAD SECRETA en el hielo encontraron un aviso de hace 416.000 años 😱",
+    "Camp Century: la ciudad secreta de EE. UU. bajo el hielo de Groenlandia",
+    "Iban a esconder 600 MISILES nucleares bajo el hielo… y el hielo se los tragó",
+    "Una muestra OLVIDADA en un congelador reveló el secreto de Groenlandia",
+    "Proyecto Iceworm: el plan secreto bajo el hielo que salió mal",
+    "Groenlandia NO siempre tuvo hielo: lo que revela la tierra de una base secreta",
+    "La ciudad nuclear enterrada en el hielo que nadie debía conocer"
+   ],
+   "titulo_youtube": "Bajo una CIUDAD SECRETA en el hielo encontraron un aviso de hace 416.000 años 😱",
+   "descripcion_youtube": "En 1959, en plena Guerra Fría, EE. UU. construyó Camp Century: una ciudad bajo el hielo de Groenlandia con reactor nuclear y un plan secreto, el Proyecto Iceworm. La tierra que sacaron de allí acaba de revelar algo inquietante.\nLas escenas 3D son recreaciones. Fuentes: Universidad de Buffalo (Climate of the Past), Cadena 3, History.\n#groenlandia #campcentury #misterio #ridmer",
+   "etiquetas": [
+    "Camp Century",
+    "Groenlandia",
+    "Proyecto Iceworm",
+    "Guerra Fría",
+    "ciudad bajo el hielo",
+    "misterio",
+    "Ridmer"
+   ],
+   "texto_facebook": "En plena Guerra Fría, EE. UU. construyó una ciudad secreta bajo el hielo de Groenlandia… y la tierra que sacaron de ahí acaba de revelar un aviso de hace 416.000 años 😱 ¿Crees que el hielo de Groenlandia resistirá? 👇 #Groenlandia #GuerraFria #Misterio #CampCentury",
+   "texto_tiktok": "Bajo una CIUDAD SECRETA en el hielo encontraron un aviso de hace 416.000 años 😱 Iban a esconder 600 misiles nucleares… y el hielo no los dejó. #groenlandia #campcentury #guerrafria #misterio #historiasreales #fyp",
+   "miniatura": {
+    "texto": "CIUDAD BAJO EL HIELO"
+   },
+   "segmentos": [
+    {
+     "texto": "Debajo de una ciudad secreta, enterrada en el hielo de Groenlandia, encontraron un aviso de hace cuatrocientos dieciséis mil años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Camp Century"
+      ]
+     }
+    },
+    {
+     "texto": "Mil novecientos cincuenta y nueve, plena Guerra Fría. El Ejército de Estados Unidos empieza a cavar en el norte de Groenlandia.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "Greenland ice sheet",
+       "Greenland"
+      ],
+      "buscar": [
+       "Greenland ice sheet"
+      ]
+     }
+    },
+    {
+     "texto": "A unos doscientos cuarenta kilómetros de la base aérea de Thule, levantó Camp Century.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Camp Century",
+       "Camp Century Greenland"
+      ]
+     }
+    },
+    {
+     "texto": "Era una ciudad dentro de túneles cavados en el hielo, con dormitorios, laboratorios, una biblioteca y unos doscientos soldados.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Camp Century tunnel"
+      ]
+     }
+    },
+    {
+     "texto": "Y todo funcionaba con un reactor nuclear.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "PM-2A reactor",
+       "Camp Century reactor"
+      ]
+     }
+    },
+    {
+     "texto": "Al público le dijeron que era un centro de investigación del Ártico.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Camp Century 1960",
+       "Camp Century construction"
+      ]
+     }
+    },
+    {
+     "texto": "Pero había un plan secreto: el Proyecto Iceworm.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Project Iceworm"
+      ]
+     }
+    },
+    {
+     "texto": "La idea era esconder hasta seiscientos misiles nucleares bajo el hielo, moviéndolos entre dos mil cien silos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Project Iceworm map",
+       "Iceman missile"
+      ]
+     }
+    },
+    {
+     "texto": "Así, nadie sabría en qué lugar estaba cada misil.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Minuteman missile",
+       "nuclear missile silo"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el hielo no se quedó quieto. Las paredes se movían y aplastaban los túneles.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ice tunnel"
+      ]
+     }
+    },
+    {
+     "texto": "En mil novecientos sesenta y cuatro sacaron el reactor. Y poco después, abandonaron la base.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Camp Century abandoned",
+       "Thule Air Base"
+      ]
+     }
+    },
+    {
+     "texto": "Antes de irse, hicieron algo histórico: perforaron el hielo hasta llegar al fondo, por primera vez.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ice core drilling"
+      ]
+     }
+    },
+    {
+     "texto": "A casi kilómetro y medio de profundidad, sacaron también un poco de tierra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ice core",
+       "ice core sediment"
+      ]
+     }
+    },
+    {
+     "texto": "Esa muestra terminó en Dinamarca.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "University at Buffalo",
+       "University of Copenhagen"
+      ]
+     }
+    },
+    {
+     "texto": "Y quedó olvidada en un congelador más de veinte años, hasta que en dos mil dieciocho alguien la encontró limpiándolo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "freezer"
+      ]
+     }
+    },
+    {
+     "texto": "Ahora, la Universidad de Buffalo publicó lo que esa tierra revela.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "University at Buffalo campus",
+       "Buffalo New York"
+      ]
+     }
+    },
+    {
+     "texto": "Hace unos cuatrocientos dieciséis mil años, en ese lugar no había hielo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Greenland tundra",
+       "Arctic tundra summer"
+      ]
+     }
+    },
+    {
+     "texto": "Los veranos eran unos cuatro coma siete grados más calientes que hoy, y el hielo había retrocedido casi cien kilómetros.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "Greenland glacier",
+       "meltwater"
+      ],
+      "buscar": [
+       "Greenland meltwater"
+      ]
+     }
+    },
+    {
+     "texto": "Lo calcularon con unas moléculas de grasa que dejaron bacterias antiguas en esa tierra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "bacteria microscope",
+       "soil sample laboratory"
+      ]
+     }
+    },
+    {
+     "texto": "Y aquí viene lo inquietante: hace entre cinco mil y diez mil años hubo veranos igual de calientes, y el hielo resistió.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Greenland ice sheet edge",
+       "ice sheet"
+      ]
+     }
+    },
+    {
+     "texto": "La clave sería cuánto dura el calor: aquel periodo pudo durar decenas de miles de años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ilulissat Icefjord",
+       "iceberg Greenland"
+      ]
+     }
+    },
+    {
+     "texto": "Y según la científica Elizabeth Thomas, el calentamiento de hoy es más intenso que el de aquella época.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Greenland melting",
+       "glacier melting"
+      ]
+     }
+    },
+    {
+     "texto": "Y la vieja base sigue ahí abajo. Un estudio de dos mil dieciséis advirtió que el deshielo podría sacar a la luz sus desechos.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "Greenland ice",
+       "ice sheet"
+      ],
+      "buscar": [
+       "Greenland ice"
+      ]
+     }
+    },
+    {
+     "texto": "¿Crees que el hielo de Groenlandia resistirá? Déjalo en los comentarios, y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Greenland",
+       "Greenland ice sheet"
+      ]
+     }
+    }
+   ]
   }
  ],
  "radar": [
@@ -998,5 +1585,5 @@
    "descarte": "no es historia"
   }
  ],
- "nota": "Sin encargos del sistema hoy (ERROR: sin encargos): temas del radar. Sin fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (20-dic) pide no publicar reels recortados con 'historia completa en nuestra página' (1-4 vistas). Sin largo: no hay encargo de largo y ningún tema del radar es tan enorme como para 8 min."
+ "nota": "Sin encargos del sistema hoy (ERROR: sin encargos): temas del radar. Sin fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (20-dic) pide no publicar reels recortados con 'historia completa en nuestra página' (1-4 vistas). Sin largo: no hay encargo de largo y ningún tema del radar es tan enorme como para 8 min. fb1 y fb3 tenían fotos de más de 100 MB (links de video que no bajaron) y GitHub rechazó el material: se rehicieron como fb4 (14:00) y fb6 (20:00) sin esos links."
 }
