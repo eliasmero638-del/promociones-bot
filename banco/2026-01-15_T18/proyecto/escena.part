@@ -1,0 +1,285 @@
+  // ---------- T18: el centinela de la Torre de Londres (1864) ----------
+  const llave = new THREE.PointLight('#bcd0ff', 0, 4, 2); scene.add(llave);
+  const frio = new THREE.PointLight('#8ab4ff', 0, 5, 2); scene.add(frio);
+  const TP = new THREE.Vector3(-60, 0, 0);                 // torre (exterior)
+  const torre = new THREE.Group(); torre.position.copy(TP); scene.add(torre);
+  const piedra = lienzo(512, 512, (c, w, h) => { c.fillStyle = '#4a4a4c'; c.fillRect(0, 0, w, h);
+    for (let y = 0; y < h; y += 40) for (let x = -80; x < w; x += 80) { const o = (y / 40) % 2 ? 40 : 0, l = 95 + rnd() * 45; c.fillStyle = `rgb(${l},${l * 0.97},${l * 0.9})`; c.fillRect(x + o + 3, y + 3, 74, 34); } });
+  piedra.wrapS = piedra.wrapT = THREE.RepeatWrapping;
+  const matPiedra = (rx, ry) => { const t = piedra.clone(); t.needsUpdate = true; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rx, ry); return fis({ map: t, roughness: 0.92 }); };
+  const almenas = (grupo, x0, x1, y, z, prof = 1.0) => { for (let x = x0; x < x1; x += 1.2) { const b = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.8, prof), matPiedra(0.4, 0.3)); b.position.set(x + 0.35, y + 0.4, z); b.castShadow = true; grupo.add(b); } };
+  { const cesped = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), fis({ color: '#1c2a1a', roughness: 1 })); cesped.rotation.x = -Math.PI / 2; cesped.receiveShadow = true; torre.add(cesped);
+    const camino = new THREE.Mesh(new THREE.PlaneGeometry(4, 40), fis({ color: '#3a3836', roughness: 0.95 })); camino.rotation.x = -Math.PI / 2; camino.position.set(2.5, 0.01, 0); camino.receiveShadow = true; torre.add(camino);
+    // Casa del Rey (estilo Tudor, entramado de madera)
+    const tudor = lienzo(512, 512, (c, w, h) => { c.fillStyle = '#d8ccb0'; c.fillRect(0, 0, w, h); c.fillStyle = '#2a1a10';
+      for (let x = 0; x < w; x += 64) c.fillRect(x, 0, 12, h); for (let y = 0; y < h; y += 128) c.fillRect(0, y, w, 14);
+      c.lineWidth = 10; c.strokeStyle = '#2a1a10'; for (let x = 0; x < w; x += 128) for (let y = 0; y < h; y += 128) { c.beginPath(); c.moveTo(x, y); c.lineTo(x + 64, y + 128); c.stroke(); } });
+    tudor.wrapS = tudor.wrapT = THREE.RepeatWrapping; tudor.repeat.set(3, 2);
+    const casa = new THREE.Mesh(new THREE.BoxGeometry(11, 7, 4), fis({ map: tudor, roughness: 0.85 })); casa.position.set(-2, 3.5, -8); casa.castShadow = true; casa.receiveShadow = true; torre.add(casa);
+    const techo = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 3.2, 2.4, 4, 1), fis({ color: '#3a2a26', roughness: 0.8 })); techo.rotation.y = Math.PI / 4; techo.scale.set(2.4, 1, 0.9); techo.position.set(-2, 8.2, -8); torre.add(techo);
+    for (const [x, y, enc] of [[-6, 2, false], [-3.5, 2, true], [1.5, 2, false], [-6, 5, false], [-2, 5, true], [2, 5, false]]) {
+      const v = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 1.3), new THREE.MeshBasicMaterial({ color: enc ? '#ffb860' : '#141a26' })); v.position.set(x, y, -5.98); torre.add(v); }
+    const ptaC = new THREE.Mesh(new THREE.BoxGeometry(1.2, 2.3, 0.1), fis({ color: '#3a2214', roughness: 0.6 })); ptaC.position.set(-1, 1.15, -5.98); torre.add(ptaC);
+    // Torre Sangrienta (con la ventana de los testigos)
+    const sang = new THREE.Mesh(new THREE.BoxGeometry(5, 11, 5), matPiedra(2, 4)); sang.position.set(9, 5.5, -5); sang.castShadow = true; torre.add(sang);
+    almenas(torre, 6.5, 11.5, 11, -2.6); almenas(torre, 6.5, 11.5, 11, -7.4);
+    const vS = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 1.4), new THREE.MeshBasicMaterial({ color: '#ffb050' })); vS.position.set(9, 6, -2.48); torre.add(vS);
+    const luzVS = new THREE.PointLight('#ffa040', 2, 6, 2); luzVS.position.set(9, 6, -1.8); torre.add(luzVS);
+    // Torre de la Sal (redonda)
+    const sal = new THREE.Mesh(new THREE.CylinderGeometry(3, 3.2, 12, 40), matPiedra(4, 4)); sal.position.set(-15, 6, -12); sal.castShadow = true; torre.add(sal);
+    for (let i = 0; i < 16; i++) { const a = i / 16 * Math.PI * 2; if (i % 2) continue; const b = new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.9, 0.5), matPiedra(0.4, 0.3)); b.position.set(-15 + Math.sin(a) * 2.9, 12.45, -12 + Math.cos(a) * 2.9); b.rotation.y = a; torre.add(b); }
+    // muralla de fondo
+    const mur = new THREE.Mesh(new THREE.BoxGeometry(60, 8, 2), matPiedra(14, 2)); mur.position.set(0, 4, -16); mur.receiveShadow = true; torre.add(mur); almenas(torre, -30, 30, 8, -15.4);
+    // Torre Blanca al otro lado del césped
+    const blanca = new THREE.Mesh(new THREE.BoxGeometry(16, 14, 12), fis({ map: (() => { const t = piedra.clone(); t.needsUpdate = true; t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(5, 4); return t; })(), color: '#d8d4c8', roughness: 0.9 }));
+    blanca.position.set(-2, 7, 26); torre.add(blanca); almenas(torre, -10, 6, 14, 20.4);
+    for (const [x, z] of [[-10, 20], [6, 20], [-10, 32], [6, 32]]) { const t = new THREE.Mesh(new THREE.CylinderGeometry(1.3, 1.3, 17, 20), fis({ color: '#cfc8b8', roughness: 0.9 })); t.position.set(x, 8.5, z); torre.add(t);
+      const cup = new THREE.Mesh(new THREE.SphereGeometry(1.35, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), fis({ color: '#3a4a46', roughness: 0.5, metalness: 0.4 })); cup.position.set(x, 17, z); torre.add(cup); }
+    for (const [x, y] of [[-6, 5], [2, 5], [-2, 9]]) { const v = new THREE.Mesh(new THREE.PlaneGeometry(0.8, 1.4), new THREE.MeshBasicMaterial({ color: '#0c1018' })); v.position.set(x, y, 19.98); v.rotation.y = Math.PI; torre.add(v); }
+    // escaleras (1789)
+    for (let i = 0; i < 8; i++) { const e = new THREE.Mesh(new THREE.BoxGeometry(2.4, 0.22, 0.45), matPiedra(0.6, 0.1)); e.position.set(16, 0.11 + i * 0.22, 4 - i * 0.45); e.scale.y = 1 + i * 2; e.position.y = (0.22 * (1 + i * 2)) / 2; e.receiveShadow = true; torre.add(e); }
+    const mE = new THREE.Mesh(new THREE.BoxGeometry(0.6, 5, 6), matPiedra(0.3, 2)); mE.position.set(17.5, 2.5, 2.5); torre.add(mE);
+    // cielo con luna
+    const cielo = new THREE.Mesh(new THREE.SphereGeometry(44, 48, 24), new THREE.MeshBasicMaterial({ side: THREE.BackSide, fog: false, map: lienzo(2048, 1024, (c, w, h) => {
+      const gr = c.createLinearGradient(0, 0, 0, h / 2); gr.addColorStop(0, '#03050d'); gr.addColorStop(1, '#1d2a48'); c.fillStyle = gr; c.fillRect(0, 0, w, h); c.fillStyle = '#0a0a0c'; c.fillRect(0, h / 2, w, h / 2);
+      c.fillStyle = '#fff'; for (let i = 0; i < 500; i++) c.fillRect(rnd() * w, rnd() * h * 0.42, 1.5, 1.5);
+      for (const u of [0.25, 0.75]) { const g2 = c.createRadialGradient(u * w, h * 0.3, 10, u * w, h * 0.3, 120); g2.addColorStop(0, 'rgba(220,230,255,0.5)'); g2.addColorStop(1, 'rgba(220,230,255,0)'); c.fillStyle = g2; c.fillRect(u * w - 130, h * 0.3 - 130, 260, 260);
+        c.fillStyle = '#eef2ff'; c.beginPath(); c.arc(u * w, h * 0.3, 34, 0, 7); c.fill(); } }) }));
+    cielo.position.set(0, 0, 0); torre.add(cielo);
+  }
+  const lunaT = new THREE.DirectionalLight('#8aa8f0', 1.1); lunaT.position.set(TP.x - 10, 20, 18); lunaT.target.position.set(TP.x, 0, 0); lunaT.castShadow = true;
+  lunaT.shadow.mapSize.set(2048, 2048); Object.assign(lunaT.shadow.camera, { left: -14, right: 14, top: 14, bottom: -14, near: 1, far: 60 }); scene.add(lunaT, lunaT.target);
+  const lunaB = new THREE.DirectionalLight('#6f88c8', 0.9); lunaB.position.set(TP.x + 6, 14, -10); lunaB.target.position.set(TP.x - 2, 4, 26); scene.add(lunaB, lunaB.target);
+  const farola2 = new THREE.Group(); farola2.position.set(1.6, 0, 9); torre.add(farola2);
+  { const p = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.08, 3.2), fis({ color: '#151a1c', metalness: 0.7, roughness: 0.4 })); p.position.y = 1.6; farola2.add(p);
+    const caja = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.12, 0.4, 4), new THREE.MeshBasicMaterial({ color: '#ffcf80' })); caja.position.y = 3.35; farola2.add(caja); }
+  const gas2 = new THREE.PointLight('#ffb060', 8, 9, 1.6); gas2.position.set(TP.x + 1.6, 3.2, 9); scene.add(gas2);
+  // garita y farola de gas
+  const garita = new THREE.Group(); garita.position.set(-1.3, 0, -2.2); torre.add(garita);
+  { const mg = fis({ color: '#2a3a2e', roughness: 0.7 }); for (const [w, h, d, x, y, z] of [[1.2, 2.5, 0.08, 0, 1.25, -0.55], [0.08, 2.5, 1.1, -0.6, 1.25, 0], [0.08, 2.5, 1.1, 0.6, 1.25, 0]]) { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mg); m.position.set(x, y, z); m.castShadow = true; garita.add(m); }
+    const te = new THREE.Mesh(new THREE.CylinderGeometry(0.01, 1.0, 0.6, 4), fis({ color: '#1a2a20' })); te.rotation.y = Math.PI / 4; te.position.y = 2.8; garita.add(te);
+    for (let i = 0; i < 6; i++) { const r = new THREE.Mesh(new THREE.BoxGeometry(1.2, 0.08, 0.06), fis({ color: '#d0c8b0' })); r.position.set(0, 0.3 + i * 0.4, 0.58); r.visible = false; garita.add(r); } }
+  const farolaG = new THREE.Group(); farolaG.position.set(1.4, 0, 0.6); torre.add(farolaG);
+  { const p = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.08, 3.2), fis({ color: '#151a1c', metalness: 0.7, roughness: 0.4 })); p.position.y = 1.6; farolaG.add(p);
+    const caja = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.12, 0.4, 4), new THREE.MeshBasicMaterial({ color: '#ffcf80' })); caja.position.y = 3.35; farolaG.add(caja); }
+  const gas = new THREE.PointLight('#ffb060', 10, 9, 1.6); gas.position.set(TP.x + 1.4, 3.2, 0.6); gas.castShadow = true; scene.add(gas);
+  // niebla del Támesis
+  const texNiebla = lienzo(256, 128, (c, w, h) => { for (let i = 0; i < 60; i++) { const x = rnd() * w, y = h * (0.3 + rnd() * 0.5), r = 20 + rnd() * 40; const g2 = c.createRadialGradient(x, y, 0, x, y, r); g2.addColorStop(0, 'rgba(200,210,230,0.18)'); g2.addColorStop(1, 'rgba(200,210,230,0)'); c.fillStyle = g2; c.fillRect(x - r, y - r, 2 * r, 2 * r); } });
+  const nieblas = []; for (let i = 0; i < 7; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(26, 5), new THREE.MeshBasicMaterial({ map: texNiebla, transparent: true, depthWrite: false, opacity: 0.8 })); m.position.set(TP.x, 1.0 + rnd() * 1.2, -6 + i * 3.5); m.userData.f = rnd() * 6; scene.add(m); nieblas.push(m); }
+  // figura blanca
+  const halo = lienzo(128, 128, (c, w, h) => { const g2 = c.createRadialGradient(w / 2, h / 2, 0, w / 2, h / 2, w / 2); g2.addColorStop(0, 'rgba(210,225,255,0.85)'); g2.addColorStop(0.4, 'rgba(180,200,255,0.3)'); g2.addColorStop(1, 'rgba(180,200,255,0)'); c.fillStyle = g2; c.fillRect(0, 0, w, h); });
+  const perfil = []; for (let i = 0; i <= 20; i++) { const y = i / 20 * 1.9; perfil.push(new THREE.Vector2(y < 1.5 ? 0.42 - y * 0.16 + Math.sin(y * 9) * 0.015 : 0.18 * Math.cos((y - 1.5) / 0.4 * 1.4), y)); }
+  const fantasma = new THREE.Group(); scene.add(fantasma);
+  const matF = new THREE.MeshBasicMaterial({ color: '#e4ecff', transparent: true, opacity: 0.5, depthWrite: false, side: THREE.DoubleSide });
+  const cuerpoF = new THREE.Mesh(new THREE.LatheGeometry(perfil, 40), matF); fantasma.add(cuerpoF);
+  const cabF = new THREE.Mesh(new THREE.SphereGeometry(0.17, 24, 16), matF); cabF.position.y = 1.95; fantasma.add(cabF);
+  const velo = new THREE.Mesh(new THREE.SphereGeometry(0.24, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.62), matF); velo.position.y = 1.95; fantasma.add(velo);
+  const haloF = new THREE.Sprite(new THREE.SpriteMaterial({ map: halo, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })); haloF.scale.set(2.6, 3.4, 1); haloF.position.y = 1.1; fantasma.add(haloF);
+  const luzF = new THREE.PointLight('#a8c4ff', 4, 6, 2); luzF.position.y = 1.2; fantasma.add(luzF);
+  fantasma.visible = false;
+  // maniquí con sábana (1789)
+  const maniqui = new THREE.Group(); scene.add(maniqui); maniqui.visible = false;
+  { const s = new THREE.Mesh(new THREE.LatheGeometry(perfil, 40), fis({ color: '#e8e4d8', roughness: 0.95, side: THREE.DoubleSide })); s.castShadow = true; maniqui.add(s);
+    const k = new THREE.Mesh(new THREE.SphereGeometry(0.22, 24, 16), fis({ color: '#e8e4d8', roughness: 0.95 })); k.position.y = 1.95; maniqui.add(k);
+    for (const sx of [-1, 1]) { const o = new THREE.Mesh(new THREE.CircleGeometry(0.035, 12), new THREE.MeshBasicMaterial({ color: '#111' })); o.position.set(sx * 0.07, 1.99, 0.215); maniqui.add(o); } }
+  // tribunal militar
+  const trib = new THREE.Group(); trib.position.set(0, 0, -40); scene.add(trib); const TB = trib.position;
+  { const p = new THREE.Mesh(new THREE.PlaneGeometry(14, 14), fis({ map: lienzo(256, 256, (c, w, h) => { for (let y = 0; y < h; y += 32) { const l = 60 + rnd() * 25; c.fillStyle = `rgb(${l},${l * 0.7},${l * 0.45})`; c.fillRect(0, y, w, 30); } }), roughness: 0.6 })); p.rotation.x = -Math.PI / 2; p.receiveShadow = true; trib.add(p);
+    const pa = new THREE.Mesh(new THREE.PlaneGeometry(14, 6), fis({ color: '#4a3424', roughness: 0.8 })); pa.position.set(0, 3, -3); trib.add(pa);
+    for (const x of [-4, -1.3, 1.3, 4]) { const col = new THREE.Mesh(new THREE.BoxGeometry(0.3, 6, 0.3), fis({ color: '#2a1a10' })); col.position.set(x, 3, -2.85); trib.add(col); }
+    const band = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 2.4), fis({ color: '#7a1414', roughness: 0.7, side: THREE.DoubleSide })); band.position.set(0, 3.4, -2.9); trib.add(band);
+    const escudo = new THREE.Mesh(new THREE.CircleGeometry(0.4, 32), fis({ color: '#d8b050', metalness: 0.8, roughness: 0.3 })); escudo.position.set(0, 3.6, -2.88); trib.add(escudo);
+    const mesaT = new THREE.Mesh(new THREE.BoxGeometry(4.2, 0.85, 1.0), fis({ color: '#1e4a2a', roughness: 0.9, sheen: 0.5 })); mesaT.position.set(0, 0.425, -1.2); mesaT.castShadow = true; trib.add(mesaT);
+    for (const x of [-1.2, 0, 1.2]) { const pap = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.4), fis({ color: '#efe8d8' })); pap.rotation.x = -Math.PI / 2; pap.position.set(x, 0.86, -0.95); trib.add(pap); }
+    const tin = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.08, 16), fis({ color: '#111', roughness: 0.2, clearcoat: 1 })); tin.position.set(0.5, 0.89, -0.9); trib.add(tin);
+    for (const x of [-2.6, 2.6]) { const l = new THREE.PointLight('#ffc880', 5, 7, 2); l.position.set(x, 2.4, 0); trib.add(l);
+      const vl = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.2, 12), fis({ color: '#f0e8d0' })); vl.position.set(x * 0.7, 0.95, -1.1); trib.add(vl); } }
+  // ventana de la Torre Sangrienta (vista desde fuera, con los dos testigos)
+  const vent = new THREE.Group(); vent.position.set(-30, 0, 40); scene.add(vent); const VP = vent.position;
+  { const mp = matPiedra(1, 1); for (const [w, h, x, y] of [[6, 1.5, 0, 0.75], [6, 2.0, 0, 3.6], [2.1, 1.1, -1.95, 2.05], [2.1, 1.1, 1.95, 2.05]]) { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.5), mp); b.position.set(x, y, 0); vent.add(b); }
+    // hueco de 1.8 x 1.1 centrado en (0, 2.05)
+    for (const [w, h, x, y] of [[1.9, 0.08, 0, 2.6], [1.9, 0.08, 0, 1.5], [0.06, 1.1, 0, 2.05], [1.9, 0.05, 0, 2.05]]) { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.06), fis({ color: '#1a120c' })); m.position.set(x, y, 0.2); vent.add(m); }
+    const fondo = new THREE.Mesh(new THREE.PlaneGeometry(6, 5), fis({ color: '#3a2618', roughness: 0.9 })); fondo.position.set(0, 2.5, -2.2); vent.add(fondo);
+    const pisoV = new THREE.Mesh(new THREE.PlaneGeometry(6, 4), fis({ color: '#2a1e14' })); pisoV.rotation.x = -Math.PI / 2; pisoV.position.set(0, 0, -1.2); vent.add(pisoV);
+    const ex = new THREE.Mesh(new THREE.PlaneGeometry(20, 12), fis({ color: '#141820', roughness: 1 })); ex.position.set(0, 3, -2.3); vent.add(ex);
+    const velaL = new THREE.PointLight('#ffa040', 3.5, 4, 2); velaL.position.set(0.8, 2.2, -0.9); vent.add(velaL); }
+
+  // ---------- personajes ----------
+  const VERDE = '#1f5a32', ROJO = '#8e1a1a';
+  const fus = personaje({ adulto: true, piel: '#efc4a0', pelo: '#5a3a1e', ojos: '#3a5a7a', ropa: VERDE, peinado: 'corto', liso: true });
+  const ofi = personaje({ adulto: true, piel: '#e6b48c', pelo: '#2a1a10', ojos: '#2a1a10', ropa: VERDE, peinado: 'corto', bigote: true, liso: true });
+  const cor = personaje({ adulto: true, piel: '#e8b896', pelo: '#bcbcbc', ojos: '#3a3a4a', ropa: ROJO, peinado: 'corto', bigote: true, liso: true });
+  const vo1 = personaje({ adulto: true, piel: '#e2b08a', pelo: '#3a2a1a', ojos: '#2a1a10', ropa: ROJO, peinado: 'corto', liso: true });
+  const vo2 = personaje({ adulto: true, piel: '#f0c8a6', pelo: '#7a4a2a', ojos: '#3a5a3a', ropa: ROJO, peinado: 'corto', lentes: true, liso: true });
+  const tes = personaje({ adulto: true, piel: '#ecc09a', pelo: '#2a1a10', ojos: '#3a2a1a', ropa: '#e8e0cc', peinado: 'corto', bigote: true, liso: true });
+  const tes2 = personaje({ adulto: true, piel: '#e4b48e', pelo: '#a06a3a', ojos: '#3a3a2a', ropa: '#d8d0bc', peinado: 'corto', liso: true });
+  const rec = personaje({ adulto: true, piel: '#f2cba8', pelo: '#c08a4a', ojos: '#3a5a7a', ropa: ROJO, peinado: 'corto', liso: true });
+  const wyn = personaje({ adulto: true, piel: '#e6b896', pelo: '#d0d0d0', ojos: '#3a3a3a', ropa: '#22222a', peinado: 'corto', bigote: true, liso: true });
+  const gA = personaje({ adulto: true, piel: '#efc29e', pelo: '#2a1a10', ojos: '#3a2a1a', ropa: '#b01c1c', peinado: 'corto', liso: true });
+  const gB = personaje({ adulto: true, piel: '#d9a882', pelo: '#1a120c', ojos: '#2a1a10', ropa: '#b01c1c', peinado: 'corto', liso: true });
+  const pa1 = personaje({ adulto: true, piel: '#ecc09a', pelo: '#4a2a1a', ojos: '#3a2a1a', ropa: ROJO, peinado: 'corto', liso: true });
+  const pa2 = personaje({ adulto: true, piel: '#e6b48c', pelo: '#2a1a10', ojos: '#2a1a10', ropa: ROJO, peinado: 'corto', bigote: true, liso: true });
+  const todos = [fus, ofi, cor, vo1, vo2, tes, tes2, rec, wyn, gA, gB, pa1, pa2];
+  todos.forEach(p => { scene.add(p.g); p.g.visible = false; });
+  // gorras: quepis de fusilero / chacó rojo / gorro de piel de oso de la Guardia
+  const quepi = (p, col) => { const R = p.R, g = new THREE.Group(); g.position.set(0, R * 0.78, -R * 0.05); g.rotation.x = -0.15; p.cab.add(g);
+    const m = fis({ color: col, roughness: 0.6 }); const c = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.82, R * 0.95, R * 0.6, 32), m); c.position.y = R * 0.25; g.add(c);
+    const v = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.55, R * 0.55, R * 0.04, 24, 1, false, -Math.PI / 2, Math.PI), fis({ color: '#050505', roughness: 0.2, clearcoat: 1 })); v.position.set(0, -R * 0.03, R * 0.6); v.scale.set(1.3, 1, 0.8); g.add(v);
+    const ins = new THREE.Mesh(new THREE.CircleGeometry(R * 0.1, 16), fis({ color: '#b0b0b0', metalness: 0.9, roughness: 0.3 })); ins.position.set(0, R * 0.3, R * 0.9); g.add(ins); };
+  const gorroOso = (p) => { const R = p.R, b = new THREE.Mesh(new THREE.CapsuleGeometry(R * 0.95, R * 1.4, 10, 24), fis({ color: '#0c0c0e', roughness: 0.9, sheen: 1, sheenColor: new THREE.Color('#404050') })); b.position.set(0, R * 1.35, -R * 0.05); p.cab.add(b);
+    const cin = new THREE.Mesh(new THREE.TorusGeometry(R * 0.9, R * 0.03, 8, 32, Math.PI), fis({ color: '#d0a840', metalness: 0.9, roughness: 0.3 })); cin.rotation.z = Math.PI; cin.position.set(0, -R * 0.3, R * 0.15); p.cab.add(cin); };
+  [fus, ofi].forEach(p => quepi(p, '#152a1c')); [vo1, vo2, rec, pa1, pa2].forEach(p => quepi(p, '#141418')); quepi(cor, '#141418'); gorroOso(gA); gorroOso(gB);
+  // cinturón blanco cruzado para los de rojo
+  [rec, pa1, pa2, gA, gB].forEach(p => { const c = new THREE.Mesh(new THREE.BoxGeometry(p.R * 0.18, p.R * 2.2, p.R * 0.05), fis({ color: '#f0ece0' })); c.position.set(0, -p.R * 2.0, p.R * 0.48); c.rotation.z = 0.6; p.g.add(c); });
+  // fusil con bayoneta (hijo del cuerpo del fusilero)
+  const fusil = new THREE.Group(); fus.g.add(fusil);
+  { const mad = fis({ color: '#5a3418', roughness: 0.5, clearcoat: 0.4 }), met = fis({ color: '#9aa0a8', metalness: 1, roughness: 0.25 });
+    const cul = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.5, 0.1), mad); cul.position.y = -0.25; fusil.add(cul);
+    const cn = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.016, 0.9), met); cn.position.y = 0.45; fusil.add(cn);
+    const bay = new THREE.Mesh(new THREE.ConeGeometry(0.018, 0.45, 8), met); bay.position.y = 1.12; fusil.add(bay); }
+  const fusil2 = fusil.clone(); gA.g.add(fusil2);
+  const linternaO = new THREE.Group(); ofi.g.add(linternaO);
+  { const c = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.2, 0.14), new THREE.MeshBasicMaterial({ color: '#ffd08a' })); linternaO.add(c); const l = new THREE.PointLight('#ffb060', 4, 5, 2); linternaO.add(l); }
+  linternaO.position.set(0.32, -0.95, 0.3);
+
+  // ---------- línea de tiempo ----------
+  const D = DATOS;
+  const habla = (spk, t) => { for (const sg of D.segs) { if (sg.spk !== spk || t < sg.t0 || t > sg.t0 + sg.dur) continue;
+      for (const [a, b] of sg.words) if (t >= sg.t0 + a && t <= sg.t0 + b) { const k = (t - sg.t0 - a) / Math.max(0.08, b - a) * Math.max(1, Math.round((b - a) / 0.16));
+        return 0.18 + 0.62 * Math.abs(Math.sin(k * Math.PI)); } } return 0; };
+  const parp = (t, fase) => { const x = (t + fase) % 3.3; return x < 0.13 ? Math.sin(x / 0.13 * Math.PI) : 0; };
+  const k3 = Math.min(W, H) / 720;
+  const subHTML = (txt, key) => `<div style="position:absolute;left:5%;right:5%;top:${vert ? 66 : 74}%;text-align:center;font-family:Osw;font-weight:700;` +
+    `font-size:${k3 * 64}px;line-height:1.06;color:#fff;text-transform:uppercase;-webkit-text-stroke:${k3 * 3}px #000;paint-order:stroke fill;` +
+    `text-shadow:0 6px 18px rgba(0,0,0,.9)">${key ? txt.replace(key, `<span style="color:#ffd21a">${key}</span>`) : txt}</div>`;
+  const horaHTML = (h) => h ? `<div style="position:absolute;top:${vert ? 8.5 : 6}%;left:0;right:0;text-align:center;font-family:monospace;font-weight:700;` +
+    `font-size:${k3 * 60}px;color:#ff2b2b;text-shadow:0 0 18px #ff0000,0 0 4px #ff6060;letter-spacing:4px">${h}</div>` : '';
+  const cabHTML = (a, b) => `<div style="position:absolute;top:${vert ? 15.5 : 13}%;left:0;right:0;text-align:center;font-family:Osw;text-transform:uppercase;text-shadow:0 3px 12px #000">` +
+    `<div style="color:#fff;font-size:${k3 * 24}px;letter-spacing:2px">${b}</div><div style="color:#f28c28;font-weight:700;font-size:${k3 * 50}px;line-height:1.05">${a}</div></div>`;
+  const diarioHTML = (cab, txt, firma) => `<div style="position:absolute;left:10%;right:10%;top:27%;background:#efe6cf;padding:${k3 * 24}px;transform:rotate(-2deg);box-shadow:0 25px 50px rgba(0,0,0,.6);` +
+    `font-family:Maq;font-size:${k3 * 27}px;color:#1a1a1a;line-height:1.3"><div style="font-family:serif;font-weight:700;font-size:${k3 * 34}px;text-align:center;border-bottom:3px double #333;margin-bottom:10px;letter-spacing:1px">${cab}</div>${txt}` +
+    (firma ? `<div style="margin-top:14px;font-family:Osw;font-weight:700;font-size:${k3 * 46}px;color:#8a1010;text-align:center;letter-spacing:4px">${firma}</div>` : '') + `</div>`;
+  const golpe = (txt) => `<div style="position:absolute;left:0;right:0;top:34%;text-align:center;font-family:Osw;font-weight:700;font-size:${k3 * 100}px;color:#fff;letter-spacing:6px;-webkit-text-stroke:${k3 * 4}px #000;paint-order:stroke fill;text-shadow:0 0 30px #8ab4ff">${txt}</div>`;
+  const mostrar = (...ps) => todos.forEach(p => { p.g.visible = ps.includes(p); });
+  const pon = (p, x, y, z, ry = 0) => { p.g.position.set(x, y, z); p.g.rotation.set(0, ry, 0); };
+  const ponT = (p, x, y, z, ry = 0) => pon(p, TP.x + x, y, TP.z + z, ry);
+  const caraCam = (p, dist, dx = 0.4, fov = 30, dy = 0.06, ly = -0.18) => { const h = p.cab.getWorldPosition(new THREE.Vector3()); const dir = new THREE.Vector3(Math.sin(p.g.rotation.y), 0, Math.cos(p.g.rotation.y));
+    const lado = new THREE.Vector3(dir.z, 0, -dir.x); cam.fov = vert ? fov : fov * 0.8;
+    nieblas.forEach(m => m.visible = false); cam.position.copy(h).addScaledVector(dir, dist).addScaledVector(lado, dx).add(new THREE.Vector3(0, dy, 0)); cam.lookAt(h.x, h.y + ly, h.z);
+    llave.position.copy(h).addScaledVector(dir, 1.0).add(new THREE.Vector3(0.3, 0.5, 0)); llave.intensity = 2.6; };
+  const expre = (p, t, f, { miedo = 0.6, mirar = [0, 0], spk = null, fase = 0 } = {}) => { p.parpado(parp(t, fase)); p.miedo(miedo + Math.sin(t * 6) * 0.03); p.mirar(...mirar); p.abrir(spk ? habla(spk, t) : 0.02, 0.95);
+    p.cab.rotation.set(Math.sin(t * 1.1 + fase) * 0.03, Math.sin(t * 0.7 + fase) * 0.05, Math.sin(t * 0.9) * 0.02); };
+  const camT = (px, py, pz, lx, ly, lz, fov) => { cam.fov = vert ? fov : fov * 0.8; cam.position.set(TP.x + px, py, TP.z + pz); cam.lookAt(TP.x + lx, ly, TP.z + lz); };
+  const brazoGuardia = (p) => { p.brazos[1].rotation.set(-0.5, 0, 0.1); p.brazos[0].rotation.set(0, 0, -0.25); };
+  const fusilGuardia = () => { fusil.visible = true; fusil.position.set(0.24, -1.0, 0.18); fusil.rotation.set(0.05, 0, 0); };
+  const fusilCarga = (ex = 0) => { fusil.visible = true; fusil.position.set(0.1, -0.85, 0.35 + ex); fusil.rotation.set(Math.PI / 2 - 0.12, 0, 0); fus.brazos.forEach(b => b.rotation.set(-1.25, 0, 0)); };
+  const fant = (x, y, z, esc = 1, op = 0.5, t = 0) => { fantasma.visible = true; fantasma.position.set(TP.x + x, y + Math.sin(t * 1.7) * 0.05, TP.z + z); fantasma.scale.setScalar(esc); matF.opacity = op * (0.85 + Math.sin(t * 9) * 0.08); fantasma.rotation.y = 0;
+    cuerpoF.scale.set(1 + Math.sin(t * 3) * 0.04, 1, 1 + Math.cos(t * 2.6) * 0.04); };
+  const salaModo = (s) => { dorm.visible = s === 'dorm'; sala.visible = s === 'sala'; };
+  const tribunal = (t, quien) => { salaModo('x'); mostrar(cor, vo1, vo2, fus); pon(cor, TB.x, 1.35, TB.z - 1.9, 0); pon(vo1, TB.x - 1.3, 1.35, TB.z - 1.85, 0.15); pon(vo2, TB.x + 1.3, 1.35, TB.z - 1.85, -0.15);
+    pon(fus, TB.x + 0.2, 1.62, TB.z + 0.6, Math.PI); fusil.visible = false; fus.brazos.forEach(b => b.rotation.set(0, 0, 0)); fus.brazos[0].rotation.z = -0.2; fus.brazos[1].rotation.z = 0.2;
+    [cor, vo1, vo2].forEach((p, i) => { expre(p, t, 0, { miedo: 0.1, mirar: [0, -0.1], fase: i }); p.enojo(0.35); p.brazos.forEach(b => b.rotation.x = -0.9); });
+    expre(fus, t, 0, { miedo: 0.9, mirar: [0, 0.15], spk: quien === 'S' ? 'S' : null, fase: 2 }); };
+
+  return t0 => { const t = t0 + OFF;
+    let sh = D.shots[0]; for (const s of D.shots) if (t >= s.t) sh = s;
+    const ti = t - sh.t_ini, dur = sh.dur_tot, k = Math.min(1, ti / dur);
+    let sub = null; for (const s of D.subs) if (t >= s.t0 && t < s.t1) sub = s;
+    let extra = ''; llave.intensity = 0; frio.intensity = 0; fantasma.visible = false; maniqui.visible = false; fusil.visible = false; fusil2.visible = false; linternaO.visible = false;
+    fus.g.rotation.set(0, 0, 0); fantasma.scale.setScalar(1); luzPasillo.intensity = 0;
+    nieblas.forEach((m, i) => { m.position.x = TP.x + Math.sin(t * 0.07 + m.userData.f) * 3; m.material.opacity = 0.28; m.visible = true; });
+    switch (sh.n) {
+      case 'gancho': case 'gancho2': case 'carga': case 'atraviesa': { salaModo('x'); mostrar(fus); ponT(fus, 0, 1.62, 0, 0);
+        const cerca = sh.n === 'atraviesa' || sh.n === 'gancho2';
+        const zf = sh.n === 'carga' ? 6 - k * 4 : (cerca ? 1.2 - k * 2.2 : 3.5 - k * 2.6); fant(0.1, 0, zf, 1, 0.55, t);
+        fusilCarga(sh.n === 'carga' ? Math.sin(ti * 3) * 0.06 : 0); fus.g.position.z = TP.z + (sh.n === 'carga' ? k * 0.8 : 0.3);
+        expre(fus, t, 0, { miedo: 1, mirar: [0, 0.05] }); fus.abrir(0.55); frio.intensity = cerca ? 3 : 1; frio.position.set(TP.x, 2, TP.z + 1.2);
+        if (sh.n === 'atraviesa' && ti < 0.35) extra = golpe('¡...!');
+        if (sh.n === 'carga') camT(2.6, 1.6, -1.6 + k * 0.6, -0.2, 1.4, 3.5, 46);
+        else if (cerca) camT(1.4 - k * 0.4, 1.7, 3.6, 0, 1.5, 0.2, 44);
+        else camT(-2.0 + k * 0.5, 1.5, 4.2, 0.2, 1.4, 0.8, 46);
+        break; }
+      case 'torre_ext': case 'pregunta': case 'final': case 'otra_cara': { salaModo('x'); mostrar(fus); ponT(fus, 0, 1.62, 0, 0); fusilGuardia(); brazoGuardia(fus); expre(fus, t, 0, { miedo: 0.2 });
+        if (sh.n === 'pregunta') { fant(0.2, 0, 7, 1, 0.35, t); camT(6 - k * 2, 3 + k * 2, 14 - k * 3, -2, 4, -8, 52); }
+        else if (sh.n === 'final') camT(10 - k * 3, 6, 18, -2, 5, -8, 56);
+        else camT(8 - k * 3, 2.2 + k, 12 - k * 2, -1, 3.5, -6, 54);
+        break; }
+      case 'consejo': case 'tribunal': case 'tribunal2': case 'tribunal_test': case 'veredicto': { tribunal(t, null);
+        if (sh.n === 'consejo' || sh.n === 'tribunal') { cam.fov = vert ? 50 : 40; cam.position.set(TB.x + 2.2 - k * 0.6, 1.9, TB.z + 3.6); cam.lookAt(TB.x, 1.2, TB.z - 1.2); }
+        else if (sh.n === 'tribunal2') { cam.fov = vert ? 40 : 32; cam.position.set(TB.x - 0.6, 1.5, TB.z - 1.0); cam.lookAt(TB.x + 0.2, 1.5, TB.z + 0.6); }
+        else { cam.fov = vert ? 46 : 36; cam.position.set(TB.x + 3.0 - k * 0.4, 1.8, TB.z + 1.8); cam.lookAt(TB.x - 0.4, 1.2, TB.z - 0.7); }
+        if (sh.n === 'veredicto' && k > 0.15) extra = diarioHTML('CONSEJO DE GUERRA · TORRE DE LONDRES · 1864', 'Acusado: un fusilero del regimiento 60, por faltar a su deber en la guardia nocturna. Dos testigos declaran haber visto la figura blanca.', 'ABSUELTO');
+        break; }
+      case 'garita': case 'garita2': case 'niebla': case 'niebla2': case 'casa_rey': { salaModo('x'); mostrar(fus); ponT(fus, 0, 1.62, 0, 0); fusilGuardia(); brazoGuardia(fus);
+        expre(fus, t, 0, { miedo: sh.n === 'niebla' ? 0.5 : 0.15, mirar: [Math.sin(t * 0.6) * 0.5, 0], fase: 1 });
+        if (sh.n === 'niebla2') { fus.parpado(0.45 + Math.max(0, Math.sin(t * 0.8)) * 0.4); nieblas.forEach(m => m.material.opacity = 0.5); }
+        if (sh.n === 'garita') camT(3.2 - k * 0.6, 1.7, 4.0, 0, 1.4, -1.0, 44);
+        else if (sh.n === 'casa_rey') camT(4.5, 2.0 + k * 0.5, 7.5, -2, 3.0, -7, 52);
+        else if (sh.n === 'niebla') camT(-3.0 + k * 1.0, 1.0, 5, 0.5, 1.6, -1, 48);
+        else camT(1.6, 1.75, 2.4 - k * 0.4, 0, 1.6, 0, 34);
+        break; }
+      case 'figura_lejos': case 'figura_cerca': { salaModo('x'); mostrar(fus); ponT(fus, 0, 1.62, 0, 0); fusilGuardia(); brazoGuardia(fus); expre(fus, t, 0, { miedo: 0.8 });
+        fant(-0.2, 0, sh.n === 'figura_lejos' ? 14 - k * 3 : 9 - k * 4, 1, 0.5, t);
+        camT(0.7, 2.0, -1.6, -0.1, 1.4, 8, 40); break; }
+      case 'soldado_habla': case 'soldado_habla2': case 'soldado_miedo': case 'frio': { salaModo('x'); mostrar(fus); ponT(fus, 0, 1.62, 0, 0);
+        if (sh.n === 'soldado_habla2' || sh.n === 'frio') fusilCarga(); else { fusilGuardia(); brazoGuardia(fus); }
+        expre(fus, t, 0, { miedo: 1, mirar: [0.1, 0.05], spk: sh.n.startsWith('soldado_habla') ? 'S' : null });
+        if (sh.n === 'soldado_miedo') fus.abrir(0.3); if (sh.n === 'frio') { fus.abrir(0.7); frio.intensity = 6; frio.position.set(TP.x, 1.8, TP.z + 0.8); fant(0, 0, 0.35, 1, 0.3, t); }
+        caraCam(fus, 1.85, 0.35, 30); break; }
+      case 'relevo': { salaModo('x'); mostrar(fus, ofi); ponT(fus, 0.4, 0.28, 0.6, 0); fus.g.rotation.set(0, 0.4, Math.PI / 2); expre(fus, t, 0, {}); fus.parpado(1);
+        fusil.visible = true; fusil.position.set(0.3, -0.6, 0.3); fusil.rotation.set(0, 0, 0.3);
+        ponT(ofi, 2.0 - k * 0.3, 1.62, 1.4, -1.4); linternaO.visible = true; expre(ofi, t, 0, { miedo: 0.7, mirar: [0, -0.5] });
+        ofi.brazos[1].rotation.set(-0.6, 0, 0.2); ofi.g.position.y += Math.abs(Math.sin(t * 6)) * 0.02 * (k < 0.6);
+        camT(1.1, 2.6, 3.8, 0.95, 0.5, 0.8, 50); break; }
+      case 'oficial_habla': { salaModo('x'); mostrar(ofi); ponT(ofi, 1.6, 1.62, 1.6, -1.9); linternaO.visible = true; expre(ofi, t, 0, { miedo: 0.2, mirar: [0, -0.4], spk: 'O' }); ofi.enojo(0.5);
+        caraCam(ofi, 1.85, 0.35, 30); break; }
+      case 'escolta': { salaModo('x'); mostrar(fus, pa1, pa2); const z = 3 + k * 2.5; ponT(fus, 2.5, 1.62, z, 0.0); ponT(pa1, 1.9, 1.62, z - 0.7, 0); ponT(pa2, 3.1, 1.62, z - 0.7, 0);
+        [fus, pa1, pa2].forEach((p, i) => { expre(p, t, 0, { miedo: p === fus ? 0.9 : 0.1, mirar: [0, -0.3], fase: i }); p.g.position.y += Math.abs(Math.sin(t * 6 + i)) * 0.03; });
+        fus.brazos.forEach(b => b.rotation.set(-0.3, 0, 0)); camT(2.5, 1.9, 10.5, 2.5, 1.3, 3, 42); break; }
+      case 'soldado_juicio': case 'soldado_libre': { tribunal(t, sh.n === 'soldado_juicio' ? 'S' : null); if (sh.n === 'soldado_libre') { fus.miedo(0.2); fus.abrir(0.12); }
+        caraCam(fus, 1.85, 0.35, 30); break; }
+      case 'coronel': { tribunal(t, null); caraCam(cor, 1.85, -0.3, 30); cor.enojo(0.6); break; }
+      case 'ventana': case 'testigo_habla': { salaModo('x'); mostrar(tes, tes2); pon(tes, VP.x - 0.4, 2.0, VP.z - 0.55, 0.15); pon(tes2, VP.x + 0.45, 1.97, VP.z - 0.75, -0.1);
+        expre(tes, t, 0, { miedo: 0.9, mirar: [0.2, -0.3], spk: sh.n === 'testigo_habla' ? 'T' : null }); expre(tes2, t, 0, { miedo: 1, mirar: [0.1, -0.35], fase: 1 }); tes2.abrir(0.4);
+        if (sh.n === 'testigo_habla') { caraCam(tes, 1.85, 0.3, 30); }
+        else { cam.fov = vert ? 44 : 34; cam.position.set(VP.x + 0.3, 1.5, VP.z + 3.6 - k * 0.6); cam.lookAt(VP.x, 1.95, VP.z); llave.intensity = 1.5; llave.position.set(VP.x, 2.4, VP.z + 1.2); }
+        break; }
+      case 'diario': case 'diario2': { salaModo('x'); mostrar(); camT(-4 + k, 2.5, 8, 9, 6, -3, 50);
+        if (k > 0.1) extra = sh.n === 'diario' ? diarioHTML('BERKSHIRE CHRONICLE · 1 DE ABRIL DE 1854', '…un joven recluta, de guardia detrás de la Casa de las Joyas, vio a medianoche una figura que se acercaba y crecía hasta llegar, según él, a la luna…')
+          : diarioHTML('HEREFORD JOURNAL · 2 DE DICIEMBRE DE 1789', '…la aparición que espantó a los soldados de patrulla en la Torre no era otra cosa que un maniquí cubierto con una sábana, puesto allí como broma…', 'BROMA');
+        break; }
+      case 'recluta': case 'gigante': case 'recluta_habla': { salaModo('x'); mostrar(rec); ponT(rec, 6.2, 1.62, -1.2, 0.5); expre(rec, t, 0, { miedo: 1, mirar: [0, sh.n === 'gigante' ? 0.6 : 0.2], spk: sh.n === 'recluta_habla' ? 'R' : null });
+        if (sh.n !== 'recluta_habla') rec.abrir(0.5);
+        if (sh.n === 'recluta') { fant(8.5, 0, 5, 1 + k * 0.6, 0.45, t); camT(4.8, 1.85, -3.4, 8.2, 1.7, 4, 46); }
+        else if (sh.n === 'gigante') { fant(8.5, 0, 6, 1.6 + k * 3.5, 0.4, t); camT(4.0, 1.0, -3.6, 7.6, 3 + k * 3, 5, 54); }
+        else caraCam(rec, 1.85, 0.35, 30);
+        break; }
+      case 'wyndham': { salaModo('x'); mostrar(rec, wyn); ponT(rec, 6.2, 1.62, -1.2, 0.5); ponT(wyn, 7.4, 1.62, -0.2, -2.2); expre(rec, t, 0, { miedo: 1, mirar: [0.4, 0] }); rec.abrir(0.3);
+        expre(wyn, t, 0, { miedo: 0.6, mirar: [-0.2, 0], fase: 1 }); wyn.brazos[0].rotation.set(-1.1, 0, 0.3);
+        camT(5.2, 1.9, 4.0 - k * 0.4, 6.8, 1.4, -0.7, 44); break; }
+      case 'guardias57': case 'guardias57b': case 'guardia_a': case 'guardia_b': { salaModo('x'); mostrar(gA, gB); ponT(gA, -9.5, 1.62, -5.5, -2.4); ponT(gB, -8.5, 1.62, -5.0, -2.5);
+        fusil2.visible = true; fusil2.position.set(0.24, -1.0, 0.18); gA.brazos[1].rotation.set(-0.5, 0, 0.1);
+        expre(gA, t, 0, { miedo: 0.9, mirar: [0, 0.5], spk: sh.n === 'guardia_a' ? 'A' : null }); expre(gB, t, 0, { miedo: 1, mirar: [0, 0.5], spk: sh.n === 'guardia_b' ? 'B' : null, fase: 1 });
+        if (sh.n === 'guardia_a') caraCam(gA, 1.85, 0.35, 30, 0.06, -0.1); else if (sh.n === 'guardia_b') caraCam(gB, 1.85, -0.35, 30, 0.06, -0.1);
+        else if (sh.n === 'guardias57b') { cam.fov = vert ? 44 : 34; cam.position.set(TP.x - 11.6, 1.5, TP.z - 7.9); cam.lookAt(TP.x - 9.0, 1.75, TP.z - 5.2); }
+        else { fant(-15, 12.4, -12, 1.3, 0.35 + Math.min(1, ti / 2) * 0.2, t); camT(-6.8, 1.9, -2.6, -14, 8 + k, -11.5, 54); }
+        break; }
+      case 'sal_tejado': case 'almenas': { salaModo('x'); mostrar(); const m = sh.n === 'almenas';
+        if (m) { fant(20, 8.6, -15, 1.2, Math.min(0.55, 0.1 + ti * 0.15), t); fantasma.scale.y = Math.min(1.2, 0.2 + ti * 0.25); camT(17.5, 2.5, -5, 20, 8.9, -15, 44); }
+        else { fant(-15, 12.4, -12, 1.4, 0.5, t); camT(-11 + k, 6, -1, -15, 12.5, -12, 36); }
+        break; }
+      case 'escalera': case 'maniqui': { salaModo('x'); mostrar(pa1, pa2); maniqui.visible = true; maniqui.position.set(TP.x + 16, 0.22 * 15, TP.z + 0.85); maniqui.rotation.y = 0;
+        const run = sh.n === 'escalera' ? k : 0; ponT(pa1, 15.4 - run * 0.5, 1.62, 6 + run * 4, Math.PI * (run > 0.3 ? 0 : 1)); ponT(pa2, 16.7, 1.62, 6.6 + run * 4, Math.PI * (run > 0.45 ? 0 : 1));
+        [pa1, pa2].forEach((p, i) => { expre(p, t, 0, { miedo: 1, mirar: [0, 0.4], fase: i }); p.abrir(0.6); if (run > 0.3) p.g.position.y += Math.abs(Math.sin(t * 9 + i)) * 0.06; });
+        if (sh.n === 'escalera') camT(13, 2.2, 11, 16, 2.6, 1.5, 48);
+        else { mostrar(); camT(16.6, 3.8, 3.0, 16, 4.6, 0.85, 36); llave.intensity = 1.5; llave.position.set(TP.x + 16.5, 5.2, TP.z + 2.0); }
+        break; }
+    }
+    const hora = sh.hora || '';
+    if (sh.v % 3 === 1) cam.fov *= 0.7; else if (sh.v % 3 === 2) { cam.fov *= 0.85; cam.position.y += 0.18; cam.position.x += 0.25; }
+    cam.updateProjectionMatrix();
+    const cab = sh.cab ? cabHTML(sh.cab[0], sh.cab[1]) : '';
+    texto(null, null, horaHTML(hora) + cab + extra + (sub ? subHTML(sub.txt, sub.key) : ''));
+    renderer.render(scene, cam);
+  };
+}
