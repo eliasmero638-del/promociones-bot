@@ -18,6 +18,7 @@ carpeta | título | duración
 2026-01-15_b5 | Su cabaña se QUEMÓ en pleno invierno de Alaska… y escribió SOS en la nieve | 2:55
 
 ## Terror (22-dic)
+2026-01-16_T12 | Colgó MILES de muñecas en su isla… para que una niña lo dejara en paz 😱 | 4:59 | SIN VOZ (falta la voz; proyecto en proyecto/)
 2026-01-16_T3 | Una POLICÍA vio moverse sola una silla… y lo firmó 😱 | 4:03 | BORRADOR SIN VOZ (falta la voz del servidor)
 2026-01-16_T4 | La POLICÍA de Madrid entró a este piso… y no pudo explicar lo que vio | 4:02 | BORRADOR SIN VOZ (falta la voz del servidor)
 2026-01-17_T5 | Un policía vio CAER algo de un árbol… y no tocó el suelo 😱 | 4:52

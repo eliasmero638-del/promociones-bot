@@ -1,0 +1,28 @@
+{
+ "fecha": "2026-01-16",
+ "eid": "T12",
+ "tipo": "terror",
+ "estilo": "animado",
+ "titulo": "Colgó MILES de muñecas en su isla… para que una niña lo dejara en paz 😱",
+ "titulos_opciones": [
+  "Colgó MILES de muñecas en su isla… para que una niña lo dejara en paz 😱",
+  "La Isla de las Muñecas: la historia real de don Julián Santana",
+  "Murió en el MISMO lugar donde vio a la niña (Xochimilco, 2001)",
+  "“Me están llamando desde el agua”: las últimas palabras de don Julián",
+  "Los remeros de Xochimilco NO quieren ir a esta isla de noche",
+  "50 años colgando muñecas: el ermitaño de Xochimilco",
+  "La isla más aterradora de México tiene una historia REAL detrás"
+ ],
+ "texto": "Durante 50 años colgó miles de muñecas en su isla de Xochimilco… y murió en el mismo lugar donde, según él, vio a la niña 😱 ¿Te subirías a esa trajinera de noche? Cuéntanos 👇 #Terror #HistoriasReales #Xochimilco",
+ "texto_tiktok": "La historia real de la Isla de las Muñecas 😱 #terror #historiasreales #xochimilco #mexico",
+ "tema": "México: la Isla de las Muñecas (Xochimilco) — testimonio de don Julián Santana Barrera y su sobrino Anastasio",
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Island_of_the_Dolls",
+  "https://www.infobae.com/mexico/2024/02/22/quien-es-el-dueno-de-la-isla-de-las-munecas-en-xochimilco/",
+  "https://guinnessworldrecords.com/news/2022/10/the-haunting-story-of-the-man-who-built-the-island-of-dolls-723402",
+  "https://www.atlasobscura.com/places/la-isla-de-las-munecas"
+ ],
+ "duracion": 299,
+ "sin_voz": true,
+ "nota": "Sin voz: la voz del servidor no llegó en 45 min. Proyecto completo en proyecto/ (segs.json con tiempos estimados; música 'tension', golpes en golpes.txt) para generar la voz y volver a armar/renderizar."
+}

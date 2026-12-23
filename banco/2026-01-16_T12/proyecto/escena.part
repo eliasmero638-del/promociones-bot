@@ -1,0 +1,283 @@
+  // ---------- T12: Isla de las Muñecas, Xochimilco ----------
+  const llave = new THREE.PointLight('#bcd0ff', 0, 4, 2); scene.add(llave);
+  const X0 = -60, Z0 = 0, ISY = 0.3;                         // centro de la escena · altura del suelo de la isla
+  const julian = personaje({ adulto: true, piel: '#c89870', pelo: '#d8d4cc', ojos: '#2a1a10', ropa: '#e6dcc4', peinado: 'corto', bigote: true });
+  const anast = personaje({ adulto: true, piel: '#c08860', pelo: '#1a1410', ojos: '#2a1a10', ropa: '#7a3a2a', peinado: 'corto' });
+  const remero = personaje({ adulto: true, piel: '#b88058', pelo: '#1a120c', ojos: '#2a1a10', ropa: '#2f5a7a', peinado: 'corto', bigote: true });
+  const turista = personaje({ adulto: true, piel: '#f0c8a8', pelo: '#8a5a2a', ojos: '#3a5a2a', ropa: '#c84a6a', peinado: 'largo', liso: true });
+  const turista2 = personaje({ adulto: true, piel: '#e8c0a0', pelo: '#3a2a1a', ojos: '#2a3a5a', ropa: '#4a7a4a', peinado: 'corto', lentes: true, liso: true });
+  const todos = [julian, anast, remero, turista, turista2];
+  todos.forEach(p => { scene.add(p.g); p.g.visible = false; });
+  // sombrero de palma
+  const sombrero = (p, col) => { const R = p.R, s = new THREE.Group(); s.position.set(0, R * 0.78, -R * 0.02); s.rotation.x = -0.1; p.cab.add(s);
+    const m = fis({ color: col, roughness: 0.85, sheen: 0.5, sheenColor: new THREE.Color('#fff0c0') });
+    const ala = new THREE.Mesh(new THREE.CylinderGeometry(R * 1.75, R * 1.8, R * 0.05, 40), m); s.add(ala);
+    const copa = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.7, R * 0.92, R * 0.55, 32), m); copa.position.y = R * 0.28; s.add(copa);
+    const cinta = new THREE.Mesh(new THREE.CylinderGeometry(R * 0.93, R * 0.93, R * 0.1, 32), fis({ color: '#3a2010' })); cinta.position.y = R * 0.06; s.add(cinta); return s; };
+  sombrero(julian, '#d8c088'); sombrero(remero, '#b89858');
+  // farol en la mano de Julián
+  const farol = new THREE.Group(); farol.position.y = -julian.R * 1.6; julian.brazos[1].add(farol);
+  { const v = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.06, 0.14, 12), new THREE.MeshBasicMaterial({ color: '#ffc870' })); v.position.y = -0.08; farol.add(v);
+    const t = new THREE.Mesh(new THREE.ConeGeometry(0.07, 0.06, 12), fis({ color: '#222', metalness: 0.6 })); t.position.y = 0.02; farol.add(t); }
+  const luzFarol = new THREE.PointLight('#ffb060', 0, 6, 1.6); farol.add(luzFarol); luzFarol.position.y = -0.08;
+  // ---------- escenario ----------
+  const isla = new THREE.Group(); isla.position.set(X0, 0, Z0); scene.add(isla);
+  const matAgua = fis({ color: '#04100c', roughness: 0.25, metalness: 0.55, clearcoat: 0.6, clearcoatRoughness: 0.1 });
+  const agua = new THREE.Mesh(new THREE.PlaneGeometry(90, 90, 1, 1), matAgua); agua.rotation.x = -Math.PI / 2; agua.position.y = 0.02; agua.receiveShadow = true; isla.add(agua);
+  const tierra = lienzo(512, 512, (c, w, h) => { c.fillStyle = '#3a3020'; c.fillRect(0, 0, w, h);
+    for (let i = 0; i < 4000; i++) { c.fillStyle = rnd() > 0.5 ? `rgba(60,90,40,${rnd() * 0.5})` : `rgba(20,14,8,${rnd() * 0.4})`; c.fillRect(rnd() * w, rnd() * h, 2 + rnd() * 4, 2 + rnd() * 4); } });
+  tierra.wrapS = tierra.wrapT = THREE.RepeatWrapping; tierra.repeat.set(4, 4);
+  const suelo = new THREE.Mesh(new THREE.CylinderGeometry(7.5, 7.8, 0.6, 48), fis({ map: tierra, roughness: 0.95 })); suelo.position.set(0, 0, -3); suelo.receiveShadow = true; isla.add(suelo);
+  // pasto
+  { const gp = new THREE.ConeGeometry(0.03, 0.3, 4), mp = fis({ color: '#2c4a22', roughness: 0.9 });
+    for (let i = 0; i < 260; i++) { const a = rnd() * 6.28, r = rnd() * 7.2, m = new THREE.Mesh(gp, mp); m.position.set(Math.cos(a) * r, ISY + 0.12, -3 + Math.sin(a) * r); m.rotation.z = (rnd() - 0.5) * 0.5; isla.add(m); } }
+  // cielo con luna
+  const cielo2 = new THREE.Mesh(new THREE.PlaneGeometry(120, 50), new THREE.MeshBasicMaterial({ fog: false, map: lienzo(512, 256, (c, w, h) => {
+    const gr = c.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#04070f'); gr.addColorStop(0.7, '#13223c'); gr.addColorStop(1, '#22344e'); c.fillStyle = gr; c.fillRect(0, 0, w, h);
+    c.fillStyle = '#fff'; for (let i = 0; i < 160; i++) { c.globalAlpha = rnd(); c.fillRect(rnd() * w, rnd() * h * 0.65, 1, 1); } c.globalAlpha = 1;
+    c.shadowColor = '#cfe0ff'; c.shadowBlur = 40; c.fillStyle = '#eef3ff'; c.beginPath(); c.arc(330, 60, 22, 0, 7); c.fill(); c.shadowBlur = 0;
+    c.fillStyle = '#060a10'; for (let x = 0; x < w; x += 6) { const hh = 12 + Math.abs(Math.sin(x * 0.05)) * 30 + rnd() * 14; c.fillRect(x, h - hh, 7, hh); } }) }));
+  cielo2.position.set(0, 14, -34); isla.add(cielo2);
+  const cielo3 = cielo2.clone(); cielo3.position.set(0, 14, 40); cielo3.rotation.y = Math.PI; isla.add(cielo3);
+  const lunaI = new THREE.DirectionalLight('#9ab4ec', 1.5); lunaI.position.set(X0 + 8, 14, Z0 + 10); lunaI.target.position.set(X0, 0, Z0 - 2);
+  lunaI.castShadow = true; lunaI.shadow.mapSize.set(2048, 2048); Object.assign(lunaI.shadow.camera, { left: -14, right: 14, top: 14, bottom: -14, near: 1, far: 50 }); lunaI.shadow.bias = -0.0005; scene.add(lunaI, lunaI.target);
+  const rellenoI = new THREE.PointLight('#5a7ab0', 0, 30, 1.5); rellenoI.position.set(X0, 6, Z0 + 10); scene.add(rellenoI);
+  // reflejo de la luna en el agua
+  const reflejo = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 18), new THREE.MeshBasicMaterial({ color: '#9ab4ec', transparent: true, opacity: 0.12, depthWrite: false, map: lienzo(64, 256, (c, w, h) => { for (let y = 0; y < h; y += 3) { c.fillStyle = `rgba(255,255,255,${rnd() * 0.9})`; c.fillRect(w * 0.5 - rnd() * w * 0.4, y, rnd() * w * 0.8, 2); } }) }));
+  reflejo.rotation.x = -Math.PI / 2; reflejo.position.set(3, 0.03, 12); isla.add(reflejo);
+  // lirios
+  const lirios = new THREE.Group(); isla.add(lirios);
+  { const gh = new THREE.CircleGeometry(0.22, 14, 0.3, 5.8), mh = fis({ color: '#2f5a2a', roughness: 0.5, clearcoat: 0.6, side: THREE.DoubleSide }), mf = fis({ color: '#c8a0e8', roughness: 0.4 });
+    for (let i = 0; i < 220; i++) { const x = (rnd() - 0.5) * 26, z = 4.4 + rnd() * 14; if (Math.abs(x - 3) < 1.0 && z > 7) continue;
+      const m = new THREE.Mesh(gh, mh); m.rotation.x = -Math.PI / 2; m.rotation.z = rnd() * 6.28; m.scale.setScalar(0.6 + rnd() * 0.9); m.position.set(x, 0.035, z); lirios.add(m);
+      if (rnd() < 0.15) { const f = new THREE.Mesh(new THREE.SphereGeometry(0.06, 10, 8), mf); f.position.set(x, 0.08, z); f.scale.set(1, 0.6, 1); lirios.add(f); } } }
+  { const gh = new THREE.CircleGeometry(0.22, 14, 0.3, 5.8), mh = fis({ color: '#2f5a2a', roughness: 0.5, clearcoat: 0.6, side: THREE.DoubleSide });
+    for (let i = 0; i < 26; i++) { const a = rnd() * 6.28, r = 0.6 + rnd() * 1.6; const m = new THREE.Mesh(gh, mh); m.rotation.x = -Math.PI / 2; m.rotation.z = rnd() * 6.28; m.scale.setScalar(0.7 + rnd() * 0.7); m.position.set(0.3 + Math.cos(a) * r, 0.036, 5.1 + Math.sin(a) * r); lirios.add(m); } }
+  // niebla baja sobre el canal
+  const texNiebla = lienzo(256, 256, (c, w, h) => { const gr = c.createRadialGradient(w / 2, h / 2, 0, w / 2, h / 2, w / 2); gr.addColorStop(0, 'rgba(200,215,240,0.5)'); gr.addColorStop(1, 'rgba(200,215,240,0)'); c.fillStyle = gr; c.fillRect(0, 0, w, h); });
+  const nieblas = [];
+  for (let i = 0; i < 22; i++) { const m = new THREE.Sprite(new THREE.SpriteMaterial({ map: texNiebla, transparent: true, opacity: 0.16, depthWrite: false }));
+    m.scale.set(9, 2.4, 1); m.position.set((rnd() - 0.5) * 30, 0.5 + rnd() * 0.5, 4 + rnd() * 16); m.userData.v = 0.1 + rnd() * 0.2; m.userData.x0 = m.position.x; isla.add(m); nieblas.push(m); }
+  // ondas en el agua
+  const ondas = [];
+  for (let i = 0; i < 4; i++) { const o = new THREE.Mesh(new THREE.TorusGeometry(1, 0.012, 6, 64), new THREE.MeshBasicMaterial({ color: '#a8c0e8', transparent: true, opacity: 0.5 })); o.rotation.x = -Math.PI / 2; o.visible = false; isla.add(o); ondas.push(o); }
+  const ondear = (x, z, t) => ondas.forEach((o, i) => { o.visible = true; const f = ((t * 0.45 + i / ondas.length) % 1); o.position.set(x, 0.04, z); o.scale.setScalar(0.15 + f * 1.1); o.material.opacity = 0.35 * (1 - f); });
+  // ahuejotes (árboles altos y delgados) con ramas
+  const ramas = [];
+  const matTronco = fis({ color: '#3a2e22', roughness: 0.95 }), matCopa = fis({ color: '#1e3220', roughness: 0.9 });
+  for (const [x, z, h] of [[-5.2, -5.5, 6], [-3.0, -1.6, 5.2], [3.6, -1.2, 5.6], [5.4, -5.0, 6.4], [-0.8, -6.5, 6.8], [1.0, 1.6, 4.8], [-4.8, 1.8, 5.0], [6.0, 0.8, 5.0], [-6.6, -2.2, 5.6], [2.2, -4.6, 6.0]]) {
+    const tr = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.2, h, 10), matTronco); tr.position.set(x, ISY + h / 2, z); tr.castShadow = true; isla.add(tr);
+    for (let k = 0; k < 3; k++) { const c = new THREE.Mesh(new THREE.SphereGeometry(0.75 - k * 0.12, 16, 12), matCopa); c.position.set(x + (rnd() - 0.5) * 0.3, ISY + h * (0.62 + k * 0.17), z); c.scale.set(1, 2.0, 1); c.castShadow = true; isla.add(c); }
+    for (let k = 0; k < 3; k++) { const a = rnd() * 6.28, L = 0.9 + rnd() * 0.6, y = ISY + 1.7 + k * 0.45 + rnd() * 0.2;
+      const r = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.05, L, 6), matTronco); r.rotation.z = Math.PI / 2 - 0.15; const g = new THREE.Group(); g.position.set(x, y, z); g.rotation.y = a; r.position.x = L / 2; g.add(r); isla.add(g);
+      ramas.push({ x, y, z, a, L }); } }
+  // cerca de palos al frente de la isla y cabaña
+  const cercaPts = [];
+  for (let x = -5.5; x <= 5.5; x += 0.55) { const p = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.04, 1.1, 6), matTronco); p.position.set(x, ISY + 0.55, 3.4 - Math.abs(x) * 0.12); isla.add(p); cercaPts.push([x, ISY + 1.0, 3.4 - Math.abs(x) * 0.12]); }
+  for (const y of [0.55, 0.95]) for (let x = -5.5; x < 5.5; x += 0.55) { const a = [x, 3.4 - Math.abs(x) * 0.12], b = [x + 0.55, 3.4 - Math.abs(x + 0.55) * 0.12];
+    const r = new THREE.Mesh(new THREE.CylinderGeometry(0.02, 0.02, 0.58, 5), matTronco); r.position.set((a[0] + b[0]) / 2, ISY + y, (a[1] + b[1]) / 2); r.rotation.z = Math.PI / 2; r.rotation.y = -Math.atan2(b[1] - a[1], b[0] - a[0]); isla.add(r); }
+  const cabana = new THREE.Group(); cabana.position.set(2.6, ISY, -3.2); cabana.rotation.y = -0.35; isla.add(cabana);
+  { const m = fis({ map: madera, roughness: 0.8, color: '#9a8a78' });
+    const cu = new THREE.Mesh(new THREE.BoxGeometry(3.2, 2.3, 2.6), m); cu.position.y = 1.15; cu.castShadow = true; cu.receiveShadow = true; cabana.add(cu);
+    const te = new THREE.Mesh(new THREE.BoxGeometry(3.7, 0.08, 3.2), fis({ color: '#4a4a48', roughness: 0.5, metalness: 0.5 })); te.position.y = 2.45; te.rotation.x = 0.12; cabana.add(te);
+    const pu = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 1.8), new THREE.MeshBasicMaterial({ color: '#2a1406' })); pu.position.set(-0.6, 0.9, 1.305); cabana.add(pu); cabana.userData.puerta = pu;
+    const ve = new THREE.Mesh(new THREE.PlaneGeometry(0.6, 0.5), new THREE.MeshBasicMaterial({ color: '#1a1006' })); ve.position.set(0.8, 1.4, 1.305); cabana.add(ve); cabana.userData.ventana = ve; }
+  const luzCabana = new THREE.PointLight('#ffa050', 0, 5, 1.6); scene.add(luzCabana);
+  { const p = cabana.localToWorld(new THREE.Vector3(-0.6, 1.2, 1.7)); luzCabana.position.set(X0 + 2.6 - 0.6, 1.5, Z0 - 1.6); }
+  // muñecas
+  const gCab = new THREE.SphereGeometry(0.075, 16, 12), gOjo = new THREE.SphereGeometry(0.011, 8, 6), gMancha = new THREE.SphereGeometry(0.03, 8, 6), mMancha = fis({ color: '#3a2e1e', roughness: 1 }), gCuerpo = new THREE.ConeGeometry(0.075, 0.22, 12), gBrazo = new THREE.CapsuleGeometry(0.014, 0.08, 4, 6), gHilo = new THREE.CylinderGeometry(0.003, 0.003, 1, 4);
+  const mPlas = ['#cdb8a4', '#b8a088', '#a08c74', '#8a7a62', '#bca48e'].map(c => fis({ color: c, roughness: 0.55, clearcoat: 0.3 }));
+  const mRopa = ['#c84a5a', '#e8e0d0', '#5a7ab8', '#e0b040', '#8a6aa8', '#6a8a5a', '#d88aa0'].map(c => fis({ color: c, roughness: 0.9 }));
+  const mPeloM = ['#e8c868', '#3a2414', '#8a4a1a', '#1a1410'].map(c => fis({ color: c, roughness: 0.8 }));
+  const mNegro = new THREE.MeshBasicMaterial({ color: '#050302' }), mHilo = fis({ color: '#8a8070' }), mBlanco = new THREE.MeshBasicMaterial({ color: '#f0f0f0' });
+  const muneca = (sinCabeza, colgando = 0.25) => { const g = new THREE.Group(), cu = new THREE.Group(); g.add(cu); cu.position.y = -colgando;
+    if (colgando > 0) { const h = new THREE.Mesh(gHilo, mHilo); h.scale.y = colgando; h.position.y = -colgando / 2; g.add(h); }
+    const pl = mPlas[Math.floor(rnd() * mPlas.length)];
+    const body = new THREE.Mesh(gCuerpo, mRopa[Math.floor(rnd() * mRopa.length)]); body.position.y = -0.2; body.rotation.x = Math.PI; cu.add(body);
+    for (const s of [-1, 1]) if (rnd() > 0.3) { const b = new THREE.Mesh(gBrazo, pl); b.position.set(s * 0.06, -0.14, 0); b.rotation.z = s * 0.4; cu.add(b); }
+    const cab = new THREE.Group(); cab.position.y = -0.04; cu.add(cab);
+    if (!sinCabeza) { const k = new THREE.Mesh(gCab, pl); cab.add(k);
+      if (rnd() > 0.35) { const pe = new THREE.Mesh(new THREE.SphereGeometry(0.08, 14, 10, 0, 6.28, 0, 1.5), mPeloM[Math.floor(rnd() * mPeloM.length)]); pe.rotation.x = -0.3; cab.add(pe); }
+      const hueco = rnd() < 0.3; for (const s of [-1, 1]) { const o = new THREE.Mesh(gOjo, mNegro); if (hueco && s > 0) o.scale.setScalar(1.8); o.position.set(s * 0.028, 0.008, 0.066); cab.add(o); }
+      if (rnd() < 0.5) { const mm = new THREE.Mesh(gMancha, mMancha); mm.scale.set(1, 0.7, 0.3); mm.position.set((rnd() - 0.5) * 0.08, (rnd() - 0.3) * 0.08, 0.06); cab.add(mm); }
+      cab.rotation.z = (rnd() - 0.5) * 0.9; }
+    g.userData = { ph: rnd() * 6.28, cab, cu }; return g; };
+  const munecas = [];
+  // puestos: ramas, cerca, paredes de la cabaña, troncos
+  const puestos = [];
+  ramas.forEach(r => { for (let k = 0; k < 4; k++) { const d = 0.25 + k * r.L / 4.2; puestos.push([r.x + Math.cos(r.a) * d, r.y - 0.02, r.z - Math.sin(r.a) * d, 0.15 + rnd() * 0.35]); } });
+  cercaPts.forEach(p => puestos.push([p[0], p[1] + 0.12, p[2], 0.08 + rnd() * 0.12]));
+  for (let i = 0; i < 40; i++) { const x = -1.4 + rnd() * 2.8, y = 0.7 + rnd() * 1.5; const v = cabana.localToWorld(new THREE.Vector3(x, y + ISY, 1.36)); puestos.push([v.x - X0, y + ISY, v.z - Z0, 0.05]); }
+  for (let i = puestos.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [puestos[i], puestos[j]] = [puestos[j], puestos[i]]; }
+  // la primera muñeca (la del canal) en el árbol del frente
+  const primera = muneca(false, 0.3); primera.position.set(2.0, ISY + 2.15, 2.5); isla.add(primera); primera.visible = false;
+  puestos.forEach(([x, y, z, c], i) => { const m = muneca(rnd() < 0.22, c); m.position.set(x, y, z); m.rotation.y = rnd() * 6.28 * 0.3 - 0.4; isla.add(m); munecas.push(m); });
+  const frente = munecas.map((m, i) => i).filter(i => munecas[i].position.z > -1.0 && munecas[i].position.z < 3.0 && munecas[i].userData.cu.children.length > 2);
+  const racimos = [[-2.0, 2.5], [3.3, 2.2]].map(([x, z]) => { const g = new THREE.Group(); g.position.set(x, ISY, z); isla.add(g);
+    const pa = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.07, 2.5, 6), matTronco); pa.position.y = 1.25; g.add(pa);
+    const tr = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.04, 1.8, 6), matTronco); tr.rotation.z = Math.PI / 2 - 0.08; tr.position.y = 2.3; g.add(tr);
+    const tr2 = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.035, 1.2, 6), matTronco); tr2.rotation.z = Math.PI / 2 + 0.15; tr2.position.y = 1.75; g.add(tr2);
+    const ms = []; for (let i = 0; i < 7; i++) { const m = muneca(i === 3, 0.1 + rnd() * 0.3); m.position.set(-0.8 + i * 0.27, i % 2 ? 2.28 : 1.73 + (i - 3) * 0.02, 0); if (i % 2 === 0 && Math.abs(i - 3) > 2) m.position.y = 2.28; g.add(m); ms.push(m); }
+    g.userData.ms = ms; return g; });
+  const flotante = muneca(false, 0); isla.add(flotante); flotante.visible = false;
+  const costal = new THREE.Mesh(new THREE.SphereGeometry(0.3, 16, 12), fis({ color: '#8a7450', roughness: 1 })); costal.scale.set(1, 1.2, 0.8); scene.add(costal); costal.visible = false;
+  // cañas de pescar
+  const cana = (L) => { const g = new THREE.Group(); const c = new THREE.Mesh(new THREE.CylinderGeometry(0.008, 0.018, L, 6), fis({ color: '#a08050' })); c.position.y = L / 2; g.add(c);
+    const h = new THREE.Mesh(new THREE.CylinderGeometry(0.002, 0.002, 1.6, 3), mHilo); h.position.set(0, L - 0.8, 0); g.add(h); g.userData.hilo = h; return g; };
+  const cana1 = cana(2.2), cana2 = cana(2.2); scene.add(cana1, cana2); cana1.visible = cana2.visible = false;
+  const sombreroAgua = new THREE.Group(); isla.add(sombreroAgua); sombreroAgua.visible = false;
+  { const m = fis({ color: '#d8c088', roughness: 0.85 }); const a = new THREE.Mesh(new THREE.CylinderGeometry(0.44, 0.45, 0.012, 32), m); sombreroAgua.add(a);
+    const c = new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.23, 0.14, 24), m); c.position.y = 0.07; sombreroAgua.add(c); }
+  // trajinera
+  const traj = new THREE.Group(); scene.add(traj); traj.visible = false;
+  { const casco = new THREE.Mesh(new THREE.BoxGeometry(6, 0.5, 1.8), fis({ color: '#2a6a3a', roughness: 0.6, clearcoat: 0.4 })); casco.position.y = 0.2; traj.add(casco);
+    const borde = new THREE.Mesh(new THREE.BoxGeometry(6.05, 0.1, 1.85), fis({ color: '#e8c040', roughness: 0.5 })); borde.position.y = 0.48; traj.add(borde);
+    const pisoT = new THREE.Mesh(new THREE.BoxGeometry(5.8, 0.04, 1.6), matMadera); pisoT.position.y = 0.45; traj.add(pisoT);
+    for (const x of [-1.5, 0, 1.5]) { const b = new THREE.Mesh(new THREE.BoxGeometry(0.4, 0.4, 1.4), fis({ color: '#c84a3a' })); b.position.set(x, 0.65, 0); traj.add(b); }
+    const arco = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.9, 1.9), fis({ map: lienzo(256, 128, (c, w, h) => { const cs = ['#e83a5a', '#f2c230', '#3a8ae8', '#2fae4a', '#e87a2a']; for (let i = 0; i < 5; i++) { c.fillStyle = cs[i]; c.fillRect(0, i * h / 5, w, h / 5); }
+      c.fillStyle = '#fff'; c.font = 'bold 46px serif'; c.textAlign = 'center'; c.fillText('LUPITA', w / 2, h / 2 + 16); }) }));
+    arco.position.set(2.9, 1.3, 0); traj.add(arco);
+    for (const s of [-1, 1]) { const po = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 1.8), fis({ color: '#e8c040' })); po.position.set(2.9, 0.95, s * 0.88); traj.add(po); }
+    const farolT = new THREE.Mesh(new THREE.SphereGeometry(0.08, 10, 8), new THREE.MeshBasicMaterial({ color: '#ffc870' })); farolT.position.set(2.75, 1.05, 0); traj.add(farolT);
+    const luzT = new THREE.PointLight('#ffb060', 3, 6, 1.8); luzT.position.set(2.5, 1.2, 0); traj.add(luzT); }
+  const pertiga = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 4.2, 6), fis({ color: '#8a6a40' })); scene.add(pertiga); pertiga.visible = false;
+
+  // ---------- línea de tiempo ----------
+  const D = DATOS;
+  const habla = (spk, t) => { for (const sg of D.segs) { if (sg.spk !== spk || t < sg.t0 || t > sg.t0 + sg.dur) continue;
+      for (const [a, b] of sg.words) if (t >= sg.t0 + a && t <= sg.t0 + b) { const k = (t - sg.t0 - a) / Math.max(0.08, b - a) * Math.max(1, Math.round((b - a) / 0.16));
+        return 0.18 + 0.62 * Math.abs(Math.sin(k * Math.PI)); } } return 0; };
+  const parp = (t, fase) => { const x = (t + fase) % 3.3; return x < 0.13 ? Math.sin(x / 0.13 * Math.PI) : 0; };
+  const k3 = Math.min(W, H) / 720;
+  const subHTML = (txt, key) => `<div style="position:absolute;left:5%;right:5%;top:${vert ? 66 : 74}%;text-align:center;font-family:Osw;font-weight:700;` +
+    `font-size:${k3 * 64}px;line-height:1.06;color:#fff;text-transform:uppercase;-webkit-text-stroke:${k3 * 3}px #000;paint-order:stroke fill;` +
+    `text-shadow:0 6px 18px rgba(0,0,0,.9)">${key ? txt.replace(key, `<span style="color:#ffd21a">${key}</span>`) : txt}</div>`;
+  const horaHTML = (h) => h ? `<div style="position:absolute;top:${vert ? 8.5 : 6}%;left:0;right:0;text-align:center;font-family:monospace;font-weight:700;` +
+    `font-size:${k3 * 60}px;color:#ff2b2b;text-shadow:0 0 18px #ff0000,0 0 4px #ff6060;letter-spacing:4px">${h}</div>` : '';
+  const cabHTML = (a, b) => `<div style="position:absolute;top:${vert ? 15.5 : 13}%;left:0;right:0;text-align:center;font-family:Osw;text-transform:uppercase;text-shadow:0 3px 12px #000">` +
+    `<div style="color:#fff;font-size:${k3 * 24}px;letter-spacing:2px">${b}</div><div style="color:#f28c28;font-weight:700;font-size:${k3 * 50}px;line-height:1.05">${a}</div></div>`;
+  const golpe = (txt) => `<div style="position:absolute;left:0;right:0;top:34%;text-align:center;font-family:Osw;font-weight:700;font-size:${k3 * 100}px;color:#fff;letter-spacing:6px;-webkit-text-stroke:${k3 * 4}px #000;paint-order:stroke fill;text-shadow:0 0 30px #f00">${txt}</div>`;
+  const susurro = (txt, a) => `<div style="position:absolute;left:0;right:0;top:40%;text-align:center;font-family:Mar;font-size:${k3 * 58}px;color:rgba(220,230,255,${a});text-shadow:0 0 20px rgba(150,180,255,${a})">${txt}</div>`;
+  const mostrar = (...ps) => todos.forEach(p => { p.g.visible = ps.includes(p); });
+  const pon = (p, x, y, z, ry = 0) => { p.g.position.set(X0 + x, y, Z0 + z); p.g.rotation.set(0, ry, 0); };
+  const caraCam = (p, dist, dx = 0.4, fov = 30, dy = 0.06, ly = -0.18) => { const h = p.cab.getWorldPosition(new THREE.Vector3()); const dir = new THREE.Vector3(Math.sin(p.g.rotation.y), 0, Math.cos(p.g.rotation.y));
+    const lado = new THREE.Vector3(dir.z, 0, -dir.x); cam.fov = vert ? fov : fov * 0.8;
+    cam.position.copy(h).addScaledVector(dir, dist).addScaledVector(lado, dx).add(new THREE.Vector3(0, dy, 0)); cam.lookAt(h.x, h.y + ly, h.z);
+    llave.position.copy(h).addScaledVector(dir, 1.0).add(new THREE.Vector3(0.3, 0.5, 0)); llave.intensity = 2.6; };
+  const expre = (p, t, f, { miedo = 0.6, mirar = [0, 0], spk = null, fase = 0 } = {}) => { p.parpado(parp(t, fase)); p.miedo(miedo + Math.sin(t * 6) * 0.03); p.mirar(...mirar); p.abrir(spk ? habla(spk, t) : 0.02, 0.95);
+    p.cab.rotation.set(Math.sin(t * 1.1 + fase) * 0.03, Math.sin(t * 0.7 + fase) * 0.05, Math.sin(t * 0.9) * 0.02); };
+  const C = (x, y, z) => cam.position.set(X0 + x, y, Z0 + z);
+  const L = (x, y, z) => cam.lookAt(X0 + x, y, Z0 + z);
+  const brazosAbajo = (p) => p.brazos.forEach((b, j) => b.rotation.set(0, 0, (j ? 1 : -1) * 0.25));
+  const verMunecas = (frac, t, viento = 1, gira = 0) => { const n = Math.round(munecas.length * frac);
+    racimos.forEach(r => { r.visible = frac >= 0.3; r.userData.ms.forEach(m => { m.rotation.z = Math.sin(t * 0.9 * viento + m.userData.ph) * 0.08 * viento; }); });
+    munecas.forEach((m, i) => { m.visible = i < n; if (!m.visible) return; const u = m.userData;
+      m.rotation.z = Math.sin(t * 0.9 * viento + u.ph) * 0.07 * viento; m.rotation.x = Math.sin(t * 0.7 * viento + u.ph * 2) * 0.05 * viento;
+      u.cab.rotation.y = gira ? Math.sin(Math.min(1, gira) * 1.4) * (u.ph > 3.14 ? 1 : -1) * 0.9 : Math.sin(t * 0.5 + u.ph) * 0.1; }); };
+  const sentado = (p) => { p.brazos.forEach(b => b.rotation.x = -0.9); };
+
+  return t0 => { const t = t0 + OFF;
+    let sh = D.shots[0]; for (const s of D.shots) if (t >= s.t) sh = s;
+    const ti = t - sh.t_ini, dur = sh.dur_tot, k = Math.min(1, ti / dur);
+    let sub = null; for (const s of D.subs) if (t >= s.t0 && t < s.t1) sub = s;
+    let extra = ''; llave.intensity = 0; luzFarol.intensity = 0; luzCabana.intensity = 0; rellenoI.intensity = 1.6;
+    dorm.visible = false; sala.visible = false; luzPasillo.intensity = 0;
+    todos.forEach(p => { brazosAbajo(p); p.g.visible = false; }); farol.visible = false;
+    primera.visible = false; flotante.visible = false; costal.visible = false; cana1.visible = cana2.visible = false; sombreroAgua.visible = false; traj.visible = false; pertiga.visible = false;
+    ondas.forEach(o => o.visible = false); cabana.userData.puerta.material.color.set('#2a1406'); cabana.userData.ventana.material.color.set('#1a1006');
+    nieblas.forEach(m => { m.position.x = ((m.userData.x0 + 15 + t * m.userData.v) % 30) - 15; });
+    verMunecas(sh.cant ?? 1, t, sh.viento ?? 1, 0);
+    const luzCasa = () => { cabana.userData.puerta.material.color.set('#ffb35c'); cabana.userData.ventana.material.color.set('#ffc070'); luzCabana.intensity = 5 + Math.sin(t * 13) * 0.6; };
+    const trajinera = (x, z, ry, conRemero = true) => { traj.visible = true; traj.position.set(X0 + x, 0.02 + Math.sin(t * 1.3) * 0.02, Z0 + z); traj.rotation.set(Math.sin(t * 1.1) * 0.01, ry, 0);
+      if (conRemero) { remero.g.visible = true; const b = new THREE.Vector3(-2.6, 0, 0).applyAxisAngle(new THREE.Vector3(0, 1, 0), ry); remero.g.position.set(X0 + x + b.x, 2.07, Z0 + z + b.z); remero.g.rotation.set(0, ry + Math.PI / 2, 0);
+        remero.brazos.forEach(br => br.rotation.x = -1.2); pertiga.visible = true; pertiga.position.set(remero.g.position.x + 0.3 * Math.cos(ry), 1.6, remero.g.position.z + 0.35); pertiga.rotation.set(0.35 + Math.sin(t) * 0.1, 0, 0.2); } };
+    switch (sh.n) {
+      case 'gancho': case 'final': case 'isla_noche': case 'isla_crece': {
+        if (sh.n === 'isla_crece') verMunecas(0.15 + 0.85 * k, t);
+        if (sh.n === 'gancho') { cam.fov = vert ? 52 : 42; C(-1 + k * 1.5, 1.3 + k * 0.3, 11 - k * 3.5); L(0.5, 1.9, 0); }
+        else if (sh.n === 'final') { cam.fov = vert ? 54 : 42; C(1.5 - k * 1, 1.0 + k * 1.8, 10 + k * 8); L(0, 2.0, -2); }
+        else if (sh.n === 'isla_crece') { cam.fov = vert ? 50 : 40; C(-4 + k * 3, 2.2, 9.5 - k * 1.5); L(0.5, 1.8, -1); }
+        else { luzCasa(); cam.fov = vert ? 50 : 40; C(4 - k * 2, 1.0, 11); L(0, 2.0, -2); }
+        break; }
+      case 'munecas': case 'munecas2': case 'munecas_giran': case 'viento': {
+        const gira = sh.n === 'munecas_giran' || sh.gira ? Math.max(0, (ti - 0.8) * 1.2) : 0;
+        verMunecas(sh.cant ?? 1, t, sh.n === 'viento' ? 3.5 : 1, gira);
+        const rc = racimos[(sh.v + Math.floor(sh.t_ini)) % 2], P = rc.position, cy = ISY + 1.85, dx = [0, -0.4, 0.4][sh.v % 3];
+        cam.fov = vert ? 46 : 36; C(P.x + dx + k * 0.25, cy + 0.1, P.z + 2.3 - k * 0.5); L(P.x + dx * 0.5, cy, P.z);
+        llave.intensity = 2.0; llave.position.set(X0 + P.x + 0.5, cy + 0.6, Z0 + P.z + 1.2);
+        rc.userData.ms.forEach((m, i) => { m.userData.cab.rotation.y = gira ? Math.sin(Math.min(1, gira) * 1.4) * (i % 2 ? 1 : -1) * 0.8 : 0; });
+        break; }
+      case 'canales': { cam.fov = vert ? 54 : 44; trajinera(-7 + k * 2.5, 9, 0.1, true); C(-14 + k * 3, 3.0, 20); L(-3, 1.2, 4); break; }
+      case 'julian_llega': case 'cosecha': case 'basura': case 'cuelga2': { mostrar(julian); const anda = sh.n === 'julian_llega' || sh.n === 'basura';
+        const x = anda ? -3 + k * 3.5 : -0.3, z = anda ? 0.9 : 1.2;
+        pon(julian, x, 1.62 + ISY + (anda ? Math.abs(Math.sin(t * 6)) * 0.03 : 0), z, anda ? 1.3 : -0.6);
+        expre(julian, t, 0, { miedo: sh.n === 'julian_llega' ? 0.1 : 0.6, mirar: [0, sh.n === 'cosecha' ? -0.4 : 0] });
+        if (anda) julian.brazos.forEach((b, j) => b.rotation.x = Math.sin(t * 6 + j * 3.14) * 0.4);
+        if (sh.n === 'basura') { costal.visible = true; costal.position.copy(julian.g.position).add(new THREE.Vector3(-0.3, -0.1, -0.15)); julian.brazos[0].rotation.x = -2.9; verMunecas(0.05 + k * 0.25, t); }
+        if (sh.n === 'cuelga2') { julian.brazos[1].rotation.set(-2.5, 0, 0.2); julian.g.rotation.y = -2.2; verMunecas(0.35 + k * 0.15, t); }
+        cam.fov = vert ? 46 : 36; const jp = julian.g.position;
+        if (sh.n === 'cuelga2') { C(jp.x - X0 + 1.4, 1.9, jp.z - Z0 + 2.4); L(jp.x - X0 - 0.2, 1.8, jp.z - Z0); }
+        else { C(jp.x - X0 + 1.2, 2.3, jp.z - Z0 + 3.6); L(jp.x - X0, 1.5, jp.z - Z0); }
+        break; }
+      case 'julian_cara': case 'grito': case 'voz': case 'julian_mira': case 'cuelga': case 'julian_habla': case 'julian_quien': case 'julian_llaman': {
+        mostrar(julian); const noche = ['voz', 'julian_quien'].includes(sh.n); const pesca = ['julian_mira', 'julian_llaman'].includes(sh.n);
+        if (pesca) { pon(julian, -0.6, 1.0 + ISY, 3.95, 0.15); sentado(julian); }
+        else if (sh.n === 'cuelga' || sh.n === 'julian_habla') { pon(julian, 1.6, 1.62 + ISY, 2.4, -0.5); primera.visible = true; }
+        else pon(julian, 0.2, 1.62 + ISY, 3.85, noche ? 0.3 : 0.05);
+        const miedo = { julian_cara: 0.1, grito: 1, voz: 1, julian_mira: 0.4, cuelga: 0.5, julian_habla: 0.7, julian_quien: 1, julian_llaman: 0.2 }[sh.n];
+        const mir = sh.n === 'voz' ? [Math.sin(t * 1.4) * 0.8, 0.05] : pesca ? [0.1, -0.5] : sh.n === 'grito' ? [0.2, -0.4] : [0.3, 0];
+        expre(julian, t, 0, { miedo, mirar: mir, spk: ['julian_habla', 'julian_quien', 'julian_llaman'].includes(sh.n) ? 'J' : null });
+        if (sh.n === 'grito') julian.abrir(0.55);
+        if (noche) { farol.visible = true; luzFarol.intensity = 4 + Math.sin(t * 17) * 0.5; julian.brazos[1].rotation.set(-0.9, 0, 0.15); }
+        if (sh.n === 'cuelga') { julian.brazos[1].rotation.set(-2.4, 0, 0.3); julian.g.rotation.y = -0.2; cam.fov = vert ? 42 : 34; C(2.4, 1.95, 5.4); L(1.4, 1.9, 2.0); llave.intensity = 2; llave.position.set(X0 + 1.2, 2.6, Z0 + 3.6); break; }
+        caraCam(julian, 2.3, 0.35, 30, 0.05, -0.08); break; }
+      case 'lirios': case 'agua': case 'canal_noche': case 'agua_sirenas': { const ox = 0.3, oz = 5.2;
+        if (sh.n === 'lirios') { mostrar(julian); pon(julian, 0.2, 1.62 + ISY, 3.6, 0.1); expre(julian, t, 0, { miedo: 0.5, mirar: [0, -0.6] }); cam.fov = vert ? 46 : 36; C(0.8, 0.35, 8.5 - k * 0.6); L(0.2, 1.4, 3.6); }
+        else if (sh.n === 'canal_noche') { cam.fov = vert ? 48 : 38; C(-2 + k * 1.5, 0.5, 12); L(1.5, 1.4, -2); }
+        else { ondear(ox, oz, t); cam.fov = vert ? 44 : 34; C(ox + 1.2 - k * 0.4, 0.7, oz + 3.2); L(ox, 0.1, oz); }
+        if (sh.n === 'agua_sirenas') { llave.intensity = 2.5 + Math.sin(t * 2) * 1.2; llave.color.set('#6ad0c0'); llave.position.set(X0 + ox, 0.2, Z0 + oz); extra = susurro('…ven…', 0.25 + 0.25 * Math.sin(t * 2)); } else llave.color.set('#bcd0ff');
+        if (sh.n === 'canal_noche' || sh.n === 'agua') luzCasa();
+        break; }
+      case 'muneca_agua': { flotante.visible = true; flotante.position.set(0.3 + Math.sin(t * 0.3) * 0.2, 0.05 + Math.sin(t * 1.5) * 0.01, 5.0); flotante.rotation.set(-Math.PI / 2 + 0.2, 0, Math.sin(t * 0.5) * 0.2);
+        ondear(flotante.position.x, 5.0, t * 0.5); cam.fov = vert ? 36 : 28; C(0.9, 0.75, 6.4 - k * 0.3); L(0.3, 0.05, 5.0); llave.intensity = 1.5; llave.position.set(X0 + 0.6, 1.0, Z0 + 5.8); break; }
+      case 'noche': case 'pasos': { luzCasa();
+        if (sh.n === 'noche') { mostrar(julian); pon(julian, 2.0, 1.62 + ISY, -1.2, 0.2); expre(julian, t, 0, { miedo: 0.7, mirar: [Math.sin(t) * 0.5, 0] }); farol.visible = true; luzFarol.intensity = 4; julian.brazos[1].rotation.set(-0.9, 0, 0.15);
+          cam.fov = vert ? 46 : 36; C(2.9 + k * 0.3, 1.6, 3.6); L(2.0, 1.5, -1.2); }
+        else { primera.visible = true; cam.fov = vert ? 44 : 34; C(0.9 + k * 0.4, 1.3, 3.8 - k * 0.4); L(1.6, 1.7, 1.6); llave.intensity = 1.2; llave.position.set(X0 + 1.4, 2.2, Z0 + 3.0); if (ti % 1.5 < 0.12) cam.position.y += 0.01; }
+        break; }
+      case 'trajinera': case 'turistas': { const hoy = sh.n === 'turistas';
+        trajinera(hoy ? 4 - k * 3 : 2 - k * 4, hoy ? 6.2 : 8.5, Math.PI, true);
+        if (hoy) { mostrar(remero, turista, turista2); remero.g.visible = true;
+          const tp = traj.position; turista.g.position.set(tp.x + 0.6, 1.45, tp.z + 0.1); turista.g.rotation.set(0, Math.PI - 0.3, 0); turista2.g.position.set(tp.x - 0.9, 1.45, tp.z); turista2.g.rotation.set(0, Math.PI - 0.5, 0);
+          [turista, turista2].forEach((p, i) => { expre(p, t, 0, { miedo: 0.5, mirar: [0.2, 0.1], fase: i }); p.brazos[1].rotation.x = -1.4; }); }
+        expre(remero, t, 0, { miedo: 0.3, mirar: [0.4, 0] });
+        cam.fov = vert ? 50 : 40; C(hoy ? 3 : -3 + k * 2, hoy ? 2.4 : 3.5, hoy ? 14 : 23); L(traj.position.x - X0, 1.2, traj.position.z - Z0); break; }
+      case 'turista_pregunta': case 'remero_habla': { trajinera(1, 7.5, Math.PI, true); const tp = traj.position;
+        turista.g.visible = true; turista.g.position.set(tp.x + 0.8, 1.45, tp.z + 0.1); turista.g.rotation.set(0, -Math.PI / 2 - 0.4, 0);
+        expre(turista, t, 0, { miedo: 0.5, mirar: [-0.3, 0.05], spk: 'T' }); expre(remero, t, 0, { miedo: 0.2, mirar: [0.3, 0], spk: 'R' }); remero.enojo(0.3);
+        if (sh.n === 'turista_pregunta') caraCam(turista, 1.85, 0.35, 30); else caraCam(remero, 2.3, -0.35, 30, 0.05, -0.08);
+        break; }
+      case 'pesca': { mostrar(julian, anast); pon(julian, -0.6, 1.0 + ISY, 3.95, 0.15); pon(anast, 0.6, 1.0 + ISY, 3.95, -0.15); sentado(julian); sentado(anast);
+        expre(julian, t, 0, { miedo: 0.1, mirar: [0, -0.3] }); julian.abrir(0.1 + Math.abs(Math.sin(t * 3)) * 0.15); expre(anast, t, 0, { miedo: 0.1, mirar: [-0.4, 0], fase: 1 });
+        cana1.visible = cana2.visible = true; cana1.position.set(X0 - 0.35, ISY + 0.7, Z0 + 4.1); cana1.rotation.set(0.9, 0, 0); cana2.position.set(X0 + 0.85, ISY + 0.7, Z0 + 4.1); cana2.rotation.set(0.9, 0, 0);
+        cam.fov = vert ? 46 : 36; C(0.4 - k * 0.3, 1.5, 8.6); L(0, 1.2, 3.95); break; }
+      case 'anastasio_habla': case 'anastasio_miedo': { mostrar(anast); const sent = sh.n === 'anastasio_habla';
+        pon(anast, sent ? 0.6 : 0.4, (sent ? 1.0 : 1.62) + ISY, sent ? 3.95 : 3.9, sent ? -0.6 : 0.1); if (sent) sentado(anast);
+        expre(anast, t, 0, { miedo: sent ? 0.6 : 1, mirar: sent ? [-0.5, 0] : [0, -0.4], spk: sent ? 'A' : null }); if (!sent) { anast.abrir(0.5); ondear(0.3, 5.2, t); }
+        caraCam(anast, 1.85, 0.35, 30); break; }
+      case 'vacio': case 'sombrero': {
+        cana1.visible = true; cana1.position.set(X0 - 0.35, ISY + 0.05, Z0 + 4.1); cana1.rotation.set(Math.PI / 2 - 0.05, 0.3, 0);
+        if (sh.n === 'vacio') { mostrar(anast); pon(anast, -3.0 + k * 2.5, 1.62 + ISY + Math.abs(Math.sin(t * 6)) * 0.03, 3.9, 1.57); expre(anast, t, 0, { miedo: 0.3 + k * 0.7, mirar: [0, -0.2] }); anast.brazos.forEach((b, j) => b.rotation.x = Math.sin(t * 6 + j * 3.14) * 0.4);
+          cam.fov = vert ? 46 : 36; const ax = anast.g.position.x - X0; C(ax + 1.6, 1.5, 8.2); L(ax + 0.3, 1.3, 3.9); }
+        else { sombreroAgua.visible = true; sombreroAgua.position.set(0.3, 0.04 + Math.sin(t * 1.4) * 0.01, 5.0); sombreroAgua.rotation.set(0.08, t * 0.1, 0.05); ondear(0.3, 5.0, t * 0.6);
+          cam.fov = vert ? 40 : 32; C(-1.3, 1.6, 3.2); L(0.2, 0.1, 5.0); }
+        break; }
+    }
+    const hora = sh.hora || '';
+    if (sh.v % 3 === 1) cam.fov *= 0.78; else if (sh.v % 3 === 2) { cam.fov *= 0.88; cam.position.y += 0.15; cam.position.x += 0.25; }
+    cam.updateProjectionMatrix();
+    const cab = sh.cab ? cabHTML(sh.cab[0], sh.cab[1]) : '';
+    texto(null, null, horaHTML(hora) + cab + extra + (sub ? subHTML(sub.txt, sub.key) : ''));
+    renderer.render(scene, cam);
+  };
+}
