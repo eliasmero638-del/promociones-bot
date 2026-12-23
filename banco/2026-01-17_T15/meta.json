@@ -1,0 +1,29 @@
+{
+ "fecha": "2026-01-17",
+ "eid": "T15",
+ "tipo": "terror",
+ "estilo": "animado",
+ "titulo": "Una azafata miró dentro del horno del avión… y había una CARA 😱",
+ "titulos_opciones": [
+  "Una azafata miró dentro del horno del avión… y había una CARA 😱",
+  "Los pilotos del vuelo 401 murieron… y sus compañeros juraron VERLOS a bordo",
+  "«Usted es Bob Loft»: el vicepresidente habló con un capitán que llevaba meses muerto",
+  "Un capitán CANCELÓ su vuelo por lo que vio sentado en la cabina 😱",
+  "La pasajera señaló una foto sin dudar: era el ingeniero del vuelo 401",
+  "«Cuidado. Habrá fuego en este avión»: la advertencia desde el horno",
+  "El fantasma del vuelo 401: lo que contaron las tripulaciones de Eastern",
+  "Revisaban el asiento vacío antes de despegar… por si ÉL ya estaba ahí"
+ ],
+ "texto": "Una azafata miró por el vidrio del horno del avión… y una CARA la estaba mirando 😱 Tripulantes de Eastern juraron ver a los pilotos del vuelo 401 meses después. ¿Tú volarías en ese avión? 👇 #historiasdeterror #terrorreal #historiasreales #miedo #ridmer",
+ "tema": "Tripulaciones y viajes: el fantasma del vuelo 401 de Eastern Air Lines (1972) — apariciones reportadas por pilotos y azafatas, según el libro de John G. Fuller (1976)",
+ "fuentes": [
+  "https://skeptoid.com/episodes/563",
+  "https://viewfromthewing.com/52-years-ago-eastern-flight-401-crashed-in-the-everglades-did-cockpit-crew-haunt-the-airline/",
+  "https://portfolio.panynj.gov/2016/10/31/a-halloween-tale-kennedy-airport-flight-401-and-the-walking-dead",
+  "https://en.wikipedia.org/wiki/The_Ghost_of_Flight_401"
+ ],
+ "duracion": 327,
+ "sin_voz": true,
+ "musica": "tension",
+ "nota": "Sin voz: tiempos estimados. Proyecto completo en proyecto/ para ponerle la voz (servidor o ElevenLabs) y volver a armar y renderizar."
+}

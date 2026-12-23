@@ -30,3 +30,4 @@ carpeta | título | duración
 2026-01-16_T13 | Un CARABINERO entró a esta casa… y un cuchillo voló hacia su espalda 😱 | 5:16 | SIN VOZ (proyecto/ listo para ponerle voz)
 2026-01-15_T9 | Atropelló a una niña en la carretera… y cuando volvió con la policía, solo quedaba la MANTA 😱 | 5:00 | animado · SIN VOZ (falta la voz del servidor; proyecto/ listo)
 2026-01-16_T11 | Un ascensor SUBIÓ SOLO en el Palacio de Gobierno de Ecuador… y se abrió vacío 😱 | 4:50 | SIN VOZ (falta la voz)
+2026-01-17_T15 | Una azafata miró dentro del horno del avión… y había una CARA 😱 | 5:27 | SIN VOZ (falta la voz; proyecto en proyecto/)

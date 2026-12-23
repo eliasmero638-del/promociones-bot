@@ -1,0 +1,298 @@
+  // ---------- T15: vuelo 401 (avión, cabina de mando, cocina con horno, pantano, pista, escritorio) ----------
+  const llave = new THREE.PointLight('#bcd0ff', 0, 4, 2); scene.add(llave);
+  const fria = new THREE.PointLight('#7fd8ff', 0, 3, 2); scene.add(fria);
+  const unif = '#1a2244';
+  const loft = personaje({ adulto: true, piel: '#e9c0a0', pelo: '#a8a8a8', ojos: '#3a3a4a', ropa: unif, peinado: 'corto', liso: true });
+  const repo = personaje({ adulto: true, piel: '#e4b896', pelo: '#3a2a1a', ojos: '#2a1a10', ropa: unif, peinado: 'corto', liso: true });
+  const stock = personaje({ adulto: true, piel: '#f0c8a6', pelo: '#6a4a2a', ojos: '#3a4a5a', ropa: unif, peinado: 'corto', liso: true });
+  const vp = personaje({ adulto: true, piel: '#e6b48c', pelo: '#4a3a2a', ojos: '#2a1a10', ropa: '#4a4a52', peinado: 'corto', lentes: true });
+  const cap2 = personaje({ adulto: true, piel: '#dcae86', pelo: '#1a120c', ojos: '#2a1a10', ropa: unif, peinado: 'corto', bigote: true, liso: true });
+  const faye = personaje({ adulto: true, piel: '#f2c8a6', pelo: '#7a3a1a', ojos: '#3a5a3a', ropa: '#4f86c6', peinado: 'mono', liso: true });
+  const az2 = personaje({ adulto: true, piel: '#f0c4a0', pelo: '#d8b060', ojos: '#2a4a6a', ropa: '#4f86c6', peinado: 'largo', liso: true });
+  const pasaj = personaje({ adulto: true, piel: '#e8b890', pelo: '#2a1810', ojos: '#4a2a14', ropa: '#a83a3a', peinado: 'largo', liso: true });
+  const ing = personaje({ adulto: true, piel: '#efc29e', pelo: '#5a3a1a', ojos: '#3a2a1a', ropa: unif, peinado: 'corto', lentes: true, liso: true });
+  const px1 = personaje({ adulto: true, piel: '#d8a878', pelo: '#2a2a2a', ojos: '#2a1a10', ropa: '#5a7a4a', peinado: 'corto' });
+  const px2 = personaje({ adulto: true, piel: '#f2d0b0', pelo: '#9a6a3a', ojos: '#3a2a1a', ropa: '#c8a050', peinado: 'mono', liso: true });
+  const fant = personaje({ adulto: true, piel: '#cfdcdc', pelo: '#3a2a1a', ojos: '#1a1a1a', ropa: unif, peinado: 'corto', liso: true });   // Repo en el horno
+  const todos = [loft, repo, stock, vp, cap2, faye, az2, pasaj, ing, px1, px2, fant];
+  todos.forEach(p => { scene.add(p.g); p.g.visible = false; p.g.traverse(o => { if (o.isMesh) { o.material = o.material.clone(); } }); });
+  todos.forEach(p => p.cab.children.forEach(o => { const gp = o.geometry && o.geometry.parameters; if (gp && gp.radius > p.R * 1.05 && gp.radius < p.R * 1.08) o.scale.set(1.02, 1.12, 1.02); }));
+  const opa = (p, a) => p.g.traverse(o => { if (o.isMesh) { const tr = a < 0.999; if (o.material.transparent !== tr) { o.material.transparent = tr; o.material.needsUpdate = true; } o.material.opacity = a; o.material.depthWrite = !tr; } });
+  const sentar = (p) => { p.brazos.forEach((b, j) => { b.rotation.x = -0.9; b.rotation.z = (j ? 1 : -1) * 0.15; }); };
+  const parado = (p) => { p.brazos.forEach((b, j) => { b.rotation.x = 0; b.rotation.z = (j ? 1 : -1) * 0.25; }); };
+
+  const cieloNoche = (lunaX = 190) => lienzo(512, 256, (c, w, h) => { const gr = c.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#050914'); gr.addColorStop(1, '#1a2a4c'); c.fillStyle = gr; c.fillRect(0, 0, w, h);
+    c.fillStyle = '#fff'; for (let i = 0; i < 160; i++) c.fillRect(rnd() * w, rnd() * h * 0.75, 1, 1);
+    c.fillStyle = '#eef3ff'; c.shadowColor = '#cfe0ff'; c.shadowBlur = 30; c.beginPath(); c.arc(lunaX * 2, 50, 18, 0, 7); c.fill(); c.shadowBlur = 0; });
+  const matBlanco = fis({ color: '#eeeef0', roughness: 0.35, clearcoat: 1 });
+  const matAzul = fis({ color: '#1b3f8a', roughness: 0.35, clearcoat: 1 });
+  // ---------- modelo de L-1011 (exterior) ----------
+  const hacerAvion = () => { const a = new THREE.Group();
+    const fus = new THREE.Mesh(new THREE.CapsuleGeometry(1.0, 11, 12, 32), matBlanco); fus.rotation.x = Math.PI / 2; fus.castShadow = true; a.add(fus);
+    for (const y of [-0.05, -0.22]) { const f = new THREE.Mesh(new THREE.CylinderGeometry(1.012, 1.012, 10.5, 32, 1, true, Math.PI * 0.35, Math.PI * 0.08), y > -0.1 ? matAzul : fis({ color: '#3a7ad0', roughness: 0.35, clearcoat: 1 }));
+      f.rotation.x = Math.PI / 2; f.rotation.y = y * 3; a.add(f); }
+    const ven = lienzo(1024, 32, (c, w, h) => { c.fillStyle = 'rgba(0,0,0,0)'; c.clearRect(0, 0, w, h); c.fillStyle = '#ffd890'; for (let x = 20; x < w - 20; x += 22) c.fillRect(x, 10, 10, 13); });
+    for (const s of [-1, 1]) { const v = new THREE.Mesh(new THREE.PlaneGeometry(9.5, 0.3), new THREE.MeshBasicMaterial({ map: ven, transparent: true, toneMapped: false })); v.position.set(s * 1.0, 0.25, 0); v.rotation.y = s * Math.PI / 2; a.add(v); }
+    const cab = new THREE.Mesh(new THREE.PlaneGeometry(0.8, 0.25), new THREE.MeshBasicMaterial({ color: '#0a1020' })); cab.position.set(0, 0.35, 6.35); cab.rotation.x = -0.5; a.add(cab);
+    for (const s of [-1, 1]) { const ala = new THREE.Mesh(new THREE.BoxGeometry(7, 0.12, 1.8), matBlanco); ala.position.set(s * 3.8, -0.45, 0.3); ala.rotation.y = s * 0.35; ala.castShadow = true; a.add(ala);
+      const mot = new THREE.Mesh(new THREE.CylinderGeometry(0.38, 0.32, 1.6, 24), fis({ color: '#d8d8dc', metalness: 0.5, roughness: 0.3 })); mot.rotation.x = Math.PI / 2; mot.position.set(s * 2.6, -0.9, 1.2); a.add(mot);
+      const luzA = new THREE.Mesh(new THREE.SphereGeometry(0.08, 10, 8), new THREE.MeshBasicMaterial({ color: s > 0 ? '#30ff60' : '#ff3030' })); luzA.position.set(s * 7.0, -0.3, -0.8); a.add(luzA); }
+    const der = new THREE.Mesh(new THREE.BoxGeometry(0.15, 2.4, 2.0), matBlanco); der.position.set(0, 1.5, -5.8); der.rotation.x = -0.35; a.add(der);
+    const mot3 = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.4, 1.8, 24), fis({ color: '#d8d8dc', metalness: 0.5, roughness: 0.3 })); mot3.rotation.x = Math.PI / 2; mot3.position.set(0, 0.95, -5.4); a.add(mot3);
+    for (const s of [-1, 1]) { const ec = new THREE.Mesh(new THREE.BoxGeometry(2.6, 0.1, 1.0), matBlanco); ec.position.set(s * 1.4, 0.2, -6.0); ec.rotation.y = s * 0.3; a.add(ec); }
+    const logo = new THREE.Mesh(new THREE.PlaneGeometry(1.8, 0.35), new THREE.MeshBasicMaterial({ transparent: true, map: lienzo(512, 100, (c, w, h) => { c.clearRect(0, 0, w, h); c.fillStyle = '#1b3f8a'; c.font = 'bold 78px sans-serif'; c.textAlign = 'center'; c.fillText('EASTERN', w / 2, 80); }) }));
+    logo.position.set(1.01, 0.6, 2.2); logo.rotation.y = Math.PI / 2; a.add(logo);
+    const logo2 = logo.clone(); logo2.position.x = -1.01; logo2.rotation.y = -Math.PI / 2; a.add(logo2);
+    const baliza = new THREE.Mesh(new THREE.SphereGeometry(0.09, 10, 8), new THREE.MeshBasicMaterial({ color: '#ff2020' })); baliza.position.set(0, 1.05, 0); a.add(baliza); a.userData.baliza = baliza;
+    const fuego = new THREE.PointLight('#ff7a20', 0, 4, 2); fuego.position.set(-2.6, -0.9, 0.2); a.add(fuego); a.userData.fuego = fuego;
+    const llamaM = new THREE.Mesh(new THREE.ConeGeometry(0.25, 0.9, 16), new THREE.MeshBasicMaterial({ color: '#ff9a30', transparent: true, opacity: 0.8 })); llamaM.rotation.x = -Math.PI / 2; llamaM.position.set(-2.6, -0.9, -0.2); llamaM.visible = false; a.add(llamaM); a.userData.llama = llamaM;
+    return a; };
+
+  // ---------- cielo nocturno / vuelo ----------
+  const aire = new THREE.Group(); aire.position.set(-60, 0, 0); scene.add(aire);
+  { const s = new THREE.Mesh(new THREE.PlaneGeometry(160, 70), new THREE.MeshBasicMaterial({ map: cieloNoche(), fog: false })); s.position.set(0, 20, -40); aire.add(s);
+    const nubes = lienzo(512, 256, (c, w, h) => { c.clearRect(0, 0, w, h); for (let i = 0; i < 40; i++) { const g = c.createRadialGradient(rnd() * w, h * 0.5 + rnd() * h * 0.4, 0, 0, 0, 0); c.fillStyle = `rgba(90,110,150,${0.08 + rnd() * 0.1})`; c.beginPath(); c.ellipse(rnd() * w, h * 0.55 + rnd() * h * 0.35, 30 + rnd() * 60, 8 + rnd() * 14, 0, 0, 7); c.fill(); } });
+    const nb = new THREE.Mesh(new THREE.PlaneGeometry(120, 30), new THREE.MeshBasicMaterial({ map: nubes, transparent: true, fog: false, depthWrite: false })); nb.position.set(0, 2, -30); aire.add(nb); aire.userData.nubes = nb;
+    const lunaA = new THREE.DirectionalLight('#9fb8f0', 1.6); lunaA.position.set(-40, 20, 10); lunaA.target.position.set(-60, 0, 0); scene.add(lunaA, lunaA.target); }
+  const avionA = hacerAvion(); aire.add(avionA);
+  // ---------- pantano de los Everglades ----------
+  const pant = new THREE.Group(); pant.position.set(-60, 0, 60); scene.add(pant);
+  { const agua = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), fis({ color: '#0a1a1c', roughness: 0.08, metalness: 0.2, clearcoat: 1 })); agua.rotation.x = -Math.PI / 2; pant.add(agua);
+    const s = new THREE.Mesh(new THREE.PlaneGeometry(160, 60), new THREE.MeshBasicMaterial({ map: cieloNoche(120), fog: false })); s.position.set(0, 18, -40); pant.add(s);
+    const matPasto = fis({ color: '#2a3a22', roughness: 0.9 });
+    for (let i = 0; i < 260; i++) { const h = 0.4 + rnd() * 1.2; const m = new THREE.Mesh(new THREE.ConeGeometry(0.06 + rnd() * 0.08, h, 5), matPasto); m.position.set((rnd() - 0.5) * 40, h / 2, -rnd() * 30 + 6); m.rotation.z = (rnd() - 0.5) * 0.4; pant.add(m); }
+    for (let i = 0; i < 6; i++) { const t = new THREE.Group(); t.position.set(-16 + i * 7 + rnd() * 3, 0, -18 - rnd() * 8); pant.add(t);
+      const tr = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.25, 4, 8), fis({ color: '#1a1410' })); tr.position.y = 2; t.add(tr);
+      const co = new THREE.Mesh(new THREE.SphereGeometry(1.6, 12, 8), fis({ color: '#141c14', roughness: 1 })); co.position.y = 4.4; co.scale.y = 0.6; t.add(co); }
+    const lunaP = new THREE.DirectionalLight('#8fb0f0', 1.2); lunaP.position.set(-50, 15, 40); lunaP.target.position.set(-60, 0, 55); scene.add(lunaP, lunaP.target);
+    const nie = []; for (let i = 0; i < 60; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.3 + rnd() * 0.4, 10, 8), new THREE.MeshBasicMaterial({ color: '#8a9ab0', transparent: true, opacity: 0.06, depthWrite: false })); m.position.set((rnd() - 0.5) * 30, 0.3 + rnd() * 0.6, -rnd() * 20); m.scale.set(3, 0.5, 1); pant.add(m); nie.push(m); }
+    pant.userData.niebla = nie;
+    const focos = []; for (let i = 0; i < 3; i++) { const f = new THREE.Mesh(new THREE.SphereGeometry(0.12, 10, 8), new THREE.MeshBasicMaterial({ color: '#fff4c0' })); f.position.set(-8 + i * 6, 0.8, -14); pant.add(f); focos.push(f); }
+    pant.userData.focos = focos; }
+  // ---------- pista del aeropuerto Kennedy ----------
+  const pista = new THREE.Group(); pista.position.set(0, 0, -80); scene.add(pista);
+  { const as = new THREE.Mesh(new THREE.PlaneGeometry(80, 60), fis({ color: '#1c1e22', roughness: 0.6, clearcoat: 0.4 })); as.rotation.x = -Math.PI / 2; as.receiveShadow = true; pista.add(as);
+    for (let i = -10; i <= 10; i++) for (const x of [-8, 8]) { const l = new THREE.Mesh(new THREE.SphereGeometry(0.07, 8, 6), new THREE.MeshBasicMaterial({ color: i % 2 ? '#3a7bff' : '#ffd070' })); l.position.set(x, 0.07, i * 2.5); pista.add(l); }
+    const s = new THREE.Mesh(new THREE.PlaneGeometry(160, 60), new THREE.MeshBasicMaterial({ map: cieloNoche(80), fog: false })); s.position.set(0, 18, -40); pista.add(s);
+    const term = new THREE.Mesh(new THREE.BoxGeometry(30, 5, 6), fis({ color: '#2a2c34', roughness: 0.8 })); term.position.set(0, 2.5, -22); pista.add(term);
+    const vid = new THREE.Mesh(new THREE.PlaneGeometry(28, 2.2), new THREE.MeshBasicMaterial({ map: lienzo(512, 64, (c, w, h) => { c.fillStyle = '#ffcf80'; c.fillRect(0, 0, w, h); c.fillStyle = '#2a2c34'; for (let x = 0; x < w; x += 24) c.fillRect(x, 0, 3, h); c.fillStyle = '#1b3f8a'; c.font = 'bold 30px sans-serif'; c.fillText('JFK · EASTERN', 20, 42); }) })); vid.position.set(0, 3.0, -18.95); pista.add(vid);
+    const torre = new THREE.Mesh(new THREE.CylinderGeometry(0.8, 1.0, 12, 12), fis({ color: '#3a3c44' })); torre.position.set(12, 6, -20); pista.add(torre);
+    const tl = new THREE.Mesh(new THREE.CylinderGeometry(1.8, 1.4, 1.6, 12), new THREE.MeshBasicMaterial({ color: '#7fd0a0' })); tl.position.set(12, 12.6, -20); pista.add(tl);
+    const fp = new THREE.SpotLight('#ffd8a0', 140, 40, 0.6, 0.6, 1.2); fp.position.set(-6, 14, -6); fp.target.position.set(0, 0, -80); fp.castShadow = true; scene.add(fp, fp.target); fp.target.position.set(0, 0, -80);
+    const h2 = new THREE.PointLight('#ffcf80', 30, 30, 2); h2.position.set(0, 4, -96); scene.add(h2); }
+  const avionP = hacerAvion(); avionP.position.set(0, 1.6, 0); avionP.rotation.y = 0.9; pista.add(avionP);
+  // ---------- cabina de pasajeros (interior) ----------
+  const cabP = new THREE.Group(); cabP.position.set(0, 0, 80); scene.add(cabP);
+  const asientos = [];
+  { const tubo = new THREE.Mesh(new THREE.CylinderGeometry(2.3, 2.3, 18, 48, 1, true), fis({ color: '#e8e2d4', roughness: 0.7, side: THREE.BackSide })); tubo.rotation.x = Math.PI / 2; tubo.position.y = 1.15; cabP.add(tubo);
+    const alf = new THREE.Mesh(new THREE.PlaneGeometry(4.2, 18), fis({ color: '#5a3a4a', roughness: 1 })); alf.rotation.x = -Math.PI / 2; alf.position.y = 0.0; alf.receiveShadow = true; cabP.add(alf);
+    const fondo = new THREE.Mesh(new THREE.CircleGeometry(2.3, 48), fis({ color: '#d8d0c0', roughness: 0.8 })); fondo.position.set(0, 1.15, -8.5); cabP.add(fondo);
+    const cortF = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 2.0), fis({ color: '#2a4a8a', roughness: 0.9 })); cortF.position.set(0, 1.0, -8.45); cabP.add(cortF);
+    const matTela = fis({ color: '#2f4f9a', roughness: 0.95, sheen: 1, sheenColor: new THREE.Color('#9ab8ff') });
+    const matCab = fis({ color: '#f2efe6', roughness: 0.8 });
+    for (let r = 0; r < 9; r++) for (const x of [-1.35, -0.75, 0.75, 1.35]) { const z = -6.5 + r * 1.3; const a = new THREE.Group(); a.position.set(x, 0, z); cabP.add(a); asientos.push(a);
+      const as = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.16, 0.55), matTela); as.position.set(0, 0.48, 0.05); as.castShadow = true; a.add(as);
+      const re = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.95, 0.14), matTela); re.position.set(0, 0.98, -0.25); re.rotation.x = -0.12; re.castShadow = true; a.add(re);
+      const ca = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.18, 0.02), matCab); ca.position.set(0, 1.38, -0.18); a.add(ca);
+      const pa = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.42, 0.5), fis({ color: '#2a2a30' })); pa.position.set(0, 0.2, 0.05); a.add(pa);
+      for (const s of [-1, 1]) { const br = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.06, 0.45), fis({ color: '#8a8a90', roughness: 0.4 })); br.position.set(s * 0.3, 0.68, 0.05); a.add(br); } }
+    const texVen = lienzo(64, 96, (c, w, h) => { const gr = c.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#0a1430'); gr.addColorStop(1, '#22345c'); c.fillStyle = gr; c.fillRect(0, 0, w, h); c.fillStyle = '#fff'; for (let i = 0; i < 6; i++) c.fillRect(rnd() * w, rnd() * h * 0.6, 1, 1); });
+    for (let r = 0; r < 12; r++) for (const s of [-1, 1]) { const v = new THREE.Mesh(new THREE.CircleGeometry(0.16, 20), new THREE.MeshBasicMaterial({ map: texVen })); v.scale.y = 1.4; v.position.set(s * 2.0, 1.35, -7 + r * 1.1); v.rotation.y = -s * Math.PI / 2 + s * 0.35; cabP.add(v); }
+    for (const s of [-1, 1]) { const bin = new THREE.Mesh(new THREE.BoxGeometry(0.8, 0.5, 17), fis({ color: '#f4f0e6', roughness: 0.6 })); bin.position.set(s * 1.45, 2.35, 0); bin.rotation.z = s * 0.35; cabP.add(bin); }
+    const tira = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 17), new THREE.MeshBasicMaterial({ color: '#fff1d0' })); tira.rotation.x = Math.PI / 2; tira.position.set(0, 3.0, 0); cabP.add(tira);
+    for (let i = 0; i < 4; i++) { const l = new THREE.PointLight('#ffe0b0', 3.2, 6, 2); l.position.set(0, 2.6, -6 + i * 4); cabP.add(l); }
+    const lunaC = new THREE.SpotLight('#9fc0ff', 18, 8, 0.5, 0.6, 1.2); lunaC.position.set(3.5, 2.4, 82); lunaC.target.position.set(0, 0.8, 80); scene.add(lunaC, lunaC.target); }
+  // ---------- cabina de mando ----------
+  const mando = new THREE.Group(); mando.position.set(0, 0, 120); scene.add(mando);
+  let luzTren; const asM = [];
+  { const suelo = new THREE.Mesh(new THREE.PlaneGeometry(6, 6), fis({ color: '#2a2a2e', roughness: 0.9 })); suelo.rotation.x = -Math.PI / 2; mando.add(suelo);
+    const caja = new THREE.Mesh(new THREE.BoxGeometry(3.4, 3.0, 4.4), fis({ color: '#4a4c52', roughness: 0.8, side: THREE.BackSide })); caja.position.set(0, 1.5, 0.4); mando.add(caja);
+    const gauges = lienzo(1024, 300, (c, w, h) => { c.fillStyle = '#16181c'; c.fillRect(0, 0, w, h);
+      for (let y = 20; y < h - 30; y += 62) for (let x = 20; x < w - 40; x += 62) { c.fillStyle = '#05060a'; c.beginPath(); c.arc(x + 25, y + 25, 25, 0, 7); c.fill(); c.strokeStyle = '#9aa0a8'; c.lineWidth = 2; c.stroke();
+        c.strokeStyle = rnd() > 0.85 ? '#ffb030' : '#e8f0ff'; c.beginPath(); c.moveTo(x + 25, y + 25); const a = rnd() * 6.28; c.lineTo(x + 25 + Math.cos(a) * 18, y + 25 + Math.sin(a) * 18); c.stroke(); } });
+    const panel = new THREE.Mesh(new THREE.BoxGeometry(2.8, 0.8, 0.5), fis({ map: gauges, roughness: 0.5, emissive: new THREE.Color('#ffffff'), emissiveMap: gauges, emissiveIntensity: 0.25 })); panel.position.set(0, 1.25, -1.3); panel.rotation.x = -0.25; mando.add(panel);
+    const ped = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.9, 1.0), fis({ color: '#22242a' })); ped.position.set(0, 0.6, -0.6); mando.add(ped);
+    const vidrio = new THREE.Mesh(new THREE.PlaneGeometry(2.8, 0.9), new THREE.MeshBasicMaterial({ map: lienzo(512, 160, (c, w, h) => { const gr = c.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#060a18'); gr.addColorStop(1, '#101a30'); c.fillStyle = gr; c.fillRect(0, 0, w, h);
+      c.fillStyle = '#fff'; for (let i = 0; i < 60; i++) c.fillRect(rnd() * w, rnd() * h * 0.5, 1, 1); c.fillStyle = '#ffcf70'; for (let i = 0; i < 70; i++) c.fillRect(rnd() * w, h * 0.82 + rnd() * h * 0.15, 2, 1); }) }));
+    vidrio.position.set(0, 2.05, -1.5); vidrio.rotation.x = 0.25; mando.add(vidrio);
+    for (const x of [-1.4, -0.47, 0.47, 1.4]) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.08, 1.0, 0.08), fis({ color: '#2a2c30' })); m.position.set(x, 2.05, -1.48); m.rotation.x = 0.25; mando.add(m); }
+    const matAs = fis({ color: '#3a2a22', roughness: 0.7 });
+    for (const [x, z, ry] of [[-0.65, 0.2, 0], [0.65, 0.2, 0], [1.05, 1.4, -Math.PI / 2]]) { const a = new THREE.Group(); a.position.set(x, 0, z); a.rotation.y = ry; mando.add(a); asM.push(a);
+      const as = new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.16, 0.55), matAs); as.position.y = 0.5; a.add(as);
+      const re = new THREE.Mesh(new THREE.BoxGeometry(0.55, 1.0, 0.14), matAs); re.position.set(0, 1.05, 0.3); a.add(re); }
+    const lateral = new THREE.Mesh(new THREE.BoxGeometry(0.2, 1.4, 1.4), fis({ map: gauges, emissive: new THREE.Color('#ffffff'), emissiveMap: gauges, emissiveIntensity: 0.25 })); lateral.position.set(1.62, 1.4, 1.4); mando.add(lateral);
+    luzTren = new THREE.Mesh(new THREE.SphereGeometry(0.035, 12, 8), new THREE.MeshBasicMaterial({ color: '#30ff40' })); luzTren.position.set(0.2, 1.42, -1.02); mando.add(luzTren);
+    const amb = new THREE.PointLight('#ffb070', 2.4, 4, 2); amb.position.set(0, 1.6, -0.6); mando.add(amb);
+    const top = new THREE.PointLight('#8fa8e0', 1.6, 5, 2); top.position.set(0, 2.7, 0.8); mando.add(top); }
+  // ---------- cocina con hornos ----------
+  const coc = new THREE.Group(); coc.position.set(0, 0, 160); scene.add(coc);
+  const vHorno = new THREE.Mesh(new THREE.PlaneGeometry(0.52, 0.36), fis({ color: '#0a0c10', transparent: true, opacity: 0.55, roughness: 0.05, clearcoat: 1 }));
+  const luzHorno = new THREE.PointLight('#9af0ff', 0, 1.2, 2);
+  { const suelo = new THREE.Mesh(new THREE.PlaneGeometry(6, 6), fis({ color: '#3a3a40', roughness: 0.7 })); suelo.rotation.x = -Math.PI / 2; coc.add(suelo);
+    const acero = fis({ color: '#b8bcc4', metalness: 0.85, roughness: 0.35 });
+    const Z = -0.6, ox = 0, oy = 1.35, hw = 0.26, hh = 0.18;
+    for (const [w, h, x, y] of [[3.4, 3.0 - (oy + hh), 0, (oy + hh + 3.0) / 2], [3.4, oy - hh, 0, (oy - hh) / 2], [1.7 - hw, 2 * hh, -(hw + 1.7) / 2, oy], [1.7 - hw, 2 * hh, (hw + 1.7) / 2, oy]]) {
+      const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.1), acero); m.position.set(x, y, Z); coc.add(m); }
+    for (const [x, y] of [[-0.9, 1.35], [0.9, 1.35], [-0.9, 2.0], [0, 2.0], [0.9, 2.0], [-0.9, 0.7], [0, 0.7], [0.9, 0.7]]) { const p = new THREE.Mesh(new THREE.BoxGeometry(0.75, 0.55, 0.04), fis({ color: '#c8ccd4', metalness: 0.8, roughness: 0.25 })); p.position.set(x, y, Z + 0.07); coc.add(p);
+      const ma = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.04, 0.05), fis({ color: '#333', metalness: 0.5 })); ma.position.set(x, y + 0.2, Z + 0.12); coc.add(ma); }
+    for (const [w, h, x, y] of [[0.64, 0.06, 0, oy + 0.21], [0.64, 0.06, 0, oy - 0.21], [0.06, 0.48, 0.3, oy], [0.06, 0.48, -0.3, oy]]) { const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.06), fis({ color: '#2a2c30', metalness: 0.6, roughness: 0.3 })); m.position.set(x, y, Z + 0.06); coc.add(m); }
+    vHorno.position.set(0, oy, Z + 0.07); coc.add(vHorno);
+    const fondoH = new THREE.Mesh(new THREE.BoxGeometry(0.52, 0.36, 0.6), fis({ color: '#050608', side: THREE.BackSide })); fondoH.position.set(0, oy, Z - 0.3); coc.add(fondoH);
+    luzHorno.position.set(0, oy, Z - 0.15); coc.add(luzHorno);
+    const mostr = new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.08, 0.6), acero); mostr.position.set(0, 1.0, Z + 0.35); coc.add(mostr);
+    const bandeja = new THREE.Mesh(new THREE.BoxGeometry(0.4, 0.03, 0.3), fis({ color: '#d8d0c0' })); bandeja.position.set(0.8, 1.06, Z + 0.35); coc.add(bandeja);
+    const paredL = new THREE.Mesh(new THREE.PlaneGeometry(6, 3.2), fis({ color: '#d8d4cc', roughness: 0.8 })); paredL.position.set(-1.7, 1.6, 1.5); paredL.rotation.y = Math.PI / 2; coc.add(paredL);
+    const techo = new THREE.PointLight('#fff0d8', 2.2, 5, 2); techo.position.set(0, 2.8, 1.0); coc.add(techo);
+    const fluo = new THREE.PointLight('#c8e0ff', 1.2, 4, 2); fluo.position.set(1.4, 2.2, 1.6); coc.add(fluo); }
+  // ---------- escritorio (libro de Fuller, informes) ----------
+  const esc = new THREE.Group(); esc.position.set(0, 0, -40); scene.add(esc);
+  { const p = new THREE.Mesh(new THREE.PlaneGeometry(12, 12), fis({ color: '#3a3a3e', roughness: 0.9 })); p.rotation.x = -Math.PI / 2; esc.add(p);
+    const pa = new THREE.Mesh(new THREE.PlaneGeometry(12, 5), fis({ color: '#6a5a48', roughness: 0.9 })); pa.position.set(0, 2.5, -2); esc.add(pa);
+    const mesaE = new THREE.Mesh(new THREE.BoxGeometry(1.8, 0.06, 0.9), matMadera); mesaE.position.set(0, 0.75, 0); esc.add(mesaE);
+    const libro = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.05, 0.46), [fis({ color: '#eee' }), fis({ color: '#eee' }), new THREE.MeshPhysicalMaterial({ roughness: 0.5, map: lienzo(256, 360, (c, w, h) => { c.fillStyle = '#101418'; c.fillRect(0, 0, w, h);
+      c.fillStyle = '#e8e0c8'; c.font = 'bold 26px serif'; c.textAlign = 'center'; c.fillText('JOHN G. FULLER', w / 2, 40); c.fillStyle = '#d03a2a'; c.font = 'bold 40px serif'; c.fillText('THE GHOST', w / 2, 250); c.fillText('OF FLIGHT', w / 2, 292); c.fillText('401', w / 2, 336);
+      c.fillStyle = 'rgba(200,220,255,0.5)'; c.beginPath(); c.ellipse(w / 2, 140, 50, 66, 0, 0, 7); c.fill(); c.fillStyle = '#101418'; c.fillRect(w / 2 - 26, 120, 14, 10); c.fillRect(w / 2 + 12, 120, 14, 10); }) }), fis({ color: '#222' }), fis({ color: '#222' }), fis({ color: '#222' })]);
+    libro.position.set(0.1, 0.81, 0.05); libro.rotation.y = 0.2; esc.add(libro);
+    const lamp = new THREE.PointLight('#ffd8a0', 4, 5, 2); lamp.position.set(0.5, 1.6, 0.4); esc.add(lamp);
+    const taza = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.045, 0.1, 20), fis({ color: '#f0ece0' })); taza.position.set(-0.5, 0.83, 0.1); esc.add(taza); }
+
+  // ---------- línea de tiempo ----------
+  const D = DATOS;
+  const habla = (spk, t) => { for (const sg of D.segs) { if (sg.spk !== spk || t < sg.t0 || t > sg.t0 + sg.dur) continue;
+      for (const [a, b] of sg.words) if (t >= sg.t0 + a && t <= sg.t0 + b) { const k = (t - sg.t0 - a) / Math.max(0.08, b - a) * Math.max(1, Math.round((b - a) / 0.16));
+        return 0.18 + 0.62 * Math.abs(Math.sin(k * Math.PI)); } } return 0; };
+  const parp = (t, fase) => { const x = (t + fase) % 3.3; return x < 0.13 ? Math.sin(x / 0.13 * Math.PI) : 0; };
+  const k3 = Math.min(W, H) / 720;
+  const subHTML = (txt, key) => `<div style="position:absolute;left:5%;right:5%;top:${vert ? 66 : 74}%;text-align:center;font-family:Osw;font-weight:700;` +
+    `font-size:${k3 * 64}px;line-height:1.06;color:#fff;text-transform:uppercase;-webkit-text-stroke:${k3 * 3}px #000;paint-order:stroke fill;` +
+    `text-shadow:0 6px 18px rgba(0,0,0,.9)">${key ? txt.replace(key, `<span style="color:#ffd21a">${key}</span>`) : txt}</div>`;
+  const horaHTML = (h) => h ? `<div style="position:absolute;top:${vert ? 8.5 : 6}%;left:0;right:0;text-align:center;font-family:monospace;font-weight:700;` +
+    `font-size:${k3 * 60}px;color:#ff2b2b;text-shadow:0 0 18px #ff0000,0 0 4px #ff6060;letter-spacing:4px">${h}</div>` : '';
+  const cabHTML = (a, b) => `<div style="position:absolute;top:${vert ? 15.5 : 13}%;left:0;right:0;text-align:center;font-family:Osw;text-transform:uppercase;text-shadow:0 3px 12px #000">` +
+    `<div style="color:#fff;font-size:${k3 * 24}px;letter-spacing:2px">${b}</div><div style="color:#f28c28;font-weight:700;font-size:${k3 * 50}px;line-height:1.05">${a}</div></div>`;
+  const notaHTML = (cab, txt, firma) => `<div style="position:absolute;left:12%;right:12%;top:30%;background:#f4f1e8;padding:${k3 * 26}px;transform:rotate(-2deg);box-shadow:0 25px 50px rgba(0,0,0,.6);` +
+    `font-family:Maq;font-size:${k3 * 28}px;color:#1a1a2a;line-height:1.3"><div style="font-size:${k3 * 20}px;color:#7a1a1a;margin-bottom:8px">${cab}</div>${txt}<div style="margin-top:14px;font-family:Mar;font-size:${k3 * 30}px;color:#1a2a6a">${firma}</div></div>`;
+  const mostrar = (...ps) => todos.forEach(p => { p.g.visible = ps.includes(p); });
+  const pon = (p, x, y, z, ry = 0) => { p.g.position.set(x, y, z); p.g.rotation.set(0, ry, 0); };
+  const caraCam = (p, dist, dx = 0.4, fov = 30, dy = 0.06, ly = -0.18) => { const h = p.cab.getWorldPosition(new THREE.Vector3()); const dir = new THREE.Vector3(Math.sin(p.g.rotation.y), 0, Math.cos(p.g.rotation.y));
+    const lado = new THREE.Vector3(dir.z, 0, -dir.x); cam.fov = vert ? fov : fov * 0.8;
+    cam.position.copy(h).addScaledVector(dir, dist).addScaledVector(lado, dx).add(new THREE.Vector3(0, dy, 0)); cam.lookAt(h.x, h.y + ly, h.z);
+    llave.position.copy(h).addScaledVector(dir, 1.0).add(new THREE.Vector3(0.3, 0.5, 0)); llave.intensity = 2.6; };
+  const expre = (p, t, f, { miedo = 0.6, mirar = [0, 0], spk = null, fase = 0 } = {}) => { p.parpado(parp(t, fase)); p.miedo(miedo + Math.sin(t * 6) * 0.03); p.mirar(...mirar); p.abrir(spk ? habla(spk, t) : 0.02, 0.95);
+    p.cab.rotation.set(Math.sin(t * 1.1 + fase) * 0.03, Math.sin(t * 0.7 + fase) * 0.05, Math.sin(t * 0.9) * 0.02); };
+  const CP = cabP.position, MD = mando.position, CO = coc.position, AI = aire.position, PA = pant.position, PI = pista.position, ES = esc.position;
+  // filas de la cabina: asiento (x, fila) → posición de una persona sentada mirando hacia +z
+  const tapar = (fila) => asientos.forEach(a => { const f = Math.round((a.position.z + 6.5) / 1.3); a.visible = f !== fila + 1; });
+  const sit = (p, x, fila) => { pon(p, CP.x + x, 1.0, CP.z - 6.5 + fila * 1.3 + 0.05, 0); sentar(p); };
+
+  return t0 => { const t = t0 + OFF;
+    salaModo_x();
+    let sh = D.shots[0]; for (const s of D.shots) if (t >= s.t) sh = s;
+    const ti = t - sh.t_ini, dur = sh.dur_tot, k = Math.min(1, ti / dur);
+    let sub = null; for (const s of D.subs) if (t >= s.t0 && t < s.t1) sub = s;
+    asientos.forEach(a => a.visible = true); asM.forEach(a => a.visible = true);
+    let extra = ''; llave.intensity = 0; fria.intensity = 0; luzHorno.intensity = 0; vHorno.material.opacity = 0.55;
+    todos.forEach(p => opa(p, 1)); avionA.userData.fuego.intensity = 0; avionA.userData.llama.visible = false;
+    avionA.userData.baliza.visible = Math.sin(t * 6) > 0.3; avionP.userData.baliza.visible = Math.sin(t * 6) > 0.3;
+    luzTren.material.color.set('#0a1a0a');
+    pant.userData.niebla.forEach((m, i) => m.position.x = ((i * 7 + t * 0.3) % 30) - 15);
+    switch (sh.n) {
+      case 'vuelo': case 'baja': case 'motor': case 'regreso': { mostrar();
+        const baja = sh.n === 'baja';
+        avionA.position.set(-8 + k * 16, 3 - (baja ? k * 2.5 : 0) + Math.sin(t * 0.8) * 0.1, -2 - k * 2); avionA.rotation.set(baja ? 0.06 : 0, Math.PI / 2, Math.sin(t * 0.5) * 0.04);
+        aire.userData.nubes.position.x = -t * 0.6 % 40;
+        if (sh.n === 'motor') { avionA.userData.fuego.intensity = 4 + Math.sin(t * 30) * 2; avionA.userData.llama.visible = true; avionA.userData.llama.scale.setScalar(1.8 + Math.sin(t * 40) * 0.3); }
+        cam.fov = vert ? 58 : 44; cam.position.set(AI.x - 2 + k * 2, 2.6, AI.z + 14); cam.lookAt(AI.x + avionA.position.x * 0.6, 2.4, AI.z - 2);
+        if (sh.n === 'motor') { const P = avionA.position; cam.fov = vert ? 50 : 38; cam.position.set(AI.x + P.x + 5.5, P.y + 1.2, AI.z + P.z + 10); cam.lookAt(AI.x + P.x + 1.2, P.y - 0.9, AI.z + P.z + 2.6); }
+        if (sh.n === 'regreso') { cam.position.set(AI.x + avionA.position.x - 6, 4.5, AI.z + 9); cam.lookAt(AI.x + avionA.position.x, avionA.position.y, AI.z + avionA.position.z); }
+        break; }
+      case 'pantano': { mostrar(); pant.userData.focos.forEach((f, i) => f.visible = sh.focos ? Math.sin(t * 2 + i) > -0.6 : false);
+        cam.fov = vert ? 54 : 42; cam.position.set(PA.x - 3 + k * 2.5, 1.4 + k * 0.4, PA.z + 8); cam.lookAt(PA.x, 1.2, PA.z - 12); break; }
+      case 'pista': case 'flota': case 'piezas': { mostrar();
+        cam.fov = vert ? 54 : 42; const a = 0.6 + k * 0.5 + (sh.n === 'piezas' ? 1.2 : 0); cam.position.set(PI.x + Math.sin(a) * 13, 2.2 + (sh.n === 'flota' ? 1.5 : 0), PI.z + Math.cos(a) * 13); cam.lookAt(PI.x, 1.8, PI.z); break; }
+      case 'cabina': case 'luz': case 'cabina2': { mostrar(loft, stock, repo);
+        pon(loft, MD.x - 0.65, 1.0, MD.z + 0.2, Math.PI); pon(stock, MD.x + 0.65, 1.0, MD.z + 0.2, Math.PI); pon(repo, MD.x + 0.0, 1.62, MD.z + 0.95, Math.PI);
+        sentar(loft); sentar(stock); parado(repo); repo.brazos[1].rotation.x = -1.3;
+        luzTren.material.color.set(sh.n === 'cabina2' ? '#0a1a0a' : (Math.sin(t * 5) > 0 ? '#ffb020' : '#2a1a0a'));
+        [loft, stock, repo].forEach((p, i) => expre(p, t, 0, { miedo: sh.n === 'cabina2' ? 0.2 : 0.5, mirar: [0, -0.6], fase: i }));
+        if (sh.n === 'luz') { cam.fov = vert ? 40 : 30; cam.position.set(MD.x + 0.15, 1.75, MD.z - 0.45); cam.lookAt(MD.x + 0.2, 1.38, MD.z - 1.02); llave.intensity = 1; llave.position.set(MD.x, 1.8, MD.z - 0.3); }
+        else if (sh.n === 'cabina') { cam.fov = vert ? 70 : 54; cam.position.set(MD.x + 0.05 - k * 0.1, 1.65, MD.z - 1.2); cam.lookAt(MD.x, 1.1, MD.z + 0.5); llave.intensity = 1.2; llave.position.set(MD.x, 1.5, MD.z - 0.7); }
+        else { cam.fov = vert ? 52 : 40; cam.position.set(MD.x - 1.1 + k * 0.3, 2.1, MD.z + 2.2); cam.lookAt(MD.x, 1.3, MD.z - 0.8); }
+        break; }
+      case 'vp': case 'vp_cara': case 'vacio': { mostrar(vp, loft, px1, px2);
+        sit(vp, 0.75, 1); sit(loft, 1.35, 1); sit(px1, -1.35, 0); sit(px2, -0.75, 0); tapar(1);
+        loft.g.rotation.y = -0.35; vp.g.rotation.y = sh.n === 'vp' ? 0.35 : 0.2;
+        expre(vp, t, 0, { miedo: sh.n === 'vp' ? 0.1 : 1, mirar: [0.6, 0], spk: 'V' }); expre(loft, t, 0, { miedo: 0, mirar: [-0.5, 0], fase: 1 }); loft.abrir(sh.n === 'vp' ? Math.abs(Math.sin(t * 7)) * 0.3 : 0.02);
+        expre(px1, t, 0, { miedo: 0, mirar: [0, -0.3], fase: 2 }); expre(px2, t, 0, { miedo: 0, mirar: [0.3, -0.2], fase: 3 });
+        if (sh.n === 'vp_cara') { opa(loft, 1 - Math.min(1, Math.max(0, (ti - 1.6) * 1.5))); caraCam(vp, 1.85, -0.35, 30); }
+        else if (sh.n === 'vacio') { loft.g.visible = false; cam.fov = vert ? 42 : 32; cam.position.set(CP.x + 0.1, 1.7, CP.z - 6.5 + 1.3 + 1.6 - k * 0.3); cam.lookAt(CP.x + 1.35, 0.9, CP.z - 6.5 + 1.3); fria.intensity = 1.5; fria.position.set(CP.x + 1.3, 1.6, CP.z - 4.6); }
+        else { cam.fov = vert ? 50 : 40; cam.position.set(CP.x + 0.1 - k * 0.15, 1.6, CP.z - 6.5 + 1.3 + 2.0); cam.lookAt(CP.x + 1.05, 1.0, CP.z - 6.5 + 1.3); }
+        break; }
+      case 'cap2': case 'cap2_cara': case 'desvanece': { mostrar(cap2, faye, az2, loft);
+        pon(loft, MD.x - 0.65, 1.0, MD.z + 0.2, 0.6); sentar(loft); expre(loft, t, 0, { miedo: 0, mirar: [0.2, 0.2] }); loft.g.rotation.y = 0.6;
+        pon(cap2, MD.x + 0.3, 1.62, MD.z + 1.4, Math.PI + 0.3); pon(faye, MD.x + 0.9, 1.62, MD.z + 2.0, Math.PI + 0.2); pon(az2, MD.x - 0.1, 1.62, MD.z + 2.1, Math.PI);
+        [cap2, faye, az2].forEach(parado);
+        expre(cap2, t, 0, { miedo: 1, mirar: [-0.5, 0], spk: 'C' }); expre(faye, t, 0, { miedo: 1, mirar: [-0.6, -0.1], fase: 1 }); expre(az2, t, 0, { miedo: 1, mirar: [-0.4, -0.1], fase: 2 });
+        opa(loft, 0.85 + Math.sin(t * 9) * 0.05); fria.intensity = 1.2; fria.position.set(MD.x - 0.6, 1.8, MD.z + 0.8);
+        if (sh.n === 'desvanece') { mostrar(loft); asM[0].visible = false; opa(loft, Math.max(0, 1 - k * 1.6)); cam.fov = vert ? 44 : 34; cam.position.set(MD.x + 0.25, 1.2, MD.z + 1.52); cam.lookAt(MD.x - 0.65, 1.0, MD.z + 0.2); }
+        else if (sh.n === 'cap2_cara') caraCam(cap2, 1.85, 0.35, 30);
+        else { cam.fov = vert ? 60 : 46; cam.position.set(MD.x + 0.35, 1.75, MD.z - 0.9 + k * 0.2); cam.lookAt(MD.x + 0.1, 1.3, MD.z + 1.6); llave.intensity = 1.4; llave.position.set(MD.x + 0.3, 1.8, MD.z - 0.2); }
+        break; }
+      case 'pasajera': case 'pas_cara': case 'inclina': case 'final': { const fin = sh.n === 'final';
+        mostrar(...(fin ? [faye, px1, px2] : [pasaj, repo, faye, px1, px2]));
+        sit(pasaj, -0.75, 4); sit(repo, -1.35, 4); sit(px1, 0.75, 3); sit(px2, 1.35, 3); tapar(4);
+        expre(pasaj, t, 0, { miedo: sh.n === 'pasajera' ? 0.6 : 1, mirar: [0.6, 0.3], spk: 'P' }); expre(repo, t, 0, { miedo: 0.0, mirar: [0, 0], fase: 2 }); repo.parpado(0.25);
+        expre(px1, t, 0, { miedo: 0.2, mirar: [0, -0.2], fase: 1 }); expre(px2, t, 0, { miedo: 0.2, mirar: [0, 0], fase: 3 });
+        opa(repo, 0.9); fria.intensity = 1.0; fria.position.set(CP.x - 1.3, 1.8, CP.z - 0.9);
+        parado(faye);
+        if (fin) { pon(faye, CP.x - 0.2, 1.62, CP.z - 6.5 + 4 * 1.3 + 0.75, -Math.PI / 2 + 0.3); faye.brazos[0].rotation.x = -1.0; expre(faye, t, 0, { miedo: 0.7, mirar: [0, -0.4] });
+          cam.fov = vert ? 50 : 40; cam.position.set(CP.x + 0.9, 1.75, CP.z - 6.5 + 4 * 1.3 + 3.0 - k * 0.4); cam.lookAt(CP.x - 0.8, 1.15, CP.z - 6.5 + 4 * 1.3 + 0.3); }
+        else if (sh.n === 'pas_cara') { faye.g.visible = false; caraCam(pasaj, 1.85, 0.4, 30); pasaj.g.rotation.y = 0; }
+        else if (sh.n === 'inclina') { pon(faye, CP.x + 0.0, 1.55, CP.z - 6.5 + 4 * 1.3 + 0.35, -Math.PI / 2 - 0.5); faye.g.rotation.z = 0.25; expre(faye, t, 0, { miedo: 0.9, mirar: [0, -0.3] }); faye.abrir(k > 0.4 ? 0.55 : 0.1);
+          opa(repo, Math.max(0, 0.9 - Math.max(0, k - 0.3) * 2.2)); cam.fov = vert ? 46 : 36; cam.position.set(CP.x + 0.3, 1.75, CP.z - 6.5 + 4 * 1.3 + 2.2); cam.lookAt(CP.x - 1.0, 1.05, CP.z - 6.5 + 4 * 1.3); }
+        else { pon(faye, CP.x + 0.1, 1.62, CP.z - 6.5 + 4 * 1.3 - 1.4, 0); expre(faye, t, 0, { miedo: 0.3, mirar: [0, 0] });
+          cam.fov = vert ? 46 : 36; cam.position.set(CP.x + 0.6, 1.7, CP.z - 6.5 + 4 * 1.3 + 2.6 - k * 0.4); cam.lookAt(CP.x - 1.05, 1.0, CP.z - 6.5 + 4 * 1.3); }
+        break; }
+      case 'gancho': case 'horno': case 'horno_cara': case 'faye_cara': case 'az2_cara': case 'ing': case 'ing_cara': case 'borra': {
+        const n = sh.n; mostrar(faye, az2, ing, fant);
+        pon(fant, CO.x, CO.y + 1.35, CO.z - 0.98, 0); fant.g.scale.setScalar(0.62);
+        pon(faye, CO.x - 0.15, 1.62, CO.z + 0.15, 0.15); pon(az2, CO.x + 0.55, 1.62, CO.z + 0.75, -0.4); pon(ing, CO.x + 0.0, 1.62, CO.z + 1.4, 0.05);
+        [faye, az2, ing].forEach(parado);
+        if (n === 'gancho' || n === 'horno') { az2.g.visible = false; ing.g.visible = false; faye.g.position.y = 1.45; faye.g.rotation.x = 0; }
+        if (n === 'horno') { faye.g.position.y = 1.62; }
+        if (n === 'faye_cara' || n === 'az2_cara') ing.g.visible = false; if (n === 'faye_cara') az2.g.visible = false; if (n === 'az2_cara') faye.g.visible = false;
+        expre(faye, t, 0, { miedo: n === 'horno' ? 0.3 : 1, mirar: [0.1, -0.1], spk: 'F', fase: 1 }); faye.g.rotation.y = 0.15 + Math.PI;
+        expre(az2, t, 0, { miedo: 1, mirar: [-0.2, -0.1], spk: 'A', fase: 2 }); az2.g.rotation.y = Math.PI - 0.4;
+        expre(ing, t, 0, { miedo: 1, mirar: [0, -0.1], spk: 'I', fase: 3 }); ing.g.rotation.y = Math.PI;
+        const aparece = n === 'gancho' ? Math.min(1, Math.max(0, (ti - 1.2) * 0.8)) : n === 'borra' ? Math.max(0, 1 - ti * 0.45) : n === 'horno' ? Math.min(1, Math.max(0, (k - 0.55) * 3)) : 1;
+        expre(fant, t, 0, { miedo: 0.3, mirar: [0, 0], spk: 'R' }); fant.parpado(0.15); opa(fant, aparece * (0.75 + Math.sin(t * 11) * 0.08));
+        luzHorno.intensity = aparece * 2.2; vHorno.material.opacity = 0.55 - aparece * 0.4;
+        if (n === 'horno_cara' || n === 'borra') { cam.fov = vert ? 30 : 24; cam.position.set(CO.x + 0.05, CO.y + 1.4, CO.z + 0.15 + (n === 'borra' ? k * 0.3 : 0)); cam.lookAt(CO.x, 1.35, CO.z - 0.9); llave.intensity = 1.6; llave.position.set(CO.x, 1.8, CO.z + 0.2); }
+        else if (n === 'faye_cara') { faye.g.rotation.y = 0.5; caraCam(faye, 1.85, 0.35, 30); }
+        else if (n === 'az2_cara') { az2.g.rotation.y = -0.5; caraCam(az2, 1.85, -0.35, 30); }
+        else if (n === 'ing_cara') { ing.g.rotation.y = 0.2; caraCam(ing, 1.85, 0.3, 30); }
+        else if (n === 'gancho') { cam.fov = vert ? 50 : 40; cam.position.set(CO.x + 1.4 - k * 0.4, 1.55, CO.z + 1.7 - k * 0.5); cam.lookAt(CO.x - 0.15, 1.3, CO.z - 0.4); }
+        else { cam.fov = vert ? 50 : 40; cam.position.set(CO.x + 1.2, 1.8, CO.z + 3.0 - k * 0.4); cam.lookAt(CO.x, 1.3, CO.z); }
+        break; }
+      case 'repo_cab': case 'electronica': { mostrar(cap2, repo); const el = sh.n === 'electronica';
+        pon(cap2, MD.x + 0.65, 1.0, MD.z + 0.2, Math.PI); sentar(cap2); pon(repo, MD.x - 0.45, 1.62, MD.z - 0.55, 0.4); parado(repo);
+        expre(cap2, t, 0, { miedo: 0.9, mirar: [0.7, 0.1] }); cap2.g.rotation.y = Math.PI + 0.7; expre(repo, t, 0, { miedo: 0, mirar: [-0.4, 0] }); repo.abrir(Math.abs(Math.sin(t * 6)) * 0.3);
+        opa(repo, 0.7 + Math.sin(t * 7) * 0.08); fria.intensity = 1.6; fria.position.set(MD.x + 0.6, 2.0, MD.z + 1.5);
+        if (el) { cap2.g.visible = false; asM[2].visible = false; repo.g.position.set(MD.x + 0.9, 1.62, MD.z + 1.2); repo.g.rotation.y = -Math.PI / 2; repo.brazos[0].rotation.x = -1.4; cam.fov = vert ? 56 : 44; cam.position.set(MD.x - 1.0, 1.6, MD.z + 2.2); cam.lookAt(MD.x + 1.0, 1.3, MD.z + 1.2); }
+        else { cam.fov = vert ? 52 : 40; cam.position.set(MD.x + 1.2, 1.7, MD.z + 1.7 - k * 0.2); cam.lookAt(MD.x - 0.3, 1.35, MD.z - 0.4); llave.intensity = 1.3; llave.position.set(MD.x - 0.2, 1.9, MD.z + 0.3); }
+        break; }
+      case 'libro': case 'borman': case 'serling': { mostrar();
+        cam.fov = vert ? 40 : 32; cam.position.set(ES.x + 0.5 - k * 0.2, 1.5 - k * 0.15, ES.z + 1.0); cam.lookAt(ES.x + 0.1, 0.8, ES.z + 0.05);
+        if (sh.n === 'borman' && k > 0.15) extra = notaHTML('EASTERN AIR LINES · PRESIDENCIA', 'Sobre los fantasmas del vuelo 401, el presidente Frank Borman respondió con una sola palabra: «basura».', 'F. Borman');
+        if (sh.n === 'serling' && k > 0.15) extra = notaHTML('LO QUE DICEN LOS ESCÉPTICOS', 'Nadie admitió haber visto la cara del horno.<br>Del avión no se rescató ninguna pieza útil.<br>Las fuentes del libro eran anónimas.', 'R. Serling');
+        break; }
+    }
+    const hora = sh.hora || '';
+    if (sh.v % 3 === 1) cam.fov *= 0.72; else if (sh.v % 3 === 2) { cam.fov *= 0.86; cam.position.y += 0.12; cam.position.x += 0.18; }
+    cam.updateProjectionMatrix();
+    const cab = sh.cab ? cabHTML(sh.cab[0], sh.cab[1]) : '';
+    texto(null, null, horaHTML(hora) + cab + extra + (sub ? subHTML(sub.txt, sub.key) : ''));
+    renderer.render(scene, cam);
+  };
+  function salaModo_x() { dorm.visible = false; sala.visible = false; }
+}
