@@ -45,7 +45,8 @@
       "buscar": [
        "Urumqi hospital",
        "Urumqi"
-      ]
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MERS-CoV_electron_micrograph3.jpg"
      }
     },
     {
@@ -54,14 +55,15 @@
       "tipo": "foto",
       "buscar": [
        "MERS coronavirus electron micrograph"
-      ]
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Middle_East_respiratory_syndrome-related_coronavirus.jpg"
      }
     },
     {
      "texto": "Es el MERS, el síndrome respiratorio de Oriente Medio. Un pariente del virus del covid.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 6,
       "dur": 6,
       "buscar_video": [
        "coronavirus animation",
@@ -69,13 +71,14 @@
       ],
       "buscar": [
        "MERS-CoV"
-      ]
+      ],
+      "url": "https://www.dvidshub.net/video/754865.m3u8"
      }
     },
     {
      "texto": "Pasó en Urumqi, una ciudad del oeste de China, a más de dos mil kilómetros de Pekín, en la región de Xinjiang, cerca de Asia Central.",
      "escena": {
-      "tipo": "video",
+      "tipo": "foto",
       "desde": 0,
       "dur": 6,
       "buscar_video": [
@@ -84,7 +87,8 @@
       ],
       "buscar": [
        "Urumqi skyline"
-      ]
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Urumqi.jpg"
      }
     },
     {
@@ -112,14 +116,15 @@
       "tipo": "foto",
       "buscar": [
        "hospital bed oxygen"
-      ]
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Intensivstation_(01)_2007-03-03.jpg"
      }
     },
     {
      "texto": "Los tres eran mayores de cincuenta y ya tenían otras enfermedades.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 8,
       "dur": 6,
       "buscar_video": [
        "hospital",
@@ -127,14 +132,15 @@
       ],
       "buscar": [
        "intensive care unit"
-      ]
+      ],
+      "url": "https://www.dvidshub.net/video/745922.m3u8"
      }
     },
     {
      "texto": "Los médicos hicieron pruebas. El diez de diciembre llegó el primer resultado: era MERS.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 12,
       "dur": 6,
       "buscar_video": [
        "laboratory PCR",
@@ -142,7 +148,8 @@
       ],
       "buscar": [
        "PCR laboratory"
-      ]
+      ],
+      "url": "https://www.dvidshub.net/video/761048.m3u8"
      }
     },
     {
@@ -179,7 +186,8 @@
       "tipo": "foto",
       "buscar": [
        "MERS-CoV particles"
-      ]
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MERS_Coronavirus_Particles_(14702511068).jpg"
      }
     },
     {
@@ -195,7 +203,7 @@
      "texto": "Normalmente, la gente se contagia por estar cerca de camellos, que llevan el virus.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 15,
       "dur": 6,
       "buscar_video": [
        "dromedary camels",
@@ -203,7 +211,8 @@
       ],
       "buscar": [
        "dromedary camel"
-      ]
+      ],
+      "url": "https://www.dvidshub.net/video/923914.m3u8"
      }
     },
     {
@@ -212,7 +221,8 @@
       "tipo": "foto",
       "buscar": [
        "Urumqi street"
-      ]
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/UrumqiSouthSta.jpg"
      }
     },
     {
@@ -222,14 +232,15 @@
       "buscar": [
        "camel milk",
        "camel market"
-      ]
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Camel_Chewing.JPG"
      }
     },
     {
      "texto": "Los científicos analizaron el virus de la mujer que murió. Y encontraron una pista.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 6,
       "dur": 6,
       "buscar_video": [
        "genome sequencing laboratory",
@@ -237,7 +248,8 @@
       ],
       "buscar": [
        "DNA sequencing"
-      ]
+      ],
+      "url": "https://www.dvidshub.net/video/778878.m3u8"
      }
     },
     {
@@ -247,7 +259,8 @@
       "buscar": [
        "Kazakhstan camels",
        "Bactrian camel Kazakhstan"
-      ]
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Animal_origins_of_human_coronaviruses.png"
      }
     },
     {
@@ -291,7 +304,7 @@
      "texto": "La OMS dice que no hay pruebas de contagio sostenido entre personas, y no recomienda cerrar viajes.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 20,
       "dur": 6,
       "buscar_video": [
        "airport terminal people",
@@ -299,7 +312,8 @@
       ],
       "buscar": [
        "airport terminal"
-      ]
+      ],
+      "url": "https://www.dvidshub.net/video/752156.m3u8"
      }
     },
     {
@@ -363,14 +377,15 @@
       "tipo": "foto",
       "buscar": [
        "International Space Station"
-      ]
+      ],
+      "url": "https://www.popsci.com/wp-content/uploads/2026/12/ISS-Dragon.jpeg?quality=85&w=2000"
      }
     },
     {
      "texto": "Todo empezó el lunes veintiuno de diciembre, a las ocho y media de la mañana.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 5,
       "dur": 6,
       "buscar_video": [
        "International Space Station orbit",
@@ -378,7 +393,8 @@
       ],
       "buscar": [
        "ISS from Space Shuttle"
-      ]
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Earth_Views_from_the_International_Space_Station.webm"
      }
     },
     {
@@ -388,7 +404,8 @@
       "buscar": [
        "ISS radiator panels",
        "ISS truss radiators"
-      ]
+      ],
+      "url": "https://www.popsci.com/wp-content/uploads/2026/12/ISS-Dragon.jpeg?quality=85&w=2000&x=1"
      }
     },
     {
@@ -404,7 +421,7 @@
      "texto": "¿Por qué es tan grave? Allá arriba, los equipos y los astronautas producen calor. Y en el espacio, ese calor no tiene a dónde irse.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 40,
       "dur": 6,
       "buscar_video": [
        "ISS interior astronauts",
@@ -412,7 +429,8 @@
       ],
       "buscar": [
        "ISS interior"
-      ]
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Suni_Williams_Space_Station_Tour_-_Cupola_and_Leonardo.webm"
      }
     },
     {
@@ -448,7 +466,7 @@
      "texto": "Y movieron cables por dentro, para que el circuito A cargara con más trabajo.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 150,
       "dur": 6,
       "buscar_video": [
        "astronaut working ISS",
@@ -456,7 +474,8 @@
       ],
       "buscar": [
        "astronaut ISS work"
-      ]
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Suni_Williams_Space_Station_Tour_-_Cupola_and_Leonardo.webm"
      }
     },
     {
@@ -466,7 +485,8 @@
       "buscar": [
        "ISS pump module spacewalk",
        "ISS ammonia pump module"
-      ]
+      ],
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/07/pic-122313b.jpg"
      }
     },
     {
@@ -482,7 +502,7 @@
      "texto": "Así que la NASA armó un plan de tres caminatas espaciales.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 8,
       "dur": 6,
       "buscar_video": [
        "spacewalk",
@@ -490,7 +510,8 @@
       ],
       "buscar": [
        "ISS spacewalk"
-      ]
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Station_Ammonia_Leak_Prompts_Spacewalk_Preps.webm"
      }
     },
     {
@@ -499,7 +520,8 @@
       "tipo": "foto",
       "buscar": [
        "Quest airlock ISS"
-      ]
+      ],
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/07/pic-122313c.jpg"
      }
     },
     {
@@ -516,7 +538,7 @@
      "texto": "Su trabajo: desconectar la bomba dañada y dejar lista la nueva.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 25,
       "dur": 6,
       "buscar_video": [
        "spacewalk astronaut tools",
@@ -524,7 +546,8 @@
       ],
       "buscar": [
        "spacewalk repair"
-      ]
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-48_EVA_-_International_Docking_Adapter_2_installation.webm"
      }
     },
     {
@@ -561,7 +584,8 @@
       "buscar": [
        "Mike Hopkins spacewalk December 24 2013",
        "Rick Mastracchio spacewalk"
-      ]
+      ],
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/03/11572307115_1194957269_o.jpg"
      }
     },
     {
@@ -570,7 +594,8 @@
       "tipo": "foto",
       "buscar": [
        "Mastracchio Hopkins spacewalk 2013"
-      ]
+      ],
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/07/pic-122313a.jpg"
      }
     },
     {
@@ -586,7 +611,7 @@
      "texto": "Así pasan esta Navidad, a unos cuatrocientos kilómetros de altura.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 70,
       "dur": 6,
       "buscar_video": [
        "Earth from ISS night",
@@ -594,7 +619,8 @@
       ],
       "buscar": [
        "Earth at night from ISS"
-      ]
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Earth_Views_from_the_International_Space_Station.webm"
      }
     },
     {
@@ -657,7 +683,7 @@
      "texto": "Setenta años después, millones de niños siguen a Santa en un mapa. Y todo empezó por un error.",
      "escena": {
       "tipo": "video",
-      "desde": 20,
+      "desde": 3,
       "dur": 6,
       "buscar_video": [
        "Santa Claus",
@@ -666,7 +692,7 @@
       "buscar": [
        "NORAD Tracks Santa"
       ],
-      "url": "https://www.youtube.com/watch?v=wbafudLrxJc"
+      "url": "https://www.dvidshub.net/video/991616.m3u8"
      }
     },
     {
@@ -686,14 +712,15 @@
       "buscar": [
        "Harry Shoup",
        "Continental Air Defense Command"
-      ]
+      ],
+      "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1512/2330334/2000w_q95.jpg"
      }
     },
     {
      "texto": "Su trabajo era vigilar el cielo con radares, día y noche, por si llegaba un ataque.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 6,
       "dur": 6,
       "buscar_video": [
        "radar antenna rotating",
@@ -701,7 +728,8 @@
       ],
       "buscar": [
        "radar 1950s"
-      ]
+      ],
+      "url": "https://www.dvidshub.net/video/882657.m3u8"
      }
     },
     {
@@ -756,7 +784,8 @@
       "tipo": "foto",
       "buscar": [
        "Harry Shoup NORAD"
-      ]
+      ],
+      "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1512/2330334/1000w_q95.jpg"
      }
     },
     {
@@ -793,7 +822,8 @@
       "buscar": [
        "1955 Sears Santa ad",
        "Sears Roebuck 1950s"
-      ]
+      ],
+      "url": "https://media.defense.gov/2010/Dec/17/2000298051/-1/-1/0/101217-F-1234A-010.JPG"
      }
     },
     {
@@ -809,7 +839,7 @@
      "texto": "Shoup podía haber colgado. Pero puso a varios soldados a contestar las llamadas como si fueran Santa.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 6,
       "dur": 6,
       "buscar_video": [
        "NORAD Tracks Santa volunteers phones",
@@ -817,7 +847,8 @@
       ],
       "buscar": [
        "NORAD Tracks Santa call center"
-      ]
+      ],
+      "url": "https://www.dvidshub.net/video/991414.m3u8"
      }
     },
     {
@@ -843,15 +874,15 @@
      "texto": "El coronel llamó a una estación de radio y dijo que había un objeto volador no identificado, que parecía un trineo.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 10,
       "dur": 6,
       "buscar_video": [
-       "vintage radio",
-       "old radio"
+       "vintage radio"
       ],
       "buscar": [
        "1950s radio"
-      ]
+      ],
+      "url": "https://www.dvidshub.net/video/651272.m3u8"
      }
     },
     {
@@ -879,7 +910,8 @@
       "tipo": "foto",
       "buscar": [
        "Harry Shoup"
-      ]
+      ],
+      "url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1512/2330334/680w_q95.jpg"
      }
     },
     {
@@ -895,7 +927,7 @@
      "texto": "Pero la tradición es real. El año pasado, más de mil voluntarios contestaron unas trescientas ochenta mil llamadas.",
      "escena": {
       "tipo": "video",
-      "desde": 0,
+      "desde": 12,
       "dur": 6,
       "buscar_video": [
        "NORAD Tracks Santa",
@@ -903,7 +935,8 @@
       ],
       "buscar": [
        "NORAD Tracks Santa volunteers"
-      ]
+      ],
+      "url": "https://www.dvidshub.net/video/947938.m3u8"
      }
     },
     {
