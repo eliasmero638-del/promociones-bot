@@ -1561,6 +1561,245 @@
     }
    ],
    "omitir": true
+  },
+  {
+   "eid": "clima1",
+   "tipo": "fb",
+   "encargo": "clima1",
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "articulo": "Pronóstico INAMHI viernes 25 de diciembre de 2026 (Navidad)",
+   "fuente": "https://www.elcomercio.com/actualidad/ecuador/namhi-preve-lluvias-fuertes-tormentas-varias-provincias-durante-navidad/",
+   "fuentes": [
+    "https://www.eldiario.ec/ecuador/lluvias-y-tormentas-marcaran-la-nochebuena-en-varias-zonas-de-ecuador-24122026",
+    "https://www.primicias.ec/sociedad/clima-nochebuena-navidad-ecuador-lluvias-elnino-inmahi-24y25diciembre-140140/",
+    "https://www.metroecuador.com.ec/noticias/2026/12/21/lluvias-y-aguaje-coincidiran-en-ecuador-durante-navidad-estas-son-las-zonas-bajo-advertencia/",
+    "https://www.elcomercio.com/actualidad/ecuador/quince-cuerpos-hidricos-desbordados-ecuador-segun-24-diciembre/",
+    "https://www.elcomercio.com/actualidad/ecuador/alerta-roja-el-nino-ecuador-lluvias-fuertes-hasta-navidad/"
+   ],
+   "titulo_youtube": "⚠️ MAÑANA VIERNES 25: Navidad con lluvias FUERTES en Manabí y toda la Costa",
+   "titulos_opciones": [
+    "⚠️ MAÑANA VIERNES 25: Navidad con lluvias FUERTES en Manabí y toda la Costa",
+    "¿Llueve en Navidad? Esto dice el INAMHI para mañana viernes 25",
+    "NAVIDAD en rojo: las 7 provincias de la Costa con lluvias fuertes esta madrugada",
+    "Mañana viernes 25: tormentas en Babahoyo y lluvia fuerte en 17 cantones de Guayas",
+    "Lluvia + aguaje: mañana 25 la marea en Guayaquil llega a 4,64 metros",
+    "15 ríos desbordados… y la Navidad llega con lluvias fuertes en la Costa",
+    "Advertencia 94 del INAMHI: lluvias fuertes hasta las 16:00 del viernes 25"
+   ],
+   "descripcion_youtube": "Pronóstico para el viernes 25 de diciembre de 2026 (Navidad) según el INAMHI: lluvias fuertes de 19:00 a 07:00 en Esmeraldas, Manabí, Santo Domingo, Los Ríos, Guayas, Santa Elena y El Oro; tormentas en Baba, Babahoyo y Zapotillo. Advertencia N.º 94 vigente hasta el viernes 25 a las 16:00. 15 cuerpos de agua desbordados según la SGR y aguaje del INOCAR.\n#Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "etiquetas": [
+    "clima Ecuador",
+    "INAMHI",
+    "El Niño",
+    "Manabí",
+    "lluvias",
+    "pronóstico",
+    "Navidad",
+    "Ecuador",
+    "Ridmer"
+   ],
+   "texto_facebook": "⚠️ PRONÓSTICO PARA MAÑANA, VIERNES 25 DE DICIEMBRE (NAVIDAD)\nSegún el INAMHI (pronóstico publicado este jueves 24, de 19:00 a 07:00):\n🔴 Lluvias fuertes en las 7 provincias de la Costa: Esmeraldas, Manabí, Santo Domingo, Los Ríos, Guayas, Santa Elena y El Oro.\n📍 Manabí: fuertes en 11 cantones (Chone, El Carmen, Pedernales, Jama, San Vicente, Sucre, Tosagua, Puerto López…); moderadas en Portoviejo, Manta, Jipijapa y Montecristi.\n📍 Guayas: fuertes en 17 cantones (Guayaquil, Durán, Samborondón, Daule, Milagro, Naranjal…).\n⛈️ Tormentas en Baba y Babahoyo (Los Ríos) y en Zapotillo (Loja).\n🏔️ Sierra: fuertes en La Troncal, La Maná, Cumandá y Puerto Quito. 🌿 Amazonía: lluvias leves. 🐢 Galápagos: moderadas.\n⚠️ Advertencia Meteorológica N.º 94 vigente hasta las 16:00 del viernes 25: riesgo de crecidas y desbordamientos.\n🌊 INOCAR: aguaje en Guayaquil, pleamar el viernes a las 07:54 (4,40 m) y a las 20:35 (4,64 m).\n📊 SGR (jueves 24, 11:00): 15 cuerpos de agua desbordados, 13 en Guayas y 2 en Los Ríos. Alerta roja nacional por El Niño.\n✅ No cruces ríos crecidos ni calles inundadas, ten lista tu mochila de emergencia y sigue solo alertas oficiales. Si las autoridades ordenan evacuar, hazlo. Emergencias: ECU 911.\nFuentes: INAMHI, Secretaría de Gestión de Riesgos e INOCAR (vía El Comercio, El Diario y Metro Ecuador).\n¿Cómo está el clima en tu ciudad? 👇\n#Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "texto_tiktok": "⚠️ Mañana viernes 25 (Navidad): lluvias fuertes en las 7 provincias de la Costa de Ecuador de 19:00 a 07:00, tormentas en Babahoyo y Zapotillo (INAMHI, advertencia 94 hasta las 16:00 del 25). ¿Cómo está el clima en tu ciudad? #Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "miniatura": {
+    "texto": "NAVIDAD CON LLUVIA"
+   },
+   "segmentos": [
+    {
+     "texto": "Mañana viernes veinticinco, Navidad, la madrugada llega con lluvias fuertes en toda la Costa de Ecuador.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "heavy rain night street",
+       "tropical rain storm"
+      ],
+      "buscar": [
+       "heavy rain night"
+      ]
+     }
+    },
+    {
+     "texto": "Según el pronóstico que el INAMHI publicó este jueves, las lluvias van desde las siete de la noche de hoy hasta las siete de la mañana del viernes.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "19:00 → 07:00",
+      "sub": "INAMHI · noche del 24 y madrugada del 25"
+     }
+    },
+    {
+     "texto": "En rojo, por lluvias fuertes, están las siete provincias de la Costa: Esmeraldas, Manabí, Santo Domingo, Los Ríos, Guayas, Santa Elena y El Oro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LLUVIAS FUERTES",
+      "sub": "7 provincias de la Costa · INAMHI"
+     }
+    },
+    {
+     "texto": "En Manabí, el INAMHI marca lluvias fuertes en once cantones, entre ellos Chone, El Carmen, Pedernales, Jama, San Vicente, Sucre, Tosagua y Puerto López.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=eGq3u1XbrfA",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "flooded street",
+       "flood water town"
+      ],
+      "buscar": [
+       "inundación Manabí Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "En Portoviejo, Manta, Jipijapa y Montecristi se esperan lluvias moderadas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MANABÍ",
+      "sub": "Moderadas: Portoviejo · Manta · Jipijapa · Montecristi"
+     }
+    },
+    {
+     "texto": "En Guayas, lluvia fuerte en diecisiete cantones, entre ellos Guayaquil, Durán, Samborondón, Daule, Milagro y Naranjal.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PNvtxNfYFpI",
+      "desde": 15,
+      "dur": 5,
+      "buscar_video": [
+       "heavy rain street flood",
+       "rain night city"
+      ],
+      "buscar": [
+       "lluvia Guayaquil"
+      ]
+     }
+    },
+    {
+     "texto": "Y en Guayaquil hay aguaje. Según el INOCAR, mañana la marea alta llega a cuatro metros con sesenta y cuatro, a las ocho y treinta y cinco de la noche.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "20:35 · 4,64 m",
+      "sub": "Pleamar en Guayaquil · viernes 25 · INOCAR"
+     }
+    },
+    {
+     "texto": "En Los Ríos, el INAMHI prevé tormentas en Baba y Babahoyo, y lluvia fuerte en ocho cantones.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=iusj1BtodwM",
+      "desde": 60,
+      "dur": 5,
+      "buscar_video": [
+       "river flood",
+       "flooded river"
+      ],
+      "buscar": [
+       "río desbordado Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "En El Oro, lluvia fuerte en Machala, Santa Rosa y El Guabo. Y en Esmeraldas, en Quinindé, Muisne, Eloy Alfaro y San Lorenzo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "lluvia Machala",
+       "rain tropical town street"
+      ]
+     }
+    },
+    {
+     "texto": "Santa Elena y Santo Domingo tendrían lluvia fuerte en todo su territorio. Y en Galápagos, lluvias moderadas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SANTA ELENA · STO. DOMINGO",
+      "sub": "Lluvia fuerte en todo el territorio · INAMHI"
+     }
+    },
+    {
+     "texto": "En la Sierra, lluvia fuerte en La Troncal, La Maná, Cumandá y Puerto Quito, y tormentas en Zapotillo, en Loja. En la Amazonía, lluvias leves.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SIERRA Y AMAZONÍA",
+      "sub": "Fuertes en el occidente · tormentas en Zapotillo"
+     }
+    },
+    {
+     "texto": "La advertencia meteorológica noventa y cuatro del INAMHI sigue vigente hasta las cuatro de la tarde del viernes, con riesgo de crecidas y desbordamientos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ADVERTENCIA N.º 94",
+      "sub": "INAMHI · vigente hasta el viernes 25, 16:00"
+     }
+    },
+    {
+     "texto": "Y los ríos ya están altos. Hoy, a las once de la mañana, la Secretaría de Gestión de Riesgos reportaba quince cuerpos de agua desbordados: trece en Guayas y dos en Los Ríos.",
+     "escena": {
+      "tipo": "contador",
+      "n": 15,
+      "texto": "CUERPOS DE AGUA DESBORDADOS",
+      "sub": "SGR · jueves 24, 11:00"
+     }
+    },
+    {
+     "texto": "Entre ellos el río Daule, en Colimes, Palestina y Santa Lucía, el río Milagro, y el Chilintomo, en Babahoyo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PHXzgOkkBug",
+      "desde": 30,
+      "dur": 4,
+      "buscar_video": [
+       "flooded town aerial",
+       "flood aerial"
+      ],
+      "buscar": [
+       "inundación Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "Y todo el país sigue en alerta roja por El Niño.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ALERTA ROJA NACIONAL",
+      "sub": "El Niño · Secretaría de Gestión de Riesgos"
+     }
+    },
+    {
+     "texto": "¿Qué hacer? No cruces ríos crecidos ni calles inundadas. Ten lista tu mochila de emergencia y sigue solo las alertas oficiales.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "flooded street",
+       "river flood water"
+      ],
+      "buscar": [
+       "emergency kit backpack"
+      ]
+     }
+    },
+    {
+     "texto": "Si las autoridades ordenan evacuar, hazlo. Y ante una emergencia, llama al ECU nueve uno uno.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EMERGENCIAS: 911",
+      "sub": "ECU 911 · Secretaría de Gestión de Riesgos"
+     }
+    },
+    {
+     "texto": "Síguenos para el pronóstico de cada día. ¿Cómo está el clima en tu ciudad? Cuéntanos en los comentarios.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rain clouds Ecuador coast",
+       "storm clouds sea"
+      ]
+     }
+    }
+   ]
   }
  ],
  "radar": [
