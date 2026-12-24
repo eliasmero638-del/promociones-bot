@@ -73,7 +73,7 @@
      }
     },
     {
-     "texto": "Pasó en Urumqi, una ciudad del oeste de China, en la región de Xinjiang, cerca de Asia Central.",
+     "texto": "Pasó en Urumqi, una ciudad del oeste de China, a más de dos mil kilómetros de Pekín, en la región de Xinjiang, cerca de Asia Central.",
      "escena": {
       "tipo": "video",
       "desde": 0,
@@ -103,6 +103,15 @@
       "tipo": "foto",
       "buscar": [
        "elderly patient hospital bed"
+      ]
+     }
+    },
+    {
+     "texto": "Los internaron el diecisiete, el diecinueve y el veintiuno de noviembre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hospital bed oxygen"
       ]
      }
     },
@@ -174,6 +183,15 @@
      }
     },
     {
+     "texto": "Puede empezar como un resfriado, y terminar en una neumonía grave, con falla de los pulmones o de los riñones.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "chest x-ray pneumonia"
+      ]
+     }
+    },
+    {
      "texto": "Normalmente, la gente se contagia por estar cerca de camellos, que llevan el virus.",
      "escena": {
       "tipo": "video",
@@ -233,7 +251,7 @@
      }
     },
     {
-     "texto": "¿Cómo llegó hasta ellos? Nadie lo sabe todavía.",
+     "texto": "¿Cómo llegó hasta ellos? Nadie lo sabe todavía. La OMS pidió los datos de las pruebas hechas a camellos.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -242,7 +260,7 @@
      }
     },
     {
-     "texto": "Mientras tanto, buscaron a todos los que estuvieron cerca de los enfermos: trescientas sesenta y siete personas.",
+     "texto": "Mientras tanto, buscaron a todos los que estuvieron cerca de los enfermos: trescientas sesenta y siete personas. Ciento veinticuatro eran contactos cercanos.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -652,7 +670,7 @@
      }
     },
     {
-     "texto": "Era diciembre, en Colorado Springs, Estados Unidos.",
+     "texto": "Era diciembre de mil novecientos cincuenta y cinco, en Colorado Springs, Estados Unidos.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -672,7 +690,7 @@
      }
     },
     {
-     "texto": "Su trabajo era vigilar el cielo con radares, por si llegaba un ataque.",
+     "texto": "Su trabajo era vigilar el cielo con radares, día y noche, por si llegaba un ataque.",
      "escena": {
       "tipo": "video",
       "desde": 0,
@@ -702,6 +720,15 @@
       "buscar": [
        "The Pentagon 1950s",
        "Pentagon"
+      ]
+     }
+    },
+    {
+     "texto": "Si ese teléfono sonaba, podía ser una emergencia de verdad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "air defense operations room 1950s"
       ]
      }
     },
@@ -794,7 +821,7 @@
      }
     },
     {
-     "texto": "En la sala, los militares seguían aviones sobre un gran mapa de vidrio de Estados Unidos y Canadá.",
+     "texto": "En la sala, los militares marcaban los aviones en un gran mapa de vidrio de Estados Unidos y Canadá.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -828,6 +855,15 @@
      }
     },
     {
+     "texto": "Desde entonces, las radios lo llamaban cada hora para preguntar dónde estaba Santa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "1950s radio studio"
+      ]
+     }
+    },
+    {
      "texto": "Así nació la tradición. En mil novecientos cincuenta y ocho, el comando se convirtió en NORAD, y siguió rastreando a Santa.",
      "escena": {
       "tipo": "foto",
@@ -838,7 +874,7 @@
      }
     },
     {
-     "texto": "A Harry Shoup lo llamaron desde entonces el Coronel Santa.",
+     "texto": "A Harry Shoup lo llamaron desde entonces el Coronel Santa. Murió en dos mil nueve.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -871,7 +907,7 @@
      }
     },
     {
-     "texto": "Y esta noche, otra vez, NORAD sigue a Santa en su web, en nueve idiomas.",
+     "texto": "Y esta noche, otra vez, NORAD sigue a Santa en su web, en nueve idiomas, y también por teléfono.",
      "escena": {
       "tipo": "foto",
       "buscar": [
