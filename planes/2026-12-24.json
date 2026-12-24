@@ -3,6 +3,186 @@
  "modo": "claude",
  "videos": [
   {
+   "eid": "urg1",
+   "tipo": "fb",
+   "encargo": "urg1",
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "articulo": "Atentado suicida en un funeral en Khyber, Pakistán (24-dic-2026)",
+   "fuente": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+   "fuentes": [
+    "https://iol.co.za/news/world/2026-12-24-pakistan-funeral-bombing-suicide-attacker-kills-27-and-wounds-dozens-in-khyber/",
+    "https://www.abc.net.au/news/2026-12-24/funeral-mourners-killed-in-suicide-bombing-in-pakistan/107536022",
+    "https://www.local10.com/news/world/2026/12/24/suicide-bomber-kills-27-people-wounds-about-20-at-a-funeral-in-northwestern-pakistan/"
+   ],
+   "musica": "triste",
+   "titulo_youtube": "ATENTADO en un FUNERAL en Pakistán: al menos 27 muertos",
+   "titulos_opciones": [
+    "ATENTADO en un FUNERAL en Pakistán: al menos 27 muertos",
+    "Se hizo explotar en pleno funeral: 27 muertos en Pakistán",
+    "Terminaban la oración fúnebre… y vino la explosión: 27 muertos en Pakistán",
+    "Pakistán: ataque suicida contra un funeral deja al menos 27 muertos y decenas de heridos",
+    "Última hora: atentado suicida en un funeral en el noroeste de Pakistán",
+    "27 muertos en un funeral: lo que se sabe del atentado en Khyber, Pakistán"
+   ],
+   "descripcion_youtube": "Este jueves 24 de diciembre de 2026, un atacante suicida se hizo explotar durante un funeral en el distrito de Khyber (Khyber Pakhtunkhwa, noroeste de Pakistán). El gobierno provincial habla de al menos 27 muertos y decenas de heridos. Nadie ha confirmado la autoría; los talibanes paquistaníes (TTP) lo negaron.\nFuentes: AFP, AP, Reuters, Al Jazeera, ABC, DW, El País, Clarín, Infobae.\n#Pakistán #UltimaHora #Noticias #ridmer",
+   "etiquetas": [
+    "Pakistán",
+    "atentado Pakistán",
+    "funeral",
+    "Khyber",
+    "Khyber Pakhtunkhwa",
+    "Peshawar",
+    "última hora",
+    "noticias",
+    "Ridmer"
+   ],
+   "texto_facebook": "🕯️ ÚLTIMA HORA: un atacante suicida se hizo explotar en pleno funeral en el noroeste de Pakistán. Al menos 27 muertos y decenas de heridos, según el gobierno provincial. Pasó este jueves en el distrito de Khyber.\nComparte para informar. 🙏\n#Pakistán #UltimaHora #Noticias",
+   "texto_tiktok": "Última hora: atentado suicida en un funeral en Pakistán, al menos 27 muertos. #pakistan #ultimahora #noticias #mundo",
+   "miniatura": {
+    "texto": "ATENTADO EN UN FUNERAL"
+   },
+   "segmentos": [
+    {
+     "texto": "Un atentado suicida en pleno funeral dejó al menos veintisiete muertos en Pakistán.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Peshawar street",
+       "Khyber Pass"
+      ],
+      "buscar": [
+       "Peshawar",
+       "Khyber Pakhtunkhwa"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Pasó este jueves, en el distrito de Khyber, en el noroeste del país, cerca de la frontera con Afganistán.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 33.95,
+      "lon": 71.35,
+      "lugar": "Distrito de Khyber, Pakistán",
+      "km": 25
+     },
+     "short": true
+    },
+    {
+     "texto": "Según el gobierno provincial, un atacante suicida se hizo explotar entre la gente que despedía a un difunto.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "24 DE DICIEMBRE DE 2026",
+      "sub": "Khyber · Khyber Pakhtunkhwa, Pakistán"
+     },
+     "short": true
+    },
+    {
+     "texto": "El funeral era por un miembro de un comité de paz local, asesinado a tiros la noche anterior junto a su guardia policial.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Khyber District Pakistan",
+       "Bara Khyber"
+      ]
+     }
+    },
+    {
+     "texto": "Un testigo lo contó así: Justo cuando terminamos la oración fúnebre, hubo una explosión repentina.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Justo cuando terminamos la oración fúnebre, hubo una explosión repentina.",
+      "autor": "Inam Khan Afradi, testigo (AFP)"
+     }
+    },
+    {
+     "texto": "Además de los muertos, hay decenas de heridos. Los más graves fueron trasladados a hospitales de Peshawar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lady Reading Hospital Peshawar",
+       "Peshawar hospital"
+      ]
+     },
+     "short": true,
+     "rotulo": "27 MUERTOS"
+    },
+    {
+     "texto": "Las autoridades declararon la emergencia en los centros de salud y llamaron a todo el personal médico.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "ambulance Pakistan",
+       "ambulance siren night"
+      ],
+      "buscar": [
+       "Rescue 1122 ambulance"
+      ]
+     }
+    },
+    {
+     "texto": "El presidente Asif Ali Zardari calificó el ataque como un acto de extrema cobardía e inhumanidad.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Asif Ali Zardari",
+      "sub": "Presidente de Pakistán",
+      "buscar": [
+       "Asif Ali Zardari"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta ahora, nadie ha confirmado quién está detrás. Los talibanes paquistaníes negaron estar involucrados.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Khyber Pakhtunkhwa mountains",
+       "Khyber Pass"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "La provincia de Khyber Pakhtunkhwa vive en estado de emergencia desde octubre, en medio del conflicto con el vecino Afganistán.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pakistan Afghanistan border Torkham",
+       "Torkham border"
+      ]
+     }
+    },
+    {
+     "texto": "Medios de todo el mundo lo describen como uno de los ataques más mortales en Pakistán en los últimos años.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Peshawar city",
+       "Pakistan city"
+      ],
+      "buscar": [
+       "Peshawar city"
+      ]
+     }
+    },
+    {
+     "texto": "Comparte esta noticia y sigue a Ridmer para más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "candle vigil",
+       "candles memorial"
+      ]
+     },
+     "short": true
+    }
+   ]
+  },
+  {
    "eid": "fb4",
    "tipo": "fb",
    "gancho": 1,
