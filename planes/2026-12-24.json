@@ -3,7 +3,7 @@
  "modo": "claude",
  "videos": [
   {
-   "eid": "fb1",
+   "eid": "fb4",
    "tipo": "fb",
    "gancho": 1,
    "titulo_video": " ",
@@ -337,7 +337,7 @@
    ]
   },
   {
-   "eid": "fb2",
+   "eid": "fb5",
    "tipo": "fb",
    "gancho": 1,
    "titulo_video": " ",
@@ -635,7 +635,7 @@
    ]
   },
   {
-   "eid": "fb3",
+   "eid": "fb6",
    "tipo": "fb",
    "gancho": 1,
    "titulo_video": " ",
@@ -962,7 +962,7 @@
   {
    "eid": "fb1f",
    "tipo": "foto",
-   "encargo": "fb1",
+   "encargo": "fb4",
    "hora_foto": "15:30",
    "titulo_youtube": "MERS en China: tres casos, una muerte y un misterio",
    "texto_foto": "Ninguno viajó. Ninguno tocó camellos. Y los tres se contagiaron de MERS.\n\nEn noviembre, tres personas de Urumqi, en el oeste de China, llegaron al hospital con fiebre y tos: una mujer de más de 80 años, otra de 79 y un hombre de unos 50. Las pruebas confirmaron MERS, el síndrome respiratorio de Oriente Medio, un pariente del virus del covid que desde 2012 ha matado a más de 960 personas, casi 4 de cada 10 confirmados. La mujer de 79 años murió el 2 de diciembre.\n\nEl misterio: ninguno salió de Urumqi en las dos semanas antes de enfermar, ninguno tuvo contacto con camellos y no se encontró relación entre ellos. El virus de la mujer era casi idéntico (99,87 %) a uno hallado en camellos de Kazajistán.\n\nLa buena noticia: de 367 contactos vigilados, ninguno se ha contagiado, y la OMS no recomienda cerrar viajes.\n\n¿Tú crees que descubrirán de dónde salió? 👇\n#MERS #China #HistoriasReales"
@@ -970,10 +970,28 @@
   {
    "eid": "fb2f",
    "tipo": "foto",
-   "encargo": "fb3",
+   "encargo": "fb6",
    "hora_foto": "19:00",
    "titulo_youtube": "La llamada equivocada que hizo que el ejército siguiera a Santa",
    "texto_foto": "Sonó el teléfono rojo del coronel… y era un niño buscando a Santa.\n\nDiciembre de 1955, Colorado Springs, en plena Guerra Fría. El coronel Harry Shoup vigilaba el cielo con radares. En su escritorio tenía un teléfono rojo: según su hija Terri, solo un general del Pentágono y su papá tenían ese número. Un día sonó, y una vocecita preguntó: «¿Eres Santa Claus?».\n\nUn anuncio de la tienda Sears en el periódico traía un número para hablar con Santa… mal impreso. Shoup pensó que era una broma, pero cuando el niño lloró, le siguió la corriente y puso a soldados a contestar como Santa. En Nochebuena, alguien dibujó un trineo con ocho renos en el mapa de vigilancia y el coronel avisó a una radio de un «objeto volador» que parecía un trineo.\n\nSetenta años después, NORAD sigue a Santa cada Nochebuena.\n\n¿Tú seguías a Santa de niño? 👇\n#NORAD #Navidad #HistoriasReales"
+  },
+  {
+   "eid": "fb1",
+   "tipo": "fb",
+   "omitir": true,
+   "nota": "rehecho como fb4/fb5/fb6 (material nuevo con fotos y videos directos)"
+  },
+  {
+   "eid": "fb2",
+   "tipo": "fb",
+   "omitir": true,
+   "nota": "rehecho como fb4/fb5/fb6 (material nuevo con fotos y videos directos)"
+  },
+  {
+   "eid": "fb3",
+   "tipo": "fb",
+   "omitir": true,
+   "nota": "rehecho como fb4/fb5/fb6 (material nuevo con fotos y videos directos)"
   }
  ],
  "radar": [
