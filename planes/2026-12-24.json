@@ -992,6 +992,292 @@
    "tipo": "fb",
    "omitir": true,
    "nota": "rehecho como fb4/fb5/fb6 (material nuevo con fotos y videos directos)"
+  },
+  {
+   "eid": "vid1",
+   "tipo": "fb",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "nota": "SOLO para bajar fragmentos de video para fb4-fb6; NO se publica (se marca omitir al recibir el material)",
+   "segmentos": [
+    {
+     "texto": "Fragmento uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/756493.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "laboratory"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/778079.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "laboratory"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/763577.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "laboratory"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/971073.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "laboratory"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/831259.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "hospital"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/764852.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "hospital"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/997537.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "hospital"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento ocho.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/896789.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "camels"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento nueve.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/896788.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "camels"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento diez.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/79251.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "camels"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento once.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/945358.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "Christmas"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento doce.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/909156.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "Christmas"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento trece.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/775099.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "Christmas"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento catorce.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/725663.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "Christmas"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento quince.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/909435.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "Christmas"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento dieciséis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/2193.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "radar"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento diecisiete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/811359.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "radar"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento dieciocho.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/940708.m3u8",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "radar"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento diecinueve.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/'Home'_-_4K_Views_from_Space.webm",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "Earth from space"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento veinte.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ultra_High_Definition_Video_from_the_International_Space_Station_(Reel_1).webm",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "International Space Station"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento veintiuno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/KSC-04-S-00213_(ksc_070604_issexp9eva).webm",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "spacewalk"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento veintidós.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-36_EVA-3_Chris_Cassidy_and_Luca_Parmitano_Part_2.webm",
+      "desde": 60,
+      "dur": 7,
+      "buscar_video": [
+       "spacewalk"
+      ]
+     }
+    },
+    {
+     "texto": "Fragmento veintitrés.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alexander_Gerst%E2%80%99s_Earth_timelapses_(2017_reissue).webm",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "aurora from space"
+      ]
+     }
+    }
+   ]
   }
  ],
  "radar": [
