@@ -1457,7 +1457,8 @@
       ]
      }
     }
-   ]
+   ],
+   "omitir": true
   },
   {
    "eid": "fot1",
@@ -1558,7 +1559,8 @@
       "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Colorado_Springs_skyline.jpg"
      }
     }
-   ]
+   ],
+   "omitir": true
   }
  ],
  "radar": [
