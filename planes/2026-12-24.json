@@ -1,0 +1,1004 @@
+{
+ "fecha": "2026-12-24",
+ "modo": "claude",
+ "videos": [
+  {
+   "eid": "fb1",
+   "tipo": "fb",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "musica": "misterio",
+   "titulos_opciones": [
+    "MERS en CHINA: murió una mujer y NADIE sabe cómo se contagió 😱",
+    "Virus MERS: el coronavirus que mata a 4 de cada 10 aparece en China",
+    "¿Qué es el MERS? Lo que se sabe de los 3 casos en China y si puede llegar a México",
+    "Nuevo coronavirus en China: 3 casos de MERS, 1 muerte… y un MISTERIO",
+    "No tocaron camellos, no viajaron… y se contagiaron de MERS",
+    "La OMS investiga 3 casos de MERS en China: esto es lo que no te dicen",
+    "Coronavirus MERS: 367 personas vigiladas en China ¿qué pasó?"
+   ],
+   "titulo_youtube": "MERS en CHINA: murió una mujer y NADIE sabe cómo se contagió 😱",
+   "descripcion_youtube": "China confirmó sus primeros casos de MERS en más de una década: tres personas en Urumqi y una mujer de 79 años murió. Ninguno viajó ni tocó camellos. Esto es lo que se sabe, sin alarmismo.\nLas escenas 3D son recreaciones. Fuentes: OMS, El Heraldo, La Estrella de Panamá, Newsweek, Al Jazeera.\n#MERS #coronavirus #China #ridmer",
+   "etiquetas": [
+    "MERS",
+    "coronavirus MERS",
+    "MERS China",
+    "virus China",
+    "OMS",
+    "Urumqi",
+    "camellos",
+    "noticias"
+   ],
+   "texto_facebook": "Ninguno viajó, ninguno tocó camellos… y los tres se contagiaron de MERS 😱 China confirmó sus primeros casos en más de 10 años y una mujer de 79 años murió. ¿Tú qué crees que pasó? 👇 #MERS #Coronavirus #China #HistoriasReales",
+   "texto_tiktok": "MERS en CHINA: murió una mujer y NADIE sabe cómo se contagió 😱 Tres casos en Urumqi, ninguno viajó ni tocó camellos. 367 personas vigiladas. #MERS #coronavirus #china #virus #noticias #fyp",
+   "miniatura": {
+    "texto": "MERS EN CHINA"
+   },
+   "segmentos": [
+    {
+     "texto": "Una mujer de setenta y nueve años murió en China por un virus que no aparecía en ese país desde hacía once años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Urumqi hospital",
+       "Urumqi"
+      ]
+     }
+    },
+    {
+     "texto": "Y lo más extraño es que nadie sabe cómo se contagió.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "MERS coronavirus electron micrograph"
+      ]
+     }
+    },
+    {
+     "texto": "Es el MERS, el síndrome respiratorio de Oriente Medio. Un pariente del virus del covid.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "coronavirus animation",
+       "virus 3D"
+      ],
+      "buscar": [
+       "MERS-CoV"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó en Urumqi, una ciudad del oeste de China, en la región de Xinjiang, cerca de Asia Central.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Urumqi",
+       "Xinjiang city"
+      ],
+      "buscar": [
+       "Urumqi skyline"
+      ]
+     }
+    },
+    {
+     "texto": "A mediados de noviembre, tres personas llegaron a los hospitales con fiebre y tos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hospital ward China",
+       "hospital corridor"
+      ]
+     }
+    },
+    {
+     "texto": "Una mujer de más de ochenta años, otra de setenta y nueve, y un hombre de unos cincuenta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "elderly patient hospital bed"
+      ]
+     }
+    },
+    {
+     "texto": "Los tres eran mayores de cincuenta y ya tenían otras enfermedades.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "hospital",
+       "intensive care unit"
+      ],
+      "buscar": [
+       "intensive care unit"
+      ]
+     }
+    },
+    {
+     "texto": "Los médicos hicieron pruebas. El diez de diciembre llegó el primer resultado: era MERS.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "laboratory PCR",
+       "laboratory pipette"
+      ],
+      "buscar": [
+       "PCR laboratory"
+      ]
+     }
+    },
+    {
+     "texto": "Pero la mujer de setenta y nueve años ya había muerto, el dos de diciembre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hospital night corridor"
+      ]
+     }
+    },
+    {
+     "texto": "El dieciocho de diciembre, China avisó a la Organización Mundial de la Salud. Y la noticia recorrió el mundo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "World Health Organization headquarters Geneva"
+      ]
+     }
+    },
+    {
+     "texto": "¿Por qué preocupa tanto? Desde que se descubrió en Arabia Saudita, en dos mil doce, ha matado a más de novecientas sesenta personas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Saudi Arabia Jeddah",
+       "MERS Saudi Arabia"
+      ]
+     }
+    },
+    {
+     "texto": "De cada diez personas confirmadas con este virus, casi cuatro han muerto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "MERS-CoV particles"
+      ]
+     }
+    },
+    {
+     "texto": "Normalmente, la gente se contagia por estar cerca de camellos, que llevan el virus.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "dromedary camels",
+       "camels walking"
+      ],
+      "buscar": [
+       "dromedary camel"
+      ]
+     }
+    },
+    {
+     "texto": "Pero aquí viene el misterio. Ninguno de los tres había salido de Urumqi en las dos semanas antes de enfermar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Urumqi street"
+      ]
+     }
+    },
+    {
+     "texto": "Ninguno tocó camellos. Ninguno comió productos de camello. Y ninguno estuvo con otro enfermo de MERS.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "camel milk",
+       "camel market"
+      ]
+     }
+    },
+    {
+     "texto": "Los científicos analizaron el virus de la mujer que murió. Y encontraron una pista.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "genome sequencing laboratory",
+       "laboratory scientist microscope"
+      ],
+      "buscar": [
+       "DNA sequencing"
+      ]
+     }
+    },
+    {
+     "texto": "Era casi idéntico, en un noventa y nueve coma ocho por ciento, al virus hallado en camellos de Kazajistán en diciembre del año pasado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Kazakhstan camels",
+       "Bactrian camel Kazakhstan"
+      ]
+     }
+    },
+    {
+     "texto": "¿Cómo llegó hasta ellos? Nadie lo sabe todavía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "camel herd steppe"
+      ]
+     }
+    },
+    {
+     "texto": "Mientras tanto, buscaron a todos los que estuvieron cerca de los enfermos: trescientas sesenta y siete personas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "contact tracing",
+       "medical staff protective suit"
+      ]
+     }
+    },
+    {
+     "texto": "Y aquí está la buena noticia: hasta ahora, ninguna se ha contagiado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "doctor mask hospital"
+      ]
+     }
+    },
+    {
+     "texto": "El hombre ya se recuperó. Y la mujer de más de ochenta años está mejorando.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hospital recovery patient"
+      ]
+     }
+    },
+    {
+     "texto": "La OMS dice que no hay pruebas de contagio sostenido entre personas, y no recomienda cerrar viajes.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "airport terminal people",
+       "airport crowd"
+      ],
+      "buscar": [
+       "airport terminal"
+      ]
+     }
+    },
+    {
+     "texto": "No es el covid: se contagia mucho menos. Pero el origen de estos tres casos sigue siendo un misterio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Urumqi night"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú crees que descubrirán de dónde salió? Déjalo en los comentarios, y síguenos en Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Urumqi winter"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2",
+   "tipo": "fb",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "hora_fb": "17:00",
+   "hora_short": "17:00",
+   "musica": "epico",
+   "titulos_opciones": [
+    "FALLA en la Estación Espacial: astronautas salen al espacio en NOCHEBUENA 😱",
+    "Se apagó el sistema que enfría la Estación Espacial… y tienen que salir a repararlo",
+    "Estación Espacial Internacional en problemas: la caminata espacial de Navidad",
+    "¿Están en peligro los astronautas? Lo que pasó en la Estación Espacial",
+    "Igual que en 2013: otra caminata espacial en NOCHEBUENA para salvar la ISS",
+    "La NASA planea 3 caminatas espaciales por una bomba que NO arranca",
+    "Navidad a 400 km de altura: la falla que obligó a salir al vacío"
+   ],
+   "titulo_youtube": "FALLA en la Estación Espacial: astronautas salen al espacio en NOCHEBUENA 😱",
+   "descripcion_youtube": "El 21 de diciembre se apagó uno de los dos circuitos que enfrían la Estación Espacial Internacional. La NASA planeó hasta tres caminatas espaciales, la primera en Nochebuena. Y no es la primera vez: en 2013 pasó casi lo mismo.\nLas escenas 3D son recreaciones. Fuentes: NASA, Nature World News, HWBusters, Space.com.\n#NASA #EstacionEspacial #ISS #ridmer",
+   "etiquetas": [
+    "Estación Espacial Internacional",
+    "NASA",
+    "caminata espacial",
+    "ISS",
+    "astronautas",
+    "Navidad",
+    "espacio"
+   ],
+   "texto_facebook": "En plena Nochebuena, dos astronautas tienen que salir al vacío del espacio 😱 Se apagó uno de los sistemas que enfrían la Estación Espacial y su bomba no arranca. ¿Tú saldrías al espacio en Navidad? 👇 #NASA #EstacionEspacial #Espacio #HistoriasReales",
+   "texto_tiktok": "FALLA en la Estación Espacial: astronautas salen al espacio en NOCHEBUENA 😱 La bomba del sistema que enfría la ISS no arranca. Y en 2013 pasó casi igual. #nasa #estacionespacial #iss #espacio #navidad #fyp",
+   "miniatura": {
+    "texto": "FALLA EN LA ISS"
+   },
+   "segmentos": [
+    {
+     "texto": "Este jueves, en plena Nochebuena, dos astronautas tienen que salir al vacío del espacio para salvar la Estación Espacial Internacional.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "International Space Station"
+      ]
+     }
+    },
+    {
+     "texto": "Todo empezó el lunes veintiuno de diciembre, a las ocho y media de la mañana.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "International Space Station orbit",
+       "ISS flyover Earth"
+      ],
+      "buscar": [
+       "ISS from Space Shuttle"
+      ]
+     }
+    },
+    {
+     "texto": "Sin aviso, uno de los dos sistemas que enfrían la estación se apagó. Se llama el circuito B.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ISS radiator panels",
+       "ISS truss radiators"
+      ]
+     }
+    },
+    {
+     "texto": "Los controladores intentaron reiniciar su bomba. No arrancó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mission Control Houston ISS flight control room"
+      ]
+     }
+    },
+    {
+     "texto": "¿Por qué es tan grave? Allá arriba, los equipos y los astronautas producen calor. Y en el espacio, ese calor no tiene a dónde irse.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "ISS interior astronauts",
+       "inside International Space Station"
+      ],
+      "buscar": [
+       "ISS interior"
+      ]
+     }
+    },
+    {
+     "texto": "Por dentro, el agua recoge el calor. Afuera, el amoníaco lo lleva por tuberías hasta unos enormes paneles blancos que lo sueltan al espacio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ISS radiator",
+       "ISS external active thermal control system"
+      ]
+     }
+    },
+    {
+     "texto": "Por suerte, el circuito A siguió funcionando. La NASA dice que la tripulación está a salvo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Expedition crew ISS portrait"
+      ]
+     }
+    },
+    {
+     "texto": "Pero tuvieron que actuar rápido. Apagaron todo lo que no era esencial en tres módulos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Columbus module ISS",
+       "Kibo module ISS"
+      ]
+     }
+    },
+    {
+     "texto": "Y movieron cables por dentro, para que el circuito A cargara con más trabajo.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "astronaut working ISS",
+       "astronaut floating ISS"
+      ],
+      "buscar": [
+       "astronaut ISS work"
+      ]
+     }
+    },
+    {
+     "texto": "La pieza que falló es una bomba que está afuera, en la gran viga de la estación. Pesa unos trescientos cincuenta kilos y no se puede arreglar allá arriba.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ISS pump module spacewalk",
+       "ISS ammonia pump module"
+      ]
+     }
+    },
+    {
+     "texto": "Por suerte, hay una de repuesto en la estación.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ISS truss"
+      ]
+     }
+    },
+    {
+     "texto": "Así que la NASA armó un plan de tres caminatas espaciales.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "spacewalk",
+       "extravehicular activity ISS"
+      ],
+      "buscar": [
+       "ISS spacewalk"
+      ]
+     }
+    },
+    {
+     "texto": "La primera, este veinticuatro de diciembre, desde las siete de la mañana.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Quest airlock ISS"
+      ]
+     }
+    },
+    {
+     "texto": "Salen el astronauta de la NASA Anil Menon, en su sexta caminata, y el canadiense Joshua Kutryk.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Anil Menon astronaut",
+       "Joshua Kutryk"
+      ]
+     }
+    },
+    {
+     "texto": "Su trabajo: desconectar la bomba dañada y dejar lista la nueva.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "spacewalk astronaut tools",
+       "spacewalk repair"
+      ],
+      "buscar": [
+       "spacewalk repair"
+      ]
+     }
+    },
+    {
+     "texto": "El sábado veintiséis, en la segunda salida, dos astronautas quitarán la bomba vieja e instalarán la de repuesto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "spacewalk Canadarm2"
+      ]
+     }
+    },
+    {
+     "texto": "Y si hace falta, el martes veintinueve habrá una tercera, para terminar el trabajo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ISS spacewalk Earth background"
+      ]
+     }
+    },
+    {
+     "texto": "Lo más increíble es que esto ya pasó antes. En dos mil trece, falló una bomba del otro circuito.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Expedition 38 spacewalk"
+      ]
+     }
+    },
+    {
+     "texto": "Los astronautas Rick Mastracchio y Mike Hopkins salieron a quitarla el veintiuno de diciembre. Y el veinticuatro, en Nochebuena, instalaron la nueva. Esa misma noche ya funcionaba.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mike Hopkins spacewalk December 24 2013",
+       "Rick Mastracchio spacewalk"
+      ]
+     }
+    },
+    {
+     "texto": "Y la falla de este año cayó exactamente trece años después, el mismo día de aquella primera caminata.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mastracchio Hopkins spacewalk 2013"
+      ]
+     }
+    },
+    {
+     "texto": "Afuera tienen que cuidarse del amoníaco, que es tóxico.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "spacesuit EMU ISS"
+      ]
+     }
+    },
+    {
+     "texto": "Así pasan esta Navidad, a unos cuatrocientos kilómetros de altura.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Earth from ISS night",
+       "Earth from space timelapse"
+      ],
+      "buscar": [
+       "Earth at night from ISS"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú saldrías al espacio en Nochebuena para salvar la estación? Déjalo en los comentarios, y síguenos en Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ISS Christmas"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb3",
+   "tipo": "fb",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "hora_fb": "20:00",
+   "hora_short": "20:00",
+   "musica": "suspenso",
+   "titulos_opciones": [
+    "Un niño llamó a la línea SECRETA del ejército… y preguntó por SANTA 🎅",
+    "¿Eres Santa Claus? La llamada equivocada que creó el rastreador de NORAD",
+    "NORAD rastrea a Santa: la historia REAL empezó con un error en un anuncio",
+    "Sonó el teléfono ROJO del coronel… y era un niño buscando a Santa",
+    "70 años siguiendo a Santa en el radar: cómo empezó todo",
+    "Un error de imprenta, un teléfono rojo y un coronel: el origen del rastreador de Santa",
+    "Por qué el ejército de EE. UU. sigue a Santa Claus cada Nochebuena"
+   ],
+   "titulo_youtube": "Un niño llamó a la línea SECRETA del ejército… y preguntó por SANTA 🎅",
+   "descripcion_youtube": "Diciembre de 1955, Colorado Springs. El teléfono rojo del coronel Harry Shoup sonó, y una vocecita preguntó: ¿Eres Santa Claus? Así nació la tradición de NORAD que hoy cumple 70 años.\nLas escenas 3D son recreaciones. Fuentes: NPR, ABC7, Military Times, The Atlantic.\n#NORAD #Santa #Navidad #ridmer",
+   "etiquetas": [
+    "NORAD",
+    "rastreador de Santa",
+    "NORAD Tracks Santa",
+    "Santa Claus",
+    "Navidad",
+    "historia",
+    "Harry Shoup"
+   ],
+   "texto_facebook": "Sonó el teléfono rojo del coronel… y una vocecita preguntó: ¿Eres Santa Claus? 🎅 Así empezó por un error la tradición que hoy siguen millones de niños. ¿Tú seguías a Santa de niño? 👇 #NORAD #Navidad #Santa #HistoriasReales",
+   "texto_tiktok": "Un niño llamó a la línea SECRETA del ejército… y preguntó por SANTA 🎅 Un error en un anuncio de 1955 creó el rastreador de NORAD. 70 años después sigue. #norad #santaclaus #navidad #nochebuena #historiasreales #fyp",
+   "miniatura": {
+    "texto": "¿ERES SANTA?"
+   },
+   "segmentos": [
+    {
+     "texto": "En mil novecientos cincuenta y cinco sonó el teléfono rojo de un coronel. Y una vocecita preguntó: ¿Eres Santa Claus?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "red telephone 1950s",
+       "Harry Shoup"
+      ]
+     }
+    },
+    {
+     "texto": "Setenta años después, millones de niños siguen a Santa en un mapa. Y todo empezó por un error.",
+     "escena": {
+      "tipo": "video",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Santa Claus",
+       "Christmas lights"
+      ],
+      "buscar": [
+       "NORAD Tracks Santa"
+      ],
+      "url": "https://www.youtube.com/watch?v=wbafudLrxJc"
+     }
+    },
+    {
+     "texto": "Era diciembre, en Colorado Springs, Estados Unidos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Colorado Springs 1950s",
+       "Colorado Springs"
+      ]
+     }
+    },
+    {
+     "texto": "Plena Guerra Fría. El coronel Harry Shoup dirigía el centro de defensa aérea del país.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Harry Shoup",
+       "Continental Air Defense Command"
+      ]
+     }
+    },
+    {
+     "texto": "Su trabajo era vigilar el cielo con radares, por si llegaba un ataque.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "radar antenna rotating",
+       "radar screen"
+      ],
+      "buscar": [
+       "radar 1950s"
+      ]
+     }
+    },
+    {
+     "texto": "En su escritorio tenía dos teléfonos. Uno era rojo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "red telephone"
+      ]
+     }
+    },
+    {
+     "texto": "Según su hija Terri, solo un general de cuatro estrellas en el Pentágono y su papá tenían ese número.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "The Pentagon 1950s",
+       "Pentagon"
+      ]
+     }
+    },
+    {
+     "texto": "Y un día de diciembre, sonó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "vintage telephone ringing"
+      ]
+     }
+    },
+    {
+     "texto": "Shoup contestó. Y del otro lado, una vocecita le preguntó: ¿Eres Santa Claus?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "child telephone 1950s"
+      ]
+     }
+    },
+    {
+     "texto": "El coronel se molestó. Pensó que era una broma.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Harry Shoup NORAD"
+      ]
+     }
+    },
+    {
+     "texto": "Pero entonces, el niño se puso a llorar. Y Shoup entendió que no era ningún juego.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "boy telephone vintage"
+      ]
+     }
+    },
+    {
+     "texto": "Así que le siguió la corriente. Le preguntó si se había portado bien.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Santa Claus 1950s"
+      ]
+     }
+    },
+    {
+     "texto": "Después habló con la mamá. Y ella le explicó todo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "1950s mother child"
+      ]
+     }
+    },
+    {
+     "texto": "Una tienda Sears había publicado un anuncio en el periódico de Colorado Springs, con un número para hablar con Santa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "1955 Sears Santa ad",
+       "Sears Roebuck 1950s"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el número estaba mal impreso. Y llevaba directo a la línea secreta del coronel.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sears Santa Claus advertisement 1955"
+      ]
+     }
+    },
+    {
+     "texto": "Shoup podía haber colgado. Pero puso a varios soldados a contestar las llamadas como si fueran Santa.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "NORAD Tracks Santa volunteers phones",
+       "call center phones"
+      ],
+      "buscar": [
+       "NORAD Tracks Santa call center"
+      ]
+     }
+    },
+    {
+     "texto": "En la sala, los militares seguían aviones sobre un gran mapa de vidrio de Estados Unidos y Canadá.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "CONAD combat operations center",
+       "NORAD operations center"
+      ]
+     }
+    },
+    {
+     "texto": "Y en Nochebuena, alguien dibujó en ese mapa un trineo con ocho renos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Santa sleigh reindeer illustration"
+      ]
+     }
+    },
+    {
+     "texto": "El coronel llamó a una estación de radio y dijo que había un objeto volador no identificado, que parecía un trineo.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "vintage radio",
+       "old radio"
+      ],
+      "buscar": [
+       "1950s radio"
+      ]
+     }
+    },
+    {
+     "texto": "Así nació la tradición. En mil novecientos cincuenta y ocho, el comando se convirtió en NORAD, y siguió rastreando a Santa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "NORAD Cheyenne Mountain",
+       "NORAD headquarters"
+      ]
+     }
+    },
+    {
+     "texto": "A Harry Shoup lo llamaron desde entonces el Coronel Santa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Harry Shoup"
+      ]
+     }
+    },
+    {
+     "texto": "Hay quien duda de un detalle: en dos mil quince, la revista The Atlantic dijo que la llamada pudo entrar por una línea pública, no por la secreta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rotary phone"
+      ]
+     }
+    },
+    {
+     "texto": "Pero la tradición es real. El año pasado, más de mil voluntarios contestaron unas trescientas ochenta mil llamadas.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "NORAD Tracks Santa",
+       "Christmas volunteers phones"
+      ],
+      "buscar": [
+       "NORAD Tracks Santa volunteers"
+      ]
+     }
+    },
+    {
+     "texto": "Y esta noche, otra vez, NORAD sigue a Santa en su web, en nueve idiomas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "NORAD Tracks Santa website"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú seguías a Santa de niño? Cuéntanos en los comentarios, y síguenos en Ridmer. ¡Feliz Navidad!",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Christmas tree lights night"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "encargo": "fb1",
+   "hora_foto": "15:30",
+   "titulo_youtube": "MERS en China: tres casos, una muerte y un misterio",
+   "texto_foto": "Ninguno viajó. Ninguno tocó camellos. Y los tres se contagiaron de MERS.\n\nEn noviembre, tres personas de Urumqi, en el oeste de China, llegaron al hospital con fiebre y tos: una mujer de más de 80 años, otra de 79 y un hombre de unos 50. Las pruebas confirmaron MERS, el síndrome respiratorio de Oriente Medio, un pariente del virus del covid que desde 2012 ha matado a más de 960 personas, casi 4 de cada 10 confirmados. La mujer de 79 años murió el 2 de diciembre.\n\nEl misterio: ninguno salió de Urumqi en las dos semanas antes de enfermar, ninguno tuvo contacto con camellos y no se encontró relación entre ellos. El virus de la mujer era casi idéntico (99,87 %) a uno hallado en camellos de Kazajistán.\n\nLa buena noticia: de 367 contactos vigilados, ninguno se ha contagiado, y la OMS no recomienda cerrar viajes.\n\n¿Tú crees que descubrirán de dónde salió? 👇\n#MERS #China #HistoriasReales"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "encargo": "fb3",
+   "hora_foto": "19:00",
+   "titulo_youtube": "La llamada equivocada que hizo que el ejército siguiera a Santa",
+   "texto_foto": "Sonó el teléfono rojo del coronel… y era un niño buscando a Santa.\n\nDiciembre de 1955, Colorado Springs, en plena Guerra Fría. El coronel Harry Shoup vigilaba el cielo con radares. En su escritorio tenía un teléfono rojo: según su hija Terri, solo un general del Pentágono y su papá tenían ese número. Un día sonó, y una vocecita preguntó: «¿Eres Santa Claus?».\n\nUn anuncio de la tienda Sears en el periódico traía un número para hablar con Santa… mal impreso. Shoup pensó que era una broma, pero cuando el niño lloró, le siguió la corriente y puso a soldados a contestar como Santa. En Nochebuena, alguien dibujó un trineo con ocho renos en el mapa de vigilancia y el coronel avisó a una radio de un «objeto volador» que parecía un trineo.\n\nSetenta años después, NORAD sigue a Santa cada Nochebuena.\n\n¿Tú seguías a Santa de niño? 👇\n#NORAD #Navidad #HistoriasReales"
+  }
+ ],
+ "radar": [
+  {
+   "tema": "MERS en China (3 casos en Urumqi, 1 muerte, origen desconocido)",
+   "por_que": "OMS lo anunció el 20-21 dic; primeros casos en China desde 2015; búsquedas '¿llegará a México?'",
+   "paises": "China, México, Colombia, Perú, Panamá, Ecuador, EE. UU., España, India, Kenia",
+   "claves": [
+    "MERS",
+    "coronavirus MERS",
+    "virus China",
+    "MERS México"
+   ]
+  },
+  {
+   "tema": "Falla en el sistema de enfriamiento de la ISS y caminatas espaciales en Nochebuena",
+   "por_que": "Circuito B apagado el 21-dic; NASA anunció caminatas 24, 26 y 29-dic; eco de la de Navidad de 2013",
+   "paises": "EE. UU., India, Reino Unido, Canadá, Europa, Latam",
+   "claves": [
+    "Estación Espacial falla",
+    "caminata espacial",
+    "NASA ISS",
+    "astronautas Navidad"
+   ]
+  },
+  {
+   "tema": "NORAD rastrea a Santa: 70 años y el origen por un anuncio mal impreso",
+   "por_que": "Nochebuena: tradición número 70, cubierto por cadenas de todo EE. UU. y Canadá",
+   "paises": "EE. UU., Canadá, México, mundial",
+   "claves": [
+    "NORAD Santa tracker",
+    "rastreador de Santa",
+    "dónde está Santa"
+   ]
+  },
+  {
+   "tema": "Superluna de Nochebuena (la luna llena más cercana desde 2018)",
+   "por_que": "tendencia mundial 23-24 dic",
+   "paises": "mundial",
+   "claves": [
+    "superluna diciembre 2026",
+    "luna llena Navidad"
+   ],
+   "nota": "ya hecho el 23-dic"
+  },
+  {
+   "tema": "Satélite Terra de la NASA manda su última foto tras 27 años",
+   "por_que": "noticia de ciencia del 22-23 dic",
+   "paises": "EE. UU., Europa",
+   "claves": [
+    "satélite Terra última imagen"
+   ]
+  },
+  {
+   "tema": "El rover Curiosity bate récord de nave más longeva en otro mundo",
+   "por_que": "ciencia, 22-dic",
+   "paises": "EE. UU.",
+   "claves": [
+    "Curiosity récord"
+   ]
+  },
+  {
+   "tema": "Lima de 750 años hallada en una cueva del desierto de Judea",
+   "por_que": "curiosidad arqueológica viral",
+   "paises": "Israel, EE. UU., Europa",
+   "claves": [
+    "fruta de 750 años"
+   ]
+  },
+  {
+   "tema": "Colombia libera 19 caimanes del Orinoco",
+   "por_que": "animales/conservación, Latam",
+   "paises": "Colombia, Venezuela",
+   "claves": [
+    "caimán del Orinoco"
+   ]
+  },
+  {
+   "tema": "El Niño: inundaciones y rescate de animales en Manabí",
+   "por_que": "Ecuador, sigue en noticias",
+   "paises": "Ecuador, Perú",
+   "claves": [
+    "El Niño Manabí"
+   ],
+   "nota": "ya hecho 17 y 21-dic"
+  },
+  {
+   "tema": "Reptil argentino de 236 millones de años con rasgos de dinosaurio",
+   "por_que": "paleontología, 22-dic",
+   "paises": "Argentina, mundial",
+   "claves": [
+    "reptil Argentina dinosaurio"
+   ]
+  }
+ ],
+ "nota_editor": "Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (20-dic) pide nada de repeticiones/avances en FB."
+}
