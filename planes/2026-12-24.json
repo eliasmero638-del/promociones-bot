@@ -1278,6 +1278,107 @@
      }
     }
    ]
+  },
+  {
+   "eid": "fot1",
+   "tipo": "fb",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "nota": "SOLO para bajar fotos para fb4-fb6; NO se publica",
+   "segmentos": [
+    {
+     "texto": "Foto uno.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://news.va.gov/wp-content/uploads/sites/3/2021/12/AVS_FB_Harry_Shoup.jpeg"
+     }
+    },
+    {
+     "texto": "Foto dos.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://www.militarytimes.com/wp-content/uploads/2026/08/The_Santa_Colonel_US_Air_Force_Colonel_Harry_Shoup.jpg.jpg"
+     }
+    },
+    {
+     "texto": "Foto tres.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://one.sightlinemg.com/wp-content/uploads/2026/08/8815429.jpg.jpg?w=1024"
+     }
+    },
+    {
+     "texto": "Foto cuatro.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/07/jsc2026e000758orig.jpg"
+     }
+    },
+    {
+     "texto": "Foto cinco.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://images-assets.nasa.gov/image/jsc2025e074501/jsc2025e074501~large.jpg"
+     }
+    },
+    {
+     "texto": "Foto seis.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://images-assets.nasa.gov/image/iss075e0253283/iss075e0253283~large.jpg"
+     }
+    },
+    {
+     "texto": "Foto siete.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://www.nasa.gov/wp-content/uploads/2026/11/iss075e0253663orig.jpg"
+     }
+    },
+    {
+     "texto": "Foto ocho.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/07/pic-122313b.jpg"
+     }
+    },
+    {
+     "texto": "Foto nueve.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://www.nasa.gov/wp-content/uploads/2023/07/pic-122313c.jpg"
+     }
+    },
+    {
+     "texto": "Foto diez.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Pentagon_January_2008.jpg"
+     }
+    },
+    {
+     "texto": "Foto once.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides.jpg"
+     }
+    },
+    {
+     "texto": "Foto doce.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS_Flight_Control_Room_2006.jpg"
+     }
+    },
+    {
+     "texto": "Foto trece.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Colorado_Springs_skyline.jpg"
+     }
+    }
+   ]
   }
  ],
  "radar": [
