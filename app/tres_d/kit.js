@@ -3739,3 +3739,55 @@ export function misilRiel(sc, x = 0, z = 0, { largo = 10 } = {}) {
   for (const xx of [-0.7, 0.7]) M.caja(sc, 0.08, 0.08, 120, x + xx, 0.06, z - 40, M.mat(0x6a6a6a, { metalness: 0.7 }), false);
   return g;
 }
+
+// ======================= 24-dic: Estación Espacial Internacional (viga, paneles solares, radiadores, módulos, bomba), astronauta con traje =======================
+/** Estación espacial tipo ISS (genérica, sin logos). Viga a lo largo de X (~44 m), módulos presurizados a lo largo de Z debajo del centro.
+ *  e.bomba = caja del módulo de bomba (lado izquierdo de la viga), e.alarma(t, on) = luz roja que parpadea, e.radiadores = paneles blancos. */
+export function estacionEspacial(sc, { escala = 1 } = {}) {
+  const g = new THREE.Group(); g.scale.setScalar(escala); sc.add(g);
+  const gris = M.mat(0xb8bcc2, { roughness: 0.5, metalness: 0.6 }), blanco = M.mat(0xeeeeea, { roughness: 0.6, metalness: 0.1 }), oscuro = M.mat(0x3a3c40, { roughness: 0.6, metalness: 0.5 });
+  const box = (w, h, d, x, y, z, m) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); b.castShadow = b.receiveShadow = true; g.add(b); return b; };
+  // viga en celosía (cuatro largueros + travesaños)
+  for (const [y, z] of [[0.6, 0.6], [0.6, -0.6], [-0.6, 0.6], [-0.6, -0.6]]) box(44, 0.12, 0.12, 0, y, z, gris);
+  for (let x = -22; x <= 22; x += 1.2) { box(0.08, 1.3, 0.08, x, 0, 0.6, gris); box(0.08, 1.3, 0.08, x, 0, -0.6, gris); box(0.08, 0.08, 1.3, x, 0.6, 0, gris); box(0.08, 0.08, 1.3, x, -0.6, 0, gris); }
+  box(10, 1.2, 1.2, 0, 0, 0, oscuro);
+  // paneles solares (pares en cada extremo, color oro/azul con rejilla)
+  const cv = document.createElement('canvas'); cv.width = 256; cv.height = 1024; const c = cv.getContext('2d');
+  c.fillStyle = '#5a4a20'; c.fillRect(0, 0, 256, 1024); for (let y = 0; y < 1024; y += 16) for (let x = 0; x < 256; x += 16) { c.fillStyle = (x / 16 + y / 16) % 2 ? '#7a6228' : '#6a5422'; c.fillRect(x + 1, y + 1, 14, 14); }
+  c.fillStyle = '#c0c0c0'; c.fillRect(124, 0, 8, 1024);
+  const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace;
+  const pm = new THREE.MeshStandardMaterial({ map: tx, roughness: 0.35, metalness: 0.7, side: THREE.DoubleSide });
+  for (const x of [-20, -15.5, 15.5, 20]) for (const s of [1, -1]) { const p = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 15), pm); p.rotation.x = Math.PI / 2; p.position.set(x, 0, s * 8.2); p.castShadow = true; g.add(p); box(0.15, 0.15, 16, x, 0, s * 8.2, gris); }
+  // radiadores blancos (bajan de la viga)
+  const radiadores = [];
+  for (const x of [-7, -5.2, 5.2, 7]) { const r = box(1.6, 7, 0.06, x, -4.3, 0, blanco); radiadores.push(r); box(0.1, 7.2, 0.1, x, -4.3, 0.05, gris); }
+  // módulos presurizados a lo largo de Z (cilindros blancos)
+  const cil = (r, l, x, y, z, rot = 'z') => { const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, l, 28), blanco); m.position.set(x, y, z); if (rot === 'z') m.rotation.x = Math.PI / 2; else m.rotation.z = Math.PI / 2; m.castShadow = m.receiveShadow = true; g.add(m); return m; };
+  cil(2.1, 8.5, 0, -2.4, 0); cil(2.1, 7, 0, -2.4, 8); cil(2.0, 6, 0, -2.4, -7.5); cil(2.1, 6, -5.2, -2.4, 8, 'x'); cil(2.1, 6, 5.2, -2.4, 8, 'x'); cil(1.6, 5, 0, -2.4, -13);
+  for (const z of [-16, -18.5]) { const p = new THREE.Mesh(new THREE.PlaneGeometry(10, 2.2), pm); p.position.set(0, -2.4, z); p.rotation.x = -Math.PI / 2; g.add(p); }
+  // bomba (lado izquierdo, encima de la viga) con luz de alarma
+  const bomba = box(1.4, 0.8, 1.0, -4.0, 1.1, 0.0, M.mat(0xd8d8d0, { roughness: 0.5, metalness: 0.3 }));
+  box(1.5, 0.08, 1.1, -4.0, 0.7, 0, gris);
+  const luz = new THREE.Mesh(new THREE.SphereGeometry(0.09, 12, 10), emis(0xff2020, 3)); luz.position.set(-3.4, 1.55, 0.4); g.add(luz);
+  const halo = brilloSprite('#ff2a2a', 1.6, 0); halo.position.copy(luz.position); g.add(halo);
+  const repuesto = box(1.4, 0.8, 1.0, 4.0, 1.1, 0.0, M.mat(0xd8d8d0, { roughness: 0.5, metalness: 0.3 }));
+  return { g, bomba, repuesto, radiadores, alarma(t, on = true) { const v = on && Math.floor(t * 2.5) % 2 === 0; luz.visible = on; halo.material.opacity = v ? 0.9 : 0.15; luz.material.emissiveIntensity = v ? 4 : 0.6; } };
+}
+/** Astronauta con traje blanco, casco con visor dorado y mochila (persona realista con la ropa repintada). Usa a.seguir() en cada cuadro. */
+export async function astronauta(sc, anim = 'm_idle_neutral_01.max.fbx', x = 0, z = 0, giro = 0, { franja = null, quien = 'Male_Adult_04' } = {}) {
+  const p = await persona(sc, quien, anim, x, z, giro);
+  const traje = new THREE.MeshStandardMaterial({ color: 0xf1f0ea, roughness: 0.8 });
+  p.traverse(o => { if (o.isMesh) { o.material = Array.isArray(o.material) ? o.material.map(() => traje) : traje; o.castShadow = true; } });
+  p.scale.set(p.scale.x * 1.1, p.scale.y, p.scale.z * 1.1);
+  const casco = new THREE.Group();
+  casco.add(new THREE.Mesh(new THREE.SphereGeometry(0.215, 24, 18), new THREE.MeshStandardMaterial({ color: 0xf4f4f0, roughness: 0.4 })));
+  const visor = new THREE.Mesh(new THREE.SphereGeometry(0.22, 24, 18, Math.PI * 0.18, Math.PI * 0.64, Math.PI * 0.28, Math.PI * 0.38), new THREE.MeshStandardMaterial({ color: 0xd8a434, roughness: 0.18, metalness: 0.35, emissive: 0x4a3008, emissiveIntensity: 0.6 }));
+  visor.rotation.y = Math.PI / 2; visor.rotation.y = 0; casco.add(visor);
+  const mochila = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.55, 0.2), new THREE.MeshStandardMaterial({ color: 0xe8e8e2, roughness: 0.7 }));
+  const gc = new THREE.Group(); gc.add(casco); visor.position.set(0, 0, 0); 
+  const gm = new THREE.Group(); mochila.position.set(0, 0.02, -0.24); gm.add(mochila);
+  if (franja) { const f = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.6, 0.27), M.mat(franja)); f.position.set(0.18, 0, 0); gm.add(f); }
+  const a1 = pegado(sc, p, 'Bip01_Head', gc, [0, 0.07, 0.02]), a2 = pegado(sc, p, 'Bip01_Spine2', gm, [0, 0, 0]);
+  p.userData.seguir = () => { a1.seguir(); a2.seguir(); };
+  return p;
+}
