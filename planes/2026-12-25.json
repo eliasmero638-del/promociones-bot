@@ -992,7 +992,8 @@
       ]
      }
     }
-   ]
+   ],
+   "omitir": true
   },
   {
    "eid": "largo2",
@@ -1877,7 +1878,7 @@
    "eid": "fb2f",
    "tipo": "foto",
    "hora_foto": "19:00",
-   "encargo": "fb6",
+   "encargo": "fb7",
    "titulo_youtube": "La cabeza del demonio de El Exorcista apareció en una maleta en Londres",
    "texto_foto": "Revisaron una maleta en el aeropuerto de Londres… y adentro estaba la cabeza del demonio de El Exorcista 😱\n\nLos agentes de la Fuerza de Fronteras de Heathrow la encontraron escondida en el equipaje de un pasajero que viajaba a Dubái. Medía unos 10 centímetros, pero pesaba 4 kilos. Él dijo que la compró en un puesto de mercado.\n\nLos expertos del Museo Británico confirmaron que era auténtica: Pazuzu, el rey de los demonios del viento de la antigua Mesopotamia, tallado entre los años 800 y 500 antes de Cristo. Vale al menos 100.000 libras. Lo curioso es que en su época la gente colgaba su cara como amuleto de protección.\n\nSiglos después se hizo famoso por El Exorcista (1973), que empieza en una excavación en Irak. En la misma maleta había una barca 'asiria'… que resultó falsa.\n\n¿Tú la habrías tocado? 👇\n#Pazuzu #ElExorcista #Misterio"
   },
@@ -2640,6 +2641,693 @@
       "dur": 7,
       "buscar_video": [
        "airport luggage"
+      ]
+     }
+    }
+   ],
+   "omitir": true
+  },
+  {
+   "eid": "fb7",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "hora_fb": "20:00",
+   "hora_short": "20:00",
+   "musica": "terror",
+   "titulos_opciones": [
+    "Encontraron la cabeza del DEMONIO de El Exorcista en una maleta del aeropuerto 😱",
+    "PAZUZU en Heathrow: la cabeza de 2.500 años que iba escondida rumbo a Dubái",
+    "El demonio de EL EXORCISTA existió de verdad… y apareció en una maleta",
+    "¿Quién era Pazuzu? La pieza de 100.000 libras hallada en Londres",
+    "Revisaron su maleta y encontraron a PAZUZU: lo que nadie te contó",
+    "La cabeza de un demonio mesopotámico… y una barca FALSA en la misma maleta",
+    "“Esta Navidad no habrá pesadillas”: el hallazgo de Heathrow que se hizo viral"
+   ],
+   "titulo_youtube": "Encontraron la cabeza del DEMONIO de El Exorcista en una maleta del aeropuerto 😱",
+   "descripcion_youtube": "Agentes de la Fuerza de Fronteras del Reino Unido encontraron en Heathrow una cabeza de piedra de Pazuzu, el demonio mesopotámico que aparece en El Exorcista. Tiene más de 2.500 años y vale al menos 100.000 libras. Quién era Pazuzu y qué se sabe.\nLas escenas 3D son recreaciones. Fuentes: GOV.UK, The National, IBTimes, Gizmodo.\n#pazuzu #elexorcista #misterio #historiasreales #ridmer",
+   "etiquetas": [
+    "Pazuzu",
+    "El Exorcista",
+    "demonio",
+    "Heathrow",
+    "Mesopotamia",
+    "Museo Británico",
+    "misterio",
+    "historias reales"
+   ],
+   "texto_facebook": "Revisaron una maleta en el aeropuerto de Londres… y adentro estaba la cabeza del demonio de El Exorcista 😱 Es Pazuzu, tiene más de 2.500 años y vale al menos 100.000 libras. ¿Tú la habrías tocado? 👇 #Pazuzu #ElExorcista #Misterio #HistoriasReales",
+   "texto_tiktok": "Encontraron la cabeza del DEMONIO de El Exorcista en una maleta del aeropuerto 😱 Es Pazuzu, tiene más de 2.500 años y viajaba escondida rumbo a Dubái. #pazuzu #elexorcista #misterio #terror #historiasreales #fyp",
+   "miniatura": {
+    "texto": "EL DEMONIO"
+   },
+   "segmentos": [
+    {
+     "texto": "La cabeza del demonio de El Exorcista apareció en una maleta, en el aeropuerto de Londres.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu head"
+      ],
+      "url": "https://assets.publishing.service.gov.uk/media/6b2ba42d337626e2f3df8d53/s960_SEIZED_ARTEFACT_IMAGERY_HEATHROW_DECEMBER_2026_01.JPG"
+     }
+    },
+    {
+     "texto": "No era una réplica: era auténtica, de más de dos mil quinientos años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu head"
+      ],
+      "url": "https://assets.publishing.service.gov.uk/media/6b2ba42d337626e2f3df8d53/s960_SEIZED_ARTEFACT_IMAGERY_HEATHROW_DECEMBER_2026_01.JPG"
+     }
+    },
+    {
+     "texto": "Pasó en el aeropuerto de Heathrow. El pasajero viajaba hacia Dubái.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Heathrow Airport",
+       "airport terminal"
+      ],
+      "buscar": [
+       "Heathrow Airport terminal"
+      ]
+     }
+    },
+    {
+     "texto": "Los agentes de la Fuerza de Fronteras revisaron su equipaje, y la encontraron escondida en la maleta.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 5,
+      "buscar_video": [
+       "airport baggage",
+       "airport security"
+      ],
+      "buscar": [
+       "airport baggage x-ray"
+      ]
+     }
+    },
+    {
+     "texto": "Una cabecita de unos diez centímetros, pero que pesaba cuatro kilos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu head"
+      ],
+      "url": "https://assets.publishing.service.gov.uk/media/6b2ba42d337626e2f3df8d53/s960_SEIZED_ARTEFACT_IMAGERY_HEATHROW_DECEMBER_2026_01.JPG"
+     },
+     "rotulo": "10 CM · 4 KILOS"
+    },
+    {
+     "texto": "El pasajero dijo que la había comprado en un puesto de un mercado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "market stall antiques",
+       "flea market"
+      ]
+     }
+    },
+    {
+     "texto": "Los agentes la mandaron a los expertos del Museo Británico.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "British Museum",
+       "museum gallery"
+      ],
+      "buscar": [
+       "British Museum"
+      ]
+     }
+    },
+    {
+     "texto": "Y la respuesta los dejó helados: era Pazuzu, un demonio de la antigua Mesopotamia, donde hoy está Irak.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu statuette Louvre",
+       "Pazuzu"
+      ]
+     }
+    },
+    {
+     "texto": "La fecharon entre los años ochocientos y quinientos antes de Cristo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu bronze"
+      ]
+     }
+    },
+    {
+     "texto": "Y le pusieron un valor de al menos cien mil libras esterlinas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu head"
+      ],
+      "url": "https://assets.publishing.service.gov.uk/media/6b2ba42d337626e2f3df8d53/s960_SEIZED_ARTEFACT_IMAGERY_HEATHROW_DECEMBER_2026_01.JPG"
+     },
+     "rotulo": "100.000 LIBRAS"
+    },
+    {
+     "texto": "Pero, ¿quién era Pazuzu?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu amulet"
+      ]
+     }
+    },
+    {
+     "texto": "Para los asirios y los babilonios era el rey de los demonios del viento.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "sandstorm",
+       "desert wind"
+      ],
+      "buscar": [
+       "Mesopotamia ruins"
+      ]
+     }
+    },
+    {
+     "texto": "Decían que traía el viento caliente, el hambre de la sequía y las plagas de langostas.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 5,
+      "buscar_video": [
+       "locust swarm",
+       "locusts"
+      ],
+      "buscar": [
+       "locust swarm"
+      ]
+     }
+    },
+    {
+     "texto": "Lo pintaban con cuerpo de hombre, cara de perro o de león, alas, garras de ave y cola de escorpión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu statue Louvre",
+       "Pazuzu figurine"
+      ]
+     }
+    },
+    {
+     "texto": "Pero aquí viene lo raro: la gente no solo le temía. También lo usaba como protección.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Assyrian amulet",
+       "Mesopotamian amulet"
+      ]
+     }
+    },
+    {
+     "texto": "Creían que un demonio tan fuerte podía espantar a otra demonia, Lamashtu, que amenazaba a las mujeres embarazadas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lamashtu amulet",
+       "Lamashtu plaque"
+      ]
+     }
+    },
+    {
+     "texto": "Por eso muchas cabezas de Pazuzu como esta se usaban como amuletos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu head amulet British Museum"
+      ]
+     }
+    },
+    {
+     "texto": "Siglos después, Pazuzu se hizo famoso en todo el mundo, por el cine.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nineveh ruins",
+       "Iraq archaeological site"
+      ]
+     }
+    },
+    {
+     "texto": "En mil novecientos setenta y tres, El Exorcista empieza en una excavación en el norte de Irak, donde un sacerdote encuentra una figura de Pazuzu.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Iraq archaeology",
+       "archaeological excavation"
+      ],
+      "buscar": [
+       "Hatra Iraq"
+      ]
+     }
+    },
+    {
+     "texto": "En la película, es el demonio de la historia de la niña Regan.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mosul ruins",
+       "Nimrud"
+      ]
+     }
+    },
+    {
+     "texto": "Por eso la noticia, contada este veintitrés de diciembre, se volvió viral.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Heathrow Border Force"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta la ministra a cargo bromeó: dijo que esta Navidad no habría pesadillas.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Esta Navidad no habrá pesadillas.",
+      "autor": "Jo White, ministra británica"
+     }
+    },
+    {
+     "texto": "En la misma maleta había otra pieza: una barca de piedra que parecía asiria.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Assyrian relief boat",
+       "Assyrian art"
+      ]
+     }
+    },
+    {
+     "texto": "Pero los expertos descubrieron que era una falsificación, muy bien hecha.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Assyrian relief British Museum"
+      ]
+     },
+     "rotulo": "FALSA"
+    },
+    {
+     "texto": "Las autoridades advierten que detrás de piezas así hay quienes tratan la historia como mercancía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "British Museum Assyrian gallery"
+      ]
+     }
+    },
+    {
+     "texto": "Nadie ha dicho todavía de dónde salió esta cabeza, ni a dónde irá.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu head"
+      ],
+      "url": "https://assets.publishing.service.gov.uk/media/6b2ba42d337626e2f3df8d53/s960_SEIZED_ARTEFACT_IMAGERY_HEATHROW_DECEMBER_2026_01.JPG"
+     }
+    },
+    {
+     "texto": "Lo único seguro es que el demonio de El Exorcista no llegó a Dubái. ¿Tú la habrías tocado? Sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Heathrow airplane takeoff"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vid4",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Apoyo 1.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 crew"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Apollo_8_Crewmembers_-_GPN-2000-001125.jpg"
+     }
+    },
+    {
+     "texto": "Apoyo 2.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 prime crew"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Apollo8_Prime_Crew_(landscape_crop).jpg"
+     }
+    },
+    {
+     "texto": "Apoyo 3.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 astronauts"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ap8-S68-56531.jpg"
+     }
+    },
+    {
+     "texto": "Apoyo 4.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Frank Borman"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 5.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Jim Lovell astronaut"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 6.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "William Anders astronaut"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 7.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nazaré Portugal waves"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 8.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Praia do Norte Nazaré"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 9.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nazaré surf"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 10.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Forte de São Miguel Arcanjo Nazaré"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 11.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tow-in surfing"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 12.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "big wave"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 13.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Egypt"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 14.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Cairo"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 15.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Nile river"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 16.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "pyramid"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 17.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Luxor"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 18.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "hieroglyphs"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 19.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Egyptian Museum"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 20.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Karnak"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 21.",
+     "escena": {
+      "tipo": "video",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "Giza"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 22.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "airport"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 23.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Heathrow"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 24.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "luggage"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 25.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "British Museum"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 26.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Louvre"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 27.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Iraq"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 28.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "desert storm sand"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 29.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "big waves"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 30.",
+     "escena": {
+      "tipo": "video",
+      "desde": 8,
+      "dur": 7,
+      "buscar_video": [
+       "surfing"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 31.",
+     "escena": {
+      "tipo": "video",
+      "desde": 8,
+      "dur": 7,
+      "buscar_video": [
+       "jet ski"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 32.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Portugal coast"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo 33.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "storm sea"
       ]
      }
     }
