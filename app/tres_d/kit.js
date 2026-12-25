@@ -3791,3 +3791,173 @@ export async function astronauta(sc, anim = 'm_idle_neutral_01.max.fbx', x = 0, 
   p.userData.seguir = () => { a1.seguir(); a2.seguir(); };
   return p;
 }
+
+// ======================= 25-dic: olas gigantes (Nazaré), moto acuática, pozo y sarcófago egipcio, escáner de aeropuerto, cabeza de piedra =======================
+function _manchaTx() { const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d'); const gr = x.createRadialGradient(64, 64, 0, 64, 64, 64);
+  gr.addColorStop(0, 'rgba(255,255,255,0.95)'); gr.addColorStop(0.55, 'rgba(240,246,248,0.55)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = gr; x.fillRect(0, 0, 128, 128); return new THREE.CanvasTexture(c); }
+/** Mar de tormenta de día (gris verdoso, cielo nublado) con oleaje fuerte. Devuelve lo mismo que marNoche: {agua, alto(x,z,t), mover(t)}. */
+export function marTormentaDia(sc, { olas = 1.4, color = 0x24555e } = {}) {
+  const m = marNoche(sc, { tormenta: false, olas });
+  M.cielo(sc, '#7f8d99', '#cfd6d9'); sc.fog = new THREE.FogExp2(0xaab6bc, 0.011);
+  m.agua.material.color.setHex(color); m.agua.material.roughness = 0.28; m.agua.material.metalness = 0.25;
+  const s = new THREE.DirectionalLight(0xfff0dc, 1.7); s.position.set(30, 50, 25); sc.add(s); sc.add(new THREE.HemisphereLight(0xdfe8ef, 0x2a3a40, 1.1));
+  return m;
+}
+/** Ola gigante tipo Nazaré: pared de agua curva (frente hacia +Z, a lo largo de X) con labio que revienta y avalancha de espuma.
+ *  o.poner(z, h, k, t): z = pie de la ola, h = alto en metros, k = 0..1 cuánto ha reventado (espuma), t = segundos. */
+export function olaGigante(sc, { ancho = 170, semilla = 5 } = {}) {
+  const g = new THREE.Group(); sc.add(g);
+  const sh = new THREE.Shape(); sh.moveTo(-4.0, 0); sh.bezierCurveTo(-1.8, 0.12, -0.7, 0.55, -0.18, 0.98);
+  sh.bezierCurveTo(0.02, 1.1, 0.38, 1.04, 0.56, 0.86); sh.bezierCurveTo(0.42, 0.8, 0.18, 0.76, 0.14, 0.6);
+  sh.bezierCurveTo(0.12, 0.34, 0.32, 0.12, 0.7, 0); sh.lineTo(-4.0, 0);
+  const geo = new THREE.ExtrudeGeometry(sh, { depth: 1, bevelEnabled: false, curveSegments: 40, steps: 1 }); geo.translate(0, 0, -0.5);
+  const pos = geo.attributes.position, col = new Float32Array(pos.count * 3), c1 = new THREE.Color(0x0b3540), c2 = new THREE.Color(0x3c9aa2), bl = new THREE.Color(0xe8f2f2), tmp = new THREE.Color();
+  for (let i = 0; i < pos.count; i++) { const y = pos.getY(i), x = pos.getX(i); tmp.copy(c1).lerp(c2, Math.min(1, y * 1.1)); if (y > 0.84 && x > -0.3) tmp.lerp(bl, Math.min(1, (y - 0.84) * 7)); if (y < 0.08 && x > 0.3) tmp.lerp(bl, 0.6); col.set([tmp.r, tmp.g, tmp.b], i * 3); }
+  geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  const pared = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.22, metalness: 0.2, side: THREE.DoubleSide })); pared.rotation.y = -Math.PI / 2; g.add(pared);
+  const tx = _manchaTx(), az = _azar(semilla), esp = [];
+  for (let i = 0; i < 260; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tx, transparent: true, depthWrite: false, opacity: 0 })); sp.userData = { x: (az() - 0.5), f: az(), r: az(), tipo: i < 120 ? 'cae' : i < 220 ? 'base' : 'spray' }; g.add(sp); esp.push(sp); }
+  return { g, pared, poner(z, h, k = 0, t = 0) {
+    pared.scale.set(h, h, ancho); pared.position.set(0, 0, z);
+    esp.forEach(sp => { const u = sp.userData, x = u.x * ancho * 0.92; let y, zz, s, o;
+      if (u.tipo === 'cae') { const f = (u.f + t * 0.55) % 1; zz = z + h * (0.5 + 0.55 * f); y = h * 0.86 * Math.pow(1 - f, 1.6); s = 2 + h * 0.22 * (0.4 + u.r) * (0.5 + f); o = 0.9 * k; }
+      else if (u.tipo === 'base') { const f = (u.f + t * 0.3) % 1; zz = z + h * (0.4 + 1.3 * k * (0.3 + 0.7 * u.r)) + f * 2; y = h * 0.16 * u.r * (0.5 + k) + 0.5; s = 3 + h * 0.35 * (0.5 + u.r) * (0.4 + k); o = 0.25 + 0.7 * k; }
+      else { const f = (u.f + t * 0.8) % 1; zz = z - h * 0.1 - f * h * 0.6; y = h * (1.02 + 0.25 * f); s = 2 + h * 0.12 * f; o = 0.35 * (1 - f); }
+      sp.position.set(x, y, zz); sp.scale.setScalar(s); sp.material.opacity = o; }); } };
+}
+/** Moto acuática de rescate (jet ski) con trineo amarillo atrás. Frente hacia +X, largo ~3,4 m. Sube a la gente con j.g.add(p) (asiento en y≈0.62).
+ *  j.estela(t, vel): espuma detrás según la velocidad (0..1). */
+export function motoAcuatica(sc, { color = 0xd8202a } = {}) {
+  const g = new THREE.Group(), cb = M.mat(color, { roughness: 0.3, metalness: 0.25 }), bl = M.mat(0xf4f4f2, { roughness: 0.35 }), ne = M.mat(0x141414, { roughness: 0.6 });
+  const add = (geo, m, x, y, z, rx = 0, ry = 0, rz = 0) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.rotation.set(rx, ry, rz); o.castShadow = true; o.receiveShadow = true; g.add(o); return o; };
+  add(new THREE.BoxGeometry(2.3, 0.42, 1.12), bl, -0.25, 0.24, 0);
+  const proa = add(new THREE.CylinderGeometry(0.02, 0.62, 1.2, 4, 1), bl, 1.48, 0.26, 0, 0, Math.PI / 4, -Math.PI / 2); proa.scale.set(1, 1, 0.78);
+  add(new THREE.BoxGeometry(1.5, 0.26, 0.98), cb, 0.35, 0.56, 0); add(new THREE.BoxGeometry(1.15, 0.2, 0.46), ne, -0.6, 0.62, 0);
+  add(new THREE.CylinderGeometry(0.05, 0.05, 0.45, 8), ne, 0.42, 0.85, 0, 0, 0, -0.5); add(new THREE.CylinderGeometry(0.028, 0.028, 0.8, 8), ne, 0.32, 1.05, 0, Math.PI / 2);
+  const tri = add(new THREE.BoxGeometry(1.5, 0.12, 1.25), M.mat(0xf2c414, { roughness: 0.5 }), -2.25, 0.14, 0); for (const z of [0.55, -0.55]) add(new THREE.BoxGeometry(1.4, 0.06, 0.06), ne, -2.25, 0.25, z);
+  sc.add(g);
+  const tx = _manchaTx(), est = []; for (let i = 0; i < 40; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tx, transparent: true, depthWrite: false, opacity: 0 })); sp.userData = { f: Math.random(), r: Math.random() - 0.5 }; sc.add(sp); est.push(sp); }
+  return { g, trineo: tri, estela(t, vel = 1) { const dir = new THREE.Vector3(-1, 0, 0).applyQuaternion(g.quaternion), lat = new THREE.Vector3(0, 0, 1).applyQuaternion(g.quaternion);
+    est.forEach(sp => { const u = sp.userData, f = (u.f + t * 1.4) % 1; sp.position.copy(g.position).addScaledVector(dir, 2.6 + f * 9 * vel).addScaledVector(lat, u.r * (0.6 + f * 3)); sp.position.y = g.position.y + 0.3 + f * 0.4;
+      sp.scale.setScalar(0.8 + f * 2.5); sp.material.opacity = vel * 0.75 * (1 - f); }); } };
+}
+/** Persona con traje de neopreno negro (surfista / piloto de moto acuática). Usa uniformar con color casi negro. */
+export async function surfista(sc, quien, anim, x = 0, z = 0, giro = 0, color = [26, 28, 32]) {
+  const p = await persona(sc, quien, anim, x, z, giro); uniformar(p, { color, claro: 0.9 }); return p;
+}
+/** Tabla de surf larga (de arrastre, con correas). Largo en X. */
+export function tablaSurf(sc, color = 0xf4f0e6) {
+  const t = new THREE.Mesh(new THREE.CapsuleGeometry(0.24, 1.6, 6, 16), M.mat(color, { roughness: 0.35 })); t.rotation.z = Math.PI / 2; t.scale.set(1, 1, 0.22);
+  const g = new THREE.Group(); g.add(t); const f = new THREE.Mesh(new THREE.BoxGeometry(1.9, 0.02, 0.06), M.mat(0xd8202a)); f.position.y = 0.055; g.add(f); g.traverse(o => { if (o.isMesh) o.castShadow = true; }); sc.add(g); return g;
+}
+/** Promontorio de Nazaré: acantilado de roca con el fuerte (muros ocres) y el faro rojo encima. Borde del acantilado hacia +Z en z=0, meseta en y=alto. */
+export function promontorioFaro(sc, { alto = 30 } = {}) {
+  const roca = M.matTex(M.TEX.roca(), [6, 4], 0x9a8c78), muro = M.matTex(M.TEX.concreto(), [4, 2], 0xd8c49a), rojo = M.mat(0xc8281e, { roughness: 0.5 });
+  M.caja(sc, 80, alto, 40, 0, alto / 2, -20, roca);
+  const az = _azar(4); for (let i = 0; i < 26; i++) { const r = new THREE.Mesh(new THREE.DodecahedronGeometry(2 + az() * 4, 0), roca); r.position.set((az() - 0.5) * 70, az() * alto * 0.6, 1 + az() * 3); r.castShadow = true; r.receiveShadow = true; sc.add(r); }
+  M.caja(sc, 22, 4, 14, 2, alto + 2, -9, muro); M.caja(sc, 23, 0.6, 15, 2, alto + 4.2, -9, M.mat(0xbfae88));
+  const torre = new THREE.Mesh(new THREE.BoxGeometry(3.2, 6, 3.2), rojo); torre.position.set(6, alto + 7, -6); torre.castShadow = true; sc.add(torre);
+  M.caja(sc, 4, 0.4, 4, 6, alto + 10.2, -6, M.mat(0x333333)); const lin = new THREE.Mesh(new THREE.CylinderGeometry(1.1, 1.1, 1.6, 16), M.mat(0xe8f0f0, { emissive: 0xfff4c0, emissiveIntensity: 0.6 })); lin.position.set(6, alto + 11.2, -6); sc.add(lin);
+  const cup = new THREE.Mesh(new THREE.ConeGeometry(1.3, 1, 16), rojo); cup.position.set(6, alto + 12.5, -6); sc.add(cup);
+  return { alto };
+}
+/** Pozo funerario egipcio en corte: boca en la arena (y=0) y tiro vertical de `hondo` m hasta un pasillo inclinado y una cámara (centro en (0,-hondo,-6)).
+ *  Devuelve {hondo, camara:{x,y,z}, puerta (bloques de la cámara sellada en z=-10), abrir(k)}. Ilumina tú con linternas/antorchas. */
+export function pozoEgipcio(sc, { hondo = 11, semilla = 6, corte = false, luz = 1 } = {}) {
+  const pie = M.matTex(M.TEX.roca(), [3, 6], 0xb89a70), pis = M.matTex(M.TEX.arena(), [4, 4], 0xc2a67a), lad = M.matTex(M.TEX.concreto(), [2, 2], 0xc8b08a);
+  sc.add(new THREE.HemisphereLight(0xffe6c0, 0x2a1a0c, 0.25));
+  // paredes del tiro (2,4 x 2,4)
+  // (corte = true quita las paredes del lado +X para ver el pozo, el pasillo y la cámara como maqueta)
+  M.caja(sc, 2.8, hondo - 2.4, 0.4, 0, -(hondo - 2.4) / 2, -1.4, pie);
+  for (const [w, d, x, z] of [[2.8, 0.4, 0, 1.4], [0.4, 2.8, -1.4, 0]].concat(corte ? [] : [[0.4, 2.8, 1.4, 0]])) M.caja(sc, w, hondo, d, x, -hondo / 2, z, pie);
+  if (corte) { const tierra = M.matTex(M.TEX.arena(), [3, 3], 0x9a7a52); M.caja(sc, 0.4, 0.6, 30, 1.6, 0.1, -10, tierra); }
+  M.caja(sc, 30, 0.4, 30, 0, 0.2, -16, pis); M.caja(sc, 30, 0.4, 13.6, 0, 0.2, 8.2, pis); M.caja(sc, 13.6, 0.4, 2.4, -8.2, 0.2, 0, pis); M.caja(sc, 13.6, 0.4, 2.4, 8.2, 0.2, 0, pis);
+  // escalera de cuerda / madera
+  for (let i = 0; i < hondo / 0.45; i++) M.caja(sc, 0.7, 0.05, 0.06, 0, -i * 0.45 - 0.2, -1.12, M.mat(0x6a4a2a));
+  for (const x of [-0.35, 0.35]) M.caja(sc, 0.05, hondo, 0.05, x, -hondo / 2, -1.12, M.mat(0x5a3a1a));
+  // pasillo inclinado hacia -Z y cámara
+  const y0 = -hondo; M.caja(sc, 2.6, 0.3, 6, 0, y0 - 0.15, -4, lad); M.caja(sc, 2.6, 0.3, 6, 0, y0 + 2.2, -4, pie); for (const x of corte ? [-1.3] : [-1.3, 1.3]) M.caja(sc, 0.3, 2.4, 6, x, y0 + 1.05, -4, pie);
+  M.caja(sc, 7, 0.3, 7, 0, y0 - 0.15, -8.5, lad); M.caja(sc, 7, 0.3, 7, 0, y0 + 3.2, -8.5, pie); for (const x of corte ? [-3.5] : [-3.5, 3.5]) M.caja(sc, 0.3, 3.4, 7, x, y0 + 1.5, -8.5, pie);
+  if (luz) for (const [x, z] of [[-2.4, -6.2], [2.2, -10.8], [0, -3]]) { const l = new THREE.PointLight(0xffd9a8, 18 * luz, 9, 1.3); l.position.set(x, y0 + 2.5, z); sc.add(l); const b = brilloSprite('#ffcf90', 0.5, 0.9); b.position.copy(l.position); sc.add(b); }
+  // pared del fondo con el hueco de la puerta sellada (x -1..1, alto 2,6)
+  M.caja(sc, 2.5, 3.4, 0.3, -2.25, y0 + 1.5, -12, pie); M.caja(sc, 2.5, 3.4, 0.3, 2.25, y0 + 1.5, -12, pie); M.caja(sc, 2.0, 0.8, 0.3, 0, y0 + 3.0, -12, pie);
+  if (corte) { const tierra = M.matTex(M.TEX.roca(), [6, 4], 0x6a5038); M.caja(sc, 2, hondo + 4, 40, -4.6, -(hondo + 4) / 2 + 0.2, -8, tierra); M.caja(sc, 12, 1, 40, 0, y0 - 0.8, -8, tierra); }
+  const az = _azar(semilla); for (let i = 0; i < 40; i++) { const r = new THREE.Mesh(new THREE.DodecahedronGeometry(0.12 + az() * 0.3, 0), lad); r.position.set((az() - 0.5) * 6, y0 + az() * 0.25, -6 - az() * 5.5); r.castShadow = true; sc.add(r); }
+  // puerta sellada (bloques) en la pared del fondo izquierdo
+  const bloques = []; for (let f = 0; f < 4; f++) for (let c = 0; c < 3; c++) { const b = M.caja(sc, 0.62, 0.55, 0.4, -0.65 + c * 0.65, y0 + 0.3 + f * 0.57, -11.7, M.matTex(M.TEX.concreto(), [1, 1], 0xb49870)); b.userData.p = b.position.clone(); bloques.push(b); }
+  return { hondo, camara: { x: 0, y: y0, z: -8.5 }, bloques, abrir(k) { bloques.forEach((b, i) => { const kk = Math.max(0, Math.min(1, k * 3 - (i % 3) * 0.3 - Math.floor(i / 3) * 0.15)); b.position.set(b.userData.p.x, b.userData.p.y - kk * 0.2 * (1 + i % 2), b.userData.p.z + kk * 0.9); b.visible = kk < 0.98; }); } };
+}
+/** Sarcófago egipcio de granito rosado (tapa con jeroglíficos y cartucho). Largo en X (~2,6 m). Devuelve el grupo. */
+export function sarcofagoGranito(sc, x = 0, y = 0, z = 0, { color = 0xb87a6e, giro = 0 } = {}) {
+  const c = document.createElement('canvas'); c.width = 512; c.height = 256; const gx = c.getContext('2d'); gx.fillStyle = '#b07468'; gx.fillRect(0, 0, 512, 256);
+  const az = _azar(9); for (let i = 0; i < 2500; i++) { gx.fillStyle = az() > 0.5 ? 'rgba(40,30,30,0.5)' : 'rgba(240,210,200,0.5)'; gx.fillRect(az() * 512, az() * 256, 2, 2); }
+  gx.strokeStyle = 'rgba(50,30,25,0.75)'; gx.lineWidth = 3; for (let col = 0; col < 5; col++) { const x0 = 70 + col * 85; gx.strokeRect(x0, 30, 60, 196); for (let k = 0; k < 6; k++) { gx.beginPath(); const yy = 45 + k * 30; if (k % 3 === 0) gx.arc(x0 + 30, yy + 8, 9, 0, 6.28); else if (k % 3 === 1) { gx.moveTo(x0 + 12, yy + 14); gx.lineTo(x0 + 30, yy); gx.lineTo(x0 + 48, yy + 14); } else { gx.moveTo(x0 + 14, yy + 6); gx.lineTo(x0 + 46, yy + 6); gx.moveTo(x0 + 30, yy); gx.lineTo(x0 + 30, yy + 16); } gx.stroke(); } }
+  gx.beginPath(); gx.ellipse(40, 128, 22, 80, 0, 0, 6.28); gx.stroke();
+  const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace;
+  const m = new THREE.MeshStandardMaterial({ map: tx, color: 0xffffff, roughness: 0.5, metalness: 0.05 }), m2 = M.mat(color, { roughness: 0.55 });
+  const g = new THREE.Group(); g.position.set(x, y, z); g.rotation.y = giro; sc.add(g);
+  const caja = new THREE.Mesh(new THREE.BoxGeometry(2.6, 1.0, 1.15), m2); caja.position.y = 0.5; g.add(caja);
+  const tapa = new THREE.Mesh(new THREE.BoxGeometry(2.66, 0.22, 1.2), [m2, m2, m, m2, m2, m2]); tapa.position.y = 1.11; g.add(tapa);
+  g.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } }); return g;
+}
+/** Vasijas de alabastro y amuletos azules (turquesa/fayenza) alrededor de (x,y,z). */
+export function ajuarEgipcio(sc, x = 0, y = 0, z = 0) {
+  const al = M.mat(0xece2cc, { roughness: 0.35 }), tu = M.mat(0x2fb0a8, { roughness: 0.3, emissive: 0x0a3030, emissiveIntensity: 0.4 }), az = _azar(3);
+  for (let i = 0; i < 6; i++) { const v = new THREE.Mesh(new THREE.LatheGeometry([[0, 0], [0.12, 0.02], [0.16, 0.15], [0.1, 0.32], [0.07, 0.36], [0.09, 0.4]].map(p => new THREE.Vector2(p[0], p[1])), 18), al); v.position.set(x + (az() - 0.5) * 2, y, z + (az() - 0.5) * 1.2); v.scale.setScalar(0.8 + az() * 0.8); v.castShadow = true; sc.add(v); }
+  for (let i = 0; i < 12; i++) { const a = new THREE.Mesh(new THREE.SphereGeometry(0.04, 10, 8), tu); a.scale.set(1, 1.4, 0.6); a.position.set(x + (az() - 0.5) * 1.6, y + 0.03, z + (az() - 0.5) * 1.0); sc.add(a); }
+}
+/** Pirámide escalonada (tipo Djoser) para el fondo del desierto. */
+export function piramideEscalonada(sc, x = 0, z = -120, { escala = 1 } = {}) {
+  const m = M.matTex(M.TEX.arena(), [3, 1], 0xc8ab7c); for (let i = 0; i < 6; i++) { const w = (60 - i * 8.5) * escala, h = 9 * escala; M.caja(sc, w * 1.2, h, w, x, h / 2 + i * h, z, m); }
+}
+/** Escáner de rayos X de aeropuerto: banda, túnel gris y monitor con la imagen de la maleta (canvas). Banda a lo largo de X (entra por -X), monitor a la derecha en (1.6, 1.3, 1.0) mirando a -X+Z.
+ *  e.monitor(k, objeto): k 0..1 cuánto se ve la imagen; objeto = true dibuja la silueta de la cabeza de piedra. Devuelve también {banda: y de la banda}. */
+export function escanerAeropuerto(sc) {
+  sc.background = new THREE.Color(0x1a1d22); sc.add(new THREE.HemisphereLight(0xe8eef8, 0x202428, 0.9));
+  M.caja(sc, 30, 0.1, 20, 0, -0.05, 0, M.mat(0x9aa0a6, { roughness: 0.4 })); M.caja(sc, 30, 5, 0.2, 0, 2.5, -4, M.mat(0xc8ccd0));
+  const gris = M.mat(0xb8bcc0, { roughness: 0.4, metalness: 0.3 }), neg = M.mat(0x1e2024, { roughness: 0.5 });
+  M.caja(sc, 7, 0.08, 0.9, 0, 0.82, 0, neg); M.caja(sc, 7, 0.75, 0.95, 0, 0.4, 0, gris);
+  M.caja(sc, 1.8, 1.7, 1.3, 0, 1.6, 0, gris); M.caja(sc, 1.82, 0.9, 1.0, 0, 1.3, 0, M.mat(0x050505));
+  for (let i = 0; i < 8; i++) M.caja(sc, 0.08, 0.6, 0.9, -0.95, 1.2, -0.45 + i * 0.13 * 0 + 0, M.mat(0x2a2a2a, { transparent: true, opacity: 0.7 }));
+  M.caja(sc, 0.6, 0.05, 0.4, 0, 2.48, 0.35, M.emis ? M.mat(0xff8800) : emis(0xff8800, 1.2));
+  const c = document.createElement('canvas'); c.width = 512; c.height = 320; const gx = c.getContext('2d'); const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace;
+  const mon = new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.56), new THREE.MeshBasicMaterial({ map: tx })); mon.position.set(1.7, 1.35, 0.95); mon.rotation.y = -0.6; sc.add(mon);
+  M.caja(sc, 0.98, 0.64, 0.05, 1.7 + Math.sin(0.6) * 0.03, 1.35, 0.95 - Math.cos(0.6) * 0.03, neg).rotation.y = -0.6; M.caja(sc, 0.8, 1.0, 0.6, 1.8, 0.5, 1.1, gris);
+  const l = new THREE.PointLight(0x9fd8ff, 1.6, 3, 1.5); l.position.set(1.4, 1.5, 1.3); sc.add(l);
+  const dibujar = (k, obj) => { gx.fillStyle = '#0a0f1a'; gx.fillRect(0, 0, 512, 320); gx.globalAlpha = k;
+    gx.fillStyle = '#2a6fd8'; gx.fillRect(60, 60, 390, 200); gx.fillStyle = '#5aa0ff'; gx.fillRect(80, 80, 350, 160);
+    gx.fillStyle = '#e8a040'; for (let i = 0; i < 6; i++) { gx.beginPath(); gx.ellipse(130 + i * 50, 120 + (i % 2) * 60, 40, 22, i, 0, 6.28); gx.fill(); }
+    gx.fillStyle = '#26ff9a'; gx.fillRect(370, 90, 40, 18);
+    if (obj) { gx.fillStyle = '#16207a'; gx.beginPath(); [[262, 130], [282, 112], [318, 110], [340, 128], [346, 170], [334, 205], [300, 216], [268, 204], [256, 170]].forEach(([x, y], i) => i ? gx.lineTo(x, y) : gx.moveTo(x, y)); gx.closePath(); gx.fill();
+      gx.fillStyle = 'rgba(5,8,40,0.8)'; gx.beginPath(); gx.ellipse(300, 160, 30, 34, 0.3, 0, 6.28); gx.fill(); gx.fillStyle = 'rgba(60,80,200,0.6)'; gx.beginPath(); gx.ellipse(288, 135, 10, 6, 0.2, 0, 6.28); gx.fill();
+      gx.strokeStyle = '#ff3030'; gx.lineWidth = 4; gx.strokeRect(245, 105, 110, 120); }
+    gx.globalAlpha = 1; gx.fillStyle = '#ffffff'; gx.font = 'bold 20px sans-serif'; gx.fillText('X-RAY  L2', 14, 28); tx.needsUpdate = true; };
+  dibujar(0, false);
+  return { banda: 0.86, monitor: dibujar, pantalla: mon };
+}
+/** Maleta (con tapa que se abre: m.abrir(k)). Largo en X. Dentro hay ropa; pon objetos con m.dentro.add(...). */
+export function maleta(sc, color = 0x1f2a3a) {
+  const g = new THREE.Group(), m = M.mat(color, { roughness: 0.45 }), r = M.mat(0x8a8e94, { roughness: 0.8 });
+  const base = new THREE.Mesh(new THREE.BoxGeometry(0.75, 0.13, 0.5), m); base.position.y = 0.065; g.add(base);
+  const ropa = new THREE.Mesh(new THREE.BoxGeometry(0.68, 0.06, 0.44), M.mat(0x6a5a4a, { roughness: 1 })); ropa.position.y = 0.12; g.add(ropa);
+  const piv = new THREE.Group(); piv.position.set(0, 0.13, -0.25); g.add(piv); const tapa = new THREE.Mesh(new THREE.BoxGeometry(0.75, 0.12, 0.5), m); tapa.position.set(0, 0.06, 0.25); piv.add(tapa);
+  const asa = new THREE.Mesh(new THREE.TorusGeometry(0.06, 0.012, 6, 12, Math.PI), r); asa.position.set(0, 0.07, 0.27); asa.rotation.x = -Math.PI / 2; g.add(asa);
+  const dentro = new THREE.Group(); dentro.position.y = 0.15; g.add(dentro);
+  g.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } }); sc.add(g);
+  return { g, dentro, abrir(k) { piv.rotation.x = -k * 1.9; } };
+}
+/** Cabeza de piedra antigua (demonio genérico mesopotámico): cara ancha, ojos saltones, cejas, boca abierta con dientes, orejas. Alto ~0.11 * escala m.
+ *  Es una figura GENÉRICA (no copia ninguna película). */
+export function cabezaPiedra(sc, escala = 1, color = 0x6a604f) {
+  const p = M.matTex(M.TEX.roca(), [0.6, 0.6], color, { roughness: 1 }), o = M.mat(0x1c1812, { roughness: 1 }), g = new THREE.Group();
+  const cr = new THREE.Mesh(new THREE.SphereGeometry(0.05, 22, 18), p); cr.scale.set(1.05, 1.1, 0.95); cr.position.y = 0.055; g.add(cr);
+  const hoc = new THREE.Mesh(new THREE.SphereGeometry(0.03, 16, 12), p); hoc.scale.set(1.25, 0.8, 0.9); hoc.position.set(0, 0.035, 0.03); g.add(hoc);
+  for (const s of [-1, 1]) { const oj = new THREE.Mesh(new THREE.SphereGeometry(0.012, 12, 10), p); oj.position.set(s * 0.019, 0.07, 0.045); g.add(oj); const pu = new THREE.Mesh(new THREE.SphereGeometry(0.005, 8, 6), o); pu.position.set(s * 0.019, 0.07, 0.056); g.add(pu);
+    const ce = new THREE.Mesh(new THREE.BoxGeometry(0.026, 0.007, 0.012), p); ce.position.set(s * 0.02, 0.085, 0.045); ce.rotation.z = s * 0.35; g.add(ce);
+    const or = new THREE.Mesh(new THREE.ConeGeometry(0.012, 0.03, 8), p); or.position.set(s * 0.05, 0.095, 0); or.rotation.z = -s * 0.5; g.add(or);
+    for (let k = 0; k < 3; k++) { const ar = new THREE.Mesh(new THREE.TorusGeometry(0.018 + k * 0.006, 0.003, 6, 12, Math.PI), p); ar.position.set(s * 0.036, 0.07 - k * 0.008, 0.03); ar.rotation.y = s * 1.2; g.add(ar); } }
+  const boca = new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.016, 0.02), o); boca.position.set(0, 0.03, 0.06); g.add(boca);
+  for (let i = 0; i < 6; i++) { const d = new THREE.Mesh(new THREE.ConeGeometry(0.003, 0.008, 5), p); d.position.set(-0.015 + i * 0.006, 0.036, 0.066); d.rotation.x = Math.PI; g.add(d); }
+  const cu = new THREE.Mesh(new THREE.CylinderGeometry(0.028, 0.032, 0.02, 14), p); cu.position.y = 0.0; g.add(cu);
+  g.scale.setScalar(escala); g.traverse(m => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } }); sc.add(g); return g;
+}
