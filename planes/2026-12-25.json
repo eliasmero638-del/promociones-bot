@@ -1,0 +1,2016 @@
+{
+ "fecha": "2026-12-25",
+ "modo": "claude",
+ "videos": [
+  {
+   "eid": "fb4",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "musica": "accion",
+   "titulos_opciones": [
+    "Una ola GIGANTE se tragó a un surfista… y su amigo tuvo 20 minutos para sacarlo vivo 😱",
+    "Rescate en NAZARÉ: el video que ya tiene más de 4 millones de vistas",
+    "Olas de casi 19 METROS en Nazaré: así rescataron a Kalani Lattanzi",
+    "Sebastian Steudtner salvó a un surfista atrapado entre DOS OLAS gigantes",
+    "“Estamos perdidos”: el rescate en moto acuática que dio la vuelta al mundo",
+    "Tormenta Diane en Nazaré: el surfista que desapareció bajo la espuma",
+    "¿Cómo sobrevivieron? Una ola delante, otra detrás… y cerraron los ojos"
+   ],
+   "titulo_youtube": "Una ola GIGANTE se tragó a un surfista… y su amigo tuvo 20 minutos para sacarlo vivo 😱",
+   "descripcion_youtube": "Domingo 20 de diciembre, Nazaré, Portugal. La tormenta Diane trajo olas gigantes y el brasileño Kalani Lattanzi desapareció bajo la espuma. El alemán Sebastian Steudtner entró a buscarlo en moto acuática. Así fue el rescate de 20 minutos que ya vieron millones.\nLas escenas 3D son recreaciones. Fuentes: Euronews, ZDF, Spiegel, Surf Session.\n#nazare #surf #rescate #historiasreales #ridmer",
+   "etiquetas": [
+    "Nazaré",
+    "olas gigantes",
+    "rescate surf",
+    "Sebastian Steudtner",
+    "Kalani Lattanzi",
+    "tormenta Diane",
+    "video viral",
+    "historias reales"
+   ],
+   "texto_facebook": "Una ola gigante se tragó a un surfista… y su compañero tuvo 20 minutos para sacarlo vivo 😱 Pasó este domingo en Nazaré, Portugal: una ola delante, otra detrás, y los dos cerraron los ojos. ¿Tú te habrías subido a esa moto? 👇 #Nazare #Surf #Rescate #HistoriasReales",
+   "texto_tiktok": "Una ola GIGANTE se tragó a un surfista… y su amigo tuvo 20 minutos para sacarlo vivo 😱 Nazaré, Portugal, este domingo: una ola delante, otra detrás. #nazare #surf #olasgigantes #rescate #historiasreales #fyp",
+   "miniatura": {
+    "texto": "LO TRAGÓ LA OLA"
+   },
+   "segmentos": [
+    {
+     "texto": "Una ola gigante se tragó a un surfista. Y su compañero tuvo veinte minutos para sacarlo vivo del mar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nazare big wave"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó este domingo veinte de diciembre, en Nazaré, Portugal, la playa de las olas más grandes del mundo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=122QSPmdV5A",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Nazare big wave",
+       "big wave surfing",
+       "Praia do Norte Nazare"
+      ]
+     }
+    },
+    {
+     "texto": "Esa madrugada llegó la tormenta Diane. Una boya en el mar midió una ola de casi diecinueve metros.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=-v1sHkd8XTk",
+      "desde": 30,
+      "dur": 5,
+      "buscar_video": [
+       "storm waves Portugal",
+       "storm sea"
+      ]
+     }
+    },
+    {
+     "texto": "Es como un edificio de seis pisos hecho de agua.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nazare lighthouse waves",
+       "Forte de Sao Miguel Arcanjo Nazare"
+      ]
+     }
+    },
+    {
+     "texto": "Aun así, unos pocos surfistas decidieron entrar.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Q_pdya6ViHE",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "Nazare big wave",
+       "big wave surfing",
+       "Praia do Norte Nazare"
+      ]
+     }
+    },
+    {
+     "texto": "Uno era el brasileño Kalani Lattanzi.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Kalani Lattanzi",
+       "Nazare surfer"
+      ]
+     }
+    },
+    {
+     "texto": "Otro, el alemán Sebastian Steudtner, dueño del récord mundial de la ola más grande surfeada: veintiséis metros con veintiún centímetros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sebastian Steudtner"
+      ]
+     },
+     "rotulo": "26,21 METROS"
+    },
+    {
+     "texto": "En olas así no se entra remando. Un compañero te arrastra en moto acuática hasta la pared de agua, y te suelta.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=uYgc0gpkPgQ",
+      "desde": 25,
+      "dur": 6,
+      "buscar_video": [
+       "jet ski tow surfing",
+       "jet ski waves"
+      ]
+     }
+    },
+    {
+     "texto": "Y si te caes, ese compañero tiene que entrar a buscarte antes de que llegue la siguiente ola.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "jet ski rescue surf",
+       "Nazare jet ski"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces pasó. Kalani bajaba por una ola enorme, y se cayó.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=26sdMARKm_k",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "Nazare big wave",
+       "big wave surfing",
+       "Praia do Norte Nazare"
+      ]
+     }
+    },
+    {
+     "texto": "La espuma se lo tragó. Le pasaron varias olas por encima, una tras otra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "wave wipeout foam"
+      ]
+     }
+    },
+    {
+     "texto": "Su equipo lo buscaba entre la espuma blanca, pero no lo encontraba.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=2oGqmrcp6DA",
+      "desde": 5,
+      "dur": 5,
+      "buscar_video": [
+       "white water waves",
+       "sea foam waves"
+      ]
+     }
+    },
+    {
+     "texto": "Steudtner acababa de tomar un descanso, y lo vio todo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sebastian Steudtner Nazare"
+      ]
+     }
+    },
+    {
+     "texto": "Más tarde contó: vi que no podían encontrarlo, así que decidí ayudar.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Vi que no podían encontrarlo, así que decidí ayudar.",
+      "autor": "Sebastian Steudtner"
+     }
+    },
+    {
+     "texto": "Desde la orilla, su equipo lo guiaba por radio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nazare cliff spectators",
+       "Nazare lighthouse"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta que alguien la vio: una cabeza, apareciendo y desapareciendo entre las olas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rough sea waves"
+      ]
+     }
+    },
+    {
+     "texto": "Steudtner aceleró hacia él. Kalani se agarró de la moto y logró subirse atrás.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=OeBJluHBzPg",
+      "desde": 3,
+      "dur": 6,
+      "buscar_video": [
+       "jet ski waves",
+       "personal watercraft"
+      ]
+     }
+    },
+    {
+     "texto": "Pero lo peor apenas empezaba.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "huge wave breaking"
+      ]
+     }
+    },
+    {
+     "texto": "Iban a unos ochenta kilómetros por hora, tratando de escapar de la zona donde revientan las olas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=122QSPmdV5A",
+      "desde": 90,
+      "dur": 5,
+      "buscar_video": [
+       "jet ski waves"
+      ]
+     }
+    },
+    {
+     "texto": "Y de repente, una ola gigante se levantó justo delante de ellos. Y otra venía por detrás.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "giant wave"
+      ]
+     }
+    },
+    {
+     "texto": "No había por dónde salir. Los dos cerraron los ojos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "wave closeout"
+      ]
+     }
+    },
+    {
+     "texto": "Steudtner contó que primero pensó: qué hermosa es. Y un segundo después entendió el peligro. Llegó a pensar que estaban perdidos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "huge wave Nazare"
+      ]
+     }
+    },
+    {
+     "texto": "Pero la moto atravesó la pared de espuma, y salió del otro lado.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Q_pdya6ViHE",
+      "desde": 60,
+      "dur": 5,
+      "buscar_video": [
+       "jet ski waves",
+       "big wave surfing"
+      ]
+     }
+    },
+    {
+     "texto": "Fueron veinte minutos de pelea contra el mar, hasta llegar a aguas más tranquilas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nazare beach"
+      ]
+     }
+    },
+    {
+     "texto": "Los dos salieron ilesos. Steudtner, con una herida que le sangraba en la frente.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sebastian Steudtner portrait"
+      ]
+     }
+    },
+    {
+     "texto": "Kalani dijo que fue la paliza más fuerte de su vida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Kalani Lattanzi surfer"
+      ]
+     }
+    },
+    {
+     "texto": "Steudtner subió quince segundos de ese rescate a Instagram, y el video ya pasó los cuatro millones de vistas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nazare waves aerial"
+      ]
+     },
+     "rotulo": "+4 MILLONES"
+    },
+    {
+     "texto": "¿Tú te habrías subido a esa moto? Sigue a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nazare sunset waves"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb5",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "hora_fb": "17:00",
+   "hora_short": "17:00",
+   "musica": "misterio",
+   "titulos_opciones": [
+    "Bajaron 11 METROS bajo la arena… y hallaron una cámara SELLADA de la familia de Ramsés II 😱",
+    "Encontraron el sarcófago del PRIMER EGIPTÓLOGO de la historia… hijo de Ramsés II",
+    "Saqqara: el hallazgo “más importante desde Tutankamón”",
+    "Tres SARCÓFAGOS de la familia de Ramsés II aparecen en Egipto",
+    "¿Por qué este príncipe tenía DOS sarcófagos con su nombre?",
+    "Los ladrones de tumbas nunca la abrieron: la cámara secreta de Saqqara",
+    "Egipto 2026: hallan la tumba de la reina Isetnofret y su hijo"
+   ],
+   "titulo_youtube": "Bajaron 11 METROS bajo la arena… y hallaron una cámara SELLADA de la familia de Ramsés II 😱",
+   "descripcion_youtube": "Egipto anunció el 21 de diciembre el hallazgo de tres sarcófagos de granito ligados a la reina Isetnofret y a su hijo, el príncipe Jaemuaset, en Saqqara. Uno estaba en una cámara sellada. ¿Es por fin la tumba del primer egiptólogo?\nLas escenas 3D son recreaciones. Fuentes: Ministerio de Turismo y Antigüedades de Egipto, AP, Reuters, Ahram Online, Egyptian Streets.\n#egipto #ramses #arqueologia #historiasreales #ridmer",
+   "etiquetas": [
+    "Egipto",
+    "Saqqara",
+    "Ramsés II",
+    "sarcófago",
+    "Khaemwaset",
+    "Isetnofret",
+    "arqueología",
+    "hallazgo"
+   ],
+   "texto_facebook": "Bajaron 11 metros bajo la arena de Egipto… y encontraron una cámara sellada que los ladrones nunca abrieron 😱 Dentro, sarcófagos con el nombre de la familia de Ramsés II. ¿Tú crees que es la tumba del príncipe? 👇 #Egipto #Arqueologia #Ramses #HistoriasReales",
+   "texto_tiktok": "Bajaron 11 METROS bajo la arena… y hallaron una cámara SELLADA de la familia de Ramsés II 😱 Dicen que es lo más importante desde Tutankamón. #egipto #ramses #arqueologia #saqqara #misterio #fyp",
+   "miniatura": {
+    "texto": "CÁMARA SELLADA"
+   },
+   "segmentos": [
+    {
+     "texto": "Bajaron once metros bajo la arena de Egipto, y encontraron una cámara sellada que los ladrones de tumbas nunca lograron abrir.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Saqqara necropolis"
+      ]
+     }
+    },
+    {
+     "texto": "Lo anunció Egipto este lunes veintiuno de diciembre, y la noticia dio la vuelta al mundo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dailymotion.com/video/x9d6l1m",
+      "desde": 0,
+      "dur": 5,
+      "buscar_video": [
+       "Saqqara",
+       "Pyramid of Djoser",
+       "Egypt pyramids"
+      ],
+      "buscar": [
+       "Saqqara"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó en Saqqara, el gran cementerio de los faraones, a unos treinta kilómetros de El Cairo.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Saqqara",
+       "Pyramid of Djoser",
+       "Egypt pyramids"
+      ],
+      "buscar": [
+       "Saqqara Djoser pyramid"
+      ]
+     }
+    },
+    {
+     "texto": "En una zona llamada Tabbet el Geish, encontraron la boca de un pozo funerario.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Saqqara burial shaft",
+       "Egyptian tomb shaft"
+      ]
+     }
+    },
+    {
+     "texto": "El pozo bajaba once metros. Al fondo, un pasillo inclinado llevaba a una cámara llena de escombros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Egyptian tomb passage"
+      ]
+     },
+     "rotulo": "11 METROS"
+    },
+    {
+     "texto": "Y entre los escombros apareció un sarcófago enorme, de granito rosado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "pink granite sarcophagus",
+       "granite sarcophagus Egypt"
+      ]
+     }
+    },
+    {
+     "texto": "Tenía grabado un nombre: Isetnofret. Una de las reinas de Ramsés Segundo, el faraón más poderoso de Egipto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ramesses II statue",
+       "Ramesses II Abu Simbel"
+      ]
+     }
+    },
+    {
+     "texto": "Ramsés gobernó Egipto durante sesenta y seis años.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Abu Simbel",
+       "Ramesseum",
+       "Karnak temple"
+      ],
+      "buscar": [
+       "Abu Simbel"
+      ]
+     }
+    },
+    {
+     "texto": "Pero al lado había un segundo sarcófago, también de granito rosado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Egyptian sarcophagus granite"
+      ]
+     }
+    },
+    {
+     "texto": "Y según el ministerio, lleva el nombre de otro hijo de la reina: el príncipe Jaemuaset.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Khaemwaset statue",
+       "Khaemwaset"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y quién era él? Muchos lo llaman el primer egiptólogo de la historia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Khaemwaset British Museum"
+      ]
+     },
+     "rotulo": "EL PRIMER EGIPTÓLOGO"
+    },
+    {
+     "texto": "Era el cuarto hijo de Ramsés, y sumo sacerdote del dios Ptah.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Memphis Egypt Ramesses colossus",
+       "Ptah"
+      ]
+     }
+    },
+    {
+     "texto": "Lo que lo hizo famoso: restauraba pirámides que en su época ya tenían más de mil años.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "pyramids Giza",
+       "Egyptian pyramid"
+      ],
+      "buscar": [
+       "Pyramid of Unas"
+      ]
+     }
+    },
+    {
+     "texto": "Como la pirámide del rey Unas, aquí mismo en Saqqara, donde dejó grabado su nombre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pyramid of Unas",
+       "Unas pyramid Saqqara"
+      ]
+     }
+    },
+    {
+     "texto": "Y lo más extraño: nadie sabía con certeza dónde estaba enterrado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Serapeum Saqqara"
+      ]
+     }
+    },
+    {
+     "texto": "Se buscó en el Serapeo, las galerías de los toros sagrados, pero nunca hubo pruebas.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Serapeum",
+       "Egyptian tomb"
+      ],
+      "buscar": [
+       "Serapeum of Saqqara"
+      ]
+     }
+    },
+    {
+     "texto": "Y entonces vino lo mejor. Más adentro apareció una segunda cámara, sellada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "sealed tomb Egypt"
+      ]
+     }
+    },
+    {
+     "texto": "Adentro había un tercer sarcófago de granito. Y otra vez, con el nombre del príncipe.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Egyptian granite sarcophagus museum"
+      ]
+     }
+    },
+    {
+     "texto": "Alrededor, vasijas de alabastro y amuletos de turquesa, ágata y fayenza.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Egyptian faience amulets",
+       "Egyptian alabaster vessel"
+      ]
+     }
+    },
+    {
+     "texto": "El ministro de Antigüedades bajó en persona, y tuvo que arrastrarse para llegar a algunas partes.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Saqqara tomb interior"
+      ]
+     }
+    },
+    {
+     "texto": "Y el director de la zona de Saqqara dijo que es el hallazgo más importante desde la tumba de Tutankamón.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tutankhamun mask"
+      ]
+     },
+     "rotulo": "DESDE TUTANKAMÓN"
+    },
+    {
+     "texto": "Pero hay un misterio: ¿por qué un príncipe tendría dos sarcófagos con su nombre?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Egyptian hieroglyphs cartouche"
+      ]
+     }
+    },
+    {
+     "texto": "Los expertos creen que el pozo se usó después como escondite, para proteger ataúdes de los saqueadores.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Deir el-Bahari",
+       "Egyptian coffins cache"
+      ]
+     }
+    },
+    {
+     "texto": "Y no todos están de acuerdo: un egiptólogo cree que uno de esos sarcófagos es de otro príncipe.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hieroglyphs inscription"
+      ]
+     }
+    },
+    {
+     "texto": "Y todavía no se ha dicho si había momias adentro.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Saqqara",
+       "Pyramid of Djoser",
+       "Egypt pyramids"
+      ],
+      "buscar": [
+       "Saqqara pyramid"
+      ]
+     }
+    },
+    {
+     "texto": "¿Será por fin la tumba del primer egiptólogo? Sigue a Ridmer para saber cómo termina.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Saqqara sunset"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb6",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "hora_fb": "20:00",
+   "hora_short": "20:00",
+   "musica": "terror",
+   "titulos_opciones": [
+    "Encontraron la cabeza del DEMONIO de El Exorcista en una maleta del aeropuerto 😱",
+    "PAZUZU en Heathrow: la cabeza de 2.500 años que iba escondida rumbo a Dubái",
+    "El demonio de EL EXORCISTA existió de verdad… y apareció en una maleta",
+    "¿Quién era Pazuzu? La pieza de 100.000 libras hallada en Londres",
+    "Revisaron su maleta y encontraron a PAZUZU: lo que nadie te contó",
+    "La cabeza de un demonio mesopotámico… y una barca FALSA en la misma maleta",
+    "“Esta Navidad no habrá pesadillas”: el hallazgo de Heathrow que se hizo viral"
+   ],
+   "titulo_youtube": "Encontraron la cabeza del DEMONIO de El Exorcista en una maleta del aeropuerto 😱",
+   "descripcion_youtube": "Agentes de la Fuerza de Fronteras del Reino Unido encontraron en Heathrow una cabeza de piedra de Pazuzu, el demonio mesopotámico que aparece en El Exorcista. Tiene más de 2.500 años y vale al menos 100.000 libras. Quién era Pazuzu y qué se sabe.\nLas escenas 3D son recreaciones. Fuentes: GOV.UK, The National, IBTimes, Gizmodo.\n#pazuzu #elexorcista #misterio #historiasreales #ridmer",
+   "etiquetas": [
+    "Pazuzu",
+    "El Exorcista",
+    "demonio",
+    "Heathrow",
+    "Mesopotamia",
+    "Museo Británico",
+    "misterio",
+    "historias reales"
+   ],
+   "texto_facebook": "Revisaron una maleta en el aeropuerto de Londres… y adentro estaba la cabeza del demonio de El Exorcista 😱 Es Pazuzu, tiene más de 2.500 años y vale al menos 100.000 libras. ¿Tú la habrías tocado? 👇 #Pazuzu #ElExorcista #Misterio #HistoriasReales",
+   "texto_tiktok": "Encontraron la cabeza del DEMONIO de El Exorcista en una maleta del aeropuerto 😱 Es Pazuzu, tiene más de 2.500 años y viajaba escondida rumbo a Dubái. #pazuzu #elexorcista #misterio #terror #historiasreales #fyp",
+   "miniatura": {
+    "texto": "EL DEMONIO"
+   },
+   "segmentos": [
+    {
+     "texto": "En una maleta del aeropuerto de Londres encontraron la cabeza del demonio de El Exorcista.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu head"
+      ],
+      "url": "https://assets.publishing.service.gov.uk/media/6b2ba42d337626e2f3df8d53/s960_SEIZED_ARTEFACT_IMAGERY_HEATHROW_DECEMBER_2026_01.JPG"
+     }
+    },
+    {
+     "texto": "No era una réplica: era auténtica, de más de dos mil quinientos años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu head"
+      ],
+      "url": "https://assets.publishing.service.gov.uk/media/6b2ba42d337626e2f3df8d53/s960_SEIZED_ARTEFACT_IMAGERY_HEATHROW_DECEMBER_2026_01.JPG"
+     }
+    },
+    {
+     "texto": "Pasó en el aeropuerto de Heathrow. El pasajero viajaba hacia Dubái.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Heathrow Airport",
+       "airport terminal"
+      ],
+      "buscar": [
+       "Heathrow Airport terminal"
+      ]
+     }
+    },
+    {
+     "texto": "Los agentes de la Fuerza de Fronteras revisaron su equipaje, y la encontraron escondida en la maleta.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 5,
+      "buscar_video": [
+       "airport baggage",
+       "airport security"
+      ],
+      "buscar": [
+       "airport baggage x-ray"
+      ]
+     }
+    },
+    {
+     "texto": "Una cabecita de unos diez centímetros, pero que pesaba cuatro kilos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu head"
+      ],
+      "url": "https://assets.publishing.service.gov.uk/media/6b2ba42d337626e2f3df8d53/s960_SEIZED_ARTEFACT_IMAGERY_HEATHROW_DECEMBER_2026_01.JPG"
+     },
+     "rotulo": "10 CM · 4 KILOS"
+    },
+    {
+     "texto": "El pasajero dijo que la había comprado en un puesto de un mercado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "market stall antiques",
+       "flea market"
+      ]
+     }
+    },
+    {
+     "texto": "Los agentes la mandaron a los expertos del Museo Británico.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "British Museum",
+       "museum gallery"
+      ],
+      "buscar": [
+       "British Museum"
+      ]
+     }
+    },
+    {
+     "texto": "Y la respuesta los dejó helados: era Pazuzu, un demonio de la antigua Mesopotamia, donde hoy está Irak.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu statuette Louvre",
+       "Pazuzu"
+      ]
+     }
+    },
+    {
+     "texto": "La fecharon entre los años ochocientos y quinientos antes de Cristo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu bronze"
+      ]
+     }
+    },
+    {
+     "texto": "Y le pusieron un valor de al menos cien mil libras esterlinas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu head"
+      ],
+      "url": "https://assets.publishing.service.gov.uk/media/6b2ba42d337626e2f3df8d53/s960_SEIZED_ARTEFACT_IMAGERY_HEATHROW_DECEMBER_2026_01.JPG"
+     },
+     "rotulo": "100.000 LIBRAS"
+    },
+    {
+     "texto": "Pero, ¿quién era Pazuzu?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu amulet"
+      ]
+     }
+    },
+    {
+     "texto": "Para los asirios y los babilonios era el rey de los demonios del viento.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "sandstorm",
+       "desert wind"
+      ],
+      "buscar": [
+       "Mesopotamia ruins"
+      ]
+     }
+    },
+    {
+     "texto": "Decían que traía el viento caliente, el hambre de la sequía y las plagas de langostas.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 5,
+      "buscar_video": [
+       "locust swarm",
+       "locusts"
+      ],
+      "buscar": [
+       "locust swarm"
+      ]
+     }
+    },
+    {
+     "texto": "Lo pintaban con cuerpo de hombre, cara de perro o de león, alas, garras de ave y cola de escorpión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu statue Louvre",
+       "Pazuzu figurine"
+      ]
+     }
+    },
+    {
+     "texto": "Pero aquí viene lo raro: la gente no solo le temía. También lo usaba como protección.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Assyrian amulet",
+       "Mesopotamian amulet"
+      ]
+     }
+    },
+    {
+     "texto": "Creían que un demonio tan fuerte podía espantar a otra demonia, Lamashtu, que amenazaba a las mujeres embarazadas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lamashtu amulet",
+       "Lamashtu plaque"
+      ]
+     }
+    },
+    {
+     "texto": "Por eso muchas cabezas de Pazuzu como esta se usaban como amuletos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu head amulet British Museum"
+      ]
+     }
+    },
+    {
+     "texto": "Siglos después, Pazuzu se hizo famoso en todo el mundo, por el cine.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nineveh ruins",
+       "Iraq archaeological site"
+      ]
+     }
+    },
+    {
+     "texto": "En mil novecientos setenta y tres, El Exorcista empieza en una excavación en el norte de Irak, donde un sacerdote encuentra una figura de Pazuzu.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Iraq archaeology",
+       "archaeological excavation"
+      ],
+      "buscar": [
+       "Hatra Iraq"
+      ]
+     }
+    },
+    {
+     "texto": "En la película, es el demonio de la historia de la niña Regan.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mosul ruins",
+       "Nimrud"
+      ]
+     }
+    },
+    {
+     "texto": "Por eso la noticia, contada este veintitrés de diciembre, se volvió viral.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Heathrow Border Force"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta la ministra a cargo bromeó: dijo que esta Navidad no habría pesadillas.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Esta Navidad no habrá pesadillas.",
+      "autor": "Jo White, ministra británica"
+     }
+    },
+    {
+     "texto": "En la misma maleta había otra pieza: una barca de piedra que parecía asiria.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Assyrian relief boat",
+       "Assyrian art"
+      ]
+     }
+    },
+    {
+     "texto": "Pero los expertos descubrieron que era una falsificación, muy bien hecha.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Assyrian relief British Museum"
+      ]
+     },
+     "rotulo": "FALSA"
+    },
+    {
+     "texto": "Las autoridades advierten que detrás de piezas así hay quienes tratan la historia como mercancía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "British Museum Assyrian gallery"
+      ]
+     }
+    },
+    {
+     "texto": "Nadie ha dicho todavía de dónde salió esta cabeza, ni a dónde irá.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pazuzu head"
+      ],
+      "url": "https://assets.publishing.service.gov.uk/media/6b2ba42d337626e2f3df8d53/s960_SEIZED_ARTEFACT_IMAGERY_HEATHROW_DECEMBER_2026_01.JPG"
+     }
+    },
+    {
+     "texto": "Lo único seguro es que el demonio de El Exorcista no llegó a Dubái. ¿Tú la habrías tocado? Sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Heathrow airplane takeoff"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "largo2",
+   "tipo": "largo",
+   "encargo": "largo1",
+   "gancho": 2,
+   "intro": true,
+   "hora_youtube": "18:00",
+   "titulo_video": "NAVIDAD DETRÁS DE LA LUNA",
+   "titulos_opciones": [
+    "Pasaron la NAVIDAD detrás de la Luna… y nadie sabía si seguían VIVOS 😱",
+    "Apolo 8: la misión LOCA que mandó a 3 hombres a la Luna en Navidad",
+    "“Cincuenta y cincuenta”: lo que le dijeron a la esposa del comandante del Apolo 8",
+    "45 MINUTOS sin señal detrás de la Luna: la historia completa del Apolo 8",
+    "La foto que cambió el mundo: así tomaron SALIDA DE LA TIERRA",
+    "“Sepan que Santa Claus existe”: el mensaje desde la Luna en Navidad de 1968",
+    "Mil millones de personas los vieron leer desde la Luna en Nochebuena"
+   ],
+   "titulo_youtube": "Pasaron la NAVIDAD detrás de la Luna… y nadie sabía si seguían VIVOS 😱",
+   "descripcion_youtube": "Diciembre de 1968: la NASA mandó a Frank Borman, Jim Lovell y William Anders a la Luna con solo cuatro meses de preparación. En Nochebuena desaparecieron detrás de la Luna, sin radio. La historia completa del Apolo 8: la decisión arriesgada, el cohete Saturno V, la foto Salida de la Tierra, la transmisión de Nochebuena y el regreso.\nLas escenas 3D son recreaciones. Videos: NASA (dominio público). Fuentes: NASA, Space.com, NSSDC.\n#apolo8 #nasa #navidad #luna #historiasreales #ridmer",
+   "etiquetas": [
+    "Apolo 8",
+    "Apollo 8",
+    "NASA",
+    "Navidad",
+    "Luna",
+    "Earthrise",
+    "Salida de la Tierra",
+    "carrera espacial",
+    "historias reales"
+   ],
+   "miniatura": {
+    "texto": "SIN SEÑAL"
+   },
+   "segmentos": [
+    {
+     "texto": "En la Nochebuena de mil novecientos sesenta y ocho, tres hombres desaparecieron detrás de la Luna.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 Moon far side"
+      ]
+     }
+    },
+    {
+     "texto": "Durante más de media hora, nadie en la Tierra supo si seguían vivos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/headon_1080p30.mp4",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Apollo 8",
+       "Saturn V launch",
+       "Apollo program"
+      ]
+     }
+    },
+    {
+     "texto": "Esta es la historia del Apolo Ocho, la Navidad más lejana de la historia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 crew portrait"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Apollo_8_Crewmembers.jpg"
+     }
+    },
+    {
+     "texto": "Para entenderla hay que volver a mil novecientos sesenta y ocho, uno de los años más duros del siglo veinte.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "1968 protest",
+       "1968"
+      ]
+     }
+    },
+    {
+     "texto": "Estados Unidos estaba en plena guerra de Vietnam. Hubo protestas en las calles de medio mundo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "1968 protests Washington"
+      ]
+     }
+    },
+    {
+     "texto": "Y en el espacio, Estados Unidos y la Unión Soviética corrían una carrera: quién llegaba primero a la Luna.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Soviet rocket launch",
+       "Soyuz launch"
+      ],
+      "buscar": [
+       "Space Race"
+      ]
+     }
+    },
+    {
+     "texto": "El presidente Kennedy había prometido llegar antes de que terminara la década. Quedaba muy poco tiempo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "John F. Kennedy Rice University speech"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el plan tenía un problema. El módulo lunar, la nave pequeña para bajar a la Luna, estaba atrasado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo Lunar Module"
+      ]
+     }
+    },
+    {
+     "texto": "El Apolo Ocho iba a ser una misión tranquila: probar ese módulo dando vueltas alrededor de la Tierra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo command module Earth orbit"
+      ]
+     }
+    },
+    {
+     "texto": "Y además llegaban rumores de que los soviéticos preparaban una nave para rodear la Luna con personas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Zond spacecraft"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces, en agosto, la NASA tomó una decisión que parecía una locura.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "NASA 1968"
+      ]
+     }
+    },
+    {
+     "texto": "Si el módulo lunar no estaba listo, el Apolo Ocho iría igual. Pero no a la órbita de la Tierra. Iría directo a la Luna.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/fromearth_1080p30.mp4",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Moon"
+      ]
+     }
+    },
+    {
+     "texto": "Tendrían solo cuatro meses para prepararse, para una misión que nadie había hecho jamás.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 training"
+      ]
+     }
+    },
+    {
+     "texto": "Los elegidos fueron tres. El comandante Frank Borman.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Frank Borman"
+      ]
+     }
+    },
+    {
+     "texto": "El piloto Jim Lovell, el mismo que años después viviría el drama del Apolo Trece.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "James Lovell"
+      ]
+     }
+    },
+    {
+     "texto": "Y William Anders, que a sus treinta y cinco años era el novato del grupo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "William Anders"
+      ]
+     }
+    },
+    {
+     "texto": "Y había otro detalle. Por primera vez, unas personas iban a subir al Saturno Cinco, el cohete más poderoso jamás construido.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Saturn V Apollo 8 rollout"
+      ]
+     }
+    },
+    {
+     "texto": "Un cohete de ciento diez metros de alto, que solo había volado dos veces, sin nadie adentro. Y la segunda prueba había tenido fallas graves.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Saturn V rocket"
+      ]
+     },
+     "rotulo": "110 METROS"
+    },
+    {
+     "texto": "Antes del despegue, la esposa del comandante, Susan Borman, le hizo una pregunta directa a uno de los jefes de la misión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Susan Borman"
+      ]
+     }
+    },
+    {
+     "texto": "Quería saber qué posibilidades reales había de que su esposo volviera vivo. Le respondieron: cincuenta y cincuenta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mission Control 1968"
+      ]
+     },
+     "rotulo": "50 %"
+    },
+    {
+     "texto": "El sábado veintiuno de diciembre, a las siete y cincuenta y uno de la mañana, el Saturno Cinco encendió sus motores en Florida.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Saturn V launch",
+       "Apollo launch"
+      ],
+      "buscar": [
+       "Apollo 8 launch"
+      ]
+     }
+    },
+    {
+     "texto": "Lovell contó después que el ruido era tan fuerte que no podían escuchar a control de misión.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Apollo launch",
+       "Saturn V liftoff"
+      ],
+      "buscar": [
+       "Saturn V liftoff"
+      ]
+     }
+    },
+    {
+     "texto": "En doce minutos ya estaban en órbita. Dieron dos vueltas a la Tierra, revisando que todo funcionara.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Earth from orbit Apollo"
+      ]
+     }
+    },
+    {
+     "texto": "Y casi tres horas después del despegue llegó el momento: el motor de la tercera etapa se encendió otra vez.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Saturn V third stage S-IVB"
+      ]
+     }
+    },
+    {
+     "texto": "Desde Houston les dieron una orden que nadie había escuchado antes: van rumbo a la Luna.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo Mission Control Houston"
+      ]
+     }
+    },
+    {
+     "texto": "Por primera vez en la historia, seres humanos dejaban atrás la Tierra.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004500/a004593/renamed_craters_1080p30.mp4",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Earth from space"
+      ]
+     }
+    },
+    {
+     "texto": "Fueron los primeros en verla como una esfera completa, cada vez más pequeña por la ventana.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 Earth photo"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el viaje empezó con problemas. Borman se enfermó: vómitos y malestar, en una cápsula del tamaño de un auto pequeño.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo command module interior"
+      ]
+     }
+    },
+    {
+     "texto": "Durante casi tres días viajaron hacia la Luna, a miles de kilómetros por hora.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/chase_1080p30.mp4",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Moon"
+      ]
+     }
+    },
+    {
+     "texto": "Y la mañana del veinticuatro de diciembre llegó el momento más peligroso de todos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Moon far side"
+      ]
+     }
+    },
+    {
+     "texto": "Para quedarse en órbita, tenían que encender el motor principal justo cuando estuvieran detrás de la Luna.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo service module engine"
+      ]
+     }
+    },
+    {
+     "texto": "Y detrás de la Luna, la radio no funciona. La Luna misma bloquea la señal con la Tierra.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/fromearth2_1080p30.mp4",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Moon"
+      ]
+     }
+    },
+    {
+     "texto": "Si el motor fallaba, o se quedaba encendido demasiado tiempo, nadie en Houston lo sabría hasta que fuera tarde.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mission Control Apollo"
+      ]
+     }
+    },
+    {
+     "texto": "La nave pasó al otro lado. La señal se cortó. Y en control de misión, todos se quedaron en silencio, mirando los relojes.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo Mission Control room"
+      ]
+     }
+    },
+    {
+     "texto": "Del otro lado, los tres astronautas fueron los primeros seres humanos en ver con sus propios ojos la cara oculta de la Luna.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/vert_1080p30.mp4",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Moon surface"
+      ]
+     }
+    },
+    {
+     "texto": "El motor se encendió durante cuatro minutos. Funcionó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 lunar orbit"
+      ]
+     }
+    },
+    {
+     "texto": "Y a la hora exacta en que debía volver la señal, en Houston escucharon la voz de Jim Lovell.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 Mission Control"
+      ]
+     }
+    },
+    {
+     "texto": "Estaban vivos, y estaban en órbita de la Luna, a unos ciento diez kilómetros de su superficie.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/right_1080p30.mp4",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Moon surface"
+      ]
+     }
+    },
+    {
+     "texto": "Dieron diez vueltas a la Luna en unas veinte horas. Fotografiaron el terreno donde, meses después, bajaría el Apolo Once.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 Moon photo"
+      ]
+     }
+    },
+    {
+     "texto": "Y en la cuarta vuelta pasó algo que nadie había planeado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Moon horizon"
+      ]
+     }
+    },
+    {
+     "texto": "La nave giró, y por una ventana apareció algo saliendo por encima del horizonte gris de la Luna.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/window_side_1080p30.mp4",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Earthrise"
+      ]
+     }
+    },
+    {
+     "texto": "Era la Tierra. Azul y blanca, pequeña, sola en medio de la oscuridad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Earthrise"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA-Apollo8-Dec24-Earthrise.jpg"
+     }
+    },
+    {
+     "texto": "Anders gritó: Dios mío, miren eso. Y pidió a toda prisa un rollo de película a color.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/earthrise_1080p30.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Earthrise"
+      ]
+     }
+    },
+    {
+     "texto": "Tomó la foto. Hoy se llama Salida de la Tierra, y es una de las imágenes más famosas de la historia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Earthrise Apollo 8"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA-Apollo8-Dec24-Earthrise.jpg"
+     },
+     "rotulo": "SALIDA DE LA TIERRA"
+    },
+    {
+     "texto": "Esa misma noche, la Nochebuena, los astronautas hicieron una transmisión en vivo por televisión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 Christmas Eve broadcast"
+      ]
+     }
+    },
+    {
+     "texto": "Se calcula que la vio una de cada cuatro personas en el planeta. Unos mil millones de personas, en sesenta y cuatro países.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "1968 family watching television"
+      ]
+     },
+     "rotulo": "1.000 MILLONES"
+    },
+    {
+     "texto": "Mostraron la superficie de la Luna pasando bajo la nave. Y entonces, los tres leyeron los primeros versículos del Génesis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/rrend_1080p30.mp4",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Moon surface"
+      ]
+     }
+    },
+    {
+     "texto": "Al terminar, Borman se despidió: buenas noches, buena suerte, feliz Navidad. Y que Dios los bendiga a todos ustedes, en la buena Tierra.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Buenas noches, buena suerte, feliz Navidad… y que Dios los bendiga a todos ustedes, en la buena Tierra.",
+      "autor": "Frank Borman, 24-dic-1968"
+     }
+    },
+    {
+     "texto": "Pero todavía faltaba lo más difícil: volver a casa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Moon far side Apollo"
+      ]
+     }
+    },
+    {
+     "texto": "Para salir de la órbita lunar, otra vez tenían que encender el motor detrás de la Luna, sin radio.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/csm_1080p30.mp4",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Moon"
+      ]
+     }
+    },
+    {
+     "texto": "Y esta vez no había plan de respaldo. Si ese motor no encendía, se quedarían dando vueltas a la Luna para siempre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo service propulsion system"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó en la madrugada del veinticinco de diciembre. Día de Navidad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Moon dark side"
+      ]
+     }
+    },
+    {
+     "texto": "Otra vez el silencio en Houston. Otra vez los relojes.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mission Control Houston 1968"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta que la voz de Lovell volvió por la radio con una frase que hoy es famosa: por favor, sepan que Santa Claus existe.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Por favor, sepan que Santa Claus existe.",
+      "autor": "Jim Lovell, 25-dic-1968"
+     }
+    },
+    {
+     "texto": "El motor había funcionado. Iban de regreso.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/no_see_earth_1080p30.mp4",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Earth from space"
+      ]
+     }
+    },
+    {
+     "texto": "Ese día, al abrir la comida, encontraron una sorpresa: pavo con salsa, para cenar en Navidad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo space food"
+      ]
+     }
+    },
+    {
+     "texto": "Y el regreso tuvo su último susto: Lovell borró por error datos de navegación de la computadora, y tuvo que volver a orientar la nave mirando las estrellas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo guidance computer"
+      ]
+     }
+    },
+    {
+     "texto": "El veintisiete de diciembre, la cápsula entró en la atmósfera envuelta en fuego, a casi cuarenta mil kilómetros por hora.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo reentry"
+      ]
+     }
+    },
+    {
+     "texto": "Cayó en el océano Pacífico, de noche, al suroeste de Hawái. Al amanecer, el portaaviones Yorktown los recogió.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Apollo splashdown",
+       "aircraft carrier helicopter recovery"
+      ],
+      "buscar": [
+       "Apollo 8 recovery USS Yorktown"
+      ]
+     }
+    },
+    {
+     "texto": "Habían pasado seis días en el espacio. Habían ido a la Luna, y habían vuelto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 crew Yorktown"
+      ]
+     }
+    },
+    {
+     "texto": "Entre los miles de mensajes que recibieron, uno de una desconocida decía solo esto: gracias, Apolo Ocho. Ustedes salvaron mil novecientos sesenta y ocho.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 astronauts parade"
+      ]
+     }
+    },
+    {
+     "texto": "Siete meses después, el Apolo Once bajaba en la Luna. Pero el camino lo abrieron ellos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 11 Moon landing"
+      ]
+     }
+    },
+    {
+     "texto": "Y la foto de la Tierra saliendo detrás de la Luna inspiró el primer Día de la Tierra, en mil novecientos setenta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Earthrise"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/NASA-Apollo8-Dec24-Earthrise.jpg"
+     }
+    },
+    {
+     "texto": "Anders lo resumió años después: fuimos a explorar la Luna, y lo que descubrimos fue la Tierra.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Fuimos a explorar la Luna… y lo que descubrimos fue la Tierra.",
+      "autor": "William Anders"
+     }
+    },
+    {
+     "texto": "Si te gustó esta historia, suscríbete a Ridmer. Y feliz Navidad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Earth from space"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "largo2t",
+   "tipo": "tiktok",
+   "encargo": "largo1",
+   "gancho": 2,
+   "intro": false,
+   "hora_youtube": "18:00",
+   "titulo_video": " ",
+   "titulos_opciones": [
+    "Pasaron la NAVIDAD detrás de la Luna… y nadie sabía si seguían VIVOS 😱",
+    "Apolo 8: la misión LOCA que mandó a 3 hombres a la Luna en Navidad",
+    "“Cincuenta y cincuenta”: lo que le dijeron a la esposa del comandante del Apolo 8",
+    "45 MINUTOS sin señal detrás de la Luna: la historia completa del Apolo 8",
+    "La foto que cambió el mundo: así tomaron SALIDA DE LA TIERRA",
+    "“Sepan que Santa Claus existe”: el mensaje desde la Luna en Navidad de 1968",
+    "Mil millones de personas los vieron leer desde la Luna en Nochebuena"
+   ],
+   "titulo_youtube": "Pasaron la NAVIDAD detrás de la Luna… y nadie sabía si seguían VIVOS 😱",
+   "descripcion_youtube": "Nochebuena de 1968: tres astronautas desaparecieron detrás de la Luna. Video completo en YouTube: Ridmer.\n#apolo8 #nasa #navidad #ridmer",
+   "etiquetas": [
+    "Apolo 8",
+    "Apollo 8",
+    "NASA",
+    "Navidad",
+    "Luna",
+    "Earthrise",
+    "Salida de la Tierra",
+    "carrera espacial",
+    "historias reales"
+   ],
+   "miniatura": {
+    "texto": "SIN SEÑAL"
+   },
+   "segmentos": [
+    {
+     "texto": "En la Nochebuena de mil novecientos sesenta y ocho, tres hombres desaparecieron detrás de la Luna.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 Moon far side"
+      ]
+     }
+    },
+    {
+     "texto": "Y durante más de media hora, nadie en la Tierra supo si seguían vivos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/headon_1080p30.mp4",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "Apollo 8",
+       "Saturn V launch",
+       "Apollo program"
+      ]
+     }
+    },
+    {
+     "texto": "Era el Apolo Ocho. Una misión que la NASA decidió casi a última hora, con solo cuatro meses para prepararse.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 crew portrait"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Apollo_8_Crewmembers.jpg"
+     }
+    },
+    {
+     "texto": "Frank Borman, Jim Lovell y William Anders iban a ser los primeros humanos en dejar atrás la Tierra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 crew"
+      ]
+     }
+    },
+    {
+     "texto": "Y lo harían en el Saturno Cinco, un cohete de ciento diez metros que nunca había llevado personas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Saturn V rocket"
+      ]
+     }
+    },
+    {
+     "texto": "Y el viaje no sería fácil: el comandante Borman terminaría enfermo a bordo, en una cápsula del tamaño de un auto pequeño.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo command module interior"
+      ]
+     }
+    },
+    {
+     "texto": "Antes del despegue, la esposa del comandante preguntó qué posibilidades había de que volviera. Le dijeron: cincuenta y cincuenta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mission Control 1968"
+      ]
+     },
+     "rotulo": "50 %"
+    },
+    {
+     "texto": "El veintiuno de diciembre despegaron de Florida. El ruido era tan fuerte que no podían oír a control de misión.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Saturn V launch",
+       "Apollo launch"
+      ],
+      "buscar": [
+       "Apollo 8 launch"
+      ]
+     }
+    },
+    {
+     "texto": "Por primera vez, unos seres humanos vieron la Tierra entera, cada vez más pequeña por la ventana.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 8 Earth photo"
+      ]
+     }
+    },
+    {
+     "texto": "Tres días después llegaron a la Luna. Y ahí venía lo más peligroso.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/chase_1080p30.mp4",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Moon"
+      ]
+     }
+    },
+    {
+     "texto": "Tenían que encender el motor justo cuando estuvieran detrás de ella. Donde la radio no funciona.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Moon far side"
+      ]
+     }
+    },
+    {
+     "texto": "Si el motor fallaba, nadie en Houston lo sabría hasta que fuera demasiado tarde.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mission Control Apollo"
+      ]
+     }
+    },
+    {
+     "texto": "La nave pasó al otro lado. La señal se cortó. Y en control de misión, todos se quedaron mirando los relojes.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo Mission Control room"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué pasó después? Lo que viene te va a dejar sin palabras. Mira el video completo en YouTube, en el canal Ridmer.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/window_side_1080p30.mp4",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Earthrise"
+      ]
+     },
+     "rotulo": "VIDEO COMPLETO EN YOUTUBE · RIDMER"
+    }
+   ]
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "hora_foto": "15:30",
+   "encargo": "fb4",
+   "titulo_youtube": "Una ola gigante se tragó a un surfista… y su amigo entró a buscarlo",
+   "texto_foto": "Una ola gigante se tragó a un surfista… y su compañero tuvo 20 minutos para sacarlo vivo del mar 🌊\n\nPasó el domingo 20 de diciembre en Nazaré, Portugal, la playa de las olas más grandes del mundo. La tormenta Diane había llegado esa madrugada: una boya midió una ola de casi 19 metros. Aun así, unos pocos surfistas entraron.\n\nEl brasileño Kalani Lattanzi bajaba por una ola enorme cuando se cayó. La espuma se lo tragó y su equipo no lo encontraba. El alemán Sebastian Steudtner, récord mundial de la ola más grande surfeada, lo vio todo y decidió entrar él mismo en su moto acuática, guiado por radio desde la orilla.\n\nKalani logró subirse… pero entonces se levantó una ola gigante delante de ellos y otra venía por detrás. Los dos cerraron los ojos. La moto atravesó la pared de espuma y salieron vivos. Kalani dijo que fue la paliza más fuerte de su vida.\n\n¿Tú te habrías subido a esa moto? 👇\n#Nazare #Surf #HistoriasReales"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "hora_foto": "19:00",
+   "encargo": "fb6",
+   "titulo_youtube": "La cabeza del demonio de El Exorcista apareció en una maleta en Londres",
+   "texto_foto": "Revisaron una maleta en el aeropuerto de Londres… y adentro estaba la cabeza del demonio de El Exorcista 😱\n\nLos agentes de la Fuerza de Fronteras de Heathrow la encontraron escondida en el equipaje de un pasajero que viajaba a Dubái. Medía unos 10 centímetros, pero pesaba 4 kilos. Él dijo que la compró en un puesto de mercado.\n\nLos expertos del Museo Británico confirmaron que era auténtica: Pazuzu, el rey de los demonios del viento de la antigua Mesopotamia, tallado entre los años 800 y 500 antes de Cristo. Vale al menos 100.000 libras. Lo curioso es que en su época la gente colgaba su cara como amuleto de protección.\n\nSiglos después se hizo famoso por El Exorcista (1973), que empieza en una excavación en Irak. En la misma maleta había una barca 'asiria'… que resultó falsa.\n\n¿Tú la habrías tocado? 👇\n#Pazuzu #ElExorcista #Misterio"
+  },
+  {
+   "eid": "fb1",
+   "tipo": "fb",
+   "omitir": true
+  },
+  {
+   "eid": "fb2",
+   "tipo": "fb",
+   "omitir": true
+  },
+  {
+   "eid": "fb3",
+   "tipo": "fb",
+   "omitir": true
+  },
+  {
+   "eid": "largo1",
+   "tipo": "largo",
+   "omitir": true
+  },
+  {
+   "eid": "largo1t",
+   "tipo": "tiktok",
+   "omitir": true
+  }
+ ],
+ "radar": [
+  {
+   "tema": "Rescate en Nazaré: Steudtner saca a Kalani Lattanzi de la espuma en moto acuática (tormenta Diane, 20-dic)",
+   "por_que": "Video de Instagram con más de 4,2 millones de vistas; Euronews, ZDF, Spiegel, Yahoo",
+   "paises": "Portugal, Alemania, Brasil, Reino Unido, Canadá, EE. UU.",
+   "claves": [
+    "Nazaré rescate",
+    "olas gigantes Nazaré",
+    "Steudtner Lattanzi",
+    "tormenta Diane"
+   ],
+   "elegido": "fb4 14:00"
+  },
+  {
+   "tema": "Tres sarcófagos de la reina Isetnofret y del príncipe Jaemuaset (hijo de Ramsés II) en Saqqara; una cámara sellada",
+   "por_que": "Anuncio oficial de Egipto el 21-dic; AP, Reuters, The National, Ahram; 'lo más importante desde Tutankamón'",
+   "paises": "Egipto, EE. UU., Reino Unido, Emiratos, España, Argentina, Pakistán",
+   "claves": [
+    "sarcófagos Ramsés II",
+    "Saqqara hallazgo",
+    "primer egiptólogo",
+    "Khaemwaset"
+   ],
+   "elegido": "fb5 17:00"
+  },
+  {
+   "tema": "Cabeza de Pazuzu (el demonio de El Exorcista) hallada en una maleta en Heathrow rumbo a Dubái",
+   "por_que": "GOV.UK la anunció el 23-dic; The National, Daily Beast, IBTimes, Gizmodo en español, Polonia, Rusia, Grecia",
+   "paises": "Reino Unido, Emiratos, EE. UU., España, Polonia, Rusia, Grecia",
+   "claves": [
+    "Pazuzu",
+    "demonio El Exorcista maleta",
+    "Heathrow cabeza demonio"
+   ],
+   "elegido": "fb6 20:00"
+  },
+  {
+   "tema": "Apolo 8: Navidad detrás de la Luna (24-25 dic 1968), aniversario",
+   "por_que": "Búsquedas de Navidad + aniversario; video NASA libre de derechos (sin Content ID)",
+   "paises": "mundial",
+   "claves": [
+    "Apolo 8",
+    "Earthrise",
+    "Navidad en la Luna",
+    "Santa Claus existe Lovell"
+   ],
+   "elegido": "largo2 18:00 + largo2t"
+  },
+  {
+   "tema": "Mujer de 38 años atrapada casi 2 días en su carro bajo la nieve con sus dos perros (Sequim, Washington); la halló un helicóptero de la Guardia Costera",
+   "por_que": "Infobae, KOMO, Sequim Gazette, Yahoo (22–24 dic)",
+   "paises": "EE. UU., Latam",
+   "claves": [
+    "mujer atrapada nieve perros",
+    "milagro navideño"
+   ],
+   "descarte": "pocos datos (sin nombre) para 3 minutos; reserva"
+  },
+  {
+   "tema": "Pancho, el ternero que sobrevivió a la caída de un árbol en un temporal (Argentina)",
+   "por_que": "nota local viral",
+   "paises": "Argentina",
+   "claves": [
+    "ternero Pancho rescate"
+   ],
+   "descarte": "poco alcance mundial"
+  },
+  {
+   "tema": "Mosaico de 2.400 años en el lugar donde Aristóteles enseñó a Alejandro Magno (Mieza, Grecia)",
+   "por_que": "arqueología, 22-dic",
+   "paises": "Grecia, Argentina, España",
+   "claves": [
+    "escuela de Aristóteles mosaico"
+   ],
+   "descarte": "menos gancho que Saqqara"
+  },
+  {
+   "tema": "OpenAI vuelve a probar su modelo EIM-1 tras agentes que organizaron una 'boda virtual'",
+   "por_que": "tecnología, 24-dic",
+   "paises": "EE. UU., mundial",
+   "claves": [
+    "OpenAI EIM-1"
+   ],
+   "descarte": "ya contado el 21-dic"
+  },
+  {
+   "tema": "La película 'Michael' usó IA en sus regrabaciones",
+   "por_que": "Euronews 24-dic",
+   "paises": "Europa, EE. UU.",
+   "claves": [
+    "Michael biopic IA"
+   ],
+   "descarte": "famosos sin historia de misterio"
+  },
+  {
+   "tema": "Tsunami del 26-dic-2004 (aniversario) / tregua de Navidad 1914",
+   "por_que": "aniversarios",
+   "paises": "mundial",
+   "claves": [
+    "tsunami 2004",
+    "tregua de Navidad"
+   ],
+   "descarte": "ya hechos el 21 y 22-dic"
+  }
+ ],
+ "nota_editor": "Temas propios del radar en fb4/fb5/fb6/largo2/largo2t; fb1-fb3/largo1/largo1t omitidos (encargos históricos sin gancho viral). Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (20-dic) pide nada de repeticiones/avances en FB."
+}
