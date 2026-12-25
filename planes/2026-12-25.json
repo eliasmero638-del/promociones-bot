@@ -2451,6 +2451,198 @@
       ]
      }
     }
+   ],
+   "omitir": true
+  },
+  {
+   "eid": "vid3",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Apoyo número 1.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/922676",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "jet ski rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo número 2.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/922676",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "jet ski"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo número 3.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/922676",
+      "desde": 60,
+      "dur": 7,
+      "buscar_video": [
+       "jet ski"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo número 4.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/922676.m3u8",
+      "desde": 15,
+      "dur": 7,
+      "buscar_video": [
+       "jet ski"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo número 5.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/965085",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "surf"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo número 6.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/976031",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "pyramids Giza"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo número 7.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/976031",
+      "desde": 40,
+      "dur": 7,
+      "buscar_video": [
+       "Giza pyramids"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo número 8.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/976238",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "pyramids"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo número 9.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/976600",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "Egypt pyramids"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo número 10.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/976031.m3u8",
+      "desde": 25,
+      "dur": 7,
+      "buscar_video": [
+       "pyramids"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo número 11.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/1003357",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "airport luggage inspection"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo número 12.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/1003357",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "airport baggage"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo número 13.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/986867",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "airport security checkpoint"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo número 14.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/951795",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "airport terminal"
+      ]
+     }
+    },
+    {
+     "texto": "Apoyo número 15.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.dvidshub.net/video/1003357.m3u8",
+      "desde": 15,
+      "dur": 7,
+      "buscar_video": [
+       "airport luggage"
+      ]
+     }
+    }
    ]
   }
  ],
