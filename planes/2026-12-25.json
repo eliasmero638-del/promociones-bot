@@ -3333,6 +3333,244 @@
     }
    ],
    "omitir": true
+  },
+  {
+   "eid": "clima1",
+   "tipo": "fb",
+   "encargo": "clima1",
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "articulo": "Pronóstico INAMHI sábado 26 de diciembre de 2026",
+   "fuente": "https://www.eldiario.ec/ecuador/inamhi-emite-alerta-de-lluvias-para-costa-y-galapagos-25122026",
+   "fuentes": [
+    "https://www.elcomercio.com/actualidad/deslizamientos-e-inundaciones-afectan-a-esmeraldas-este-25-de-diciembre/",
+    "https://www.teleamazonas.com/actualidad/noticias/ecuador/emergencias-lluvias-nochebuena-navidad-ecuador-136908/",
+    "https://www.elcomercio.com/actualidad/ecuador/inocar-advierte-sobre-lluvias-y-marea-alta-varias-provincias-ecuador/",
+    "https://www.extra.ec/noticia/guayaquil/navidad-ecuador-lluvias-inamhi-alerta-tormentas-25-diciembre-2026-171726.html",
+    "https://www.primicias.ec/sociedad/ecuador-clima-25diciembre2026-navidad-inamhi-esmeraldas-140293/"
+   ],
+   "titulo_youtube": "⚠️ MAÑANA SÁBADO 26: lluvia en 8 provincias y nivel ROJO en Manabí, Guayas, El Oro y Santa Elena",
+   "titulos_opciones": [
+    "⚠️ MAÑANA SÁBADO 26: lluvia en 8 provincias y nivel ROJO en Manabí, Guayas, El Oro y Santa Elena",
+    "¿Llueve mañana sábado 26? Esto dice el INAMHI para la Costa de Ecuador",
+    "Madrugada del sábado 26: rojo en Jama, Puerto López, San Vicente y Sucre",
+    "Mañana 26: Machala, Playas y Naranjal en ROJO por lluvias, según el INAMHI",
+    "Río Atacames desbordado… y la madrugada del sábado 26 llega con más lluvia",
+    "14 emergencias por lluvias en Navidad… y esto viene mañana sábado 26",
+    "Mañana sábado 26: lluvia en Guayaquil, Manta y Babahoyo hasta las 7 de la mañana"
+   ],
+   "descripcion_youtube": "Pronóstico para el sábado 26 de diciembre de 2026 según el INAMHI: lluvias de 19:00 a 07:00 en Manabí, Guayas, El Oro, Santa Elena, Los Ríos, Santo Domingo, Esmeraldas y Galápagos; nivel rojo en Jama, Puerto López, San Vicente, Sucre, Playas, Naranjal, Machala y Santa Elena. SGR: 14 emergencias en Navidad; río Atacames desbordado. INOCAR: oleaje y pleamares hasta el 26.\n#Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "etiquetas": [
+    "clima Ecuador",
+    "INAMHI",
+    "El Niño",
+    "Manabí",
+    "lluvias",
+    "pronóstico",
+    "Ecuador",
+    "Ridmer"
+   ],
+   "texto_facebook": "⚠️ PRONÓSTICO PARA MAÑANA, SÁBADO 26 DE DICIEMBRE\nSegún el INAMHI (pronóstico publicado este viernes 25 por la tarde), lluvias de 19:00 del viernes a 07:00 del sábado (Galápagos 18:00–06:00) en 8 provincias:\n🔴 Rojo (mayor intensidad): Manabí (Jama, Puerto López, San Vicente, Sucre), Guayas (Balao, Naranjal, Playas, Puná, Tenguel), El Oro (Machala, Santa Rosa, Huaquillas, Arenillas, El Guabo, Balsas, Las Lajas, Marcabelí) y Santa Elena (cantón Santa Elena).\n🟠 Naranja: Chone, El Carmen, Flavio Alfaro, Manga del Cura, Manta y Pedernales; Guayaquil, Durán, Samborondón, Milagro y 8 cantones más de Guayas; Babahoyo, Quevedo, Ventanas y 8 más de Los Ríos; Salinas y La Libertad; Pasaje y Piñas; San Lorenzo; toda Santo Domingo.\n🟡 Amarillo (lluvia leve): Portoviejo, Jipijapa, Montecristi y 10 cantones más de Manabí; resto de Esmeraldas; Galápagos.\n📊 SGR: 14 emergencias por lluvias entre el 24 y el 25 de diciembre en 8 provincias (3 en Manabí, 3 en Esmeraldas). Hoy, deslizamientos y E15 cerrada en Esmeraldas y Atacames; el río Atacames se desbordó en el barrio 18 de Febrero y Súa.\n🌊 INOCAR: precaución por oleaje y pleamares en playas hasta el sábado 26.\nℹ️ La Advertencia N.º 94 terminó el viernes 25 a las 16:00; el INAMHI puede emitir una nueva.\n✅ Evita zonas inundadas, no cruces ríos crecidos, revisa las vías antes de viajar, ten lista tu mochila de emergencia y sigue solo alertas oficiales. Si las autoridades ordenan evacuar, hazlo. Emergencias: ECU 911.\nFuentes: INAMHI, Secretaría de Gestión de Riesgos e INOCAR (vía El Diario, El Comercio, Teleamazonas y Extra).\n¿Cómo está el clima en tu ciudad? 👇\n#Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "texto_tiktok": "⚠️ Mañana sábado 26: lluvia en 8 provincias de Ecuador de 19:00 a 07:00, nivel rojo en Manabí, Guayas, El Oro y Santa Elena (INAMHI). ¿Cómo está el clima en tu ciudad? #Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "miniatura": {
+    "texto": "SÁBADO 26: LLUVIA"
+   },
+   "segmentos": [
+    {
+     "texto": "Mañana sábado veintiséis, la madrugada llega con lluvia en ocho provincias de Ecuador, y en cuatro de la Costa con la mayor intensidad.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "heavy rain night street",
+       "tropical rain storm"
+      ],
+      "buscar": [
+       "heavy rain night"
+      ]
+     }
+    },
+    {
+     "texto": "Según el pronóstico que el INAMHI publicó esta tarde, las lluvias van desde las siete de la noche de hoy hasta las siete de la mañana del sábado.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "19:00 → 07:00",
+      "sub": "INAMHI · noche del 25 y madrugada del 26"
+     }
+    },
+    {
+     "texto": "En el mapa, en rojo, el nivel más alto, están cantones de Manabí, Guayas, Santa Elena y El Oro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MAPA",
+      "sub": "INAMHI"
+     }
+    },
+    {
+     "texto": "En Manabí, en rojo están Jama, Puerto López, San Vicente y Sucre.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=eGq3u1XbrfA",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "flooded street",
+       "flood water town"
+      ],
+      "buscar": [
+       "inundación Manabí Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "En naranja, Chone, El Carmen, Flavio Alfaro, Manga del Cura, Manta y Pedernales. Y en amarillo, lluvia leve, Portoviejo, Jipijapa, Montecristi y otros diez cantones.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MANABÍ",
+      "sub": "Rojo: Jama · Pto. López · San Vicente · Sucre"
+     }
+    },
+    {
+     "texto": "En Guayas, en rojo Balao, Naranjal, Playas, Puná y Tenguel. Y en naranja Guayaquil, Durán, Samborondón, Milagro y ocho cantones más.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PNvtxNfYFpI",
+      "desde": 15,
+      "dur": 5,
+      "buscar_video": [
+       "heavy rain street flood",
+       "rain night city"
+      ],
+      "buscar": [
+       "lluvia Guayaquil"
+      ]
+     }
+    },
+    {
+     "texto": "En El Oro, en rojo Machala, Santa Rosa, Huaquillas, Arenillas, El Guabo y otros tres cantones.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "lluvia Machala",
+       "rain tropical town street"
+      ]
+     }
+    },
+    {
+     "texto": "En Santa Elena, el cantón Santa Elena está en rojo, y Salinas y La Libertad en naranja.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SANTA ELENA",
+      "sub": "Rojo: Santa Elena · Naranja: Salinas, La Libertad"
+     }
+    },
+    {
+     "texto": "Los Ríos tiene en naranja a Babahoyo, Quevedo, Ventanas y ocho cantones más. Santo Domingo está en naranja en toda la provincia.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=iusj1BtodwM",
+      "desde": 60,
+      "dur": 5,
+      "buscar_video": [
+       "river flood",
+       "flooded river"
+      ],
+      "buscar": [
+       "río desbordado Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "En Esmeraldas, San Lorenzo en naranja y el resto de cantones en amarillo. Y Galápagos, en amarillo, de seis de la tarde a seis de la mañana.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ESMERALDAS · GALÁPAGOS",
+      "sub": "Naranja: San Lorenzo · Amarillo: resto"
+     }
+    },
+    {
+     "texto": "Y Esmeraldas ya sufre. La Secretaría de Gestión de Riesgos reportó hoy deslizamientos y la vía E quince cerrada en Esmeraldas y Atacames.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PHXzgOkkBug",
+      "desde": 30,
+      "dur": 4,
+      "buscar_video": [
+       "flooded town aerial",
+       "flood aerial"
+      ],
+      "buscar": [
+       "inundación Esmeraldas"
+      ]
+     }
+    },
+    {
+     "texto": "El río Atacames se desbordó sobre el barrio Dieciocho de Febrero y sectores de Súa, y el río Teaone baja torrentoso.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "RÍO ATACAMES",
+      "sub": "Desbordado · Barrio 18 de Febrero y Súa · SGR"
+     }
+    },
+    {
+     "texto": "Entre Nochebuena y la madrugada de Navidad, la Secretaría registró catorce emergencias por lluvias en ocho provincias, tres en Manabí y tres en Esmeraldas.",
+     "escena": {
+      "tipo": "contador",
+      "n": 14,
+      "texto": "EMERGENCIAS POR LLUVIAS",
+      "sub": "SGR · 24 al 25 de diciembre"
+     }
+    },
+    {
+     "texto": "Y en el mar, el INOCAR pide precaución por oleaje y mareas altas en las playas hasta este sábado veintiséis.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "INOCAR",
+      "sub": "Oleaje y pleamares · hasta el sábado 26"
+     }
+    },
+    {
+     "texto": "La advertencia noventa y cuatro del INAMHI terminaba hoy a las cuatro de la tarde. El instituto sigue vigilando y puede emitir una nueva si siguen las lluvias.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ADVERTENCIA N.º 94",
+      "sub": "Terminó el viernes 25 a las 16:00"
+     }
+    },
+    {
+     "texto": "¿Qué hacer? Evita las zonas inundadas, no cruces ríos crecidos y revisa el estado de las vías antes de viajar.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "flooded street",
+       "river flood water"
+      ],
+      "buscar": [
+       "emergency kit backpack"
+      ]
+     }
+    },
+    {
+     "texto": "Ten lista tu mochila de emergencia y sigue solo las alertas oficiales. Si las autoridades ordenan evacuar, hazlo. Y ante una emergencia, llama al ECU nueve uno uno.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EMERGENCIAS: 911",
+      "sub": "ECU 911 · Secretaría de Gestión de Riesgos"
+     }
+    },
+    {
+     "texto": "Síguenos para el pronóstico de cada día. ¿Cómo está el clima en tu ciudad? Cuéntanos en los comentarios.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rain clouds Ecuador coast",
+       "storm clouds sea"
+      ]
+     }
+    }
+   ]
   }
  ],
  "radar": [
