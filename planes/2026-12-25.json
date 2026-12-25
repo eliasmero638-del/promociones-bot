@@ -1905,6 +1905,553 @@
    "eid": "largo1t",
    "tipo": "tiktok",
    "omitir": true
+  },
+  {
+   "eid": "vid2",
+   "tipo": "fb",
+   "encargo": "res1",
+   "omitir_publicar": true,
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Clip número 1.",
+     "escena": {
+      "tipo": "video",
+      "desde": 20,
+      "dur": 7,
+      "buscar_video": [
+       "Nazaré",
+       "big wave surfing"
+      ],
+      "url": "https://vimeo.com/244309821"
+     }
+    },
+    {
+     "texto": "Clip número 2.",
+     "escena": {
+      "tipo": "video",
+      "desde": 60,
+      "dur": 7,
+      "buscar_video": [
+       "big wave surfing"
+      ],
+      "url": "https://vimeo.com/244309821"
+     }
+    },
+    {
+     "texto": "Clip número 3.",
+     "escena": {
+      "tipo": "video",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "surfing wave"
+      ],
+      "url": "https://www.dailymotion.com/video/x7ofw3s"
+     }
+    },
+    {
+     "texto": "Clip número 4.",
+     "escena": {
+      "tipo": "video",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "jet ski"
+      ],
+      "url": "https://www.dailymotion.com/video/x6fzrus"
+     }
+    },
+    {
+     "texto": "Clip número 5.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "ocean waves breaking"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Breaking_of_a_wave_reaching_the_beach.ogv"
+     }
+    },
+    {
+     "texto": "Clip número 6.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "storm waves",
+       "sea waves"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mesa_del_Mar_waves_2.webm"
+     }
+    },
+    {
+     "texto": "Clip número 7.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "jet ski",
+       "personal watercraft"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 8.",
+     "escena": {
+      "tipo": "video",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "surfing",
+       "surfer wave"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 9.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nazaré"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nazar%C3%A9_February_2013-12.jpg"
+     }
+    },
+    {
+     "texto": "Clip número 10.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Praia do Norte"
+      ],
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Enormous_waves_in_Nazar%C3%A9_(Copernicus_2024-03-13).jpg"
+     }
+    },
+    {
+     "texto": "Clip número 11.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Forte de São Miguel Arcanjo"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 12.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sebastian Steudtner"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 13.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "big wave surfing"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 14.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "surfing wave"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 15.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "stormy sea"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 16.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Nazaré lighthouse"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 17.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Saqqara"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 18.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Pyramid of Djoser",
+       "step pyramid"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 19.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Egyptian museum",
+       "Egyptian sarcophagus"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 20.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Abu Simbel"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 21.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Luxor temple",
+       "Karnak"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 22.",
+     "escena": {
+      "tipo": "video",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "Egypt desert pyramids",
+       "Giza pyramids"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 23.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Heathrow Airport",
+       "London Heathrow"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 24.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "airport security",
+       "airport luggage"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 25.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "British Museum"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 26.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "locust swarm",
+       "locusts"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 27.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Louvre museum",
+       "museum Mesopotamia"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 28.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Mosul",
+       "Iraq archaeological site"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 29.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Heathrow Terminal 5"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 30.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "British Museum Great Court"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 31.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Apollo 8"
+      ],
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/headon_720p30.mp4"
+     }
+    },
+    {
+     "texto": "Clip número 32.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Moon"
+      ],
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/chase_720p30.mp4"
+     }
+    },
+    {
+     "texto": "Clip número 33.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Moon"
+      ],
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/fromearth_720p30.mp4"
+     }
+    },
+    {
+     "texto": "Clip número 34.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Moon"
+      ],
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/fromearth2_720p30.mp4"
+     }
+    },
+    {
+     "texto": "Clip número 35.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Moon surface"
+      ],
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/vert_720p30.mp4"
+     }
+    },
+    {
+     "texto": "Clip número 36.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Moon surface"
+      ],
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/right_720p30.mp4"
+     }
+    },
+    {
+     "texto": "Clip número 37.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Earthrise"
+      ],
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/window_side_720p30.mp4"
+     }
+    },
+    {
+     "texto": "Clip número 38.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Earthrise"
+      ],
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/earthrise_720p30.mp4"
+     }
+    },
+    {
+     "texto": "Clip número 39.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Moon"
+      ],
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/rrend_720p30.mp4"
+     }
+    },
+    {
+     "texto": "Clip número 40.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Moon"
+      ],
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/csm_720p30.mp4"
+     }
+    },
+    {
+     "texto": "Clip número 41.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Earth from space"
+      ],
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004100/a004129/no_see_earth_720p30.mp4"
+     }
+    },
+    {
+     "texto": "Clip número 42.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 7,
+      "buscar_video": [
+       "Earth from space"
+      ],
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004500/a004593/renamed_craters_720p30.mp4"
+     }
+    },
+    {
+     "texto": "Clip número 43.",
+     "escena": {
+      "tipo": "video",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "Saturn V launch",
+       "Apollo launch"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 44.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Apollo 8 launch",
+       "Saturn V liftoff"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 45.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Apollo splashdown",
+       "Apollo recovery"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 46.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Mission Control Apollo",
+       "Apollo mission control"
+      ]
+     }
+    },
+    {
+     "texto": "Clip número 47.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "Soviet rocket launch",
+       "Soyuz launch"
+      ]
+     }
+    }
+   ]
   }
  ],
  "radar": [
