@@ -3331,7 +3331,8 @@
       ]
      }
     }
-   ]
+   ],
+   "omitir": true
   }
  ],
  "radar": [
@@ -3439,5 +3440,5 @@
    "descarte": "ya hechos el 21 y 22-dic"
   }
  ],
- "nota_editor": "Temas propios del radar en fb4/fb5/fb6/largo2/largo2t; fb1-fb3/largo1/largo1t omitidos (encargos históricos sin gancho viral). Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (20-dic) pide nada de repeticiones/avances en FB."
+ "nota_editor": "Temas propios del radar: fb4 Nazaré (14:00), fb5 Saqqara (17:00), fb7 Pazuzu (20:00; reemplaza a fb6, cuyo gancho perdió la palabra 'Exorcista'), largo2 Apolo 8 (18:00) + largo2t. fb1-fb3/largo1/largo1t omitidos. vid2-vid4 = material de apoyo (no publicar). Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (20-dic) pide nada de repeticiones/avances en FB."
 }
