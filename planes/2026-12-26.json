@@ -105,7 +105,7 @@
    "descarte": "tiene relación con el 11-S (violencia)"
   }
  ],
- "nota_editor": "Temas propios del radar (no los encargos: terremoto 1868, SS Central America, Soapy Smith/estafador y res1 Carlos Andrés Pérez). Material de res1. Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (20-dic) prohíbe repeticiones/avances en FB. Sin largo (hay_largo=false).",
+ "nota_editor": "Temas propios del radar (no los encargos: terremoto 1868, SS Central America, Soapy Smith/estafador y res1 Carlos Andrés Pérez). Material de res1. Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (20-dic) prohíbe repeticiones/avances en FB. Sin largo (hay_largo=false). fb1-fb3 omitidos (su material salió sin videos ni fotos); los videos del día son fb4 (14:00), fb5 (17:00) y fb6 (20:00) con las mismas historias.",
  "videos": [
   {
    "tipo": "fb",
@@ -113,7 +113,7 @@
    "gancho": 1,
    "titulo_video": " ",
    "intro": false,
-   "eid": "fb1",
+   "eid": "fb4",
    "hora_fb": "14:00",
    "hora_short": "14:00",
    "musica": "suspenso",
@@ -650,7 +650,7 @@
    "gancho": 1,
    "titulo_video": " ",
    "intro": false,
-   "eid": "fb2",
+   "eid": "fb5",
    "hora_fb": "17:00",
    "hora_short": "17:00",
    "musica": "accion",
@@ -1205,7 +1205,7 @@
    "gancho": 1,
    "titulo_video": " ",
    "intro": false,
-   "eid": "fb3",
+   "eid": "fb6",
    "hora_fb": "20:00",
    "hora_short": "20:00",
    "musica": "epico",
@@ -1702,10 +1702,1601 @@
    ]
   },
   {
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "eid": "fb1",
+   "musica": "suspenso",
+   "titulos_opciones": [
+    "28 mineros ATRAPADOS por el río… y una manguera los mantuvo vivos 😱",
+    "“Habíamos decidido MORIR”: el rescate de los mineros de Sorata",
+    "El MILAGRO de Sorata: 26 mineros salieron vivos justo antes de Navidad",
+    "Mina inundada en Bolivia: así sobrevivieron 40 HORAS en una chimenea",
+    "El Niño inundó una mina de oro… y esto hicieron los mineros para no morir",
+    "Mineros atrapados en Bolivia: el reloj y los buzos que los salvaron",
+    "Respiraban por una MANGUERA… 40 horas bajo tierra en Sorata"
+   ],
+   "titulo_youtube": "28 mineros ATRAPADOS por el río… y una manguera los mantuvo vivos 😱",
+   "descripcion_youtube": "Sorata, La Paz, Bolivia, a tres días de Navidad: un río crecido por las lluvias de El Niño inundó la mina de oro San Lorenzo de Luriacani con 28 mineros adentro. Así sobrevivieron más de 40 horas en una chimenea de ventilación.\nLas escenas 3D son recreaciones. Fuentes: Unitel, La Nación, BioBioChile, CRHoy, EJU.\n#sorata #mineros #bolivia #rescate #historiasreales #ridmer",
+   "etiquetas": [
+    "Sorata",
+    "mineros atrapados",
+    "Bolivia",
+    "rescate",
+    "mina inundada",
+    "El Niño",
+    "San Lorenzo de Luriacani",
+    "historias reales"
+   ],
+   "texto_facebook": "Respiraban por una manguera, a oscuras y con el agua debajo 😱 28 mineros quedaron atrapados cuando el río entró a una mina de oro en Sorata, Bolivia, a tres días de Navidad. Así sobrevivieron más de 40 horas. ¿Tú qué habrías hecho dentro de esa chimenea? 👇 #Sorata #Mineros #Bolivia #Rescate #HistoriasReales",
+   "texto_tiktok": "28 mineros ATRAPADOS por el río… y una manguera los mantuvo vivos 😱 Sorata, Bolivia: 40 horas en una chimenea antes de Navidad. “Habíamos decidido morir”. #sorata #mineros #bolivia #rescate #elniño #historiasreales",
+   "miniatura": {
+    "texto": "ATRAPADOS 40 HORAS"
+   },
+   "segmentos": [
+    {
+     "texto": "Veintiocho mineros trabajaban dentro de una montaña, cuando el río entró a la mina.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sorata Bolivia mina",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó esta semana, a tres días de Navidad, en Sorata, en el norte de La Paz, Bolivia.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=D4VIRO6XlgM",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "flooded mine",
+       "mine tunnel",
+       "Bolivia mining",
+       "mine",
+       "Bolivia",
+       "flood",
+       "miners"
+      ]
+     }
+    },
+    {
+     "texto": "Las lluvias de El Niño, el más fuerte en décadas, llevaban días golpeando Sudamérica.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Bolivia inundaciones 2026",
+       "flood river Bolivia",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "En Bolivia, el gobierno ya había declarado emergencia nacional desde octubre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Bolivia lluvias emergencia",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche, un río cercano creció de golpe.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "river flood mud",
+       "riada Bolivia",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Y arrastró lodo, piedras y troncos hasta las entradas de la mina de oro San Lorenzo de Luriacani.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=IfKytltu5MY",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "flooded mine",
+       "mine tunnel",
+       "Bolivia mining",
+       "mine",
+       "Bolivia",
+       "flood",
+       "miners"
+      ]
+     }
+    },
+    {
+     "texto": "Adentro, en los túneles, había veintiocho hombres.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "gold mine tunnel Bolivia",
+       "mineros Bolivia",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Uno alcanzó a salir apenas empezó la inundación.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "mine entrance flooded",
+       "bocamina",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Otro intentó lo mismo, a través del agua, y no lo logró.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sorata mina inundada",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Los otros veintiséis hicieron algo que les salvó la vida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "miners helmet lamp dark",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Entraron por un canal que lleva a una chimenea de ventilación, más arriba del nivel del agua.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "mine ventilation shaft",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Allí se quedaron, mojados, con frío, y con el agua debajo de ellos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "mine shaft water",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Afuera, sus familias no sabían si seguían vivos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=KKYg_C8K2xM",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "flooded mine",
+       "mine tunnel",
+       "Bolivia mining",
+       "mine",
+       "Bolivia",
+       "flood",
+       "miners"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta que llegó una esperanza: una manguera.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rescue hose mine",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Por esa manguera les mandaban oxígeno desde afuera. Y por esa misma manguera podían hablar con la superficie.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "oxygen hose rescue",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "El ministro de Defensa, Ernesto Justiniano, llegó al lugar y les mandó un mensaje por el tubo: que resistieran.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ernesto Justiniano ministro",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Un helicóptero de la Fuerza Aérea trajo bombas de agua, combustible y comida.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=sGIGLfOot7A",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "flooded mine",
+       "mine tunnel",
+       "Bolivia mining",
+       "military helicopter",
+       "mine",
+       "Bolivia",
+       "flood",
+       "miners"
+      ]
+     }
+    },
+    {
+     "texto": "Cuatro buzos de la Armada se metieron en las galerías inundadas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Armada Boliviana buzos",
+       "navy divers",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Uno de ellos llegó hasta los mineros y confirmó lo que todos esperaban: estaban vivos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sorata rescate mineros",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Adentro, uno de los mineros grabó la espera con su celular: algunos descansaban agotados, otros callados, y otros hacían bromas para aguantar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "miners resting tunnel",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Uno de los mineros prestó su reloj, para medir cuánto tardaban los buzos en ir y volver bajo el agua.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "wrist watch",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Cada viaje bajo el agua podía durar entre cinco y diez minutos. Sacarlos buceando era demasiado peligroso.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "underwater cave diving",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "Así que trajeron una bomba más grande, para vaciar los túneles más rápido. Y el agua empezó a bajar.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ARjsP3OfdkI",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "flooded mine",
+       "mine tunnel",
+       "Bolivia mining",
+       "water pump",
+       "mine",
+       "Bolivia",
+       "flood",
+       "miners"
+      ]
+     }
+    },
+    {
+     "texto": "Después de más de cuarenta horas, el miércoles por la noche, empezaron a salir uno por uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=TqVqa2mIZ5I",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "flooded mine",
+       "mine tunnel",
+       "Bolivia mining",
+       "mine",
+       "Bolivia",
+       "flood",
+       "miners"
+      ]
+     }
+    },
+    {
+     "texto": "Algunos caminaban con ayuda. Otros salieron en camillas improvisadas, con hipotermia.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=D4VIRO6XlgM",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "flooded mine",
+       "mine tunnel",
+       "Bolivia mining",
+       "mine",
+       "Bolivia",
+       "flood",
+       "miners"
+      ]
+     }
+    },
+    {
+     "texto": "Uno de ellos le dijo a la prensa: habíamos decidido ya morir.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Habíamos decidido ya morir, pero gracias a Dios los amigos que han venido a auxiliarnos nos han ayudado.",
+      "autor": "Minero rescatado, a Red Uno"
+     }
+    },
+    {
+     "texto": "Otro, Paulino Machicado, empapado y agotado, apenas pudo decir: estamos con vida todavía.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Estamos con vida todavía.",
+      "autor": "Paulino Machicado, minero rescatado"
+     }
+    },
+    {
+     "texto": "El ministro lo resumió así: veintiséis personas van a pasar la Navidad con sus familias.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Hemos tenido 26 personas que hoy van a pasar con sus familias la Navidad.",
+      "autor": "Ernesto Justiniano, ministro de Defensa"
+     }
+    },
+    {
+     "texto": "Ese mismo día recuperaron el cuerpo del compañero que no logró salir. Sorata declaró diez días de duelo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sorata Bolivia pueblo",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú qué habrías hecho dentro de esa chimenea? Sigue a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sorata Bolivia montañas",
+       "Illampu Sorata",
+       "Sorata Bolivia",
+       "Illampu",
+       "Bolivia mining",
+       "Potosí miners",
+       "Cerro Rico mine",
+       "mine tunnel",
+       "Bolivia flood",
+       "La Paz Bolivia"
+      ]
+     }
+    }
+   ],
+   "omitir": true
+  },
+  {
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "eid": "fb2",
+   "musica": "accion",
+   "titulos_opciones": [
+    "Salió FUEGO del portaequipajes 10 minutos después de despegar 😱",
+    "Un POWER BANK incendió la cabina de un avión en Nochebuena",
+    "“¡Fuego, fuego!”: así regresó el vuelo de Pelita Air con 162 personas",
+    "Pánico en el aire: humo y fuego en un Airbus A320 lleno de pasajeros",
+    "¿Llevas power bank en el avión? Mira lo que pasó en Indonesia",
+    "Apagaron el FUEGO con una toalla mojada… a miles de metros de altura",
+    "Batería de litio en llamas: el vuelo que aterrizó 18 minutos después de despegar"
+   ],
+   "titulo_youtube": "Salió FUEGO del portaequipajes 10 minutos después de despegar 😱",
+   "descripcion_youtube": "24 de diciembre de 2026, Surabaya, Indonesia: el vuelo IP213 de Pelita Air tuvo que regresar 18 minutos después de despegar por humo y fuego en un compartimento de equipaje. Las primeras revisiones apuntan a un aparato con batería de litio.\nLas escenas 3D son recreaciones. Fuentes: Aerocorner, Khaleej Times, CNN Indonesia, Kompas/Bisnis.\n#powerbank #avion #pelitaair #historiasreales #ridmer",
+   "etiquetas": [
+    "power bank",
+    "avión",
+    "fuego en avión",
+    "Pelita Air",
+    "batería de litio",
+    "Indonesia",
+    "Surabaya",
+    "historias reales"
+   ],
+   "texto_facebook": "Diez minutos después de despegar, salió fuego del portaequipajes 😱 Pasó en Nochebuena en un avión con 162 personas en Indonesia, y todo apunta a una batería de litio. Las azafatas lo apagaron con una toalla mojada. ¿Tú dónde llevas tu power bank cuando viajas? 👇 #PowerBank #Avion #Viajes #HistoriasReales",
+   "texto_tiktok": "Salió FUEGO del portaequipajes 10 minutos después de despegar 😱 162 personas, Nochebuena, y todo apunta a una batería de litio. ¿Dónde llevas tu power bank? #powerbank #avion #viajes #pelitaair #fyp #historiasreales",
+   "miniatura": {
+    "texto": "FUEGO EN EL AVIÓN"
+   },
+   "segmentos": [
+    {
+     "texto": "Diez minutos después de despegar, salió fuego del compartimento de equipaje de un avión lleno de pasajeros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pelita Air A320",
+       "Pelita Air",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó este veinticuatro de diciembre, en plena mañana de Nochebuena, en Indonesia.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=GuWKrB-J0yc",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "airplane cabin smoke",
+       "airplane cabin",
+       "Airbus A320",
+       "airplane takeoff",
+       "aircraft cabin",
+       "airport"
+      ]
+     }
+    },
+    {
+     "texto": "El vuelo doscientos trece de Pelita Air salía de Surabaya hacia Yakarta, la capital.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pelita Air Airbus A320",
+       "Juanda International Airport",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "Era un Airbus A320 con ciento sesenta y dos personas a bordo, entre pasajeros y tripulación.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Airbus A320 Pelita Air",
+       "Pelita Air aircraft",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "Despegó a las seis y siete de la mañana. Todo parecía normal.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=UqnTuhByl6k",
+      "desde": 3,
+      "dur": 5,
+      "buscar_video": [
+       "airplane cabin smoke",
+       "airplane cabin",
+       "Airbus A320",
+       "airplane takeoff",
+       "aircraft cabin",
+       "airport"
+      ]
+     }
+    },
+    {
+     "texto": "Una pasajera, Michelle Kasenda, contó que unos diez minutos después escuchó un alboroto en la parte de atrás.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airplane cabin passengers",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "Y entonces vio el humo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=zNdnjb7Cir0",
+      "desde": 5,
+      "dur": 5,
+      "buscar_video": [
+       "airplane cabin smoke",
+       "airplane cabin",
+       "Airbus A320",
+       "airplane takeoff",
+       "aircraft cabin",
+       "airport"
+      ]
+     }
+    },
+    {
+     "texto": "Salía de uno de los compartimentos de arriba, donde se guardan las maletas de mano.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airplane overhead bin",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "Menos de cinco minutos después, ya no era solo humo. Había fuego.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=r4oHBz6-BPg",
+      "desde": 3,
+      "dur": 5,
+      "buscar_video": [
+       "airplane cabin smoke",
+       "airplane cabin",
+       "Airbus A320",
+       "airplane takeoff",
+       "aircraft cabin",
+       "airport"
+      ]
+     }
+    },
+    {
+     "texto": "En uno de los videos se escucha gritar: ¡fuego, fuego, fuego!",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=BgWRs_byWSo",
+      "desde": 2,
+      "dur": 5,
+      "buscar_video": [
+       "airplane cabin smoke",
+       "airplane cabin",
+       "Airbus A320",
+       "airplane takeoff",
+       "aircraft cabin",
+       "airport"
+      ]
+     }
+    },
+    {
+     "texto": "Algunos pasajeros quisieron echarle agua al compartimento.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airplane cabin smoke passengers",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "Pero las azafatas los detuvieron, y les pidieron que no entraran en pánico.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "flight attendant cabin",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "Y apagaron el fuego con una toalla mojada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "flight attendant",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "Los pilotos anunciaron que volvían a Surabaya, y que aterrizarían en unos veinte minutos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airplane cockpit pilots",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "A las seis y veinticinco, apenas dieciocho minutos después de despegar, el avión volvió a tocar tierra.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=_6W2J32TME4",
+      "desde": 2,
+      "dur": 5,
+      "buscar_video": [
+       "airplane cabin smoke",
+       "airplane cabin",
+       "Airbus A320",
+       "airplane landing",
+       "airplane takeoff",
+       "aircraft cabin",
+       "airport"
+      ]
+     }
+    },
+    {
+     "texto": "Las ciento sesenta y dos personas salieron ilesas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Juanda airport Surabaya",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "Las llevaron a una sala de espera, en la puerta dos del aeropuerto. Algunas siguieron su viaje en otra aerolínea.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airport gate waiting area",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué causó el fuego? Las primeras revisiones apuntan a un aparato con batería de litio, guardado en ese compartimento.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ttW2R8Q_xqE",
+      "desde": 2,
+      "dur": 5,
+      "buscar_video": [
+       "airplane cabin smoke",
+       "airplane cabin",
+       "Airbus A320",
+       "airplane takeoff",
+       "aircraft cabin",
+       "airport"
+      ]
+     }
+    },
+    {
+     "texto": "Muchos pasajeros hablan de un power bank que explotó, pero todavía no se confirma qué aparato era.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "power bank",
+       "powerbank",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "¿Por qué una batería hace esto?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "lithium ion battery fire",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "Las baterías de litio guardan mucha energía. Si se dañan o se recalientan, se calientan cada vez más, hasta prenderse fuego.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "lithium battery thermal runaway",
+       "battery fire",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "Y dentro de un compartimento cerrado, nadie lo ve a tiempo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airplane overhead compartment",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "Por eso, desde marzo de este año, la aviación civil internacional permite solo dos power banks por pasajero, y prohíbe cargarlos en pleno vuelo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "power bank airport security",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "En Indonesia, los de más de cien vatios hora necesitan permiso de la aerolínea, y los de más de ciento sesenta están prohibidos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "power bank label Wh",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "Y tras este susto, el gobierno de Indonesia recordó otra regla: el power bank debe ir apagado y a la mano, nunca en el compartimento de arriba.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "power bank phone charging",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "La aerolínea pidió disculpas, felicitó a su tripulación, y ofreció devolver el dinero o cambiar el vuelo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pelita Air",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "El avión no volverá a volar hasta que lo revisen por completo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Airbus A320 maintenance hangar",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "La próxima vez que subas a un avión, fíjate bien dónde llevas tu power bank.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airplane window view",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú lo llevas en la mochila o en el bolsillo? Sigue a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airplane sky sunset",
+       "Airbus A320 cabin",
+       "aircraft cabin interior",
+       "Airbus A320",
+       "Juanda International Airport",
+       "Pelita Air",
+       "Surabaya",
+       "flight attendant",
+       "power bank",
+       "lithium-ion battery"
+      ]
+     }
+    }
+   ],
+   "omitir": true
+  },
+  {
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "titulo_video": " ",
+   "intro": false,
+   "eid": "fb3",
+   "musica": "epico",
+   "titulos_opciones": [
+    "Una TORRE atrapó en el aire al cohete más grande del mundo 😱",
+    "SpaceX lo logró: atrapó las DOS partes de Starship por primera vez",
+    "Starship Vuelo 16: el “santo grial” de los cohetes",
+    "Bajó del ESPACIO y unos brazos gigantes lo atraparon",
+    "Por primera vez en la historia un cohete orbital se recuperó COMPLETO",
+    "Así atraparon a Starship: el regreso que nadie había logrado",
+    "Elon Musk: “la primera vez en la historia”… lo que pasó en Texas"
+   ],
+   "titulo_youtube": "Una TORRE atrapó en el aire al cohete más grande del mundo 😱",
+   "descripcion_youtube": "21 y 22 de diciembre de 2026, Starbase, Texas: en el vuelo 16 de Starship, SpaceX atrapó con la torre primero el propulsor Super Heavy y, 22 horas y media después, la nave. Es la primera recuperación completa de un cohete orbital.\nLas escenas 3D son recreaciones. Fuentes: MiGFlug, Engadget, AccuWeather, SpacePolicyOnline.\n#starship #spacex #cohete #espacio #ridmer",
+   "etiquetas": [
+    "Starship",
+    "SpaceX",
+    "cohete",
+    "Elon Musk",
+    "Super Heavy",
+    "Starbase",
+    "espacio",
+    "historias reales"
+   ],
+   "texto_facebook": "El cohete más grande jamás construido bajó del espacio… y una torre lo atrapó en el aire 😱 Es la primera vez en la historia que un cohete orbital se recupera completo. ¿Tú te subirías a un cohete reciclado? 👇 #Starship #SpaceX #Espacio #Ciencia",
+   "texto_tiktok": "Una TORRE atrapó en el aire al cohete más grande del mundo 😱 Primera vez en la historia que un cohete orbital se recupera completo. #starship #spacex #elonmusk #cohete #espacio #fyp",
+   "miniatura": {
+    "texto": "LO ATRAPÓ EN EL AIRE"
+   },
+   "segmentos": [
+    {
+     "texto": "El cohete más grande jamás construido bajó del espacio, y una torre lo atrapó en el aire.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Starship tower catch",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó este martes veintidós de diciembre, en Starbase, al sur de Texas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=zySCSXhjSiQ",
+      "desde": 10,
+      "dur": 5,
+      "buscar_video": [
+       "SpaceX Starship",
+       "rocket launch",
+       "Starbase",
+       "Starship",
+       "SpaceX"
+      ]
+     }
+    },
+    {
+     "texto": "Y por primera vez en la historia, un cohete orbital se recuperó completo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=0VgV4NJA-tE",
+      "desde": 5,
+      "dur": 5,
+      "buscar_video": [
+       "SpaceX Starship",
+       "rocket launch",
+       "Starbase",
+       "Starship",
+       "SpaceX"
+      ]
+     }
+    },
+    {
+     "texto": "Para entenderlo, hay que saber cómo es Starship.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "SpaceX Starship launch pad",
+       "Starbase Texas",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "Tiene dos partes. Abajo, el propulsor gigante, llamado Super Heavy. Arriba, la nave, que es la que llega al espacio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Super Heavy booster",
+       "Starship ship",
+       "SpaceX Starship",
+       "Starbase",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "Durante décadas, casi todos los cohetes se usaban una sola vez. Caían al mar o se quemaban.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Saturn V launch",
+       "rocket stage separation",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "Es como tirar un avión a la basura después de cada viaje.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rocket launch Cape Canaveral",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "SpaceX quería otra cosa: atraparlos, y volver a usarlos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "SpaceX Starbase tower",
+       "Mechazilla",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "El lunes veintiuno de diciembre, el cohete despegó desde la plataforma número dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=HUE9XZu7fmw",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "SpaceX Starship",
+       "rocket launch",
+       "Starbase",
+       "Starship",
+       "SpaceX"
+      ]
+     }
+    },
+    {
+     "texto": "A los dos minutos y medio, las dos partes se separaron.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Starship hot staging",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "El propulsor dio la vuelta y regresó a la torre de lanzamiento.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=XnAk9L92S1k",
+      "desde": 60,
+      "dur": 5,
+      "buscar_video": [
+       "SpaceX Starship",
+       "rocket launch",
+       "Starbase",
+       "Starship",
+       "SpaceX"
+      ]
+     }
+    },
+    {
+     "texto": "A los seis minutos y medio, dos brazos de metal, a los que llaman los palillos, lo atraparon en el aire.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Super Heavy booster catch chopsticks",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "Era la cuarta vez que atrapaban un propulsor. Pero faltaba lo más difícil.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=DWlRPs8MSBM",
+      "desde": 30,
+      "dur": 5,
+      "buscar_video": [
+       "SpaceX Starship",
+       "rocket launch",
+       "Starbase",
+       "Starship",
+       "SpaceX"
+      ]
+     }
+    },
+    {
+     "texto": "La nave siguió hasta unos doscientos setenta y cinco kilómetros de altura.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Earth from orbit",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "Llevaba veinticuatro satélites Starlink. Tres tenían cámaras para fotografiar su escudo de calor.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Starlink satellites",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "Y es que el regreso es lo más peligroso: la nave entra a la atmósfera a velocidad orbital, rodeada de fuego.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Starship reentry plasma",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "Un mes antes, ya habían atrapado una nave por primera vez. Pero ese día el propulsor se quedó corto de combustible, y cayó al golfo de México.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gulf of Mexico Starbase",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "Esta vez le pusieron más combustible al propulsor.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Starship propellant tank farm",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "El martes, unas veintidós horas y media después del despegue, la nave volvió.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=N9-_GODRAdE",
+      "desde": 30,
+      "dur": 5,
+      "buscar_video": [
+       "SpaceX Starship",
+       "rocket launch",
+       "Starbase",
+       "Starship",
+       "SpaceX"
+      ]
+     }
+    },
+    {
+     "texto": "Primero se escuchó un doble estruendo sónico.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Starship descent",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "La nave bajó acostada. Encendió sus motores, y se puso de pie en el aire.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PYVRCR2K4iQ",
+      "desde": 3,
+      "dur": 6,
+      "buscar_video": [
+       "SpaceX Starship",
+       "rocket launch",
+       "Starbase",
+       "Starship",
+       "SpaceX"
+      ]
+     }
+    },
+    {
+     "texto": "Y se acomodó entre los brazos de la misma torre desde donde había despegado el día anterior.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=MJGotVtAhIM",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "SpaceX Starship",
+       "rocket launch",
+       "Starbase",
+       "Starship",
+       "SpaceX"
+      ]
+     }
+    },
+    {
+     "texto": "En la transmisión, Kate Tice, de SpaceX, dijo: hemos completado el santo grial de la cohetería.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Hemos completado el santo grial de la cohetería.",
+      "autor": "Kate Tice, SpaceX"
+     }
+    },
+    {
+     "texto": "Elon Musk escribió que es la primera vez en la historia que un cohete orbital se recupera entero, y que las dos partes volverán a volar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Elon Musk",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "Y el jefe de la NASA, Jared Isaacman, escribió: qué manera de terminar el año.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Jared Isaacman",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y por qué importa? Porque la NASA planea usar una nave Starship para volver a llevar astronautas a la Luna.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Artemis Starship lunar lander",
+       "Moon surface",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "Para eso falta algo que nunca se ha hecho: pasar combustible en órbita, de una nave a otra. Es una de las metas para el año que viene.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Starship orbit refueling",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú te subirías a un cohete reciclado? Sigue a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Starship sunset Starbase",
+       "SpaceX Starship",
+       "Starbase",
+       "Super Heavy booster",
+       "Starship launch",
+       "Boca Chica",
+       "SpaceX",
+       "rocket launch",
+       "Starlink"
+      ]
+     }
+    }
+   ],
+   "omitir": true
+  },
+  {
    "eid": "fb1f",
    "tipo": "foto",
    "hora_foto": "15:30",
-   "encargo": "fb1",
+   "encargo": "fb4",
    "titulo_youtube": "28 mineros atrapados por el río… y una manguera los mantuvo vivos",
    "texto_foto": "Respiraban por una manguera, a oscuras y con el agua debajo de ellos ⛏️\n\nA tres días de Navidad, en Sorata, al norte de La Paz (Bolivia), un río crecido por las lluvias de El Niño arrastró lodo, piedras y troncos hasta las entradas de la mina de oro San Lorenzo de Luriacani. Adentro había 28 mineros. Uno alcanzó a salir; otro intentó cruzar el agua y no lo logró.\n\nLos otros 26 se metieron por un canal hasta una chimenea de ventilación, más arriba del agua. Desde afuera les mandaban oxígeno por una manguera, y por esa misma manguera podían hablar con la superficie. Cuatro buzos de la Armada llegaron hasta ellos, uno de los mineros prestó su reloj para medir los viajes bajo el agua, y una bomba más grande vació los túneles.\n\nDespués de más de 40 horas salieron uno por uno. “Habíamos decidido ya morir”, dijo uno de ellos. Pasaron la Navidad con sus familias.\n\n¿Tú qué habrías hecho dentro de esa chimenea? 👇\n#Sorata #Mineros #HistoriasReales"
   },
@@ -1713,7 +3304,7 @@
    "eid": "fb2f",
    "tipo": "foto",
    "hora_foto": "19:00",
-   "encargo": "fb3",
+   "encargo": "fb6",
    "titulo_youtube": "Una torre atrapó en el aire al cohete más grande del mundo",
    "texto_foto": "El cohete más grande jamás construido bajó del espacio… y una torre lo atrapó en el aire 🚀\n\nEl lunes 21 de diciembre, SpaceX lanzó el vuelo 16 de Starship desde Starbase, en el sur de Texas. A los seis minutos y medio, el propulsor Super Heavy regresó y los brazos de la torre —los famosos “palillos”— lo atraparon.\n\nPero faltaba lo más difícil: la nave siguió hasta unos 275 km de altura con 24 satélites Starlink. El martes 22, unas 22 horas y media después del despegue, volvió a la atmósfera rodeada de fuego, se escuchó un doble estruendo sónico, encendió sus motores, se puso de pie en el aire y se acomodó entre los brazos de la misma torre.\n\nEs la primera vez en la historia que un cohete orbital se recupera completo. “Hemos completado el santo grial de la cohetería”, dijeron en la transmisión de SpaceX.\n\n¿Tú te subirías a un cohete reciclado? 👇\n#Starship #SpaceX #Ciencia"
   }
