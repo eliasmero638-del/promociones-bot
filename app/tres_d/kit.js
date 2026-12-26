@@ -3961,3 +3961,106 @@ export function cabezaPiedra(sc, escala = 1, color = 0x6a604f) {
   const cu = new THREE.Mesh(new THREE.CylinderGeometry(0.028, 0.032, 0.02, 14), p); cu.position.y = 0.0; g.add(cu);
   g.scale.setScalar(escala); g.traverse(m => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } }); sc.add(g); return g;
 }
+/** Cabina de pasajeros de un avión de pasillo único (tipo A320), de día: pasillo a lo largo de Z (x=0), filas 3+3 cada 0,8 m
+ *  de z=+6 a z=-10 (frente del avión hacia -Z), compartimentos de equipaje arriba a ambos lados (abiertos con c.abrir(fila, lado)),
+ *  ventanillas con luz. Asientos: c.asiento(fila, col) → [x, z] (col 0..5, 2 y 3 junto al pasillo); los pasajeros se sientan mirando a -Z
+ *  (giro 180). Humo y fuego en un compartimento: c.humo(t, k, fila, lado) (k = 0..1 fuerza), c.fuego(t, k). */
+export function cabinaPasajeros(sc, { filas = 20, semilla = 4 } = {}) {
+  sc.background = new THREE.Color(0x9aa4ae);
+  sc.add(new THREE.HemisphereLight(0xf4f2ee, 0x5a5650, 0.4));
+  { const d = new THREE.DirectionalLight(0xfff2e0, 0.6); d.position.set(3, 6, 2); sc.add(d); }
+  const techoL = new THREE.PointLight(0xfff4e4, 0, 0); sc.add(techoL);
+  const az = _azar(semilla), z0 = 6, paso = 0.82, ancho = 3.6;
+  const piso = M.mat(0x4a4e5a, { roughness: 0.95 }), pared = M.mat(0xd6d6d0, { roughness: 0.7 }), tela = M.mat(0x1f3f7a, { roughness: 0.9 }), tela2 = M.mat(0x2a2e36, { roughness: 0.9 });
+  M.caja(sc, ancho + 0.4, 0.1, filas * paso + 6, 0, -0.05, z0 - filas * paso / 2, piso);
+  const alfombra = M.caja(sc, 0.5, 0.012, filas * paso + 6, 0, 0.006, z0 - filas * paso / 2, M.mat(0x6a2a2a, { roughness: 1 }), false);
+  const L = filas * paso + 6, zc = z0 - filas * paso / 2;
+  for (const s of [-1, 1]) {   // paredes curvas con ventanillas
+    const w = new THREE.Mesh(new THREE.CylinderGeometry(2.05, 2.05, L, 24, 1, true, s > 0 ? 0.15 : Math.PI + 0.15, Math.PI - 0.3), M.mat(0xb8b8b2, { side: THREE.BackSide, roughness: 0.9 }));
+    w.rotation.x = Math.PI / 2; w.position.set(0, 1.25, zc); w.receiveShadow = true; sc.add(w);
+  }
+  M.caja(sc, ancho, 0.05, L, 0, 2.38, zc, pared, false);
+  const luzTira = M.caja(sc, 0.25, 0.02, L, 0, 2.35, zc, emis(0xfff6e8, 0.7), false);
+  const vent = [];
+  for (let i = 0; i < filas; i++) for (const s of [-1, 1]) { const z = z0 - i * paso; const v = new THREE.Mesh(new THREE.PlaneGeometry(0.24, 0.34), emis(0xcfe6ff, 1.6)); v.position.set(s * 1.86, 1.25, z - 0.1); v.rotation.y = -s * Math.PI / 2; sc.add(v); vent.push(v); }
+  const bins = [];
+  for (let i = 0; i < filas; i += 2) for (const s of [-1, 1]) { const z = z0 - i * paso - paso / 2;
+    const b = M.caja(sc, 0.9, 0.5, paso * 2 - 0.04, s * 1.28, 2.02, z, M.mat(0xc4c6c8, { roughness: 0.6 })); M.caja(sc, 0.06, 0.03, paso * 2 - 0.04, s * 0.84, 1.78, z, M.mat(0x2a2c30), false); M.caja(sc, 0.05, 0.5, 0.02, s * 0.83, 2.02, z + paso - 0.03, M.mat(0x3a3c40), false); const tapa = new THREE.Group(); tapa.position.set(s * 0.83, 2.27, z); sc.add(tapa);
+    const tp = M.caja(tapa, 0.04, 0.5, paso * 2 - 0.06, 0, -0.25, 0, M.mat(0xf8f8f4, { roughness: 0.5 })); bins.push({ b, tapa, z, s, fila: i }); }
+  const asientos = [];
+  const xs = [-1.4, -0.95, -0.5, 0.5, 0.95, 1.4];
+  for (let i = 0; i < filas; i++) { const z = z0 - i * paso; for (let c = 0; c < 6; c++) { const x = xs[c];
+    M.caja(sc, 0.44, 0.12, 0.45, x, 0.45, z, tela2); const r = M.caja(sc, 0.44, 0.75, 0.1, x, 0.86, z + 0.24, az() < 0.5 ? tela : tela); r.rotation.x = -0.12;
+    M.caja(sc, 0.4, 0.16, 0.11, x, 1.3, z + 0.27, M.mat(0xbfc4c8)); } }
+  // humo y fuego
+  const humos = []; for (let i = 0; i < 70; i++) { const h = brilloSprite(i % 3 ? '#6a6a6e' : '#3a3a3e', 0.6, 0.0); h.material.blending = THREE.NormalBlending; h.userData = { f: az(), a: az() * 6.28, v: 0.6 + az() * 0.8 }; sc.add(h); humos.push(h); }
+  const fuegos = []; for (let i = 0; i < 18; i++) { const f = brilloSprite(i < 5 ? '#fff0c0' : i < 11 ? '#ff9a30' : '#ff4a10', 0.25, 0); f.userData = { f: az(), x: (az() - 0.5) * 0.5 }; sc.add(f); fuegos.push(f); }
+  const luzF = new THREE.PointLight(0xff8a30, 0, 6, 1.6); sc.add(luzF);
+  let foco = [0, 2.0, 0];
+  const res = { bins, asientos, z0, paso,
+    asiento(fila, col) { return [xs[col], z0 - fila * paso]; },
+    abrir(fila, lado, k = 1) { const b = bins.find(o => o.fila === fila - (fila % 2) && o.s === lado); if (b) b.tapa.rotation.z = -lado * k * 1.2; return b; },
+    humo(t, k, fila, lado) { const b = bins.find(o => o.fila === fila - (fila % 2) && o.s === lado) || bins[0]; foco = [b.s * 0.85, 1.85, b.z];
+      humos.forEach(h => { const u = h.userData, q = (u.f + t * 0.25 * u.v) % 1; h.visible = k > 0.01;
+        const r = q * 1.4 * (0.5 + k); h.position.set(foco[0] - b.s * q * 0.8 + Math.cos(u.a) * 0.12, foco[1] + 0.1 + Math.min(0.35, q * 1.0), foco[2] + Math.sin(u.a) * r);
+        h.scale.setScalar(0.25 + q * 1.1 * (0.4 + k)); h.material.opacity = 0.38 * k * (1 - q * 0.8); }); },
+    fuego(t, k) { fuegos.forEach((f, i) => { const u = f.userData, q = (u.f + t * 1.6) % 1; f.visible = k > 0.01;
+        f.position.set(foco[0] - 0.05 * Math.sign(foco[0]) + u.x * 0.5, foco[1] - 0.12 + q * 0.4, foco[2] + u.x * 1.2); f.scale.setScalar((0.5 - q * 0.28) * (0.5 + k) * (0.9 + 0.2 * Math.sin(t * 30 + i))); f.material.opacity = k * (1 - q); });
+      luzF.position.set(foco[0] * 0.8, foco[1] - 0.2, foco[2]); luzF.intensity = k * (30 + 10 * Math.sin(t * 37)); } };
+  return res;
+}
+/** Starbase (Texas) al atardecer: torre de lanzamiento de celosía (~145 m) con los dos brazos "palillos" (s.brazos(k): 0 abiertos, 1 cerrados,
+ *  s.altura(y) sube/baja el carro), plataforma, playa y mar al fondo. Torre en (0,0,0); los brazos apuntan hacia +X. Escala en metros. */
+export function starbase(sc, { hora = 'atardecer' } = {}) {
+  M.cielo(sc, hora === 'dia' ? '#7aa8d8' : '#3a4a78', hora === 'dia' ? '#e8eef4' : '#f2a868');
+  sc.fog = new THREE.Fog(hora === 'dia' ? 0xdfe6ee : 0xd89a70, 300, 2200);
+  sc.add(new THREE.HemisphereLight(0xffe2c4, 0x5a4a3a, 0.9));
+  const sol = new THREE.DirectionalLight(hora === 'dia' ? 0xffffff : 0xffc890, 2.4); sol.position.set(-300, 140, 200); sol.castShadow = true;
+  sol.shadow.mapSize.set(2048, 2048); Object.assign(sol.shadow.camera, { left: -150, right: 150, top: 200, bottom: -50, near: 10, far: 900 }); sc.add(sol);
+  const arena = M.matTex(M.TEX.arena(), [60, 60], 0xc8b494); const suelo = new THREE.Mesh(new THREE.PlaneGeometry(4000, 4000), arena); suelo.rotation.x = -Math.PI / 2; suelo.receiveShadow = true; sc.add(suelo);
+  const mar = new THREE.Mesh(new THREE.PlaneGeometry(6000, 3000), new THREE.MeshStandardMaterial({ color: 0x3a6a80, roughness: 0.25, metalness: 0.4 })); mar.rotation.x = -Math.PI / 2; mar.position.set(0, 0.3, -1900); sc.add(mar);
+  const gris = M.mat(0x4a4c50, { metalness: 0.6, roughness: 0.5 }), oscuro = M.mat(0x2a2c30, { metalness: 0.6, roughness: 0.5 });
+  const torre = new THREE.Group(); sc.add(torre); const A = 12, Ht = 145;
+  for (const [x, z] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) M.caja(torre, 1.4, Ht, 1.4, x * A / 2, Ht / 2, z * A / 2, gris);
+  for (let y = 6; y < Ht; y += 9) { for (const [w, d, x, z] of [[A, 0.8, 0, -A / 2], [A, 0.8, 0, A / 2], [0.8, A, -A / 2, 0], [0.8, A, A / 2, 0]]) M.caja(torre, w, 0.8, d, x, y, z, gris, false);
+    for (const s of [-1, 1]) { const d1 = new THREE.Mesh(new THREE.BoxGeometry(0.5, 12.7, 0.5), oscuro); d1.position.set(s * A / 2, y + 4.5, 0); d1.rotation.x = 0.75 * (Math.round(y / 9) % 2 ? 1 : -1); torre.add(d1);
+      const d2 = d1.clone(); d2.position.set(0, y + 4.5, s * A / 2); d2.rotation.set(0, 0, 0.75 * (Math.round(y / 9) % 2 ? 1 : -1)); torre.add(d2); } }
+  M.caja(torre, 16, 4, 16, 0, Ht + 2, 0, gris); const rayo = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.6, 18, 8), gris); rayo.position.y = Ht + 13; torre.add(rayo);
+  const luzRoja = new THREE.Mesh(new THREE.SphereGeometry(0.8, 10, 8), emis(0xff2020, 3)); luzRoja.position.y = Ht + 22; torre.add(luzRoja);
+  // carro y palillos
+  const carro = new THREE.Group(); carro.position.set(A / 2 + 2, 100, 0); torre.add(carro); M.caja(carro, 5, 9, 15, 0, 0, 0, oscuro);
+  const brazos = [];
+  for (const s of [-1, 1]) { const piv = new THREE.Group(); piv.position.set(0, 0, s * 6.5); carro.add(piv);
+    const b = M.caja(piv, 34, 4.5, 2.6, 17, 0, 0, M.mat(0x6a6c70, { metalness: 0.6, roughness: 0.45 }));
+    for (let i = 0; i < 6; i++) M.caja(piv, 0.4, 3.6, 2.7, 4 + i * 5.2, 0, 0, oscuro, false);
+    M.caja(piv, 6, 1.2, 3.2, 28, 2.8, -s * 0.6, M.mat(0xe8e8e2), false); brazos.push({ piv, s }); }
+  // plataforma de lanzamiento (OLM) al lado
+  const olm = new THREE.Group(); olm.position.set(A / 2 + 22, 0, 0); sc.add(olm);
+  for (const [x, z] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) M.caja(olm, 3, 20, 3, x * 9, 10, z * 9, M.mat(0x8a8c88, { roughness: 0.7 }));
+  const anillo = new THREE.Mesh(new THREE.TorusGeometry(8, 1.6, 10, 32), M.mat(0x6a6c6e, { metalness: 0.5 })); anillo.rotation.x = Math.PI / 2; anillo.position.y = 21; olm.add(anillo);
+  // tanques al fondo
+  for (let i = 0; i < 8; i++) { const t = new THREE.Mesh(new THREE.CylinderGeometry(4, 4, 30, 18), M.mat(0xd8d8d2, { metalness: 0.5, roughness: 0.4 })); t.position.set(-80 + i * 12, 15, -90); t.castShadow = true; sc.add(t); }
+  return { torre, carro, olm, sol, xBrazos: A / 2 + 2, ladoOLM: A / 2 + 22,
+    brazos(k) { brazos.forEach(({ piv, s }) => { piv.rotation.y = s * (1 - k) * 0.55; }); },
+    altura(y) { carro.position.y = y; }, mover(t) { luzRoja.visible = (t % 1.2) < 0.6; } };
+}
+/** Etapa de Starship de acero inoxidable. tipo 'booster' (Super Heavy, 71 m, rejillas arriba) o 'nave' (52 m, punta, aletas y escudo negro).
+ *  Base en y=0 del grupo, eje vertical; r.motor(on, t, fuerza) enciende las llamas abajo; r.plasma(k) brillo de reentrada (solo nave). */
+export function etapaStarship(sc, tipo = 'booster') {
+  const g = new THREE.Group(); sc.add(g); const R = 4.5, L = tipo === 'booster' ? 71 : 50;
+  const acero = new THREE.MeshStandardMaterial({ color: 0xd4d7dc, metalness: 0.55, roughness: 0.32 }), negro = M.mat(0x141416, { roughness: 0.6 });
+  const cu = new THREE.Mesh(new THREE.CylinderGeometry(R, R, L, 40), acero); cu.position.y = L / 2; cu.castShadow = true; g.add(cu);
+  for (let y = 4; y < L; y += 6) { const an = new THREE.Mesh(new THREE.CylinderGeometry(R + 0.03, R + 0.03, 0.12, 40), M.mat(0x9a9ea4, { metalness: 0.9, roughness: 0.4 })); an.position.y = y; g.add(an); }
+  if (tipo === 'booster') { for (let i = 0; i < 4; i++) { const a = i * Math.PI / 2 + Math.PI / 4, f = M.caja(g, 0.5, 4, 6, Math.cos(a) * (R + 2.6), L - 4, Math.sin(a) * (R + 2.6), M.mat(0x3a3a3c, { metalness: 0.7 })); f.rotation.y = -a; }
+    M.caja(g, 3, 1.5, 1, R + 0.4, L - 8, 0, negro); M.caja(g, 3, 1.5, 1, -R - 0.4, L - 8, 0, negro); }
+  else { const nar = new THREE.Mesh(new THREE.SphereGeometry(R, 40, 20, 0, Math.PI * 2, 0, Math.PI / 2), acero); nar.scale.y = 2.6; nar.position.y = L; g.add(nar);
+    const esc = new THREE.Mesh(new THREE.CylinderGeometry(R + 0.05, R + 0.05, L, 40, 1, true, Math.PI * 0.5, Math.PI), negro); esc.position.y = L / 2; g.add(esc);
+    const escN = new THREE.Mesh(new THREE.SphereGeometry(R + 0.05, 40, 20, Math.PI * 0.5, Math.PI, 0, Math.PI / 2), negro); escN.scale.y = 2.6; escN.position.y = L; g.add(escN);
+    for (const [y, w, h] of [[L + 4, 3, 7], [8, 5, 12]]) for (const s of [-1, 1]) M.caja(g, 0.4, h, w, 0, y, s * (R + w / 2), negro); }
+  const fu = []; for (let i = 0; i < 16; i++) { const f = brilloSprite(i < 4 ? '#fff4dc' : i < 9 ? '#ffb060' : '#ff6a20', 6 + i * 1.4, 1 - i * 0.05); f.visible = false; g.add(f); fu.push(f); }
+  const luz = new THREE.PointLight(0xffa860, 0, 400, 1.2); luz.position.y = -6; g.add(luz);
+  const pl = []; if (tipo !== 'booster') for (let i = 0; i < 26; i++) { const p = brilloSprite(i % 2 ? '#ff7a30' : '#ffd0a0', 9 + (i % 5) * 3, 0); p.visible = false; g.add(p); pl.push(p); }
+  return { g, L,
+    motor(on, t, k = 1) { fu.forEach((f, i) => { f.visible = on; f.position.set(Math.sin(t * 30 + i) * 0.3, -2 - i * 2.4 * k, 0); f.scale.setScalar((6 + i * 1.4) * (0.6 + 0.4 * k) * (0.9 + 0.2 * Math.sin(t * 40 + i))); }); luz.intensity = on ? 3000 * k : 0; },
+    plasma(k, t = 0) { pl.forEach((p, i) => { p.visible = k > 0.01; const a = i / pl.length; p.position.set(-R - 1 - Math.sin(t * 20 + i) * 0.8, a * (L + 8), Math.sin(i * 2.1) * R * 0.6); p.material.opacity = k * (0.5 + 0.5 * Math.sin(t * 13 + i)); }); } };
+}
