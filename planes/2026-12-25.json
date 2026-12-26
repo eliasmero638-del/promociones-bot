@@ -3957,6 +3957,394 @@
      }
     }
    ]
+  },
+  {
+   "titulo_youtube": "El ANO no siempre fue para el popó… lo que descubrieron es increíble",
+   "titulos_opciones": [
+    "El ANO no siempre fue para el popó… lo que descubrieron es increíble",
+    "Un gusano diminuto reveló el secreto más incómodo de tu cuerpo",
+    "Antes de servir para ir al baño, el ANO tenía OTRO trabajo 😳",
+    "¿Para qué servía el ano hace 550 millones de años? La ciencia tiene una pista",
+    "Estos gusanos NO tienen ano… y explican de dónde salió el tuyo",
+    "Nadie te contó esto en la escuela: el origen del ano, según un estudio de Nature",
+    "Comen y expulsan por la MISMA boca: el gusano que cambió lo que sabíamos del ano"
+   ],
+   "descripcion_youtube": "Un estudio publicado el 24 de octubre de 2025 en Nature Ecology & Evolution (Universidad de Bergen y Universidad de Jena) propone que el ano de los animales evolucionó a partir del gonoporo masculino, que luego se conectó con el intestino. La pista: unos gusanos marinos diminutos, los xenacelomorfos, usan los genes del 'intestino posterior' alrededor de su abertura genital. Es una hipótesis basada en genes, sobre el origen evolutivo.\nLas escenas 3D son recreaciones. Fuentes: Nature Ecology & Evolution (DOI 10.1038/s41559-025-02866-6), Universidad de Jena, ScienceAlert.\n#ciencia #datoscuriosos #evolucion #ridmer",
+   "etiquetas": [
+    "ciencia",
+    "datos curiosos",
+    "evolución",
+    "ano",
+    "xenacelomorfos",
+    "Nature Ecology & Evolution",
+    "gusanos marinos",
+    "cloaca"
+   ],
+   "texto_facebook": "🍑 El ano no siempre fue para el popó… Un estudio de Nature Ecology & Evolution propone que empezó como la abertura por donde sale el esperma, y que el intestino se conectó después. La pista: unos gusanos marinos del tamaño de un grano de arroz. (Es una hipótesis basada en genes, sobre el origen evolutivo.)\n¿Lo sabías? 👇\n#Ciencia #DatosCuriosos #Evolución",
+   "texto_tiktok": "El ANO no siempre fue para el popó 🍑 Un gusano marino diminuto dio la pista: según un estudio de Nature Ecology & Evolution, empezó como la abertura del esperma. ¿Lo sabías? 👇 #ciencia #datoscuriosos #evolucion #aprendeentiktok #fyp",
+   "fuente": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12592216/",
+   "fuentes": [
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12592216/",
+    "https://www.uni-jena.de/en/367301/the-beginning-of-the-end",
+    "https://www.sciencealert.com/wild-new-study-suggests-buttholes-once-had-a-very-different-purpose"
+   ],
+   "miniatura": {
+    "texto": "NO ERA PARA EL POPÓ"
+   },
+   "musica": "misterio",
+   "articulo": "Andrikou, Pang, Børve, Lu y Hejnol (2025), Nature Ecology & Evolution, DOI 10.1038/s41559-025-02866-6",
+   "eid": "ciencia1s",
+   "tipo": "short",
+   "encargo": "ciencia1",
+   "hora_youtube": "ya",
+   "omitir": true,
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "nota": "Mismo video que ciencia1 (2:58) como YouTube Short; lo editó Claude, no armar respaldo.",
+   "segmentos": [
+    {
+     "texto": "El ano no siempre fue para hacer popó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "peach fruit"
+      ]
+     }
+    },
+    {
+     "texto": "Hace cientos de millones de años, ese agujero tenía otro trabajo, y no tenía nada que ver con la digestión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "peach fruit close"
+      ]
+     }
+    },
+    {
+     "texto": "Eso propone un estudio publicado en octubre de dos mil veinticinco en la revista Nature Ecology and Evolution.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "laboratory microscope",
+       "scientist laboratory"
+      ],
+      "buscar": [
+       "laboratory microscope"
+      ]
+     }
+    },
+    {
+     "texto": "Lo hicieron científicos de la Universidad de Bergen, en Noruega, y de la Universidad de Jena, en Alemania.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "Bergen Norway",
+       "University of Bergen"
+      ],
+      "buscar": [
+       "University of Bergen"
+      ]
+     }
+    },
+    {
+     "texto": "Y la pista vino de unos gusanos marinos diminutos, del tamaño de un grano de arroz.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "acoel flatworm",
+       "flatworm swimming",
+       "marine flatworm"
+      ],
+      "buscar": [
+       "acoel flatworm"
+      ]
+     }
+    },
+    {
+     "texto": "Se llaman xenacelomorfos. Viven en el fondo del mar, y su linaje viene de hace unos quinientos cincuenta millones de años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Xenoturbella"
+      ]
+     }
+    },
+    {
+     "texto": "Y tienen algo rarísimo: su intestino no tiene salida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "acoel"
+      ]
+     }
+    },
+    {
+     "texto": "Es como una bolsa. La comida entra por la boca, y lo que sobra vuelve a salir por la misma boca.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "flatworm"
+      ]
+     }
+    },
+    {
+     "texto": "Un solo agujero para todo. Sin baño, sin papel, sin nada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "flatworm"
+      ]
+     }
+    },
+    {
+     "texto": "Pero los machos sí tienen otra abertura: el gonoporo, el orificio por donde sale el esperma.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "flatworm"
+      ]
+     }
+    },
+    {
+     "texto": "Y ahí empezó lo interesante.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "microscope",
+       "microscope laboratory"
+      ],
+      "buscar": [
+       "microscope"
+      ]
+     }
+    },
+    {
+     "texto": "Los científicos revisaron qué genes se encienden alrededor de ese orificio.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "laboratory pipette",
+       "DNA laboratory"
+      ],
+      "buscar": [
+       "laboratory pipette"
+      ]
+     }
+    },
+    {
+     "texto": "Y encontraron los mismos genes que, en casi todos los demás animales, construyen la parte final del intestino.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "starfish",
+       "sea star",
+       "fish underwater"
+      ],
+      "buscar": [
+       "starfish"
+      ]
+     }
+    },
+    {
+     "texto": "Genes como caudal y braquiuri, que marcan dónde va a terminar el tubo digestivo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "DNA double helix"
+      ]
+     }
+    },
+    {
+     "texto": "Es decir: el gusano usa la receta genética del ano, pero para su abertura genital.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "DNA"
+      ]
+     }
+    },
+    {
+     "texto": "Y hay otro detalle: en los gusanos jóvenes, que todavía no tienen ese conducto, esos genes no aparecen.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "marine worm",
+       "flatworm"
+      ],
+      "buscar": [
+       "marine worm"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces, la hipótesis es esta: primero existió el agujero para el esperma.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "DNA"
+      ]
+     }
+    },
+    {
+     "texto": "Y mucho después, en algún antepasado, el intestino se conectó con ese conducto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "DNA"
+      ]
+     }
+    },
+    {
+     "texto": "Y ese orificio terminó convirtiéndose en el ano.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "DNA"
+      ]
+     }
+    },
+    {
+     "texto": "Como dijo el zoólogo Andreas Hejnol: una vez que el agujero está ahí, puedes usarlo para otras cosas.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "laboratory scientist",
+       "researcher laboratory"
+      ],
+      "buscar": [
+       "laboratory scientist"
+      ]
+     }
+    },
+    {
+     "texto": "Y no es tan loco como suena. Las aves tienen cloaca: un solo orificio para la reproducción y para la digestión.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "chicken",
+       "hen",
+       "bird"
+      ],
+      "buscar": [
+       "chicken"
+      ]
+     }
+    },
+    {
+     "texto": "El ornitorrinco también tiene uno solo.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "platypus"
+      ],
+      "buscar": [
+       "platypus"
+      ]
+     }
+    },
+    {
+     "texto": "Y los embriones humanos, al principio, tienen una sola abertura para los genitales y el intestino, que después se separa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "embryo"
+      ]
+     }
+    },
+    {
+     "texto": "Ahora, ojo: esto es una hipótesis basada en genes, no algo probado al cien por ciento.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "DNA"
+      ]
+     }
+    },
+    {
+     "texto": "Otros científicos creen que estos gusanos sí tuvieron ano y lo perdieron con el tiempo.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "coral reef",
+       "sea floor"
+      ],
+      "buscar": [
+       "coral reef"
+      ]
+     }
+    },
+    {
+     "texto": "Y el estudio habla del origen evolutivo, de hace cientos de millones de años, no de para qué sirve hoy tu cuerpo.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "ocean",
+       "sea floor"
+      ],
+      "buscar": [
+       "ocean"
+      ]
+     }
+    },
+    {
+     "texto": "Para Hejnol, la llegada del ano fue un gran paso: permitió una mejor digestión y abrió el camino a animales más grandes.",
+     "escena": {
+      "tipo": "video",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "whale",
+       "elephant"
+      ],
+      "buscar": [
+       "whale"
+      ]
+     }
+    },
+    {
+     "texto": "Así que la próxima vez que vayas al baño, acuérdate de estos gusanitos del fondo del mar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "peach"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú lo sabías? Déjalo en los comentarios y sigue a Ridmer para más ciencia como esta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "peach"
+      ]
+     }
+    }
+   ]
   }
  ],
  "radar": [
