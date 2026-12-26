@@ -3307,6 +3307,291 @@
    "encargo": "fb6",
    "titulo_youtube": "Una torre atrapó en el aire al cohete más grande del mundo",
    "texto_foto": "El cohete más grande jamás construido bajó del espacio… y una torre lo atrapó en el aire 🚀\n\nEl lunes 21 de diciembre, SpaceX lanzó el vuelo 16 de Starship desde Starbase, en el sur de Texas. A los seis minutos y medio, el propulsor Super Heavy regresó y los brazos de la torre —los famosos “palillos”— lo atraparon.\n\nPero faltaba lo más difícil: la nave siguió hasta unos 275 km de altura con 24 satélites Starlink. El martes 22, unas 22 horas y media después del despegue, volvió a la atmósfera rodeada de fuego, se escuchó un doble estruendo sónico, encendió sus motores, se puso de pie en el aire y se acomodó entre los brazos de la misma torre.\n\nEs la primera vez en la historia que un cohete orbital se recupera completo. “Hemos completado el santo grial de la cohetería”, dijeron en la transmisión de SpaceX.\n\n¿Tú te subirías a un cohete reciclado? 👇\n#Starship #SpaceX #Ciencia"
+  },
+  {
+   "eid": "vid1",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/R%C3%ADo_%C3%91uble_durante_temporal_de_junio_de_2023.webm",
+      "desde": 2,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/R%C3%ADo_%C3%91uble_durante_temporal_de_junio_de_2023.webm",
+      "desde": 12,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/The_Velenje_Coal_Mine%2C_Silence.webm",
+      "desde": 5,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/The_Velenje_Coal_Mine%2C_Silence.webm",
+      "desde": 30,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/The_Velenje_Coal_Mine%2C_Silence.webm",
+      "desde": 60,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Mudslide_at_Gyirong_Port_1.webm",
+      "desde": 1,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Mudslide_at_Gyirong_Port_1.webm",
+      "desde": 8,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Maquinarias_comienzan_a_liberar_el_paso_a_los_rescatistas_venezolanos.webm",
+      "desde": 2,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Maquinarias_comienzan_a_liberar_el_paso_a_los_rescatistas_venezolanos.webm",
+      "desde": 10,
+      "dur": 6
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vid2",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Airplane_inside_while_taking_off.webm",
+      "desde": 1,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Airplane_inside_while_taking_off.webm",
+      "desde": 8,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Airplane_inside_while_taking_off.webm",
+      "desde": 16,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solomon_Airlines_A320_Takeoff_in_Honiara%2C_Solomon_Islands.webm",
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Solomon_Airlines_A320_Takeoff_in_Honiara%2C_Solomon_Islands.webm",
+      "desde": 15,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Spirit_Airlines_A320neo_%28N902NK%29_Landing_Portland_Airport_%28PDX%29.webm",
+      "desde": 2,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Spirit_Airlines_A320neo_%28N902NK%29_Landing_Portland_Airport_%28PDX%29.webm",
+      "desde": 10,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Airbus_A_320-214%2C_Bulgaria_Air%2C_LHR-SOF.webm",
+      "desde": 5,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Airbus_A_320-214%2C_Bulgaria_Air%2C_LHR-SOF.webm",
+      "desde": 30,
+      "dur": 6
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vid3",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/IFT5_Aerostat.webm",
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/IFT5_Aerostat.webm",
+      "desde": 20,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/IFT5_Aerostat.webm",
+      "desde": 45,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/IFT5_Aerostat.webm",
+      "desde": 70,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/SpaceX_Starship_IFT-1_NASA_WB-57_Cam_0.webm",
+      "desde": 5,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/SpaceX_Starship_IFT-1_NASA_WB-57_Cam_0.webm",
+      "desde": 30,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Starship_IFT2_NASA_Video_2_Part_1.webm",
+      "desde": 5,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Starship_IFT2_NASA_Video_2_Part_1.webm",
+      "desde": 25,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/B7_Booster_Integration.webm",
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Diez.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/B7_Booster_Integration.webm",
+      "desde": 15,
+      "dur": 6
+     }
+    }
+   ]
   }
  ]
 }
