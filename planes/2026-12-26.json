@@ -2234,7 +2234,8 @@
       ]
      }
     }
-   ]
+   ],
+   "omitir": true
   },
   {
    "tipo": "fb",
@@ -2787,7 +2788,8 @@
       ]
      }
     }
-   ]
+   ],
+   "omitir": true
   },
   {
    "tipo": "fb",
@@ -3287,7 +3289,8 @@
       ]
      }
     }
-   ]
+   ],
+   "omitir": true
   },
   {
    "eid": "fb1f",
@@ -3395,7 +3398,8 @@
       "dur": 6
      }
     }
-   ]
+   ],
+   "omitir": true
   },
   {
    "eid": "vid2",
@@ -3487,7 +3491,8 @@
       "dur": 6
      }
     }
-   ]
+   ],
+   "omitir": true
   },
   {
    "eid": "vid3",
@@ -3584,6 +3589,348 @@
      "escena": {
       "tipo": "video",
       "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/B7_Booster_Integration.webm",
+      "desde": 15,
+      "dur": 6
+     }
+    }
+   ],
+   "omitir": true
+  },
+  {
+   "eid": "vid4",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Río Ñuble durante temporal de junio de 2023"
+      ],
+      "desde": 2,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Río Ñuble durante temporal de junio de 2023"
+      ],
+      "desde": 12,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Velenje Coal Mine Silence"
+      ],
+      "desde": 5,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Velenje Coal Mine Silence"
+      ],
+      "desde": 30,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Velenje Coal Mine Silence"
+      ],
+      "desde": 60,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Mudslide at Gyirong Port"
+      ],
+      "desde": 1,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Mudslide at Gyirong Port"
+      ],
+      "desde": 8,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Maquinarias comienzan a liberar el paso a los rescatistas venezolanos"
+      ],
+      "desde": 2,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Maquinarias comienzan a liberar el paso a los rescatistas venezolanos"
+      ],
+      "desde": 10,
+      "dur": 6
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vid5",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Airplane inside while taking off"
+      ],
+      "desde": 1,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Airplane inside while taking off"
+      ],
+      "desde": 8,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Airplane inside while taking off"
+      ],
+      "desde": 16,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Solomon Airlines A320 Takeoff Honiara"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Solomon Airlines A320 Takeoff Honiara"
+      ],
+      "desde": 15,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Spirit Airlines A320neo Landing Portland"
+      ],
+      "desde": 2,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Spirit Airlines A320neo Landing Portland"
+      ],
+      "desde": 10,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Airbus A 320-214 Bulgaria Air LHR-SOF"
+      ],
+      "desde": 5,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Airbus A 320-214 Bulgaria Air LHR-SOF"
+      ],
+      "desde": 30,
+      "dur": 6
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vid6",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "IFT5 Aerostat"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "IFT5 Aerostat"
+      ],
+      "desde": 20,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "IFT5 Aerostat"
+      ],
+      "desde": 45,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "IFT5 Aerostat"
+      ],
+      "desde": 70,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "SpaceX Starship IFT-1 NASA WB-57 Cam 0"
+      ],
+      "desde": 5,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "SpaceX Starship IFT-1 NASA WB-57 Cam 0"
+      ],
+      "desde": 30,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Starship IFT2 NASA Video 2 Part 1"
+      ],
+      "desde": 5,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Starship IFT2 NASA Video 2 Part 1"
+      ],
+      "desde": 25,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "B7 Booster Integration"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Diez.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "B7 Booster Integration"
+      ],
       "desde": 15,
       "dur": 6
      }
