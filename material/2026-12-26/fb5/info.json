@@ -1,0 +1,2731 @@
+{
+ "eid": "fb5",
+ "hook_fin": 6.961,
+ "duracion_voz": 191.579,
+ "segmentos": [
+  {
+   "texto": "Diez minutos después de despegar, salió fuego del compartimento de equipaje de un avión lleno de pasajeros.",
+   "t0": 0.0,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Pelita Air A320",
+     "Pelita Air",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Pasó este veinticuatro de diciembre, en plena mañana de Nochebuena, en Indonesia.",
+   "t0": 6.961,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=GuWKrB-J0yc",
+    "desde": 5,
+    "dur": 6,
+    "buscar_video": [
+     "airplane cabin smoke",
+     "airplane cabin",
+     "Airbus A320",
+     "airplane takeoff",
+     "aircraft cabin",
+     "airport"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El vuelo doscientos trece de Pelita Air salía de Surabaya hacia Yakarta, la capital.",
+   "t0": 12.99,
+   "img": "esc_02.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Pelita Air Airbus A320",
+     "Juanda International Airport",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Era un Airbus A320 con ciento sesenta y dos personas a bordo, entre pasajeros y tripulación.",
+   "t0": 19.23,
+   "img": "esc_03.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Airbus A320 Pelita Air",
+     "Pelita Air aircraft",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Despegó a las seis y siete de la mañana. Todo parecía normal.",
+   "t0": 26.89,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=UqnTuhByl6k",
+    "desde": 3,
+    "dur": 5,
+    "buscar_video": [
+     "airplane cabin smoke",
+     "airplane cabin",
+     "Airbus A320",
+     "airplane takeoff",
+     "aircraft cabin",
+     "airport"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Una pasajera, Michelle Kasenda, contó que unos diez minutos después escuchó un alboroto en la parte de atrás.",
+   "t0": 32.59,
+   "img": "esc_05.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "airplane cabin passengers",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y entonces vio el humo.",
+   "t0": 40.73,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=zNdnjb7Cir0",
+    "desde": 5,
+    "dur": 5,
+    "buscar_video": [
+     "airplane cabin smoke",
+     "airplane cabin",
+     "Airbus A320",
+     "airplane takeoff",
+     "aircraft cabin",
+     "airport"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Salía de uno de los compartimentos de arriba, donde se guardan las maletas de mano.",
+   "t0": 43.35,
+   "img": "esc_07.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "airplane overhead bin",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Menos de cinco minutos después, ya no era solo humo. Había fuego.",
+   "t0": 49.33,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=r4oHBz6-BPg",
+    "desde": 3,
+    "dur": 5,
+    "buscar_video": [
+     "airplane cabin smoke",
+     "airplane cabin",
+     "Airbus A320",
+     "airplane takeoff",
+     "aircraft cabin",
+     "airport"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "En uno de los videos se escucha gritar: ¡fuego, fuego, fuego!",
+   "t0": 55.51,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=BgWRs_byWSo",
+    "desde": 2,
+    "dur": 5,
+    "buscar_video": [
+     "airplane cabin smoke",
+     "airplane cabin",
+     "Airbus A320",
+     "airplane takeoff",
+     "aircraft cabin",
+     "airport"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Algunos pasajeros quisieron echarle agua al compartimento.",
+   "t0": 61.01,
+   "img": "esc_10.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "airplane cabin smoke passengers",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Pero las azafatas los detuvieron, y les pidieron que no entraran en pánico.",
+   "t0": 65.29,
+   "img": "esc_11.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "flight attendant cabin",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y apagaron el fuego con una toalla mojada.",
+   "t0": 70.87,
+   "img": "esc_12.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "flight attendant",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Los pilotos anunciaron que volvían a Surabaya, y que aterrizarían en unos veinte minutos.",
+   "t0": 74.71,
+   "img": "esc_13.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "airplane cockpit pilots",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "A las seis y veinticinco, apenas dieciocho minutos después de despegar, el avión volvió a tocar tierra.",
+   "t0": 81.17,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=_6W2J32TME4",
+    "desde": 2,
+    "dur": 5,
+    "buscar_video": [
+     "airplane cabin smoke",
+     "airplane cabin",
+     "Airbus A320",
+     "airplane landing",
+     "airplane takeoff",
+     "aircraft cabin",
+     "airport"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Las ciento sesenta y dos personas salieron ilesas.",
+   "t0": 89.31,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Juanda airport Surabaya",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Las llevaron a una sala de espera, en la puerta dos del aeropuerto. Algunas siguieron su viaje en otra aerolínea.",
+   "t0": 93.07,
+   "img": "esc_16.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "airport gate waiting area",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "¿Qué causó el fuego? Las primeras revisiones apuntan a un aparato con batería de litio, guardado en ese compartimento.",
+   "t0": 102.27,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=ttW2R8Q_xqE",
+    "desde": 2,
+    "dur": 5,
+    "buscar_video": [
+     "airplane cabin smoke",
+     "airplane cabin",
+     "Airbus A320",
+     "airplane takeoff",
+     "aircraft cabin",
+     "airport"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Muchos pasajeros hablan de un power bank que explotó, pero todavía no se confirma qué aparato era.",
+   "t0": 111.39,
+   "img": "esc_18.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "power bank",
+     "powerbank",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "¿Por qué una batería hace esto?",
+   "t0": 118.71,
+   "img": "esc_19.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "lithium ion battery fire",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Las baterías de litio guardan mucha energía. Si se dañan o se recalientan, se calientan cada vez más, hasta prenderse fuego.",
+   "t0": 121.41,
+   "img": "esc_20.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "lithium battery thermal runaway",
+     "battery fire",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y dentro de un compartimento cerrado, nadie lo ve a tiempo.",
+   "t0": 130.92,
+   "img": "esc_21.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "airplane overhead compartment",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Por eso, desde marzo de este año, la aviación civil internacional permite solo dos power banks por pasajero, y prohíbe cargarlos en pleno vuelo.",
+   "t0": 136.23,
+   "img": "esc_22.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "power bank airport security",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "En Indonesia, los de más de cien vatios hora necesitan permiso de la aerolínea, y los de más de ciento sesenta están prohibidos.",
+   "t0": 146.53,
+   "img": "esc_23.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "power bank label Wh",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y tras este susto, el gobierno de Indonesia recordó otra regla: el power bank debe ir apagado y a la mano, nunca en el compartimento de arriba.",
+   "t0": 155.43,
+   "img": "esc_24.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "power bank phone charging",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "La aerolínea pidió disculpas, felicitó a su tripulación, y ofreció devolver el dinero o cambiar el vuelo.",
+   "t0": 166.57,
+   "img": "esc_25.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Pelita Air",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El avión no volverá a volar hasta que lo revisen por completo.",
+   "t0": 174.65,
+   "img": "esc_26.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Airbus A320 maintenance hangar",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "La próxima vez que subas a un avión, fíjate bien dónde llevas tu power bank.",
+   "t0": 179.01,
+   "img": "esc_27.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "airplane window view",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "¿Tú lo llevas en la mochila o en el bolsillo? Sigue a Ridmer para más historias reales.",
+   "t0": 184.73,
+   "img": "esc_28.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "airplane sky sunset",
+     "Airbus A320 cabin",
+     "aircraft cabin interior",
+     "Airbus A320",
+     "Juanda International Airport",
+     "Pelita Air",
+     "Surabaya",
+     "flight attendant",
+     "power bank",
+     "lithium-ion battery"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  }
+ ],
+ "palabras": [
+  [
+   0.0,
+   0.28,
+   "10"
+  ],
+  [
+   0.28,
+   0.62,
+   "minutos"
+  ],
+  [
+   0.62,
+   1.16,
+   "después"
+  ],
+  [
+   1.16,
+   1.36,
+   "de"
+  ],
+  [
+   1.36,
+   1.94,
+   "despegar,"
+  ],
+  [
+   2.2,
+   2.62,
+   "salió"
+  ],
+  [
+   2.62,
+   2.9,
+   "fuego"
+  ],
+  [
+   2.9,
+   3.14,
+   "del"
+  ],
+  [
+   3.14,
+   3.92,
+   "compartimento"
+  ],
+  [
+   3.92,
+   4.12,
+   "de"
+  ],
+  [
+   4.12,
+   4.62,
+   "equipaje"
+  ],
+  [
+   4.62,
+   4.8,
+   "de"
+  ],
+  [
+   4.8,
+   5.0,
+   "un"
+  ],
+  [
+   5.0,
+   5.28,
+   "avión"
+  ],
+  [
+   5.28,
+   5.68,
+   "lleno"
+  ],
+  [
+   5.68,
+   5.84,
+   "de"
+  ],
+  [
+   5.84,
+   6.46,
+   "pasajeros."
+  ],
+  [
+   6.9,
+   7.26,
+   "Pasó"
+  ],
+  [
+   7.26,
+   7.52,
+   "este"
+  ],
+  [
+   7.52,
+   8.02,
+   "24"
+  ],
+  [
+   8.02,
+   8.36,
+   "de"
+  ],
+  [
+   8.36,
+   8.9,
+   "diciembre,"
+  ],
+  [
+   9.32,
+   9.48,
+   "en"
+  ],
+  [
+   9.48,
+   9.8,
+   "plena"
+  ],
+  [
+   9.8,
+   10.1,
+   "mañana"
+  ],
+  [
+   10.1,
+   10.4,
+   "de"
+  ],
+  [
+   10.4,
+   10.58,
+   "noche"
+  ],
+  [
+   10.58,
+   10.98,
+   "buena,"
+  ],
+  [
+   11.36,
+   11.48,
+   "en"
+  ],
+  [
+   11.48,
+   11.92,
+   "Indonesia."
+  ],
+  [
+   13.24,
+   13.4,
+   "El"
+  ],
+  [
+   13.4,
+   13.7,
+   "vuelo"
+  ],
+  [
+   13.7,
+   14.52,
+   "213"
+  ],
+  [
+   14.52,
+   14.78,
+   "de"
+  ],
+  [
+   14.78,
+   15.2,
+   "Pelita"
+  ],
+  [
+   15.2,
+   15.34,
+   "el"
+  ],
+  [
+   15.34,
+   15.72,
+   "salía"
+  ],
+  [
+   15.72,
+   15.86,
+   "de"
+  ],
+  [
+   15.86,
+   16.42,
+   "Surabaya"
+  ],
+  [
+   16.42,
+   16.74,
+   "hacia"
+  ],
+  [
+   16.74,
+   17.32,
+   "Yaquarta,"
+  ],
+  [
+   17.72,
+   17.84,
+   "la"
+  ],
+  [
+   17.84,
+   18.22,
+   "capital."
+  ],
+  [
+   19.48,
+   19.68,
+   "Era"
+  ],
+  [
+   19.68,
+   19.92,
+   "una"
+  ],
+  [
+   19.92,
+   20.28,
+   "Airbus"
+  ],
+  [
+   20.28,
+   20.48,
+   "a"
+  ],
+  [
+   20.48,
+   20.98,
+   "320"
+  ],
+  [
+   20.98,
+   21.62,
+   "con"
+  ],
+  [
+   21.62,
+   22.78,
+   "162"
+  ],
+  [
+   22.78,
+   23.32,
+   "personas"
+  ],
+  [
+   23.32,
+   23.62,
+   "a"
+  ],
+  [
+   23.62,
+   23.88,
+   "bordo,"
+  ],
+  [
+   24.24,
+   24.52,
+   "entre"
+  ],
+  [
+   24.52,
+   25.18,
+   "pasajeros"
+  ],
+  [
+   25.18,
+   25.4,
+   "y"
+  ],
+  [
+   25.4,
+   26.02,
+   "tripulación."
+  ],
+  [
+   27.14,
+   27.7,
+   "Despegó"
+  ],
+  [
+   27.7,
+   27.82,
+   "a"
+  ],
+  [
+   27.82,
+   27.9,
+   "las"
+  ],
+  [
+   27.9,
+   28.16,
+   "6"
+  ],
+  [
+   28.16,
+   28.36,
+   "y"
+  ],
+  [
+   28.36,
+   28.64,
+   "7"
+  ],
+  [
+   28.64,
+   28.88,
+   "de"
+  ],
+  [
+   28.88,
+   29.02,
+   "la"
+  ],
+  [
+   29.02,
+   29.34,
+   "mañana."
+  ],
+  [
+   30.0,
+   30.76,
+   "Todo"
+  ],
+  [
+   30.76,
+   31.34,
+   "parecía"
+  ],
+  [
+   31.34,
+   31.72,
+   "normal."
+  ],
+  [
+   32.84,
+   33.24,
+   "Una"
+  ],
+  [
+   33.24,
+   33.9,
+   "pasajera,"
+  ],
+  [
+   34.26,
+   34.62,
+   "Mechaw"
+  ],
+  [
+   34.62,
+   35.14,
+   "Kazanda,"
+  ],
+  [
+   35.54,
+   35.96,
+   "contó"
+  ],
+  [
+   35.96,
+   36.1,
+   "que"
+  ],
+  [
+   36.1,
+   36.32,
+   "unos"
+  ],
+  [
+   36.32,
+   36.6,
+   "10"
+  ],
+  [
+   36.6,
+   37.04,
+   "minutos"
+  ],
+  [
+   37.04,
+   37.5,
+   "después"
+  ],
+  [
+   37.5,
+   38.18,
+   "escuchó"
+  ],
+  [
+   38.18,
+   38.34,
+   "un"
+  ],
+  [
+   38.34,
+   38.84,
+   "alboroto"
+  ],
+  [
+   38.84,
+   39.0,
+   "en"
+  ],
+  [
+   39.0,
+   39.12,
+   "la"
+  ],
+  [
+   39.12,
+   39.44,
+   "parte"
+  ],
+  [
+   39.44,
+   39.64,
+   "de"
+  ],
+  [
+   39.64,
+   39.9,
+   "atrás."
+  ],
+  [
+   40.98,
+   41.3,
+   "Y"
+  ],
+  [
+   41.3,
+   41.72,
+   "entonces"
+  ],
+  [
+   41.72,
+   42.12,
+   "vio"
+  ],
+  [
+   42.12,
+   42.3,
+   "el"
+  ],
+  [
+   42.3,
+   42.58,
+   "humo."
+  ],
+  [
+   43.6,
+   44.06,
+   "Salía"
+  ],
+  [
+   44.06,
+   44.22,
+   "de"
+  ],
+  [
+   44.22,
+   44.44,
+   "uno"
+  ],
+  [
+   44.44,
+   44.6,
+   "de"
+  ],
+  [
+   44.6,
+   44.74,
+   "los"
+  ],
+  [
+   44.74,
+   45.58,
+   "compartimentos"
+  ],
+  [
+   45.58,
+   45.8,
+   "de"
+  ],
+  [
+   45.8,
+   46.1,
+   "arriba,"
+  ],
+  [
+   46.52,
+   46.72,
+   "donde"
+  ],
+  [
+   46.72,
+   46.96,
+   "se"
+  ],
+  [
+   46.96,
+   47.38,
+   "guardan"
+  ],
+  [
+   47.38,
+   47.56,
+   "las"
+  ],
+  [
+   47.56,
+   48.04,
+   "maletas"
+  ],
+  [
+   48.04,
+   48.24,
+   "de"
+  ],
+  [
+   48.24,
+   48.54,
+   "mano."
+  ],
+  [
+   49.58,
+   50.02,
+   "Menos"
+  ],
+  [
+   50.02,
+   50.16,
+   "de"
+  ],
+  [
+   50.16,
+   50.44,
+   "5"
+  ],
+  [
+   50.44,
+   50.8,
+   "minutos"
+  ],
+  [
+   50.8,
+   51.42,
+   "después,"
+  ],
+  [
+   51.88,
+   52.04,
+   "ya"
+  ],
+  [
+   52.04,
+   52.22,
+   "no"
+  ],
+  [
+   52.22,
+   52.44,
+   "era"
+  ],
+  [
+   52.44,
+   52.72,
+   "sólo"
+  ],
+  [
+   52.72,
+   53.22,
+   "humo."
+  ],
+  [
+   54.12,
+   54.56,
+   "Había"
+  ],
+  [
+   54.56,
+   54.82,
+   "fuego."
+  ],
+  [
+   55.76,
+   56.2,
+   "En"
+  ],
+  [
+   56.2,
+   56.4,
+   "uno"
+  ],
+  [
+   56.4,
+   56.54,
+   "de"
+  ],
+  [
+   56.54,
+   56.68,
+   "los"
+  ],
+  [
+   56.68,
+   57.04,
+   "vídeos"
+  ],
+  [
+   57.04,
+   57.74,
+   "escucha"
+  ],
+  [
+   57.74,
+   58.1,
+   "gritar"
+  ],
+  [
+   58.1,
+   58.68,
+   "fuego,"
+  ],
+  [
+   59.16,
+   59.4,
+   "fuego,"
+  ],
+  [
+   59.8,
+   60.04,
+   "fuego."
+  ],
+  [
+   61.26,
+   61.82,
+   "Algunos"
+  ],
+  [
+   61.82,
+   62.38,
+   "pasajeros"
+  ],
+  [
+   62.38,
+   62.96,
+   "quisieron"
+  ],
+  [
+   62.96,
+   63.5,
+   "echarle"
+  ],
+  [
+   63.5,
+   63.7,
+   "agua"
+  ],
+  [
+   63.7,
+   63.92,
+   "al"
+  ],
+  [
+   63.92,
+   64.72,
+   "compartimento."
+  ],
+  [
+   65.54,
+   65.98,
+   "Pero"
+  ],
+  [
+   65.98,
+   66.2,
+   "las"
+  ],
+  [
+   66.2,
+   66.76,
+   "asafatas"
+  ],
+  [
+   66.76,
+   66.98,
+   "los"
+  ],
+  [
+   66.98,
+   67.58,
+   "detuvieron"
+  ],
+  [
+   67.58,
+   68.12,
+   "y"
+  ],
+  [
+   68.12,
+   68.3,
+   "les"
+  ],
+  [
+   68.3,
+   68.74,
+   "pidieron"
+  ],
+  [
+   68.74,
+   68.98,
+   "que"
+  ],
+  [
+   68.98,
+   69.18,
+   "no"
+  ],
+  [
+   69.18,
+   69.74,
+   "entraran"
+  ],
+  [
+   69.74,
+   69.88,
+   "en"
+  ],
+  [
+   69.88,
+   70.34,
+   "pánico."
+  ],
+  [
+   71.12,
+   71.56,
+   "Y"
+  ],
+  [
+   71.56,
+   72.06,
+   "apagaron"
+  ],
+  [
+   72.06,
+   72.26,
+   "el"
+  ],
+  [
+   72.26,
+   72.52,
+   "fuego"
+  ],
+  [
+   72.52,
+   72.88,
+   "con"
+  ],
+  [
+   72.88,
+   73.1,
+   "una"
+  ],
+  [
+   73.1,
+   73.42,
+   "toalla"
+  ],
+  [
+   73.42,
+   73.92,
+   "mojada."
+  ],
+  [
+   74.96,
+   75.24,
+   "Los"
+  ],
+  [
+   75.24,
+   75.76,
+   "pilotos"
+  ],
+  [
+   75.76,
+   76.32,
+   "anunciaron"
+  ],
+  [
+   76.32,
+   76.54,
+   "que"
+  ],
+  [
+   76.54,
+   77.0,
+   "volvían"
+  ],
+  [
+   77.0,
+   77.12,
+   "a"
+  ],
+  [
+   77.12,
+   77.66,
+   "Surabaya"
+  ],
+  [
+   77.66,
+   78.16,
+   "y"
+  ],
+  [
+   78.16,
+   78.32,
+   "que"
+  ],
+  [
+   78.32,
+   79.14,
+   "aterrizarían"
+  ],
+  [
+   79.14,
+   79.32,
+   "en"
+  ],
+  [
+   79.32,
+   79.56,
+   "unos"
+  ],
+  [
+   79.56,
+   79.88,
+   "20"
+  ],
+  [
+   79.88,
+   80.42,
+   "minutos."
+  ],
+  [
+   81.42,
+   81.94,
+   "A"
+  ],
+  [
+   81.94,
+   82.1,
+   "las"
+  ],
+  [
+   82.1,
+   82.38,
+   "6"
+  ],
+  [
+   82.38,
+   82.56,
+   "y"
+  ],
+  [
+   82.56,
+   83.18,
+   "25,"
+  ],
+  [
+   83.66,
+   84.0,
+   "apenas"
+  ],
+  [
+   84.0,
+   84.58,
+   "18"
+  ],
+  [
+   84.58,
+   85.02,
+   "minutos"
+  ],
+  [
+   85.02,
+   85.5,
+   "después"
+  ],
+  [
+   85.5,
+   85.72,
+   "de"
+  ],
+  [
+   85.72,
+   86.28,
+   "despegar,"
+  ],
+  [
+   86.66,
+   86.8,
+   "el"
+  ],
+  [
+   86.8,
+   87.08,
+   "avión"
+  ],
+  [
+   87.08,
+   87.58,
+   "volvió"
+  ],
+  [
+   87.58,
+   87.7,
+   "a"
+  ],
+  [
+   87.7,
+   87.96,
+   "tocar"
+  ],
+  [
+   87.96,
+   88.42,
+   "tierra."
+  ],
+  [
+   89.56,
+   89.78,
+   "Las"
+  ],
+  [
+   89.78,
+   90.8,
+   "162"
+  ],
+  [
+   90.8,
+   91.4,
+   "personas"
+  ],
+  [
+   91.4,
+   91.9,
+   "salieron"
+  ],
+  [
+   91.9,
+   92.1,
+   "y"
+  ],
+  [
+   92.1,
+   92.54,
+   "lesas."
+  ],
+  [
+   93.32,
+   93.84,
+   "Las"
+  ],
+  [
+   93.84,
+   94.28,
+   "llevaron"
+  ],
+  [
+   94.28,
+   94.42,
+   "a"
+  ],
+  [
+   94.42,
+   94.58,
+   "una"
+  ],
+  [
+   94.58,
+   94.92,
+   "sala"
+  ],
+  [
+   94.92,
+   95.12,
+   "de"
+  ],
+  [
+   95.12,
+   95.5,
+   "espera"
+  ],
+  [
+   95.5,
+   96.02,
+   "en"
+  ],
+  [
+   96.02,
+   96.18,
+   "la"
+  ],
+  [
+   96.18,
+   96.4,
+   "puerta"
+  ],
+  [
+   96.4,
+   96.8,
+   "2"
+  ],
+  [
+   96.8,
+   97.04,
+   "del"
+  ],
+  [
+   97.04,
+   97.68,
+   "aeropuerto."
+  ],
+  [
+   98.68,
+   99.28,
+   "Algunas"
+  ],
+  [
+   99.28,
+   99.64,
+   "siguieron"
+  ],
+  [
+   99.64,
+   99.88,
+   "su"
+  ],
+  [
+   99.88,
+   100.18,
+   "viaje"
+  ],
+  [
+   100.18,
+   100.46,
+   "en"
+  ],
+  [
+   100.46,
+   100.66,
+   "otra"
+  ],
+  [
+   100.66,
+   101.42,
+   "aerolínea."
+  ],
+  [
+   102.52,
+   102.66,
+   "¿Qué"
+  ],
+  [
+   102.66,
+   103.08,
+   "causó"
+  ],
+  [
+   103.08,
+   103.18,
+   "el"
+  ],
+  [
+   103.18,
+   103.42,
+   "fuego?"
+  ],
+  [
+   104.26,
+   104.9,
+   "Las"
+  ],
+  [
+   104.9,
+   105.38,
+   "primeras"
+  ],
+  [
+   105.38,
+   106.06,
+   "revisiones"
+  ],
+  [
+   106.06,
+   106.6,
+   "apuntan"
+  ],
+  [
+   106.6,
+   106.72,
+   "a"
+  ],
+  [
+   106.72,
+   106.88,
+   "un"
+  ],
+  [
+   106.88,
+   107.34,
+   "aparato"
+  ],
+  [
+   107.34,
+   107.6,
+   "con"
+  ],
+  [
+   107.6,
+   108.08,
+   "batería"
+  ],
+  [
+   108.08,
+   108.24,
+   "de"
+  ],
+  [
+   108.24,
+   108.66,
+   "litio,"
+  ],
+  [
+   108.98,
+   109.5,
+   "guardado"
+  ],
+  [
+   109.5,
+   109.7,
+   "en"
+  ],
+  [
+   109.7,
+   109.9,
+   "ese"
+  ],
+  [
+   109.9,
+   110.76,
+   "compartimento."
+  ],
+  [
+   111.64,
+   112.24,
+   "Muchos"
+  ],
+  [
+   112.24,
+   112.8,
+   "pasajeros"
+  ],
+  [
+   112.8,
+   113.22,
+   "hablan"
+  ],
+  [
+   113.22,
+   113.36,
+   "de"
+  ],
+  [
+   113.36,
+   113.54,
+   "un"
+  ],
+  [
+   113.54,
+   113.78,
+   "power"
+  ],
+  [
+   113.78,
+   114.1,
+   "bank"
+  ],
+  [
+   114.1,
+   114.36,
+   "que"
+  ],
+  [
+   114.36,
+   114.9,
+   "explotó,"
+  ],
+  [
+   115.26,
+   115.46,
+   "pero"
+  ],
+  [
+   115.46,
+   115.96,
+   "todavía"
+  ],
+  [
+   115.96,
+   116.2,
+   "no"
+  ],
+  [
+   116.2,
+   116.36,
+   "se"
+  ],
+  [
+   116.36,
+   116.92,
+   "confirma"
+  ],
+  [
+   116.92,
+   117.1,
+   "que"
+  ],
+  [
+   117.1,
+   117.56,
+   "aparato"
+  ],
+  [
+   117.56,
+   117.86,
+   "era."
+  ],
+  [
+   118.96,
+   119.12,
+   "¿Por"
+  ],
+  [
+   119.12,
+   119.28,
+   "qué"
+  ],
+  [
+   119.28,
+   119.46,
+   "una"
+  ],
+  [
+   119.46,
+   120.0,
+   "batería"
+  ],
+  [
+   120.0,
+   120.28,
+   "hace"
+  ],
+  [
+   120.28,
+   120.66,
+   "esto?"
+  ],
+  [
+   121.66,
+   121.96,
+   "Las"
+  ],
+  [
+   121.96,
+   122.46,
+   "baterías"
+  ],
+  [
+   122.46,
+   122.64,
+   "de"
+  ],
+  [
+   122.64,
+   123.04,
+   "litio"
+  ],
+  [
+   123.04,
+   123.5,
+   "guardan"
+  ],
+  [
+   123.5,
+   123.86,
+   "mucha"
+  ],
+  [
+   123.86,
+   124.36,
+   "energía."
+  ],
+  [
+   125.6,
+   125.88,
+   "Si"
+  ],
+  [
+   125.88,
+   126.06,
+   "se"
+  ],
+  [
+   126.06,
+   126.36,
+   "daña"
+  ],
+  [
+   126.36,
+   126.54,
+   "no"
+  ],
+  [
+   126.54,
+   126.7,
+   "se"
+  ],
+  [
+   126.7,
+   127.4,
+   "recalientan,"
+  ],
+  [
+   127.7,
+   127.9,
+   "se"
+  ],
+  [
+   127.9,
+   128.48,
+   "calientan"
+  ],
+  [
+   128.48,
+   128.74,
+   "cada"
+  ],
+  [
+   128.74,
+   129.02,
+   "vez"
+  ],
+  [
+   129.02,
+   129.3,
+   "más,"
+  ],
+  [
+   129.64,
+   129.94,
+   "hasta"
+  ],
+  [
+   129.94,
+   130.58,
+   "prenderse"
+  ],
+  [
+   130.58,
+   130.9,
+   "fuego."
+  ],
+  [
+   130.9,
+   132.18,
+   "Y"
+  ],
+  [
+   132.18,
+   132.5,
+   "dentro"
+  ],
+  [
+   132.5,
+   132.7,
+   "de"
+  ],
+  [
+   132.7,
+   132.84,
+   "un"
+  ],
+  [
+   132.84,
+   133.64,
+   "compartimento"
+  ],
+  [
+   133.64,
+   134.16,
+   "cerrado,"
+  ],
+  [
+   134.52,
+   134.84,
+   "nadie"
+  ],
+  [
+   134.84,
+   135.04,
+   "lo"
+  ],
+  [
+   135.04,
+   135.3,
+   "vea"
+  ],
+  [
+   135.3,
+   135.64,
+   "tiempo."
+  ],
+  [
+   136.48,
+   136.98,
+   "Por"
+  ],
+  [
+   136.98,
+   137.22,
+   "eso,"
+  ],
+  [
+   137.62,
+   137.82,
+   "desde"
+  ],
+  [
+   137.82,
+   138.28,
+   "marzo"
+  ],
+  [
+   138.28,
+   138.44,
+   "de"
+  ],
+  [
+   138.44,
+   138.68,
+   "este"
+  ],
+  [
+   138.68,
+   139.04,
+   "año,"
+  ],
+  [
+   139.5,
+   139.6,
+   "la"
+  ],
+  [
+   139.6,
+   140.02,
+   "aviación"
+  ],
+  [
+   140.02,
+   140.34,
+   "civil"
+  ],
+  [
+   140.34,
+   141.08,
+   "internacional"
+  ],
+  [
+   141.08,
+   141.68,
+   "permite"
+  ],
+  [
+   141.68,
+   142.1,
+   "solo"
+  ],
+  [
+   142.1,
+   142.4,
+   "dos"
+  ],
+  [
+   142.4,
+   142.7,
+   "power"
+  ],
+  [
+   142.7,
+   143.0,
+   "banks"
+  ],
+  [
+   143.0,
+   143.3,
+   "por"
+  ],
+  [
+   143.3,
+   143.92,
+   "pasajero"
+  ],
+  [
+   143.92,
+   144.42,
+   "y"
+  ],
+  [
+   144.42,
+   144.84,
+   "prohíbe"
+  ],
+  [
+   144.84,
+   145.54,
+   "cargarlos"
+  ],
+  [
+   145.54,
+   145.74,
+   "en"
+  ],
+  [
+   145.74,
+   146.08,
+   "pleno"
+  ],
+  [
+   146.08,
+   146.48,
+   "vuelo."
+  ],
+  [
+   146.78,
+   146.96,
+   "En"
+  ],
+  [
+   146.96,
+   147.5,
+   "Indonesia,"
+  ],
+  [
+   148.0,
+   148.14,
+   "los"
+  ],
+  [
+   148.14,
+   148.42,
+   "demás"
+  ],
+  [
+   148.42,
+   148.68,
+   "de"
+  ],
+  [
+   148.68,
+   148.9,
+   "100"
+  ],
+  [
+   148.9,
+   149.38,
+   "vatios"
+  ],
+  [
+   149.38,
+   149.62,
+   "hora"
+  ],
+  [
+   149.62,
+   150.34,
+   "necesitan"
+  ],
+  [
+   150.34,
+   150.88,
+   "permiso"
+  ],
+  [
+   150.88,
+   151.06,
+   "de"
+  ],
+  [
+   151.06,
+   151.22,
+   "la"
+  ],
+  [
+   151.22,
+   151.92,
+   "aerolínea"
+  ],
+  [
+   151.92,
+   152.42,
+   "y"
+  ],
+  [
+   152.42,
+   152.56,
+   "los"
+  ],
+  [
+   152.56,
+   152.86,
+   "demás"
+  ],
+  [
+   152.86,
+   153.14,
+   "de"
+  ],
+  [
+   153.14,
+   153.72,
+   "160"
+  ],
+  [
+   153.72,
+   154.36,
+   "están"
+  ],
+  [
+   154.36,
+   154.98,
+   "prohibidos."
+  ],
+  [
+   155.68,
+   156.32,
+   "Y"
+  ],
+  [
+   156.32,
+   156.5,
+   "tras"
+  ],
+  [
+   156.5,
+   156.84,
+   "este"
+  ],
+  [
+   156.84,
+   157.34,
+   "susto,"
+  ],
+  [
+   157.72,
+   157.84,
+   "el"
+  ],
+  [
+   157.84,
+   158.2,
+   "gobierno"
+  ],
+  [
+   158.2,
+   158.48,
+   "de"
+  ],
+  [
+   158.48,
+   158.96,
+   "Indonesia"
+  ],
+  [
+   158.96,
+   159.64,
+   "recordó"
+  ],
+  [
+   159.64,
+   159.96,
+   "otra"
+  ],
+  [
+   159.96,
+   160.38,
+   "regla."
+  ],
+  [
+   160.8,
+   160.96,
+   "El"
+  ],
+  [
+   160.96,
+   161.22,
+   "power"
+  ],
+  [
+   161.22,
+   161.56,
+   "bank"
+  ],
+  [
+   161.56,
+   161.84,
+   "debe"
+  ],
+  [
+   161.84,
+   162.14,
+   "ir"
+  ],
+  [
+   162.14,
+   162.66,
+   "apagado"
+  ],
+  [
+   162.66,
+   162.84,
+   "y"
+  ],
+  [
+   162.84,
+   162.94,
+   "a"
+  ],
+  [
+   162.94,
+   163.0,
+   "la"
+  ],
+  [
+   163.0,
+   163.3,
+   "mano,"
+  ],
+  [
+   163.68,
+   163.96,
+   "nunca"
+  ],
+  [
+   163.96,
+   164.16,
+   "en"
+  ],
+  [
+   164.16,
+   164.28,
+   "el"
+  ],
+  [
+   164.28,
+   165.08,
+   "compartimento"
+  ],
+  [
+   165.08,
+   165.26,
+   "de"
+  ],
+  [
+   165.26,
+   165.58,
+   "arriba."
+  ],
+  [
+   166.82,
+   167.06,
+   "La"
+  ],
+  [
+   167.06,
+   167.72,
+   "aerolínea"
+  ],
+  [
+   167.72,
+   168.1,
+   "pidió"
+  ],
+  [
+   168.1,
+   168.76,
+   "disculpas,"
+  ],
+  [
+   169.2,
+   169.74,
+   "felicitó"
+  ],
+  [
+   169.74,
+   169.86,
+   "a"
+  ],
+  [
+   169.86,
+   169.98,
+   "su"
+  ],
+  [
+   169.98,
+   170.6,
+   "tripulación"
+  ],
+  [
+   170.6,
+   171.12,
+   "y"
+  ],
+  [
+   171.12,
+   171.6,
+   "ofreció"
+  ],
+  [
+   171.6,
+   172.04,
+   "devolver"
+  ],
+  [
+   172.04,
+   172.24,
+   "el"
+  ],
+  [
+   172.24,
+   172.58,
+   "dinero"
+  ],
+  [
+   172.58,
+   172.9,
+   "o"
+  ],
+  [
+   172.9,
+   173.24,
+   "cambiar"
+  ],
+  [
+   173.24,
+   173.48,
+   "el"
+  ],
+  [
+   173.48,
+   173.86,
+   "vuelo."
+  ],
+  [
+   174.9,
+   175.08,
+   "El"
+  ],
+  [
+   175.08,
+   175.36,
+   "avión"
+  ],
+  [
+   175.36,
+   175.58,
+   "no"
+  ],
+  [
+   175.58,
+   176.04,
+   "volverá"
+  ],
+  [
+   176.04,
+   176.14,
+   "a"
+  ],
+  [
+   176.14,
+   176.46,
+   "volar"
+  ],
+  [
+   176.46,
+   176.7,
+   "hasta"
+  ],
+  [
+   176.7,
+   176.88,
+   "que"
+  ],
+  [
+   176.88,
+   177.02,
+   "lo"
+  ],
+  [
+   177.02,
+   177.48,
+   "revisen"
+  ],
+  [
+   177.48,
+   177.74,
+   "por"
+  ],
+  [
+   177.74,
+   178.22,
+   "completo."
+  ],
+  [
+   179.26,
+   179.56,
+   "La"
+  ],
+  [
+   179.56,
+   179.86,
+   "próxima"
+  ],
+  [
+   179.86,
+   180.18,
+   "vez"
+  ],
+  [
+   180.18,
+   180.38,
+   "que"
+  ],
+  [
+   180.38,
+   180.8,
+   "subas"
+  ],
+  [
+   180.8,
+   180.96,
+   "a"
+  ],
+  [
+   180.96,
+   181.08,
+   "un"
+  ],
+  [
+   181.08,
+   181.4,
+   "avión,"
+  ],
+  [
+   181.9,
+   182.24,
+   "fíjate"
+  ],
+  [
+   182.24,
+   182.5,
+   "bien"
+  ],
+  [
+   182.5,
+   182.74,
+   "donde"
+  ],
+  [
+   182.74,
+   183.18,
+   "llevas"
+  ],
+  [
+   183.18,
+   183.42,
+   "tu"
+  ],
+  [
+   183.42,
+   183.7,
+   "power"
+  ],
+  [
+   183.7,
+   184.12,
+   "bank."
+  ],
+  [
+   184.98,
+   185.34,
+   "Tú"
+  ],
+  [
+   185.34,
+   185.5,
+   "lo"
+  ],
+  [
+   185.5,
+   185.84,
+   "llevas"
+  ],
+  [
+   185.84,
+   185.98,
+   "en"
+  ],
+  [
+   185.98,
+   186.08,
+   "la"
+  ],
+  [
+   186.08,
+   186.56,
+   "mochila"
+  ],
+  [
+   186.56,
+   186.8,
+   "o"
+  ],
+  [
+   186.8,
+   186.94,
+   "en"
+  ],
+  [
+   186.94,
+   187.04,
+   "el"
+  ],
+  [
+   187.04,
+   187.58,
+   "bolsillo."
+  ],
+  [
+   188.44,
+   189.06,
+   "Sigue"
+  ],
+  [
+   189.06,
+   189.44,
+   "rimer"
+  ],
+  [
+   189.44,
+   189.76,
+   "para"
+  ],
+  [
+   189.76,
+   190.02,
+   "más"
+  ],
+  [
+   190.02,
+   190.62,
+   "historias"
+  ],
+  [
+   190.62,
+   191.22,
+   "reales."
+  ]
+ ]
+}

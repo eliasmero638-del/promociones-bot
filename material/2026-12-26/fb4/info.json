@@ -1,0 +1,2712 @@
+{
+ "eid": "fb4",
+ "hook_fin": 5.372,
+ "duracion_voz": 192.47,
+ "segmentos": [
+  {
+   "texto": "Veintiocho mineros trabajaban dentro de una montaña, cuando el río entró a la mina.",
+   "t0": 0.0,
+   "img": "esc_00.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Sorata Bolivia mina",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Pasó esta semana, a tres días de Navidad, en Sorata, en el norte de La Paz, Bolivia.",
+   "t0": 5.372,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=D4VIRO6XlgM",
+    "desde": 5,
+    "dur": 6,
+    "buscar_video": [
+     "flooded mine",
+     "mine tunnel",
+     "Bolivia mining",
+     "mine",
+     "Bolivia",
+     "flood",
+     "miners"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Las lluvias de El Niño, el más fuerte en décadas, llevaban días golpeando Sudamérica.",
+   "t0": 12.33,
+   "img": "esc_02.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Bolivia inundaciones 2026",
+     "flood river Bolivia",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "En Bolivia, el gobierno ya había declarado emergencia nacional desde octubre.",
+   "t0": 19.05,
+   "img": "esc_03.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Bolivia lluvias emergencia",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Esa noche, un río cercano creció de golpe.",
+   "t0": 24.71,
+   "img": "esc_04.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "river flood mud",
+     "riada Bolivia",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y arrastró lodo, piedras y troncos hasta las entradas de la mina de oro San Lorenzo de Luriacani.",
+   "t0": 30.67,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=IfKytltu5MY",
+    "desde": 20,
+    "dur": 6,
+    "buscar_video": [
+     "flooded mine",
+     "mine tunnel",
+     "Bolivia mining",
+     "mine",
+     "Bolivia",
+     "flood",
+     "miners"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Adentro, en los túneles, había veintiocho hombres.",
+   "t0": 36.21,
+   "img": "esc_06.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "gold mine tunnel Bolivia",
+     "mineros Bolivia",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Uno alcanzó a salir apenas empezó la inundación.",
+   "t0": 40.89,
+   "img": "esc_07.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "mine entrance flooded",
+     "bocamina",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Otro intentó lo mismo, a través del agua, y no lo logró.",
+   "t0": 44.97,
+   "img": "esc_08.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Sorata mina inundada",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Los otros veintiséis hicieron algo que les salvó la vida.",
+   "t0": 49.83,
+   "img": "esc_09.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "miners helmet lamp dark",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Entraron por un canal que lleva a una chimenea de ventilación, más arriba del nivel del agua.",
+   "t0": 54.07,
+   "img": "esc_10.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "mine ventilation shaft",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Allí se quedaron, mojados, con frío, y con el agua debajo de ellos.",
+   "t0": 60.85,
+   "img": "esc_11.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "mine shaft water",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Afuera, sus familias no sabían si seguían vivos.",
+   "t0": 66.97,
+   "img": "v_12.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=KKYg_C8K2xM",
+    "desde": 10,
+    "dur": 6,
+    "buscar_video": [
+     "flooded mine",
+     "mine tunnel",
+     "Bolivia mining",
+     "mine",
+     "Bolivia",
+     "flood",
+     "miners"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Hasta que llegó una esperanza: una manguera.",
+   "t0": 71.15,
+   "img": "esc_13.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "rescue hose mine",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Por esa manguera les mandaban oxígeno desde afuera. Y por esa misma manguera podían hablar con la superficie.",
+   "t0": 75.13,
+   "img": "esc_14.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "oxygen hose rescue",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El ministro de Defensa, Ernesto Justiniano, llegó al lugar y les mandó un mensaje por el tubo: que resistieran.",
+   "t0": 83.51,
+   "img": "esc_15.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Ernesto Justiniano ministro",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Un helicóptero de la Fuerza Aérea trajo bombas de agua, combustible y comida.",
+   "t0": 91.95,
+   "img": "v_16.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=sGIGLfOot7A",
+    "desde": 15,
+    "dur": 6,
+    "buscar_video": [
+     "flooded mine",
+     "mine tunnel",
+     "Bolivia mining",
+     "military helicopter",
+     "mine",
+     "Bolivia",
+     "flood",
+     "miners"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Cuatro buzos de la Armada se metieron en las galerías inundadas.",
+   "t0": 97.99,
+   "img": "esc_17.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Armada Boliviana buzos",
+     "navy divers",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Uno de ellos llegó hasta los mineros y confirmó lo que todos esperaban: estaban vivos.",
+   "t0": 102.39,
+   "img": "esc_18.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Sorata rescate mineros",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Adentro, uno de los mineros grabó la espera con su celular: algunos descansaban agotados, otros callados, y otros hacían bromas para aguantar.",
+   "t0": 109.29,
+   "img": "esc_19.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "miners resting tunnel",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Uno de los mineros prestó su reloj, para medir cuánto tardaban los buzos en ir y volver bajo el agua.",
+   "t0": 119.89,
+   "img": "esc_20.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "wrist watch",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Cada viaje bajo el agua podía durar entre cinco y diez minutos. Sacarlos buceando era demasiado peligroso.",
+   "t0": 126.97,
+   "img": "esc_21.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "underwater cave diving",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Así que trajeron una bomba más grande, para vaciar los túneles más rápido. Y el agua empezó a bajar.",
+   "t0": 131.71,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=ARjsP3OfdkI",
+    "desde": 20,
+    "dur": 6,
+    "buscar_video": [
+     "flooded mine",
+     "mine tunnel",
+     "Bolivia mining",
+     "water pump",
+     "mine",
+     "Bolivia",
+     "flood",
+     "miners"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Después de más de cuarenta horas, el miércoles por la noche, empezaron a salir uno por uno.",
+   "t0": 143.19,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=TqVqa2mIZ5I",
+    "desde": 10,
+    "dur": 6,
+    "buscar_video": [
+     "flooded mine",
+     "mine tunnel",
+     "Bolivia mining",
+     "mine",
+     "Bolivia",
+     "flood",
+     "miners"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Algunos caminaban con ayuda. Otros salieron en camillas improvisadas, con hipotermia.",
+   "t0": 150.23,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=D4VIRO6XlgM",
+    "desde": 40,
+    "dur": 6,
+    "buscar_video": [
+     "flooded mine",
+     "mine tunnel",
+     "Bolivia mining",
+     "mine",
+     "Bolivia",
+     "flood",
+     "miners"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Uno de ellos le dijo a la prensa: habíamos decidido ya morir.",
+   "t0": 156.68,
+   "img": "esc_25.jpg",
+   "escena": {
+    "tipo": "cita",
+    "texto": "Habíamos decidido ya morir, pero gracias a Dios los amigos que han venido a auxiliarnos nos han ayudado.",
+    "autor": "Minero rescatado, a Red Uno"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Otro, Paulino Machicado, empapado y agotado, apenas pudo decir: estamos con vida todavía.",
+   "t0": 162.23,
+   "img": "esc_26.jpg",
+   "escena": {
+    "tipo": "cita",
+    "texto": "Estamos con vida todavía.",
+    "autor": "Paulino Machicado, minero rescatado"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El ministro lo resumió así: veintiséis personas van a pasar la Navidad con sus familias.",
+   "t0": 170.43,
+   "img": "esc_27.jpg",
+   "escena": {
+    "tipo": "cita",
+    "texto": "Hemos tenido 26 personas que hoy van a pasar con sus familias la Navidad.",
+    "autor": "Ernesto Justiniano, ministro de Defensa"
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Ese mismo día recuperaron el cuerpo del compañero que no logró salir. Sorata declaró diez días de duelo.",
+   "t0": 177.19,
+   "img": "esc_28.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Sorata Bolivia pueblo",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "¿Tú qué habrías hecho dentro de esa chimenea? Sigue a Ridmer para más historias reales.",
+   "t0": 185.75,
+   "img": "esc_29.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Sorata Bolivia montañas",
+     "Illampu Sorata",
+     "Sorata Bolivia",
+     "Illampu",
+     "Bolivia mining",
+     "Potosí miners",
+     "Cerro Rico mine",
+     "mine tunnel",
+     "Bolivia flood",
+     "La Paz Bolivia"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  }
+ ],
+ "palabras": [
+  [
+   0.0,
+   0.38,
+   "28"
+  ],
+  [
+   0.38,
+   1.0,
+   "mineros"
+  ],
+  [
+   1.0,
+   1.7,
+   "trabajaban"
+  ],
+  [
+   1.7,
+   2.04,
+   "dentro"
+  ],
+  [
+   2.04,
+   2.3,
+   "de"
+  ],
+  [
+   2.3,
+   2.48,
+   "una"
+  ],
+  [
+   2.48,
+   3.18,
+   "montaña"
+  ],
+  [
+   3.18,
+   3.6,
+   "cuando"
+  ],
+  [
+   3.6,
+   3.84,
+   "el"
+  ],
+  [
+   3.84,
+   4.06,
+   "río"
+  ],
+  [
+   4.06,
+   4.46,
+   "entró"
+  ],
+  [
+   4.46,
+   4.56,
+   "a"
+  ],
+  [
+   4.56,
+   4.66,
+   "la"
+  ],
+  [
+   4.66,
+   4.94,
+   "mina."
+  ],
+  [
+   5.3,
+   5.68,
+   "Pasó"
+  ],
+  [
+   5.68,
+   5.96,
+   "esta"
+  ],
+  [
+   5.96,
+   6.4,
+   "semana,"
+  ],
+  [
+   6.8,
+   6.96,
+   "a"
+  ],
+  [
+   6.96,
+   7.2,
+   "tres"
+  ],
+  [
+   7.2,
+   7.46,
+   "días"
+  ],
+  [
+   7.46,
+   7.66,
+   "de"
+  ],
+  [
+   7.66,
+   8.1,
+   "Navidad,"
+  ],
+  [
+   8.36,
+   8.48,
+   "en"
+  ],
+  [
+   8.48,
+   8.92,
+   "Sorata,"
+  ],
+  [
+   9.36,
+   9.48,
+   "en"
+  ],
+  [
+   9.48,
+   9.62,
+   "el"
+  ],
+  [
+   9.62,
+   9.92,
+   "norte"
+  ],
+  [
+   9.92,
+   10.14,
+   "de"
+  ],
+  [
+   10.14,
+   10.26,
+   "la"
+  ],
+  [
+   10.26,
+   10.6,
+   "Paz,"
+  ],
+  [
+   11.02,
+   11.46,
+   "Bolivia."
+  ],
+  [
+   12.58,
+   12.82,
+   "Las"
+  ],
+  [
+   12.82,
+   13.18,
+   "lluvias"
+  ],
+  [
+   13.18,
+   13.46,
+   "del"
+  ],
+  [
+   13.46,
+   13.78,
+   "niño,"
+  ],
+  [
+   14.28,
+   14.4,
+   "el"
+  ],
+  [
+   14.4,
+   14.62,
+   "más"
+  ],
+  [
+   14.62,
+   14.98,
+   "fuerte"
+  ],
+  [
+   14.98,
+   15.22,
+   "en"
+  ],
+  [
+   15.22,
+   15.68,
+   "décadas,"
+  ],
+  [
+   16.08,
+   16.52,
+   "llevaban"
+  ],
+  [
+   16.52,
+   16.82,
+   "días"
+  ],
+  [
+   16.82,
+   17.46,
+   "golpeando"
+  ],
+  [
+   17.46,
+   18.18,
+   "Sudamérica."
+  ],
+  [
+   19.3,
+   19.52,
+   "En"
+  ],
+  [
+   19.52,
+   20.0,
+   "Bolivia,"
+  ],
+  [
+   20.42,
+   20.56,
+   "el"
+  ],
+  [
+   20.56,
+   20.94,
+   "gobierno"
+  ],
+  [
+   20.94,
+   21.3,
+   "ya"
+  ],
+  [
+   21.3,
+   21.6,
+   "había"
+  ],
+  [
+   21.6,
+   22.24,
+   "declarado"
+  ],
+  [
+   22.24,
+   22.86,
+   "emergencia"
+  ],
+  [
+   22.86,
+   23.38,
+   "nacional"
+  ],
+  [
+   23.38,
+   23.66,
+   "desde"
+  ],
+  [
+   23.66,
+   24.26,
+   "octubre."
+  ],
+  [
+   24.96,
+   25.6,
+   "Esa"
+  ],
+  [
+   25.6,
+   25.88,
+   "noche,"
+  ],
+  [
+   26.32,
+   26.52,
+   "un"
+  ],
+  [
+   26.52,
+   26.76,
+   "río"
+  ],
+  [
+   26.76,
+   27.3,
+   "cercano"
+  ],
+  [
+   27.3,
+   27.74,
+   "creció"
+  ],
+  [
+   27.74,
+   27.9,
+   "de"
+  ],
+  [
+   27.9,
+   28.26,
+   "golpe"
+  ],
+  [
+   28.26,
+   29.62,
+   "y"
+  ],
+  [
+   29.62,
+   30.16,
+   "arrastró"
+  ],
+  [
+   30.16,
+   30.48,
+   "lodo,"
+  ],
+  [
+   30.92,
+   31.26,
+   "piedras"
+  ],
+  [
+   31.26,
+   31.44,
+   "y"
+  ],
+  [
+   31.44,
+   31.84,
+   "troncos"
+  ],
+  [
+   31.84,
+   32.18,
+   "hasta"
+  ],
+  [
+   32.18,
+   32.38,
+   "las"
+  ],
+  [
+   32.38,
+   32.84,
+   "entradas"
+  ],
+  [
+   32.84,
+   33.08,
+   "de"
+  ],
+  [
+   33.08,
+   33.18,
+   "la"
+  ],
+  [
+   33.18,
+   33.42,
+   "mina"
+  ],
+  [
+   33.42,
+   33.66,
+   "de"
+  ],
+  [
+   33.66,
+   33.86,
+   "oro"
+  ],
+  [
+   33.86,
+   34.16,
+   "San"
+  ],
+  [
+   34.16,
+   34.62,
+   "Lorenzo"
+  ],
+  [
+   34.62,
+   34.78,
+   "de"
+  ],
+  [
+   34.78,
+   35.4,
+   "Luriacani."
+  ],
+  [
+   36.46,
+   37.04,
+   "Adentro,"
+  ],
+  [
+   37.38,
+   37.48,
+   "en"
+  ],
+  [
+   37.48,
+   37.62,
+   "los"
+  ],
+  [
+   37.62,
+   38.22,
+   "túneles,"
+  ],
+  [
+   38.54,
+   38.8,
+   "había"
+  ],
+  [
+   38.8,
+   39.3,
+   "28"
+  ],
+  [
+   39.3,
+   39.9,
+   "hombres."
+  ],
+  [
+   41.14,
+   41.4,
+   "Uno"
+  ],
+  [
+   41.4,
+   41.88,
+   "alcanzó"
+  ],
+  [
+   41.88,
+   42.0,
+   "a"
+  ],
+  [
+   42.0,
+   42.3,
+   "salir"
+  ],
+  [
+   42.3,
+   42.66,
+   "apenas"
+  ],
+  [
+   42.66,
+   43.38,
+   "empezó"
+  ],
+  [
+   43.38,
+   43.52,
+   "la"
+  ],
+  [
+   43.52,
+   44.1,
+   "inundación."
+  ],
+  [
+   45.22,
+   45.54,
+   "Otro"
+  ],
+  [
+   45.54,
+   46.02,
+   "intentó"
+  ],
+  [
+   46.02,
+   46.14,
+   "lo"
+  ],
+  [
+   46.14,
+   46.46,
+   "mismo,"
+  ],
+  [
+   46.92,
+   47.02,
+   "a"
+  ],
+  [
+   47.02,
+   47.3,
+   "través"
+  ],
+  [
+   47.3,
+   47.56,
+   "del"
+  ],
+  [
+   47.56,
+   47.82,
+   "agua,"
+  ],
+  [
+   48.16,
+   48.36,
+   "y"
+  ],
+  [
+   48.36,
+   48.54,
+   "no"
+  ],
+  [
+   48.54,
+   48.7,
+   "lo"
+  ],
+  [
+   48.7,
+   49.08,
+   "logró."
+  ],
+  [
+   50.08,
+   50.32,
+   "Los"
+  ],
+  [
+   50.32,
+   50.58,
+   "otros"
+  ],
+  [
+   50.58,
+   51.18,
+   "26"
+  ],
+  [
+   51.18,
+   51.72,
+   "hicieron"
+  ],
+  [
+   51.72,
+   52.06,
+   "algo"
+  ],
+  [
+   52.06,
+   52.3,
+   "que"
+  ],
+  [
+   52.3,
+   52.42,
+   "le"
+  ],
+  [
+   52.42,
+   52.82,
+   "salvó"
+  ],
+  [
+   52.82,
+   52.96,
+   "la"
+  ],
+  [
+   52.96,
+   53.2,
+   "vida."
+  ],
+  [
+   54.32,
+   55.04,
+   "Entraron"
+  ],
+  [
+   55.04,
+   55.22,
+   "por"
+  ],
+  [
+   55.22,
+   55.36,
+   "un"
+  ],
+  [
+   55.36,
+   55.72,
+   "canal"
+  ],
+  [
+   55.72,
+   55.94,
+   "que"
+  ],
+  [
+   55.94,
+   56.22,
+   "lleva"
+  ],
+  [
+   56.22,
+   56.42,
+   "a"
+  ],
+  [
+   56.42,
+   56.6,
+   "una"
+  ],
+  [
+   56.6,
+   57.2,
+   "chimenea"
+  ],
+  [
+   57.2,
+   57.32,
+   "de"
+  ],
+  [
+   57.32,
+   58.02,
+   "ventilación"
+  ],
+  [
+   58.02,
+   58.6,
+   "más"
+  ],
+  [
+   58.6,
+   58.98,
+   "arriba"
+  ],
+  [
+   58.98,
+   59.24,
+   "del"
+  ],
+  [
+   59.24,
+   59.58,
+   "nivel"
+  ],
+  [
+   59.58,
+   59.8,
+   "del"
+  ],
+  [
+   59.8,
+   60.1,
+   "agua."
+  ],
+  [
+   61.1,
+   61.6,
+   "Allí"
+  ],
+  [
+   61.6,
+   61.7,
+   "se"
+  ],
+  [
+   61.7,
+   62.16,
+   "quedaron,"
+  ],
+  [
+   62.52,
+   63.02,
+   "mojados,"
+  ],
+  [
+   63.44,
+   63.62,
+   "con"
+  ],
+  [
+   63.62,
+   63.98,
+   "frío,"
+  ],
+  [
+   64.4,
+   64.46,
+   "y"
+  ],
+  [
+   64.46,
+   64.68,
+   "con"
+  ],
+  [
+   64.68,
+   64.84,
+   "el"
+  ],
+  [
+   64.84,
+   65.08,
+   "agua"
+  ],
+  [
+   65.08,
+   65.52,
+   "debajo"
+  ],
+  [
+   65.52,
+   65.72,
+   "de"
+  ],
+  [
+   65.72,
+   66.02,
+   "ellos."
+  ],
+  [
+   67.22,
+   67.74,
+   "Afuera,"
+  ],
+  [
+   68.12,
+   68.24,
+   "sus"
+  ],
+  [
+   68.24,
+   68.8,
+   "familias"
+  ],
+  [
+   68.8,
+   69.1,
+   "no"
+  ],
+  [
+   69.1,
+   69.5,
+   "sabían"
+  ],
+  [
+   69.5,
+   69.72,
+   "si"
+  ],
+  [
+   69.72,
+   70.14,
+   "seguían"
+  ],
+  [
+   70.14,
+   70.74,
+   "vivos."
+  ],
+  [
+   71.4,
+   72.0,
+   "Hasta"
+  ],
+  [
+   72.0,
+   72.22,
+   "que"
+  ],
+  [
+   72.22,
+   72.48,
+   "llegó"
+  ],
+  [
+   72.48,
+   72.7,
+   "una"
+  ],
+  [
+   72.7,
+   73.28,
+   "esperanza,"
+  ],
+  [
+   73.66,
+   73.86,
+   "una"
+  ],
+  [
+   73.86,
+   74.34,
+   "manguera."
+  ],
+  [
+   75.38,
+   75.62,
+   "Por"
+  ],
+  [
+   75.62,
+   75.78,
+   "esa"
+  ],
+  [
+   75.78,
+   76.24,
+   "manguera"
+  ],
+  [
+   76.24,
+   76.5,
+   "les"
+  ],
+  [
+   76.5,
+   76.98,
+   "mandaban"
+  ],
+  [
+   76.98,
+   77.68,
+   "oxígeno"
+  ],
+  [
+   77.68,
+   77.84,
+   "desde"
+  ],
+  [
+   77.84,
+   78.34,
+   "afuera."
+  ],
+  [
+   79.32,
+   79.66,
+   "Y"
+  ],
+  [
+   79.66,
+   79.86,
+   "por"
+  ],
+  [
+   79.86,
+   80.04,
+   "esa"
+  ],
+  [
+   80.04,
+   80.36,
+   "misma"
+  ],
+  [
+   80.36,
+   80.88,
+   "manguera"
+  ],
+  [
+   80.88,
+   81.34,
+   "podían"
+  ],
+  [
+   81.34,
+   81.64,
+   "hablar"
+  ],
+  [
+   81.64,
+   81.88,
+   "con"
+  ],
+  [
+   81.88,
+   82.06,
+   "la"
+  ],
+  [
+   82.06,
+   82.74,
+   "superficie."
+  ],
+  [
+   83.76,
+   83.98,
+   "El"
+  ],
+  [
+   83.98,
+   84.5,
+   "ministro"
+  ],
+  [
+   84.5,
+   84.64,
+   "de"
+  ],
+  [
+   84.64,
+   85.16,
+   "Defensa,"
+  ],
+  [
+   85.56,
+   86.04,
+   "Ernesto"
+  ],
+  [
+   86.04,
+   86.8,
+   "Justiñano,"
+  ],
+  [
+   87.14,
+   87.34,
+   "llegó"
+  ],
+  [
+   87.34,
+   87.56,
+   "al"
+  ],
+  [
+   87.56,
+   87.82,
+   "lugar"
+  ],
+  [
+   87.82,
+   88.02,
+   "y"
+  ],
+  [
+   88.02,
+   88.16,
+   "les"
+  ],
+  [
+   88.16,
+   88.56,
+   "mandó"
+  ],
+  [
+   88.56,
+   88.72,
+   "un"
+  ],
+  [
+   88.72,
+   89.2,
+   "mensaje"
+  ],
+  [
+   89.2,
+   89.46,
+   "por"
+  ],
+  [
+   89.46,
+   89.58,
+   "el"
+  ],
+  [
+   89.58,
+   90.04,
+   "tubo,"
+  ],
+  [
+   90.34,
+   90.46,
+   "que"
+  ],
+  [
+   90.46,
+   91.18,
+   "resistieran."
+  ],
+  [
+   92.2,
+   92.46,
+   "Un"
+  ],
+  [
+   92.46,
+   93.12,
+   "helicóptero"
+  ],
+  [
+   93.12,
+   93.22,
+   "de"
+  ],
+  [
+   93.22,
+   93.34,
+   "la"
+  ],
+  [
+   93.34,
+   93.74,
+   "Fuerza"
+  ],
+  [
+   93.74,
+   94.2,
+   "Aérea"
+  ],
+  [
+   94.2,
+   94.64,
+   "trajo"
+  ],
+  [
+   94.64,
+   95.06,
+   "bombas"
+  ],
+  [
+   95.06,
+   95.2,
+   "de"
+  ],
+  [
+   95.2,
+   95.48,
+   "agua,"
+  ],
+  [
+   95.84,
+   96.48,
+   "combustible"
+  ],
+  [
+   96.48,
+   96.66,
+   "y"
+  ],
+  [
+   96.66,
+   97.1,
+   "comida."
+  ],
+  [
+   98.24,
+   98.48,
+   "Cuatro"
+  ],
+  [
+   98.48,
+   98.9,
+   "busos"
+  ],
+  [
+   98.9,
+   99.04,
+   "de"
+  ],
+  [
+   99.04,
+   99.14,
+   "la"
+  ],
+  [
+   99.14,
+   99.54,
+   "armada"
+  ],
+  [
+   99.54,
+   99.74,
+   "se"
+  ],
+  [
+   99.74,
+   100.16,
+   "metieron"
+  ],
+  [
+   100.16,
+   100.38,
+   "en"
+  ],
+  [
+   100.38,
+   100.58,
+   "las"
+  ],
+  [
+   100.58,
+   101.06,
+   "galerías"
+  ],
+  [
+   101.06,
+   101.72,
+   "inundadas."
+  ],
+  [
+   102.64,
+   103.28,
+   "Uno"
+  ],
+  [
+   103.28,
+   103.48,
+   "de"
+  ],
+  [
+   103.48,
+   103.78,
+   "ellos"
+  ],
+  [
+   103.78,
+   104.02,
+   "llegó"
+  ],
+  [
+   104.02,
+   104.36,
+   "hasta"
+  ],
+  [
+   104.36,
+   104.56,
+   "los"
+  ],
+  [
+   104.56,
+   105.0,
+   "mineros"
+  ],
+  [
+   105.0,
+   105.22,
+   "y"
+  ],
+  [
+   105.22,
+   105.78,
+   "confirmó"
+  ],
+  [
+   105.78,
+   105.92,
+   "lo"
+  ],
+  [
+   105.92,
+   106.08,
+   "que"
+  ],
+  [
+   106.08,
+   106.38,
+   "todos"
+  ],
+  [
+   106.38,
+   107.1,
+   "esperaban,"
+  ],
+  [
+   107.46,
+   107.88,
+   "estaban"
+  ],
+  [
+   107.88,
+   108.44,
+   "vivos."
+  ],
+  [
+   109.54,
+   110.12,
+   "Adentro,"
+  ],
+  [
+   110.48,
+   110.66,
+   "uno"
+  ],
+  [
+   110.66,
+   110.82,
+   "de"
+  ],
+  [
+   110.82,
+   110.96,
+   "los"
+  ],
+  [
+   110.96,
+   111.4,
+   "mineros"
+  ],
+  [
+   111.4,
+   111.84,
+   "grabó"
+  ],
+  [
+   111.84,
+   111.98,
+   "la"
+  ],
+  [
+   111.98,
+   112.24,
+   "espera"
+  ],
+  [
+   112.24,
+   112.54,
+   "con"
+  ],
+  [
+   112.54,
+   112.7,
+   "su"
+  ],
+  [
+   112.7,
+   113.12,
+   "celular,"
+  ],
+  [
+   113.48,
+   113.78,
+   "algunos"
+  ],
+  [
+   113.78,
+   114.64,
+   "descansaban"
+  ],
+  [
+   114.64,
+   115.22,
+   "agotados,"
+  ],
+  [
+   115.64,
+   115.88,
+   "otros"
+  ],
+  [
+   115.88,
+   116.44,
+   "callados,"
+  ],
+  [
+   116.94,
+   117.02,
+   "y"
+  ],
+  [
+   117.02,
+   117.26,
+   "otros"
+  ],
+  [
+   117.26,
+   117.74,
+   "hacían"
+  ],
+  [
+   117.74,
+   118.14,
+   "bromas"
+  ],
+  [
+   118.14,
+   118.48,
+   "para"
+  ],
+  [
+   118.48,
+   119.06,
+   "aguantar."
+  ],
+  [
+   120.14,
+   120.38,
+   "Uno"
+  ],
+  [
+   120.38,
+   120.52,
+   "de"
+  ],
+  [
+   120.52,
+   120.66,
+   "los"
+  ],
+  [
+   120.66,
+   121.1,
+   "mineros"
+  ],
+  [
+   121.1,
+   121.58,
+   "prestó"
+  ],
+  [
+   121.58,
+   121.74,
+   "su"
+  ],
+  [
+   121.74,
+   122.18,
+   "reloj,"
+  ],
+  [
+   122.48,
+   122.7,
+   "para"
+  ],
+  [
+   122.7,
+   123.04,
+   "medir"
+  ],
+  [
+   123.04,
+   123.48,
+   "cuánto"
+  ],
+  [
+   123.48,
+   124.0,
+   "tardaban"
+  ],
+  [
+   124.0,
+   124.18,
+   "los"
+  ],
+  [
+   124.18,
+   124.58,
+   "busos"
+  ],
+  [
+   124.58,
+   124.82,
+   "en"
+  ],
+  [
+   124.82,
+   124.98,
+   "ir"
+  ],
+  [
+   124.98,
+   125.08,
+   "y"
+  ],
+  [
+   125.08,
+   125.34,
+   "volver"
+  ],
+  [
+   125.34,
+   125.7,
+   "bajo"
+  ],
+  [
+   125.7,
+   125.9,
+   "el"
+  ],
+  [
+   125.9,
+   126.12,
+   "agua."
+  ],
+  [
+   127.22,
+   127.54,
+   "Cada"
+  ],
+  [
+   127.54,
+   127.84,
+   "viaje"
+  ],
+  [
+   127.84,
+   128.14,
+   "bajo"
+  ],
+  [
+   128.14,
+   128.38,
+   "el"
+  ],
+  [
+   128.38,
+   128.58,
+   "agua"
+  ],
+  [
+   128.58,
+   128.96,
+   "podía"
+  ],
+  [
+   128.96,
+   129.34,
+   "durar"
+  ],
+  [
+   129.34,
+   129.6,
+   "entre"
+  ],
+  [
+   129.6,
+   130.0,
+   "cinco"
+  ],
+  [
+   130.0,
+   130.18,
+   "y"
+  ],
+  [
+   130.18,
+   130.44,
+   "diez"
+  ],
+  [
+   130.44,
+   130.84,
+   "minutos."
+  ],
+  [
+   131.96,
+   132.7,
+   "Sacarlos"
+  ],
+  [
+   132.7,
+   133.28,
+   "buceando"
+  ],
+  [
+   133.28,
+   133.54,
+   "era"
+  ],
+  [
+   133.54,
+   134.1,
+   "demasiado"
+  ],
+  [
+   134.1,
+   134.98,
+   "peligroso."
+  ],
+  [
+   135.54,
+   136.16,
+   "Así"
+  ],
+  [
+   136.16,
+   136.36,
+   "que"
+  ],
+  [
+   136.36,
+   136.9,
+   "trajeron"
+  ],
+  [
+   136.9,
+   137.08,
+   "una"
+  ],
+  [
+   137.08,
+   137.46,
+   "bomba"
+  ],
+  [
+   137.46,
+   137.7,
+   "más"
+  ],
+  [
+   137.7,
+   138.1,
+   "grande,"
+  ],
+  [
+   138.44,
+   138.66,
+   "para"
+  ],
+  [
+   138.66,
+   139.1,
+   "vaciar"
+  ],
+  [
+   139.1,
+   139.3,
+   "los"
+  ],
+  [
+   139.3,
+   139.84,
+   "túneles"
+  ],
+  [
+   139.84,
+   140.0,
+   "más"
+  ],
+  [
+   140.0,
+   140.42,
+   "rápido."
+  ],
+  [
+   141.32,
+   141.8,
+   "Y"
+  ],
+  [
+   141.8,
+   141.98,
+   "el"
+  ],
+  [
+   141.98,
+   142.14,
+   "agua"
+  ],
+  [
+   142.14,
+   142.66,
+   "empezó"
+  ],
+  [
+   142.66,
+   142.72,
+   "a"
+  ],
+  [
+   142.72,
+   143.1,
+   "bajar."
+  ],
+  [
+   143.44,
+   143.8,
+   "Después"
+  ],
+  [
+   143.8,
+   144.04,
+   "de"
+  ],
+  [
+   144.04,
+   144.24,
+   "más"
+  ],
+  [
+   144.24,
+   144.42,
+   "de"
+  ],
+  [
+   144.42,
+   144.9,
+   "cuarenta"
+  ],
+  [
+   144.9,
+   145.24,
+   "horas,"
+  ],
+  [
+   145.68,
+   145.84,
+   "el"
+  ],
+  [
+   145.84,
+   146.3,
+   "miércoles"
+  ],
+  [
+   146.3,
+   146.62,
+   "por"
+  ],
+  [
+   146.62,
+   146.74,
+   "la"
+  ],
+  [
+   146.74,
+   147.06,
+   "noche,"
+  ],
+  [
+   147.44,
+   148.1,
+   "empezaron"
+  ],
+  [
+   148.1,
+   148.26,
+   "a"
+  ],
+  [
+   148.26,
+   148.56,
+   "salir"
+  ],
+  [
+   148.56,
+   148.84,
+   "uno"
+  ],
+  [
+   148.84,
+   149.08,
+   "por"
+  ],
+  [
+   149.08,
+   149.38,
+   "uno."
+  ],
+  [
+   150.48,
+   150.96,
+   "Algunos"
+  ],
+  [
+   150.96,
+   151.48,
+   "caminaban"
+  ],
+  [
+   151.48,
+   151.72,
+   "con"
+  ],
+  [
+   151.72,
+   152.04,
+   "ayuda."
+  ],
+  [
+   153.22,
+   153.56,
+   "Otros"
+  ],
+  [
+   153.56,
+   153.94,
+   "salieron"
+  ],
+  [
+   153.94,
+   154.16,
+   "en"
+  ],
+  [
+   154.16,
+   154.56,
+   "camillas"
+  ],
+  [
+   154.56,
+   155.46,
+   "improvisadas,"
+  ],
+  [
+   155.86,
+   156.02,
+   "con"
+  ],
+  [
+   156.02,
+   156.66,
+   "hipotérmia."
+  ],
+  [
+   156.66,
+   157.98,
+   "Uno"
+  ],
+  [
+   157.98,
+   158.18,
+   "de"
+  ],
+  [
+   158.18,
+   158.46,
+   "ellos"
+  ],
+  [
+   158.46,
+   158.64,
+   "le"
+  ],
+  [
+   158.64,
+   158.9,
+   "dijo"
+  ],
+  [
+   158.9,
+   159.02,
+   "a"
+  ],
+  [
+   159.02,
+   159.1,
+   "la"
+  ],
+  [
+   159.1,
+   159.64,
+   "prensa,"
+  ],
+  [
+   159.92,
+   160.36,
+   "habíamos"
+  ],
+  [
+   160.36,
+   160.98,
+   "decidido"
+  ],
+  [
+   160.98,
+   161.2,
+   "ya"
+  ],
+  [
+   161.2,
+   161.64,
+   "morir."
+  ],
+  [
+   162.48,
+   163.08,
+   "Otro,"
+  ],
+  [
+   163.4,
+   163.86,
+   "Paulino"
+  ],
+  [
+   163.86,
+   164.5,
+   "Machicado,"
+  ],
+  [
+   164.86,
+   165.42,
+   "empapado"
+  ],
+  [
+   165.42,
+   165.56,
+   "y"
+  ],
+  [
+   165.56,
+   166.06,
+   "agotado,"
+  ],
+  [
+   166.44,
+   166.78,
+   "apenas"
+  ],
+  [
+   166.78,
+   167.2,
+   "pudo"
+  ],
+  [
+   167.2,
+   167.56,
+   "decir,"
+  ],
+  [
+   167.98,
+   168.34,
+   "estamos"
+  ],
+  [
+   168.34,
+   168.7,
+   "con"
+  ],
+  [
+   168.7,
+   168.96,
+   "vida"
+  ],
+  [
+   168.96,
+   169.44,
+   "todavía."
+  ],
+  [
+   170.68,
+   171.0,
+   "El"
+  ],
+  [
+   171.0,
+   171.54,
+   "ministro"
+  ],
+  [
+   171.54,
+   171.72,
+   "lo"
+  ],
+  [
+   171.72,
+   172.18,
+   "resumió"
+  ],
+  [
+   172.18,
+   172.48,
+   "así,"
+  ],
+  [
+   172.9,
+   173.3,
+   "26"
+  ],
+  [
+   173.3,
+   173.98,
+   "personas"
+  ],
+  [
+   173.98,
+   174.24,
+   "van"
+  ],
+  [
+   174.24,
+   174.36,
+   "a"
+  ],
+  [
+   174.36,
+   174.62,
+   "pasar"
+  ],
+  [
+   174.62,
+   174.9,
+   "la"
+  ],
+  [
+   174.9,
+   175.32,
+   "navidad"
+  ],
+  [
+   175.32,
+   175.58,
+   "con"
+  ],
+  [
+   175.58,
+   175.78,
+   "sus"
+  ],
+  [
+   175.78,
+   176.4,
+   "familias."
+  ],
+  [
+   177.44,
+   177.78,
+   "Ese"
+  ],
+  [
+   177.78,
+   178.1,
+   "mismo"
+  ],
+  [
+   178.1,
+   178.4,
+   "día"
+  ],
+  [
+   178.4,
+   179.14,
+   "recuperaron"
+  ],
+  [
+   179.14,
+   179.36,
+   "el"
+  ],
+  [
+   179.36,
+   179.66,
+   "cuerpo"
+  ],
+  [
+   179.66,
+   179.9,
+   "del"
+  ],
+  [
+   179.9,
+   180.54,
+   "compañero"
+  ],
+  [
+   180.54,
+   180.78,
+   "que"
+  ],
+  [
+   180.78,
+   181.02,
+   "no"
+  ],
+  [
+   181.02,
+   181.42,
+   "logró"
+  ],
+  [
+   181.42,
+   181.72,
+   "salir."
+  ],
+  [
+   182.74,
+   183.42,
+   "Sorata"
+  ],
+  [
+   183.42,
+   183.94,
+   "declaró"
+  ],
+  [
+   183.94,
+   184.16,
+   "10"
+  ],
+  [
+   184.16,
+   184.5,
+   "días"
+  ],
+  [
+   184.5,
+   184.68,
+   "de"
+  ],
+  [
+   184.68,
+   185.02,
+   "duelo."
+  ],
+  [
+   186.0,
+   186.22,
+   "¿Tú"
+  ],
+  [
+   186.22,
+   186.36,
+   "qué"
+  ],
+  [
+   186.36,
+   186.74,
+   "habrías"
+  ],
+  [
+   186.74,
+   187.02,
+   "hecho"
+  ],
+  [
+   187.02,
+   187.26,
+   "dentro"
+  ],
+  [
+   187.26,
+   187.62,
+   "de"
+  ],
+  [
+   187.62,
+   187.84,
+   "esa"
+  ],
+  [
+   187.84,
+   188.5,
+   "chimenea?"
+  ],
+  [
+   189.52,
+   189.94,
+   "Sigue"
+  ],
+  [
+   189.94,
+   190.32,
+   "rimer"
+  ],
+  [
+   190.32,
+   190.64,
+   "para"
+  ],
+  [
+   190.64,
+   190.92,
+   "más"
+  ],
+  [
+   190.92,
+   191.5,
+   "historias"
+  ],
+  [
+   191.5,
+   192.1,
+   "reales."
+  ]
+ ]
+}
