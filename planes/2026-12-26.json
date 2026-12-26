@@ -3939,6 +3939,242 @@
     }
    ],
    "omitir": true
+  },
+  {
+   "eid": "clima1",
+   "tipo": "fb",
+   "encargo": "clima1",
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "articulo": "Pronóstico domingo 27 de diciembre de 2026 (ERFEN/INAMHI/SGR)",
+   "fuente": "https://www.ecuadorinmediato.com/noticias/el-nino-en-ecuador-comite-erfen-preve-lluvias-fuertes-y-crecidas-excepcionales",
+   "fuentes": [
+    "https://www.eluniverso.com/comunidad/ecuador/106-personas-fallecidas-y-tres-extraviadas-se-registran-tras-los-eventos-adversos-causados-por-las-lluvias-asociadas-a-el-nino-nota/",
+    "https://www.elcomercio.com/actualidad/ecuador/inamhi-pronostica-lluvias-cuatro-regiones-ecuador-sabado-26-diciembre/",
+    "https://www.metroecuador.com.ec/noticias/2026/12/26/lluvias-no-dan-tregua-a-ecuador-inamhi-preve-mas-precipitaciones-en-esmeraldas-y-manabi-este-26-de-diciembre/",
+    "https://www.larepublica.ec/blog/2026/12/26/la-lluvia-de-navidad-mato-a-17-personas-en-esmeraldas-muertos-por-el-nino-ya-pasan-de-cien/",
+    "https://www.eldiario.ec/ecuador/deslizamientos-por-fuertes-lluvias-dejan-17-fallecidos-en-esmeraldas-y-atacames-25122026/",
+    "https://fmmundo.com/notimundo/actualidad/tragedia-esmeraldas-nino-17-fallecidos-desbordamiento-rios-cortes-luz-provincia-n90845/amp"
+   ],
+   "titulo_youtube": "⚠️ MAÑANA DOMINGO 27: lluvias fuertes siguen en la Costa tras la tragedia de Esmeraldas",
+   "titulos_opciones": [
+    "⚠️ MAÑANA DOMINGO 27: lluvias fuertes siguen en la Costa tras la tragedia de Esmeraldas",
+    "¿Llueve mañana domingo 27? Esto dicen el ERFEN y el INAMHI para la Costa de Ecuador",
+    "17 fallecidos en Esmeraldas… y la lluvia fuerte sigue mañana domingo 27 en la Costa",
+    "Mañana 27: olas de hasta 1,40 m en Esmeraldas y lluvias fuertes en la Costa",
+    "Manabí, Guayas, El Oro: así viene el domingo 27 según el comité ERFEN",
+    "106 fallecidos por las lluvias de El Niño… y esto viene mañana domingo 27",
+    "DOMINGO 27: la Costa sigue con lluvias fuertes hasta el lunes, ¿y tu ciudad?"
+   ],
+   "descripcion_youtube": "Pronóstico para el domingo 27 de diciembre de 2026: lluvias fuertes y dispersas en la Costa hasta el lunes 28 (comité ERFEN); Sierra con lluvias intensas hasta el 29; olas de hasta 1,40 m en Esmeraldas (INOCAR). 17 fallecidos en Esmeraldas y Atacames (COE). SGR: 106 fallecidos desde agosto.\n#Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "etiquetas": [
+    "clima Ecuador",
+    "INAMHI",
+    "El Niño",
+    "Manabí",
+    "Esmeraldas",
+    "lluvias",
+    "pronóstico",
+    "Ridmer"
+   ],
+   "texto_facebook": "⚠️ PRONÓSTICO PARA MAÑANA, DOMINGO 27 DE DICIEMBRE\n🌧️ Costa (Esmeraldas, Manabí, Santa Elena, Guayas, Los Ríos y El Oro): lluvias fuertes y dispersas hasta el lunes 28, según el último informe del comité ERFEN (INAMHI, INOCAR y otras entidades).\n⛰️ Sierra: lluvias intensas probables hasta el martes 29, sobre todo en Pichincha, Bolívar, Loja y Azuay. Amazonía norte: lluvias del 27 al 29.\n🌊 INOCAR: olas de hasta 1,40 m en Esmeraldas el 27 y 28.\n📍 Este sábado el INAMHI pronosticó lluvia fuerte en Machala, Huaquillas, Santa Rosa y El Guabo, y moderada en Manta, Montecristi, Jipijapa, Puerto López, Pedernales y El Carmen.\n💔 Esmeraldas: 17 fallecidos por deslizamientos en Esmeraldas y Atacames (COE Nacional).\n📊 SGR (corte 26-dic, 10:49): 106 fallecidos y 186.704 afectados desde el 29 de agosto. Manabí suma 34 fallecidos; Los Ríos, 117.449 afectados.\nℹ️ La Advertencia N.º 94 del INAMHI terminó el viernes 25; hasta esta tarde no hallamos una nueva.\n✅ No cruces ríos ni quebradas crecidas, aléjate de laderas inestables, ten lista tu mochila de emergencia y sigue solo alertas oficiales. Si las autoridades ordenan evacuar, hazlo. Emergencias: ECU 911.\nFuentes: Comité ERFEN, INAMHI, INOCAR, Secretaría de Gestión de Riesgos y COE Nacional (vía El Universo, El Comercio, Primicias y Ecuadorinmediato).\n¿Cómo está el clima en tu ciudad? 👇\n#Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "texto_tiktok": "⚠️ Mañana domingo 27: lluvias fuertes siguen en la Costa de Ecuador hasta el lunes 28 (ERFEN) y olas de hasta 1,40 m en Esmeraldas (INOCAR). ¿Cómo está el clima en tu ciudad? #Ecuador #ElNiño #Manabí #Clima #Inamhi",
+   "miniatura": {
+    "texto": "DOMINGO 27: LLUVIA"
+   },
+   "segmentos": [
+    {
+     "texto": "Mañana domingo veintisiete, las lluvias fuertes siguen en la Costa de Ecuador, después de una Navidad trágica en Esmeraldas.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "heavy rain night street",
+       "tropical rain storm"
+      ],
+      "buscar": [
+       "heavy rain night"
+      ]
+     }
+    },
+    {
+     "texto": "Según el último informe del comité ERFEN, del que forman parte el INAMHI y el INOCAR, la Costa tendrá lluvias fuertes y dispersas hasta el lunes veintiocho.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "COSTA: HASTA EL LUNES 28",
+      "sub": "Lluvias fuertes y dispersas · Comité ERFEN"
+     }
+    },
+    {
+     "texto": "En el mapa, en naranja, las seis provincias de la Costa: Esmeraldas, Manabí, Santa Elena, Guayas, Los Ríos y El Oro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MAPA",
+      "sub": "ERFEN"
+     }
+    },
+    {
+     "texto": "En la Sierra se esperan lluvias intensas hasta el martes, sobre todo en Pichincha, Bolívar, Loja y Azuay. Y en el norte de la Amazonía, lluvias desde mañana.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "lluvia Quito",
+       "rain storm Andes mountains"
+      ]
+     }
+    },
+    {
+     "texto": "Esmeraldas es la zona más golpeada. El ministro Roberto Luque, presidente del COE Nacional, confirmó diecisiete fallecidos por deslizamientos en Esmeraldas y Atacames.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PHXzgOkkBug",
+      "desde": 40,
+      "dur": 5,
+      "buscar_video": [
+       "landslide mud houses",
+       "mudslide aerial"
+      ],
+      "buscar": [
+       "deslizamiento Esmeraldas"
+      ]
+     }
+    },
+    {
+     "texto": "En sectores como Las Orquídeas y Tripa de Pollo, la tierra cayó sobre las casas. Y el río Esmeraldas mostraba tendencia a subir cerca de San Mateo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "deslizamiento Esmeraldas lluvias",
+       "landslide houses mud Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "Además, el INOCAR prevé olas de hasta un metro cuarenta en Esmeraldas el domingo y el lunes.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "OLAS DE HASTA 1,40 m",
+      "sub": "INOCAR · Esmeraldas · 27 y 28 de diciembre"
+     }
+    },
+    {
+     "texto": "En Manabí, el INAMHI pronosticó para este sábado lluvias moderadas en Manta, Montecristi, Jipijapa, Puerto López, Pedernales y El Carmen, y leves en Portoviejo y Chone.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=eGq3u1XbrfA",
+      "desde": 30,
+      "dur": 5,
+      "buscar_video": [
+       "flooded street",
+       "flood water town"
+      ],
+      "buscar": [
+       "inundación Manabí Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "Manabí es la provincia con más fallecidos desde agosto: treinta y cuatro, según la Secretaría de Gestión de Riesgos.",
+     "escena": {
+      "tipo": "contador",
+      "n": 34,
+      "texto": "FALLECIDOS EN MANABÍ",
+      "sub": "SGR · desde el 29 de agosto"
+     }
+    },
+    {
+     "texto": "Y el ERFEN advierte posibles crecidas excepcionales de ríos en el sur de Manabí, Santa Elena y Guayas hacia el dos de enero.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=iusj1BtodwM",
+      "desde": 75,
+      "dur": 5,
+      "buscar_video": [
+       "river flood",
+       "flooded river"
+      ],
+      "buscar": [
+       "río desbordado Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "En El Oro, el INAMHI pronosticó lluvia fuerte este sábado en Machala, Huaquillas, Santa Rosa y El Guabo. Y en Guayas, lluvias en Naranjal, Balao, Tenguel y Guayaquil.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=PNvtxNfYFpI",
+      "desde": 25,
+      "dur": 5,
+      "buscar_video": [
+       "heavy rain street flood",
+       "rain night city"
+      ],
+      "buscar": [
+       "lluvia Guayaquil"
+      ]
+     }
+    },
+    {
+     "texto": "En total, según la Secretaría de Gestión de Riesgos, las lluvias de El Niño ya dejan ciento seis fallecidos y más de ciento ochenta y seis mil afectados desde finales de agosto.",
+     "escena": {
+      "tipo": "contador",
+      "n": 106,
+      "texto": "FALLECIDOS POR LAS LLUVIAS",
+      "sub": "SGR · corte 26-dic 10:49"
+     }
+    },
+    {
+     "texto": "Los Ríos es la provincia con más personas afectadas: más de ciento diecisiete mil.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "inundación Los Ríos Ecuador",
+       "flooded farmland tropical"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta esta tarde no encontramos una nueva advertencia del INAMHI. La número noventa y cuatro terminó el viernes. Si emiten otra, te la contamos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ADVERTENCIA N.º 94",
+      "sub": "Terminó el viernes 25 · sin nueva hasta esta tarde"
+     }
+    },
+    {
+     "texto": "¿Qué hacer? No cruces ríos ni quebradas crecidas, aléjate de las laderas que pueden deslizarse y ten lista tu mochila de emergencia.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "flooded river water",
+       "river flood water"
+      ],
+      "buscar": [
+       "emergency kit backpack"
+      ]
+     }
+    },
+    {
+     "texto": "Sigue solo las alertas oficiales. Si las autoridades ordenan evacuar, hazlo. Y ante una emergencia, llama al ECU nueve uno uno.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EMERGENCIAS: 911",
+      "sub": "ECU 911 · Secretaría de Gestión de Riesgos"
+     }
+    },
+    {
+     "texto": "Síguenos para el pronóstico de cada día. ¿Cómo está el clima en tu ciudad? Cuéntanos en los comentarios.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "storm clouds sea",
+       "rain clouds coast"
+      ]
+     }
+    }
+   ]
   }
  ]
 }
