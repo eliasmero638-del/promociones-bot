@@ -3960,6 +3960,588 @@
    "hora_foto": "19:00",
    "titulo_youtube": "Se lanzó con patines para salvar a su hijo… y empezó a hundirse",
    "texto_foto": "Se lanzó al agua con los patines puestos para salvar a su hijo… y empezó a hundirse 😱\n\nFue la mañana de Nochebuena en el centro de Miami, en el malecón junto al Kaseya Center, frente a la bahía de Biscayne. Canon, de 4 años, iba en su bicicleta cuando cayó al agua. Su papá, Cameron Forni, saltó detrás de él sin pensarlo… pero los patines le pesaban como plomo y apenas podía mantenerse a flote con el niño.\n\nPor el malecón caminaban tres militares que no estaban de servicio, asignados al buque hospital USNS Comfort: el sargento Jesús Morales, el especialista Alexander Goff y el marino Jon Jezreel Andres. Corrieron, sacaron primero al niño y luego, junto al abuelo, al padre. Los dos se salvaron.\n\nEn Navidad la familia los visitó en el barco. Canon y su hermana les llevaron un cartel pintado a mano: “Gracias, héroes”.\n\n¿Tú te habrías lanzado? 👇\n#Miami #Rescate #Héroes"
+  },
+  {
+   "eid": "vid1",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "intro": false,
+   "omitir": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "landslide"
+      ],
+      "buscar": [
+       "landslide"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "debris flow"
+      ],
+      "buscar": [
+       "debris flow"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "mudflow"
+      ],
+      "buscar": [
+       "mudflow"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "flood Peru",
+       "Peru flood"
+      ],
+      "buscar": [
+       "flood Peru",
+       "Peru flood"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "heavy rain"
+      ],
+      "buscar": [
+       "heavy rain"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "helicopter rescue"
+      ],
+      "buscar": [
+       "helicopter rescue"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "rescue workers mud",
+       "earthquake rescue"
+      ],
+      "buscar": [
+       "rescue workers mud",
+       "earthquake rescue"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Interoceanic Highway",
+       "Peru road"
+      ],
+      "buscar": [
+       "Interoceanic Highway",
+       "Peru road"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "flash flood"
+      ],
+      "buscar": [
+       "flash flood"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vid2",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "intro": false,
+   "omitir": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Lake Superior"
+      ],
+      "buscar": [
+       "Lake Superior"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Lake Superior waves",
+       "Lake Superior storm"
+      ],
+      "buscar": [
+       "Lake Superior waves",
+       "Lake Superior storm"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "shipwreck",
+       "shipwreck underwater"
+      ],
+      "buscar": [
+       "shipwreck",
+       "shipwreck underwater"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "remotely operated vehicle",
+       "ROV"
+      ],
+      "buscar": [
+       "remotely operated vehicle",
+       "ROV"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "F-101 Voodoo"
+      ],
+      "buscar": [
+       "F-101 Voodoo"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Edmund Fitzgerald"
+      ],
+      "buscar": [
+       "Edmund Fitzgerald"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "schooner"
+      ],
+      "buscar": [
+       "schooner"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Marquette Michigan"
+      ],
+      "buscar": [
+       "Marquette Michigan"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "side-scan sonar",
+       "sonar"
+      ],
+      "buscar": [
+       "side-scan sonar",
+       "sonar"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vid3",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "intro": false,
+   "omitir": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "USNS Comfort"
+      ],
+      "buscar": [
+       "USNS Comfort"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "USNS Comfort ship"
+      ],
+      "buscar": [
+       "USNS Comfort ship"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Miami skyline"
+      ],
+      "buscar": [
+       "Miami skyline"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Biscayne Bay"
+      ],
+      "buscar": [
+       "Biscayne Bay"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Bayfront Park"
+      ],
+      "buscar": [
+       "Bayfront Park"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "water rescue"
+      ],
+      "buscar": [
+       "water rescue"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "inline skating"
+      ],
+      "buscar": [
+       "inline skating"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "hospital ship"
+      ],
+      "buscar": [
+       "hospital ship"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Miami"
+      ],
+      "buscar": [
+       "Miami"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vid4",
+   "tipo": "fb",
+   "encargo": "res1",
+   "gancho": 1,
+   "intro": false,
+   "omitir": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Banda Aceh"
+      ],
+      "buscar": [
+       "Banda Aceh"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Aceh tsunami"
+      ],
+      "buscar": [
+       "Aceh tsunami"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "tsunami Thailand 2004"
+      ],
+      "buscar": [
+       "tsunami Thailand 2004"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Indian Ocean tsunami"
+      ],
+      "buscar": [
+       "Indian Ocean tsunami"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "mangrove"
+      ],
+      "buscar": [
+       "mangrove"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "tsunami"
+      ],
+      "buscar": [
+       "tsunami"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "tsunami warning buoy",
+       "DART buoy"
+      ],
+      "buscar": [
+       "tsunami warning buoy",
+       "DART buoy"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Aceh Tsunami Museum"
+      ],
+      "buscar": [
+       "Aceh Tsunami Museum"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Cristiano Ronaldo"
+      ],
+      "buscar": [
+       "Cristiano Ronaldo"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Diez.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Sumatra"
+      ],
+      "buscar": [
+       "Sumatra"
+      ],
+      "desde": 2,
+      "dur": 7
+     }
+    }
+   ]
   }
  ],
  "radar": [
@@ -4067,5 +4649,5 @@
    "elegido": "no (ya hechos el 26-dic)"
   }
  ],
- "nota_editor": "Sesión de la mañana (Claude): temas propios del radar en lugar de los encargos (Los 7 de Texas = crimen; Julen = muerte de un niño; misterios eleusinos sin tendencia). Material de res1. fb1 a las 15:00 porque sismo1 ya ocupa las 14:00. Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (20-dic) prohíbe repeticiones/avances en FB. Largo1 (hay_largo=true): Martunis, a 22 años del tsunami del 26-dic-2004."
+ "nota_editor": "Sesión de la mañana (Claude): temas propios del radar en lugar de los encargos (Los 7 de Texas = crimen; Julen = muerte de un niño; misterios eleusinos sin tendencia). Material de res1. fb1 a las 15:00 porque sismo1 ya ocupa las 14:00. Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (20-dic) prohíbe repeticiones/avances en FB. Largo1 (hay_largo=true): Martunis, a 22 años del tsunami del 26-dic-2004. vid1-vid4: material de apoyo (solo videos de Commons), NO se publican."
 }
