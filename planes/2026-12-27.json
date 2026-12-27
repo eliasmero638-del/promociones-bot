@@ -364,6 +364,3708 @@
      }
     }
    ]
+  },
+  {
+   "eid": "fb1",
+   "tipo": "fb",
+   "encargo": "res1",
+   "hora_fb": "15:00",
+   "hora_short": "15:00",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "musica": "triste",
+   "articulo": "Huaico de San Gabán (Puno, 21-dic-2026) y deslave de Esmeraldas (Navidad 2026)",
+   "fuente": "https://elbuho.pe/2026/12/tragedia-en-san-gaban-aumenta-a-70-numero-de-fallecidos-mientras-avanzan-labores-de-recuperacion-de-cuerpos/",
+   "fuentes": [
+    "https://rpp.pe/peru/puno/puno-huaico-arrastro-varios-vehiculos-entre-ellos-dos-buses-interprovinciales-en-la-interoceanica-noticia-1723891",
+    "https://larepublica.pe/sociedad/2026/12/24/ya-son-61-fallecidos-por-huaico-en-san-gaban-puno-familias-buscan-a-sus-desaparecidos-en-visperas-de-navidad-2225856",
+    "https://www.infobae.com/peru/2026/12/27/ecuador-sufre-un-deslave-que-deja-mas-de-17-muertos-y-recuerda-la-tragedia-de-puno-donde-un-huaico-que-deja-74-fallecidos/",
+    "https://www.extra.ec/noticia/ecuador/tragica-navidad-familia-entera-queda-sepultada-toneladas-lodo-esmeraldas-171932.html"
+   ],
+   "titulos_opciones": [
+    "Un HUAICO sepultó dos buses de noche en la Interoceánica… 74 muertos en Puno",
+    "Huaico en Puno: así cayó el cerro sobre los buses Mendívil y Reyna 😢",
+    "74 MUERTOS: la noche que el cerro se vino abajo en San Gabán",
+    "Nadie sabe cuántos iban en los buses: la tragedia de la Interoceánica",
+    "Navidad bajo el LODO: Puno y Esmeraldas, la semana más trágica de las lluvias",
+    "Deslave en Esmeraldas: una familia entera quedó sepultada en Navidad",
+    "Huaico San Gabán: lo que pasó minuto a minuto en la carretera Interoceánica"
+   ],
+   "descripcion_youtube": "La noche del 21 de diciembre un huaico cayó sobre la carretera Interoceánica en Thiuni, San Gabán (Puno, Perú) y arrastró dos buses interprovinciales, cinco autos y una combi. El COER Puno reporta 74 fallecidos y decenas de desaparecidos. En Navidad, un deslave sepultó a una familia en Esmeraldas, Ecuador.\nLas escenas 3D son recreaciones. Fuentes: RPP, La República, El Búho, Infobae, Extra.\n#huaico #puno #sangaban #esmeraldas #lluvias #ridmer",
+   "etiquetas": [
+    "huaico Puno",
+    "San Gabán",
+    "Interoceánica",
+    "Esmeraldas",
+    "deslave",
+    "lluvias",
+    "Perú",
+    "Ecuador"
+   ],
+   "texto_facebook": "Eran las 11 de la noche cuando el cerro se vino abajo sobre la Interoceánica 😢 Un huaico arrastró dos buses llenos de pasajeros en San Gabán, Puno: ya son 74 fallecidos y decenas de desaparecidos. Y en Navidad, en Esmeraldas, una familia entera quedó bajo el lodo. ¿Cómo están las lluvias donde tú vives? 👇 #Huaico #Puno #Esmeraldas #Lluvias #Ridmer",
+   "texto_tiktok": "Un HUAICO sepultó dos buses de noche en la Interoceánica 😢 74 muertos en San Gabán, Puno, y una familia entera bajo el lodo en Esmeraldas en plena Navidad. #huaico #puno #sangaban #esmeraldas #lluvias #peru",
+   "miniatura": {
+    "texto": "74 MUERTOS"
+   },
+   "segmentos": [
+    {
+     "texto": "Un cerro entero se vino abajo sobre una carretera, con dos buses llenos de pasajeros.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "21 DE DICIEMBRE",
+      "sub": "San Gabán · Puno",
+      "buscar": [
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó el lunes veintiuno de diciembre, cerca de las once de la noche, en el sur del Perú.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "21 DIC · 11:00 P. M.",
+      "sub": "San Gabán · Carabaya · Puno",
+      "buscar": [
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "En la carretera Interoceánica, la vía que une Puerto Maldonado con Juliaca.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -13.43,
+      "lon": -70.4,
+      "lugar": "SAN GABÁN · INTEROCEÁNICA",
+      "km": 60,
+      "buscar": [
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "En el sector Thiuni, cerca del pueblo de Chacaneque, en el distrito de San Gabán, provincia de Carabaya.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "San Gabán Puno",
+       "Carabaya Puno",
+       "Interoceánica Sur",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Ahí la pista baja entre cerros muy empinados, cubiertos de selva, junto a un río.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Peru mountain road jungle",
+       "Andes road",
+       "jungle river"
+      ],
+      "buscar": [
+       "San Gabán río",
+       "Interoceánica carretera selva",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Llevaba días lloviendo con fuerza en toda la región.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "heavy rain",
+       "rain storm",
+       "tropical rain"
+      ],
+      "buscar": [
+       "lluvia Puno",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Esa noche, dos buses interprovinciales, de las empresas Mendívil y Reyna, iban hacia Juliaca.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "bus interprovincial Perú",
+       "bus Puno",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Con ellos avanzaban cinco autos particulares y una combi.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Interoceánica tráfico",
+       "carretera Perú noche",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Y entonces, desde lo alto del cerro, bajó el huaico.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "huaico Puno",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Un río de lodo, con piedras enormes y árboles arrancados de raíz.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "landslide",
+       "mudflow",
+       "debris flow",
+       "mudslide"
+      ],
+      "buscar": [
+       "huaico lodo piedras",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Sepultó unos dos kilómetros de carretera.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2 KILÓMETROS",
+      "sub": "de la Interoceánica bajo el lodo",
+      "buscar": [
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Y arrastró a los vehículos que pasaban, algunos hacia el río.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "huaico buses San Gabán",
+       "bus arrastrado huaico",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "En la oscuridad, los que sobrevivieron empezaron a pedir ayuda.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rescate huaico Puno noche",
+       "rescate San Gabán",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Al principio, la Policía habló de tres fallecidos y cuarenta heridos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Policía Nacional Perú rescate",
+       "PNP rescate huaico",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Pero con las horas, la cifra no dejó de subir.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "San Gabán rescate lodo",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Veintitrés. Treinta y cuatro. Cincuenta y cuatro. Setenta.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "23 · 34 · 54 · 70",
+      "sub": "fallecidos, día tras día",
+      "buscar": [
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "El día de Navidad, el COER Puno ya reportaba setenta y cuatro fallecidos y cincuenta y siete heridos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "74 FALLECIDOS",
+      "sub": "57 heridos · COER Puno, 25 de diciembre",
+      "buscar": [
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Y decenas de desaparecidos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "familiares huaico San Gabán",
+       "familias buscan desaparecidos Puno",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Nadie sabe la cifra exacta, porque las empresas no entregaron la lista de pasajeros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "bus Mendívil",
+       "terminal Puerto Maldonado",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "La ayuda aérea tardó, y muchos heridos fueron sacados a pie, cargados por vecinos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "heridos huaico trasladados a pie",
+       "camilla rescate Perú",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Helicópteros del Ejército llevaron a cinco heridos al Cusco. Entre ellos, dos niñas de siete y doce años.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "military helicopter",
+       "helicopter rescue",
+       "helicopter landing"
+      ],
+      "buscar": [
+       "helicóptero Ejército Perú",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Mineros de Ollachea llegaron a ayudar, cavando entre el lodo y las piedras.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "mineros rescate Puno",
+       "Ollachea",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Solo en Nochebuena recuperaron diecisiete cuerpos más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "San Gabán búsqueda cuerpos",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Y en Navidad, otro deslizamiento cayó en Chacaneque, donde viven unas cien familias.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chacaneque",
+       "deslizamiento Puno",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Mientras tanto, más al norte, Ecuador vivía su propia tragedia.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 0.96,
+      "lon": -79.65,
+      "lugar": "ESMERALDAS · ECUADOR",
+      "km": 15,
+      "buscar": [
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "En Esmeraldas, en el sector Las Orquídeas, conocido como Tripa de Pollo, un deslizamiento sepultó una casa entera.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "deslave Esmeraldas",
+       "Esmeraldas deslizamiento",
+       "Esmeraldas Ecuador",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Adentro estaba una familia: nueve personas quedaron bajo el lodo en plena Navidad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Esmeraldas lodo casa",
+       "Esmeraldas lluvias",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Bomberos, militares, policías y vecinos cavaron con palas, mangueras y con las manos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "rescue workers mud",
+       "flood rescue",
+       "landslide rescue"
+      ],
+      "buscar": [
+       "bomberos Esmeraldas",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "El sábado sacaron el último cuerpo, el de Carlos Alfredo Proaño, de veintiséis años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "bomberos Esmeraldas rescate",
+       "Esmeraldas tragedia",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Ecuador declaró emergencia nacional por noventa días, y en Perú la Interoceánica sigue cortada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "emergencia lluvias Ecuador",
+       "Interoceánica bloqueada",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    },
+    {
+     "texto": "Las lluvias no han terminado. Si vives junto a un cerro o un río, ten listo un plan para salir rápido.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "heavy rain",
+       "flood river"
+      ],
+      "buscar": [
+       "lluvia Ecuador",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "¿Cómo están las lluvias donde tú vives? Cuéntanos en los comentarios, y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Esmeraldas Ecuador",
+       "Puno Perú",
+       "huaico Puno San Gabán",
+       "Interoceánica Puno huaico",
+       "huaico Perú",
+       "landslide Peru",
+       "Carabaya Puno",
+       "mudslide",
+       "Peru landslide road"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2",
+   "tipo": "fb",
+   "encargo": "res1",
+   "hora_fb": "17:00",
+   "hora_short": "17:00",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "musica": "misterio",
+   "articulo": "Hallazgo de la goleta Tom Boy (1880) en el Lago Superior",
+   "fuente": "https://keyt.com/news/national-world/cnn-other/2026/12/17/lake-superior-gives-up-a-watery-secret-after-researchers-make-remarkable-discovery/",
+   "fuentes": [
+    "https://komonews.com/news/offbeat/tom-boy-1880-shipwreck-found-lake-superior-marquette-michigan-great-lakes-shipwreck-historical-society",
+    "https://es.gizmodo.com/buscaban-un-avion-militar-desaparecido-en-1962-y-encontraron-una-goleta-de-1880-sorprendentemente-intacta-2000279654",
+    "https://www.fox29.com/news/tom-boy-shipwreck-great-lakes-overboard"
+   ],
+   "titulos_opciones": [
+    "Buscaban un AVIÓN perdido… y encontraron un barco de 1880 INTACTO 😱",
+    "Un barco hundido hace 146 años… todavía con PÓLVORA en la bodega",
+    "El sonar vio algo con COSTILLAS en el fondo del lago… y no era un avión",
+    "Parece de película: la goleta Tom Boy sigue DE PIE en el Lago Superior",
+    "Su capitán sobrevivió a NUEVE naufragios… y este barco lo acaba de demostrar",
+    "Lago Superior: encuentran un barco fantasma con 2.000 barriles de pólvora",
+    "Buscaban un caza F-101 de 1962… el lago les devolvió otro secreto"
+   ],
+   "descripcion_youtube": "Un equipo de la Great Lakes Shipwreck Historical Society buscaba un caza F-101 Voodoo perdido en 1962 en el Lago Superior… y el sonar encontró la goleta Tom Boy, hundida el 1 de agosto de 1880 con más de 2.000 barriles de pólvora negra, todavía de pie con sus dos mástiles.\nLas escenas 3D son recreaciones. Fuentes: CNN, GLSHS, KOMO, Gizmodo.\n#naufragio #lagosuperior #misterio #historiasreales #ridmer",
+   "etiquetas": [
+    "Tom Boy",
+    "naufragio",
+    "Lago Superior",
+    "goleta 1880",
+    "F-101 Voodoo",
+    "Great Lakes",
+    "misterio",
+    "historias reales"
+   ],
+   "texto_facebook": "Buscaban un avión de combate perdido en 1962… y el sonar encontró otra cosa 😱 Un barco de 1880, todavía DE PIE en el fondo del Lago Superior, con sus mástiles intactos y más de 2.000 barriles de pólvora en la bodega. ¿Tú bajarías a verlo? 👇 #Naufragio #LagoSuperior #Misterio #HistoriasReales",
+   "texto_tiktok": "Buscaban un AVIÓN perdido… y encontraron un barco de 1880 INTACTO 😱 Sigue de pie en el fondo del Lago Superior, con 2.000 barriles de pólvora. #naufragio #lagosuperior #misterio #barcofantasma #historiasreales",
+   "miniatura": {
+    "texto": "INTACTO DESDE 1880"
+   },
+   "segmentos": [
+    {
+     "texto": "Buscaban un avión de combate perdido, y el sonar encontró otra cosa.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LAGO SUPERIOR",
+      "sub": "Michigan · EE. UU.",
+      "buscar": [
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Estamos en el Lago Superior, el más grande de los Grandes Lagos, entre Estados Unidos y Canadá.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 46.6,
+      "lon": -87.3,
+      "lugar": "LAGO SUPERIOR · MARQUETTE",
+      "km": 80,
+      "buscar": [
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Un equipo de la Sociedad Histórica de Naufragios de los Grandes Lagos salió en su barco, el David Boyd.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Great Lakes Shipwreck Historical Society",
+       "David Boyd research vessel",
+       "Whitefish Point",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Buscaban un caza F-101 Voodoo de la Fuerza Aérea, que cayó al lago en mil novecientos sesenta y dos, durante un entrenamiento.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "F-101 Voodoo",
+       "McDonnell F-101B Voodoo",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Ese avión nunca ha sido encontrado.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "F-101 Voodoo",
+       "jet fighter 1960s",
+       "Air Force jet takeoff"
+      ],
+      "buscar": [
+       "F-101 Voodoo flight",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "El segundo día, el sonar mostró algo de unos catorce metros, que parecía tener costillas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "side scan sonar image shipwreck",
+       "side-scan sonar",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el agua estaba picada, y la imagen salió deformada.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Lake Superior waves",
+       "lake waves",
+       "Great Lakes storm"
+      ],
+      "buscar": [
+       "Lake Superior waves",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "El tercer día, el lago amaneció quieto, como un espejo.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Lake Superior calm",
+       "calm lake",
+       "Lake Superior"
+      ],
+      "buscar": [
+       "Lake Superior calm water",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Desde unos trescientos metros, el sonar volvió a verlo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "sonar ship",
+       "Lake Superior research vessel",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Pasaron por encima con un sonar más preciso, y la forma se volvió clara.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "sonar shipwreck image",
+       "side scan sonar",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "No era un avión. Era un barco de madera.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Bajaron un robot submarino con cámara.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "remotely operated vehicle",
+       "ROV underwater",
+       "underwater robot"
+      ],
+      "buscar": [
+       "ROV underwater",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Y lo que vieron parecía sacado de una película.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "shipwreck underwater",
+       "underwater wreck",
+       "Great Lakes shipwreck"
+      ],
+      "buscar": [
+       "Tom Boy shipwreck underwater",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Un velero de dos mástiles, sentado derecho sobre el fondo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tom Boy shipwreck masts",
+       "schooner wreck masts",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Los mástiles seguían de pie. El bauprés, intacto. Un ancla colgando de un costado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "shipwreck anchor bowsprit",
+       "Tom Boy schooner",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "La caña del timón y la bomba de mano para sacar el agua, todavía en su lugar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "shipwreck tiller pump",
+       "Tom Boy wreck",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Uno de los investigadores dijo que era como si una mano hubiera bajado del cielo y lo hubiera puesto suavemente en el fondo.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Es como si una mano hubiera salido del cielo y lo hubiera puesto suavemente en el fondo del lago.",
+      "autor": "Investigador de la GLSHS, a CNN",
+      "buscar": [
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Era el Tom Boy, una goleta de unos quince metros, que se hundió el primero de agosto de mil ochocientos ochenta.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1 DE AGOSTO DE 1880",
+      "sub": "Goleta Tom Boy · 15 metros",
+      "buscar": [
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Y aquí viene lo inquietante: llevaba pólvora negra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "black powder barrels",
+       "gunpowder barrel",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Más de dos mil barriles, que llevaba desde Marquette a las minas del lago.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "+2.000 BARRILES",
+      "sub": "de pólvora negra",
+      "buscar": [
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Nadie sabe si esa pólvora sigue ahí abajo, en la bodega.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tom Boy shipwreck hold",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y qué pasó con su tripulación?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Marquette Michigan 1880",
+       "Marquette harbor history",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche, una tormenta de viento golpeó al Tom Boy cerca de Marquette, en Michigan.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Lake Superior storm",
+       "storm waves lake",
+       "storm sea"
+      ],
+      "buscar": [
+       "Lake Superior storm",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "A bordo iban solo dos: el capitán, Martin Daniels, y un muchacho, Willie Annear.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "schooner 1880 crew",
+       "Great Lakes schooner",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Durante cinco horas bombearon agua a mano para mantenerlo a flote.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ship hand pump",
+       "bilge pump",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Cuando ya no se pudo más, se subieron a su pequeño bote.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "yawl boat",
+       "rowboat",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Y un vapor que pasaba, el Selah Chamberlain, los rescató.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Selah Chamberlain steamer",
+       "Great Lakes steamer 1880",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Para el capitán Daniels, nacido en Austria, era su noveno naufragio.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "9 NAUFRAGIOS",
+      "sub": "y sobrevivió a todos",
+      "buscar": [
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Y aun así, siguió navegando.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "schooner sailing Great Lakes",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "El Lago Superior guarda al menos quinientos naufragios, entre ellos el famoso Edmund Fitzgerald.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Edmund Fitzgerald",
+       "SS Edmund Fitzgerald",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "El barco lo encontraron el año pasado, pero el hallazgo se anunció este mes de diciembre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "Y el F-101 que buscaban sigue perdido, en algún lugar de ese fondo helado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "F-101 Voodoo",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Lake Superior",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú bajarías a ver un barco lleno de pólvora? Cuéntanos en los comentarios, y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lake Superior sunset",
+       "Lake Superior",
+       "Tom Boy shipwreck",
+       "Lake Superior shipwreck",
+       "Marquette Michigan",
+       "schooner",
+       "shipwreck underwater"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb3",
+   "tipo": "fb",
+   "encargo": "res1",
+   "hora_fb": "20:00",
+   "hora_short": "20:00",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "musica": "epico",
+   "articulo": "Rescate de Canon y Cameron Forni en la bahía de Biscayne, Miami (Nochebuena 2026)",
+   "fuente": "https://www.cbsnews.com/miami/news/video-miami-christmas-eve-biscayne-bay-rescue-usns-comfort/",
+   "fuentes": [
+    "https://www.telemundo51.com/noticias/local/milagro-navideno-militares-angeles-rescatan-a-padre-e-hijo-que-cayeron-al-agua-en-miami/2863835/"
+   ],
+   "titulos_opciones": [
+    "Saltó al agua con PATINES para salvar a su hijo… y empezó a hundirse 😱",
+    "Milagro de NOCHEBUENA en Miami: tres militares salvaron a un niño de 4 años",
+    "El niño cayó a la bahía… su papá se lanzó con patines y casi no sale",
+    "Iban caminando por Miami… y vieron a un padre y su hijo HUNDIÉNDOSE",
+    "“Gracias, héroes”: el cartel que un niño de 4 años pintó para sus salvadores",
+    "Tres militares de un barco hospital salvaron a padre e hijo en Nochebuena",
+    "Por qué saltar al agua con patines casi le cuesta la vida a este papá"
+   ],
+   "descripcion_youtube": "Nochebuena en Miami: Canon, de 4 años, cayó a la bahía de Biscayne junto al Kaseya Center. Su papá, Cameron Forni, se lanzó con patines puestos. Tres militares del buque hospital USNS Comfort que paseaban por el malecón los sacaron del agua.\nLas escenas 3D son recreaciones. Fuentes: CBS News Miami, Telemundo 51.\n#miami #rescate #navidad #historiasreales #ridmer",
+   "etiquetas": [
+    "Miami",
+    "rescate",
+    "Nochebuena",
+    "USNS Comfort",
+    "bahía de Biscayne",
+    "héroes",
+    "historias reales"
+   ],
+   "texto_facebook": "Se lanzó al agua con los patines puestos para salvar a su hijo de 4 años… y empezó a hundirse 😱 Pasó en Nochebuena en Miami, y tres militares que iban caminando por el malecón cambiaron el final. ¿Tú te habrías lanzado? 👇 #Miami #Rescate #Navidad #Héroes #HistoriasReales",
+   "texto_tiktok": "Saltó al agua con PATINES para salvar a su hijo… y empezó a hundirse 😱 Nochebuena en Miami: tres militares de un barco hospital cambiaron el final. #miami #rescate #navidad #heroes #historiasreales",
+   "miniatura": {
+    "texto": "SE HUNDÍAN"
+   },
+   "segmentos": [
+    {
+     "texto": "Su hijo de cuatro años cayó al agua, y él se lanzó con los patines puestos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "24 DE DICIEMBRE",
+      "sub": "Miami · Florida",
+      "buscar": [
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Fue la mañana de Nochebuena, en el centro de Miami.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "NOCHEBUENA · MAÑANA",
+      "sub": "Downtown Miami · Florida",
+      "buscar": [
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "En el malecón junto al Kaseya Center, el estadio de los Heat, frente a la bahía de Biscayne.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 25.781,
+      "lon": -80.187,
+      "lugar": "KASEYA CENTER · BAHÍA DE BISCAYNE",
+      "km": 2,
+      "buscar": [
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Un lugar lleno de familias que pasean, corren y andan en bicicleta.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Miami waterfront",
+       "Bayfront Park Miami",
+       "Miami skyline"
+      ],
+      "buscar": [
+       "Bayfront Park Miami",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Ese día paseaba la familia Forni.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Miami Riverwalk",
+       "Miami baywalk",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Era un día de fiesta: muchos aprovechaban la mañana antes de las reuniones de Navidad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Miami Christmas",
+       "Bayfront Park",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Canon, de cuatro años, iba en su bicicleta. Su papá, Cameron, en patines.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "child bicycle waterfront",
+       "rollerblades",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Y en un instante, el niño cayó a la bahía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Biscayne Bay seawall",
+       "Miami seawall",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "En esa parte del malecón, el borde de cemento cae directo al agua, y la bahía es profunda.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Miami seawall water",
+       "Biscayne Bay seawall",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Cameron no lo pensó. Se lanzó detrás de él.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Biscayne Bay water",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Pero llevaba los patines puestos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "inline skates",
+       "rollerblades",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Y unos patines en el agua son como pesas amarradas a los pies.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "inline skates close up",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "No dejan patear, y jalan las piernas hacia abajo.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "underwater",
+       "swimming underwater"
+      ],
+      "buscar": [
+       "underwater legs",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Cameron trataba de sostener a su hijo, pero apenas podía mantenerse a flote.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Biscayne Bay",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Cada segundo que pasaba, los dos se cansaban más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Biscayne Bay water",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Y hay algo que casi nadie sabe: quien se está ahogando casi nunca grita.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "drowning prevention",
+       "water safety",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "No tiene aire para pedir ayuda. Por eso muchas veces nadie se da cuenta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "lifeguard water safety",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Pero esa mañana, por el malecón, iban caminando tres hombres.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Miami baywalk people",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "No estaban de servicio. Eran militares del USNS Comfort, el buque hospital de la Marina de Estados Unidos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "USNS Comfort",
+       "hospital ship",
+       "USNS Comfort ship"
+      ],
+      "buscar": [
+       "USNS Comfort",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "El sargento del Ejército Jesús Morales, el especialista Alexander Goff, y el marino Jon Jezreel Andres.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "USNS Comfort sailors",
+       "USNS Comfort crew",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Vieron al padre y al hijo luchando en el agua, y corrieron.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Miami waterfront",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Con ayuda de otras personas, primero sacaron al niño.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rescue from water",
+       "water rescue",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Después, junto al abuelo del pequeño, sacaron al padre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "water rescue bystanders",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Los dos salieron del agua con vida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Mojados, asustados, pero a salvo. En la víspera de Navidad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Miami waterfront",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Parte del rescate quedó grabado en video.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "CBS News Miami",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Al día siguiente, en Navidad, la familia subió al barco hospital para conocerlos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "USNS Comfort",
+       "hospital ship deck",
+       "Navy ship"
+      ],
+      "buscar": [
+       "USNS Comfort deck",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Los tres fueron homenajeados a bordo del Comfort.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "USNS Comfort ceremony",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "El Comfort es un hospital flotante, con unas mil camas, que viaja a lugares golpeados por desastres.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "USNS Comfort",
+       "hospital ship"
+      ],
+      "buscar": [
+       "USNS Comfort hospital ship",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Y Canon y su hermana les llevaron un cartel pintado por ellos: gracias, héroes.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "“GRACIAS, HÉROES”",
+      "sub": "el cartel de Canon y su hermana",
+      "buscar": [
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "El padre lo dijo así: nuestra familia está muy agradecida, no podríamos sentirnos más bendecidos.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Nuestra familia está muy agradecida y no podríamos sentirnos más bendecidos.",
+      "autor": "Cameron Forni, a CBS News Miami",
+      "buscar": [
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Los tres se preparan ahora para una misión humanitaria en dos mil veintisiete.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "USNS Comfort humanitarian mission",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Un consejo de los expertos en rescate: si alguien cae al agua, lánzale algo que flote antes de saltar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "life ring buoy",
+       "life preserver",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "Y si vas a lanzarte, quítate lo que te pueda hundir.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "life ring",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú te habrías lanzado con los patines? Cuéntanos en los comentarios, y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Miami skyline",
+       "Biscayne Bay",
+       "Biscayne Bay Miami",
+       "Kaseya Center Miami",
+       "USNS Comfort",
+       "Miami waterfront",
+       "Bayfront Park Miami"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "largo1",
+   "tipo": "largo",
+   "encargo": "res1",
+   "hora_youtube": "18:00",
+   "intro": true,
+   "gancho": 2,
+   "titulo_video": " ",
+   "musica": "triste",
+   "articulo": "Martunis, el niño del tsunami de 2004 con la camiseta de Portugal",
+   "fuente": "https://time.com/3947605/cristiano-ronaldo-sporting-lisbon-portugal-martunis",
+   "fuentes": [
+    "https://www.24horas.cl/noticiasbbc/la-increible-historia-del-hijo-adoptado-de-cristiano-ronaldo-sobreviviente-del-tsunami-1740470",
+    "https://africa.espn.com/football/story/_/id/37423263/sporting-lisbon-sign-2004-tsunami-survivor-martunis-ronaldo",
+    "https://www.sbs.com.au/news/article/tsunami-survivor-clings-to-soccer-dream/clldj0jze",
+    "https://www.clarosports.com/futbol/otras-ligas/a-20-anos-del-tsunami-en-indonesia-que-fue-de-martunis-el-nino-al-que-ayudo-cr7-tras-la-tragedia/",
+    "https://observador.pt/2020/04/13/o-grande-gesto-de-martunis-esta-a-ter-uma-resposta-ainda-maior-leilao-pela-camisola-de-ronaldo-ja-vai-nos-1-450-euros/"
+   ],
+   "titulos_opciones": [
+    "El tsunami lo dejó SOLO 3 semanas en un pantano… y CRISTIANO RONALDO fue a buscarlo",
+    "Sobrevivió al tsunami de 2004 con la CAMISETA DE PORTUGAL puesta… esta es su historia",
+    "Martunis: el niño del tsunami que Cristiano Ronaldo llamó “un niño especial”",
+    "Tenía 7 años, no sabía nadar… y el MAR se lo llevó",
+    "Comía fideos secos y bebía agua de charcos: 3 SEMANAS solo tras el tsunami",
+    "El “hijo adoptivo” de Cristiano Ronaldo: qué pasó con el niño del tsunami",
+    "Lo encontraron con la camiseta de Portugal… y el mundo entero lo vio",
+    "Tsunami 2004: la increíble historia de Martunis, 22 años después"
+   ],
+   "titulo_youtube": "El tsunami lo dejó SOLO 3 semanas en un pantano… y CRISTIANO RONALDO fue a buscarlo",
+   "descripcion_youtube": "26 de diciembre de 2004: un terremoto de magnitud 9,1 frente a Sumatra desató el tsunami más mortífero de la historia. En Banda Aceh, un niño de 7 años que jugaba fútbol fue arrastrado por el mar. Lo encontraron casi tres semanas después en un manglar, vivo, con la camiseta de Portugal. Esta es la historia de Martunis… y de lo que hizo Cristiano Ronaldo.\nLas escenas 3D son recreaciones. Fuentes: TIME, ESPN, BBC/24horas, SBS, Observador, ClaroSports.\n#tsunami #martunis #cristianoronaldo #historiasreales #ridmer",
+   "etiquetas": [
+    "Martunis",
+    "tsunami 2004",
+    "Cristiano Ronaldo",
+    "Banda Aceh",
+    "Indonesia",
+    "camiseta de Portugal",
+    "sobreviviente",
+    "historias reales"
+   ],
+   "texto_facebook": "Tenía 7 años, no sabía nadar y el mar se lo llevó 🌊 Casi tres semanas después lo encontraron vivo, en un manglar, con la camiseta de Portugal puesta. Lo que pasó después dio la vuelta al mundo… y llegó hasta Cristiano Ronaldo. ¿Conocías esta historia? 👇 #Tsunami #Martunis #CristianoRonaldo #HistoriasReales",
+   "miniatura": {
+    "texto": "3 SEMANAS SOLO"
+   },
+   "segmentos": [
+    {
+     "texto": "Tenía siete años, no sabía nadar, y el mar se lo llevó.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "26 DE DICIEMBRE DE 2004",
+      "sub": "Banda Aceh · Indonesia",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Casi tres semanas después lo encontraron vivo, solo, con una camiseta de fútbol que daría la vuelta al mundo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis Portugal shirt",
+       "Martunis 2005",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Domingo veintiséis de diciembre de dos mil cuatro. Un día después de Navidad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DOMINGO 26 DE DICIEMBRE · 2004",
+      "sub": "07:58 hora local",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "A las siete y cincuenta y ocho de la mañana, el fondo del océano Índico se rompió frente a la isla de Sumatra, en Indonesia.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 3.3,
+      "lon": 95.9,
+      "lugar": "EPICENTRO · FRENTE A SUMATRA",
+      "km": 300,
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Fue uno de los terremotos más fuertes jamás medidos: magnitud nueve punto uno.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MAGNITUD 9,1",
+      "sub": "uno de los más fuertes jamás medidos",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "La tierra tembló durante varios minutos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "earthquake",
+       "seismograph",
+       "earthquake shaking"
+      ],
+      "buscar": [
+       "2004 Indian Ocean earthquake",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Y bajo el agua, una falla de más de mil kilómetros levantó el fondo del mar, como si alguien empujara una alfombra desde abajo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2004 Indian Ocean earthquake rupture map",
+       "Sunda megathrust",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Esa fuerza empujó hacia arriba una cantidad enorme de agua.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tsunami wave diagram",
+       "tsunami formation",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Así nació el tsunami más mortífero de la historia.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "tsunami 2004",
+       "tsunami wave",
+       "Indian Ocean tsunami"
+      ],
+      "buscar": [
+       "Indian Ocean tsunami 2004",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "En mar abierto, esas olas viajaban casi tan rápido como un avión, a más de setecientos kilómetros por hora.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tsunami travel time map 2004",
+       "tsunami propagation map",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Y casi no se notaban: en alta mar medían apenas un metro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "open ocean calm",
+       "Indian Ocean",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Pero al llegar a la costa, al frenar contra el fondo, el agua se levantaba como una pared.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tsunami wave coast",
+       "tsunami wall of water",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "En dos mil cuatro, el océano Índico no tenía un sistema de alerta de tsunamis.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tsunami warning sign",
+       "tsunami warning buoy",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Nadie avisó a la gente de las costas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Aceh coast 2004",
+       "Banda Aceh coast",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "La ciudad más cercana era Banda Aceh, en la punta norte de Sumatra.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 5.55,
+      "lon": 95.32,
+      "lugar": "BANDA ACEH · SUMATRA",
+      "km": 30,
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Ahí vivía un niño llamado Martunis.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Martunis",
+      "sub": "7 años · Banda Aceh, Indonesia",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Tenía siete años y una pasión: el fútbol.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis football",
+       "Martunis Sporting",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Esa mañana de domingo estaba jugando a la pelota con sus amigos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "children football Aceh",
+       "kids playing football beach Indonesia",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Llevaba puesta su camiseta favorita: la de la selección de Portugal, con el número diez de Rui Costa en la espalda.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Portugal 2004 jersey",
+       "Portugal national team Euro 2004",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Primero, la tierra se sacudió con violencia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Banda Aceh 2004 earthquake damage",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Y unos veinte minutos después, llegó el agua.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "tsunami Banda Aceh",
+       "tsunami 2004",
+       "tsunami wave arriving"
+      ],
+      "buscar": [
+       "tsunami Banda Aceh 2004",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "En muchas playas, antes de la ola, el mar se retiró de golpe, dejando peces saltando sobre la arena.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "sea receding tsunami",
+       "tsunami 2004 receding water",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Mucha gente se acercó a mirar, sin saber que era la señal de lo que venía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tsunami 2004 beach people",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "En algunas costas de Aceh, las olas llegaron a superar los treinta metros de altura.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "+30 METROS",
+      "sub": "olas en la costa de Aceh",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "No era una ola como las de la playa. Era el mar entero entrando a la ciudad, arrastrando autos, barcos y casas.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "tsunami flood city",
+       "tsunami debris",
+       "tsunami 2004 Aceh"
+      ],
+      "buscar": [
+       "Banda Aceh tsunami debris",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Martunis corrió hacia su casa para buscar a su familia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Banda Aceh street 2004",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el agua lo alcanzó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tsunami Aceh water street",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Él mismo lo contó años después: primero se aferró a una silla de las que había en su escuela, pero empezó a hundirse.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Primero me aferré a una silla de las que teníamos en el colegio, pero comencé a hundirme.",
+      "autor": "Martunis, a la BBC",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces encontró un tronco flotando, y se subió encima.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tsunami debris floating",
+       "floating log",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "La corriente lo arrastró lejos, muy lejos de su casa.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "flood current",
+       "tsunami current",
+       "flood debris river"
+      ],
+      "buscar": [
+       "tsunami current debris",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Hasta dejarlo en un manglar, un pantano de árboles con raíces sobre el agua, en las afueras de la ciudad.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "mangrove",
+       "mangrove forest",
+       "swamp"
+      ],
+      "buscar": [
+       "mangrove Aceh",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Cuando el agua bajó, Martunis estaba solo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "mangrove swamp",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "A su alrededor no había casas, ni calles, ni gente. Solo lodo, escombros y silencio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Banda Aceh tsunami aftermath",
+       "Aceh 2004 destruction",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Y así empezó la parte más increíble de su historia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Aceh tsunami aftermath aerial",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Un niño de siete años, solo, en medio de una de las peores catástrofes que ha visto el mundo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Banda Aceh 2004 aerial",
+       "Aceh tsunami damage",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "¿Cómo sobrevivió?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "mangrove roots water",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Bebía agua de los charcos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "puddle water",
+       "muddy puddle",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Y comía lo que el mar había dejado: paquetes de fideos instantáneos y bebidas que flotaban entre los escombros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "instant noodles packet",
+       "tsunami debris",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Dormía donde podía, entre las raíces y los restos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "mangrove night",
+       "mangrove swamp",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Pasaron los días. Una semana. Dos semanas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DÍA 1 · DÍA 7 · DÍA 14",
+      "sub": "solo en el manglar",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Mientras tanto, el mundo entero miraba las imágenes del tsunami.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "tsunami aftermath",
+       "Aceh 2004",
+       "tsunami relief"
+      ],
+      "buscar": [
+       "2004 tsunami aftermath",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Las olas golpearon catorce países, de Indonesia a Tailandia, de Sri Lanka a la India, y llegaron hasta las costas de África.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 5.0,
+      "lon": 85.0,
+      "lugar": "OCÉANO ÍNDICO · 14 PAÍSES",
+      "km": 2500,
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Murieron unas doscientas treinta mil personas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "230.000",
+      "sub": "víctimas en 14 países",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Y solo en la provincia de Aceh, la más golpeada, la cifra pasó de las ciento sesenta mil.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Aceh mass destruction 2004",
+       "Banda Aceh ruins",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "En Banda Aceh, barrios enteros desaparecieron. Barcos de pesca terminaron sobre los techos de las casas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lampulo boat on house",
+       "boat on roof Aceh tsunami",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Uno de ellos sigue ahí hasta hoy, convertido en monumento.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lampulo boat Aceh",
+       "Kapal di atas rumah Lampulo",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Y en medio de la destrucción, la gran mezquita de la ciudad quedó en pie, rodeada de escombros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Baiturrahman Grand Mosque 2004",
+       "Baiturrahman mosque tsunami",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "En medio de esa destrucción, encontrar a un niño perdido parecía imposible.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Aceh rescue workers 2004",
+       "tsunami relief workers Aceh",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta que, casi tres semanas después del tsunami, un equipo de televisión británico lo vio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "television crew tsunami 2004",
+       "journalists Banda Aceh",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Estaba flaco, sucio, agotado. Pero estaba vivo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis 2005",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Y seguía llevando la camiseta de Portugal.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis Portugal jersey",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Cuando le preguntaron si había tenido miedo, respondió algo que nadie esperaba de un niño de siete años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Dijo que no había tenido nada de miedo, porque quería seguir vivo para volver a ver a su familia y ser futbolista.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "No tuve nada de miedo, porque quería seguir vivo para ver a mi familia y ser futbolista.",
+      "autor": "Martunis, a los periodistas",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Pero la noticia más dura llegó después.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Banda Aceh mosque tsunami",
+       "Baiturrahman Grand Mosque 2004",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Su madre y sus hermanas habían muerto en el tsunami.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Aceh tsunami memorial",
+       "Aceh tsunami grave",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Su padre había sobrevivido. Y el equipo de televisión ayudó a reunirlos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis father",
+       "Martunis family",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "La imagen de ese niño con la camiseta de Portugal recorrió el planeta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis Portugal shirt 2005",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Y llegó a Portugal.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Portugal national team 2005",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "La Federación Portuguesa de Fútbol donó cuarenta mil euros para reconstruir su casa.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "40.000 €",
+      "sub": "para reconstruir su casa",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Y en dos mil cinco, un joven futbolista del Manchester United viajó hasta Aceh para conocerlo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cristiano Ronaldo Aceh 2005",
+       "Cristiano Ronaldo 2005",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Era Cristiano Ronaldo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cristiano Ronaldo Martunis",
+       "Cristiano Ronaldo 2005 Manchester United",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Ronaldo prometió pagar su educación, y dijo sobre él unas palabras que se hicieron famosas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cristiano Ronaldo Martunis 2005",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Dijo que muchos adultos no serían capaces de soportar lo que ese niño vivió. Que era un niño especial.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Muchos adultos no serían capaces de soportar lo que él ha pasado. Es un niño especial.",
+      "autor": "Cristiano Ronaldo, 2005",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Ese mismo año, Martunis viajó a Portugal y conoció a la selección.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis Portugal 2005 national team",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Desde entonces, la prensa lo llamó el hijo adoptivo de Cristiano Ronaldo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis Ronaldo",
+       "Martunis",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Ronaldo hasta le regaló un teléfono celular. Años después, Martunis contó que se lo robaron.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis Ronaldo",
+       "Martunis",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Los años pasaron. Martunis siguió jugando, y entrenó en la escuela de fútbol de la Fundación Real Madrid en Aceh.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis football training",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Y en julio de dos mil quince, a los diecisiete años, cumplió su sueño.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "JULIO DE 2015",
+      "sub": "Sporting de Lisboa",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "El Sporting de Lisboa, el club donde se formó Cristiano Ronaldo, lo aceptó en su academia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sporting CP Alcochete academy",
+       "Sporting Lisbon",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "El día de su presentación dijo: este club hace posible mi sueño.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Este club hace posible mi sueño.",
+      "autor": "Martunis, en su presentación en el Sporting (2015)",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el fútbol no le dio el final que soñaba.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis Sporting",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Una lesión de rodilla lo obligó a dejar el camino de futbolista profesional.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "knee injury football",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Volvió a Indonesia, donde muchos lo conocen como Martunis Ronaldo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis Ronaldo Indonesia",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "En dos mil veinte, en plena pandemia, subastó una camiseta firmada por Cristiano para ayudar a las familias más afectadas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis Ronaldo jersey",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Escribió: en este momento difícil, tenemos que apoyarnos.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "En este momento difícil, tenemos que apoyarnos.",
+      "autor": "Martunis, 2020",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy es un hombre casado, y sigue contando su historia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis wedding",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Y Aceh también cambió.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Banda Aceh today",
+       "Banda Aceh city",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Después del tsunami, el océano Índico por fin tuvo su sistema de alerta, con boyas que vigilan el mar día y noche.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "DART tsunami buoy",
+       "tsunami buoy",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Y en Banda Aceh se construyó un museo del tsunami, para que nadie olvide lo que pasó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Aceh Tsunami Museum",
+       "Museum Tsunami Aceh",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "La historia de un niño que no sabía nadar, que se quedó solo casi tres semanas en un manglar, y que nunca soltó su sueño.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis Portugal shirt",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Ayer se cumplieron veintidós años de aquel tsunami.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "26 DE DICIEMBRE",
+      "sub": "22 años del tsunami",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "¿Conocías la historia de Martunis? Cuéntanos en los comentarios. Y suscríbete a Ridmer para más historias reales como esta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Banda Aceh today",
+       "Banda Aceh",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "largo1t",
+   "tipo": "tiktok",
+   "encargo": "largo1",
+   "gancho": 1,
+   "titulo_video": " ",
+   "musica": "triste",
+   "articulo": "Martunis, el niño del tsunami de 2004 con la camiseta de Portugal",
+   "fuente": "https://time.com/3947605/cristiano-ronaldo-sporting-lisbon-portugal-martunis",
+   "fuentes": [
+    "https://www.24horas.cl/noticiasbbc/la-increible-historia-del-hijo-adoptado-de-cristiano-ronaldo-sobreviviente-del-tsunami-1740470",
+    "https://africa.espn.com/football/story/_/id/37423263/sporting-lisbon-sign-2004-tsunami-survivor-martunis-ronaldo",
+    "https://www.sbs.com.au/news/article/tsunami-survivor-clings-to-soccer-dream/clldj0jze",
+    "https://www.clarosports.com/futbol/otras-ligas/a-20-anos-del-tsunami-en-indonesia-que-fue-de-martunis-el-nino-al-que-ayudo-cr7-tras-la-tragedia/",
+    "https://observador.pt/2020/04/13/o-grande-gesto-de-martunis-esta-a-ter-uma-resposta-ainda-maior-leilao-pela-camisola-de-ronaldo-ja-vai-nos-1-450-euros/"
+   ],
+   "titulos_opciones": [
+    "El tsunami lo dejó SOLO 3 semanas en un pantano… y CRISTIANO RONALDO fue a buscarlo",
+    "Sobrevivió al tsunami de 2004 con la CAMISETA DE PORTUGAL puesta… esta es su historia",
+    "Martunis: el niño del tsunami que Cristiano Ronaldo llamó “un niño especial”",
+    "Tenía 7 años, no sabía nadar… y el MAR se lo llevó",
+    "Comía fideos secos y bebía agua de charcos: 3 SEMANAS solo tras el tsunami",
+    "El “hijo adoptivo” de Cristiano Ronaldo: qué pasó con el niño del tsunami",
+    "Lo encontraron con la camiseta de Portugal… y el mundo entero lo vio",
+    "Tsunami 2004: la increíble historia de Martunis, 22 años después"
+   ],
+   "titulo_youtube": "El tsunami lo dejó SOLO 3 semanas en un pantano… y CRISTIANO RONALDO fue a buscarlo",
+   "descripcion_youtube": "26 de diciembre de 2004: un terremoto de magnitud 9,1 frente a Sumatra desató el tsunami más mortífero de la historia. En Banda Aceh, un niño de 7 años que jugaba fútbol fue arrastrado por el mar. Lo encontraron casi tres semanas después en un manglar, vivo, con la camiseta de Portugal. Esta es la historia de Martunis… y de lo que hizo Cristiano Ronaldo.\nLas escenas 3D son recreaciones. Fuentes: TIME, ESPN, BBC/24horas, SBS, Observador, ClaroSports.\n#tsunami #martunis #cristianoronaldo #historiasreales #ridmer\nVideo completo en YouTube: Ridmer",
+   "etiquetas": [
+    "Martunis",
+    "tsunami 2004",
+    "Cristiano Ronaldo",
+    "Banda Aceh",
+    "Indonesia",
+    "camiseta de Portugal",
+    "sobreviviente",
+    "historias reales"
+   ],
+   "texto_facebook": "Tenía 7 años, no sabía nadar y el mar se lo llevó 🌊 Casi tres semanas después lo encontraron vivo, en un manglar, con la camiseta de Portugal puesta. Lo que pasó después dio la vuelta al mundo… y llegó hasta Cristiano Ronaldo. ¿Conocías esta historia? 👇 #Tsunami #Martunis #CristianoRonaldo #HistoriasReales",
+   "miniatura": {
+    "texto": "3 SEMANAS SOLO"
+   },
+   "hora_youtube": "18:00",
+   "intro": false,
+   "segmentos": [
+    {
+     "texto": "Tenía siete años, no sabía nadar, y el mar se lo llevó.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "26 DE DICIEMBRE DE 2004",
+      "sub": "Banda Aceh · Indonesia",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Veintiséis de diciembre de dos mil cuatro, siete y cincuenta y ocho de la mañana.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "26 DIC 2004 · 07:58",
+      "sub": "Sumatra · Indonesia",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Frente a la isla de Sumatra, el fondo del océano Índico se rompió.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 3.3,
+      "lon": 95.9,
+      "lugar": "EPICENTRO · FRENTE A SUMATRA",
+      "km": 300,
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Un terremoto de magnitud nueve punto uno, uno de los más fuertes jamás medidos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MAGNITUD 9,1",
+      "sub": "",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Y el mar se levantó.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "tsunami 2004",
+       "tsunami wave"
+      ],
+      "buscar": [
+       "Indian Ocean tsunami 2004",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "En Banda Aceh, la ciudad más cercana, un niño llamado Martunis jugaba fútbol con sus amigos.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Martunis",
+      "sub": "7 años · Banda Aceh",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Llevaba su camiseta favorita: la de la selección de Portugal.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Portugal 2004 jersey",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Primero tembló la tierra. Y unos veinte minutos después, llegó el agua.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "tsunami Banda Aceh",
+       "tsunami flood city"
+      ],
+      "buscar": [
+       "tsunami Banda Aceh 2004",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Martunis corrió hacia su casa, pero el agua lo alcanzó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Banda Aceh street 2004",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Se aferró a una silla de su escuela, y empezó a hundirse.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Primero me aferré a una silla de las que teníamos en el colegio, pero comencé a hundirme.",
+      "autor": "Martunis, a la BBC",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces encontró un tronco y se subió encima.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tsunami debris floating",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "La corriente lo llevó lejos, hasta un manglar en las afueras de la ciudad.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "mangrove",
+       "swamp"
+      ],
+      "buscar": [
+       "mangrove Aceh",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ],
+      "desde": 3,
+      "dur": 6
+     }
+    },
+    {
+     "texto": "Cuando el agua bajó, estaba solo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "mangrove swamp",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Sin casas, sin calles, sin gente. Solo lodo y escombros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Banda Aceh tsunami aftermath",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Bebía agua de los charcos. Comía fideos secos que flotaban entre la basura.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "instant noodles packet",
+       "puddle water",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó una semana. Pasaron dos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DÍA 7 · DÍA 14",
+      "sub": "solo en el manglar",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Mientras tanto, el tsunami ya había golpeado catorce países y dejado unas doscientas treinta mil víctimas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "230.000",
+      "sub": "víctimas en 14 países",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Y nadie sabía que en ese pantano había un niño de siete años, todavía vivo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Aceh tsunami aftermath aerial",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Casi tres semanas después, alguien lo vio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "Y lo que pasó después dio la vuelta al mundo, y llegó hasta Cristiano Ronaldo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cristiano Ronaldo 2005",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué pasó después? Lo que viene te va a dejar sin palabras. Mira el video completo en YouTube, en el canal Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Martunis Portugal shirt",
+       "Martunis",
+       "Martunis Ronaldo",
+       "tsunami 2004 Banda Aceh",
+       "Banda Aceh tsunami",
+       "Aceh tsunami 2004",
+       "Indian Ocean tsunami 2004"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "encargo": "fb1",
+   "hora_foto": "15:30",
+   "titulo_youtube": "El cerro se vino abajo sobre dos buses en la Interoceánica",
+   "texto_foto": "Eran cerca de las 11 de la noche del lunes 21 de diciembre cuando el cerro se vino abajo 😢\n\nEn el sector Thiuni, en San Gabán (Carabaya, Puno), un huaico de lodo, piedras enormes y árboles cayó sobre la carretera Interoceánica. Sepultó unos dos kilómetros de vía y arrastró a dos buses interprovinciales de las empresas Mendívil y Reyna, que iban de Puerto Maldonado a Juliaca, además de cinco autos y una combi. Algunos vehículos terminaron en el río.\n\nAl principio se hablaba de tres fallecidos. El día de Navidad, el COER Puno ya reportaba 74 fallecidos, 57 heridos y decenas de desaparecidos. Nadie sabe la cifra exacta: las empresas no entregaron la lista de pasajeros. Muchos heridos fueron sacados a pie por vecinos y mineros de Ollachea, y helicópteros del Ejército llevaron a cinco al Cusco, entre ellos dos niñas de 7 y 12 años.\n\n¿Desde dónde nos ves y cómo están las lluvias en tu ciudad? 👇\n#Huaico #Puno #SanGabán"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "encargo": "fb3",
+   "hora_foto": "19:00",
+   "titulo_youtube": "Se lanzó con patines para salvar a su hijo… y empezó a hundirse",
+   "texto_foto": "Se lanzó al agua con los patines puestos para salvar a su hijo… y empezó a hundirse 😱\n\nFue la mañana de Nochebuena en el centro de Miami, en el malecón junto al Kaseya Center, frente a la bahía de Biscayne. Canon, de 4 años, iba en su bicicleta cuando cayó al agua. Su papá, Cameron Forni, saltó detrás de él sin pensarlo… pero los patines le pesaban como plomo y apenas podía mantenerse a flote con el niño.\n\nPor el malecón caminaban tres militares que no estaban de servicio, asignados al buque hospital USNS Comfort: el sargento Jesús Morales, el especialista Alexander Goff y el marino Jon Jezreel Andres. Corrieron, sacaron primero al niño y luego, junto al abuelo, al padre. Los dos se salvaron.\n\nEn Navidad la familia los visitó en el barco. Canon y su hermana les llevaron un cartel pintado a mano: “Gracias, héroes”.\n\n¿Tú te habrías lanzado? 👇\n#Miami #Rescate #Héroes"
   }
- ]
+ ],
+ "radar": [
+  {
+   "tema": "Huaico de San Gabán (Puno, Perú): la noche del 21-dic el cerro sepultó 2 km de la Interoceánica con dos buses (Mendívil y Reyna), 5 autos y una combi; 74 fallecidos y decenas de desaparecidos",
+   "por_que": "La mayor tragedia de las lluvias en Sudamérica esta semana; cifra que subió cada día hasta Navidad; RPP, La República, Infobae, Andina, Expreso, El Búho",
+   "paises": "Perú, Ecuador, Bolivia, Argentina, EE. UU. (prensa hispana)",
+   "claves": [
+    "huaico Puno",
+    "huaico San Gabán",
+    "Interoceánica",
+    "buses Mendívil Reyna",
+    "Thiuni"
+   ],
+   "elegido": "fb1 15:00 + fb1f"
+  },
+  {
+   "tema": "Deslave en Esmeraldas (Ecuador): una familia de 9 sepultada en Navidad en Las Orquídeas/Tripa de Pollo; más de 17 muertos en la provincia",
+   "por_que": "Ecuador (12 % del público); Extra, Teleamazonas, Infobae lo enlazan con Puno",
+   "paises": "Ecuador, Perú",
+   "claves": [
+    "Esmeraldas deslave",
+    "Tripa de Pollo",
+    "tragedia Esmeraldas Navidad"
+   ],
+   "elegido": "dentro de fb1"
+  },
+  {
+   "tema": "Goleta Tom Boy (1880) hallada intacta en el Lago Superior mientras buscaban un caza F-101 de 1962; 2.000 barriles de pólvora",
+   "por_que": "Anunciada el 16-dic; CNN, Fox (varias), Sinclair (decenas de canales), Gizmodo en español (26-dic)",
+   "paises": "EE. UU., Canadá, España, Latinoamérica",
+   "claves": [
+    "barco hundido intacto",
+    "Lago Superior naufragio",
+    "Tom Boy",
+    "barco fantasma"
+   ],
+   "elegido": "fb2 17:00 + carrusel 2"
+  },
+  {
+   "tema": "Milagro de Nochebuena en Miami: niño de 4 años cae a la bahía, su papá salta con patines y tres militares del USNS Comfort los salvan",
+   "por_que": "Historia humana de Navidad con video; CBS News Miami, Telemundo 51 (25-dic)",
+   "paises": "EE. UU., Latinoamérica (prensa hispana)",
+   "claves": [
+    "rescate Miami Nochebuena",
+    "USNS Comfort",
+    "padre patines agua"
+   ],
+   "elegido": "fb3 20:00 + fb2f"
+  },
+  {
+   "tema": "22 años del tsunami del 26-dic-2004: Martunis, el niño de 7 años que sobrevivió casi 3 semanas en un manglar con la camiseta de Portugal y al que ayudó Cristiano Ronaldo",
+   "por_que": "Aniversario (26-dic) + Cristiano Ronaldo = interés mundial; historia de supervivencia (lo que mejor rinde)",
+   "paises": "mundial (Indonesia, Portugal, Latinoamérica, España)",
+   "claves": [
+    "Martunis",
+    "niño del tsunami Cristiano Ronaldo",
+    "tsunami 2004",
+    "hijo adoptivo de Cristiano"
+   ],
+   "elegido": "largo1 18:00 + largo1t + carrusel 1"
+  },
+  {
+   "tema": "Tensión EE. UU.–Cuba: buque de guerra frente a la isla y maniobras del Comando Sur",
+   "por_que": "Titulares de EFE, Euronews, Yahoo (26–27 dic)",
+   "paises": "Cuba, EE. UU., Latinoamérica",
+   "claves": [
+    "buque de guerra Cuba"
+   ],
+   "elegido": "no (política/militar)"
+  },
+  {
+   "tema": "Segunda caminata espacial de la NASA para reparar la falla de temperatura de la Estación Espacial",
+   "por_que": "EFE 27-dic",
+   "paises": "mundial",
+   "claves": [
+    "caminata espacial",
+    "falla Estación Espacial"
+   ],
+   "elegido": "no (ya se hizo el 24-dic)"
+  },
+  {
+   "tema": "Estampidas en Nigeria durante celebraciones de Navidad: más de 40 muertos",
+   "por_que": "EFE 27-dic",
+   "paises": "Nigeria, mundial",
+   "claves": [
+    "estampida Nigeria"
+   ],
+   "elegido": "no (tragedia sin historia humana concreta)"
+  },
+  {
+   "tema": "CAF da 185 millones a Ecuador contra los daños de El Niño",
+   "por_que": "EFE 27-dic",
+   "paises": "Ecuador",
+   "claves": [
+    "El Niño Ecuador CAF"
+   ],
+   "elegido": "no (dato económico; sismo1 ya cubre Ecuador hoy)"
+  },
+  {
+   "tema": "Rescate de los mineros de Sorata (Bolivia) / Pelita Air / Starship",
+   "por_que": "Virales de la semana",
+   "paises": "varios",
+   "claves": [],
+   "elegido": "no (ya hechos el 26-dic)"
+  }
+ ],
+ "nota_editor": "Sesión de la mañana (Claude): temas propios del radar en lugar de los encargos (Los 7 de Texas = crimen; Julen = muerte de un niño; misterios eleusinos sin tendencia). Material de res1. fb1 a las 15:00 porque sismo1 ya ocupa las 14:00. Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (20-dic) prohíbe repeticiones/avances en FB. Largo1 (hay_largo=true): Martunis, a 22 años del tsunami del 26-dic-2004."
 }
