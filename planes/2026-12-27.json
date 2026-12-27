@@ -1,0 +1,369 @@
+{
+ "fecha": "2026-12-27",
+ "modo": "claude",
+ "videos": [
+  {
+   "eid": "sismo1",
+   "tipo": "fb",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "musica": "misterio",
+   "articulo": "Lluvia, El Niño y terremotos en Ecuador (Bahía 1998, Pedernales 2016)",
+   "fuente": "https://news.mit.edu/2024/study-heavy-snowfall-rain-may-contribute-to-earthquakes-0508",
+   "fuentes": [
+    "https://news.mit.edu/2024/study-heavy-snowfall-rain-may-contribute-to-earthquakes-0508",
+    "https://www.metroecuador.com.ec/noticias/2026/08/12/el-calor-las-lluvias-o-el-cambio-de-clima-pueden-provocar-un-terremoto-el-instituto-geofisico-lo-aclara/",
+    "https://www.elcomercio.com/actualidad/ecuador/sismos-en-venezuela-y-colombia-anticipan-ocurrencia-de-terromoto-en-ecuador-el-ig-responde/",
+    "https://en.wikipedia.org/wiki/1998_Bah%C3%ADa_de_Car%C3%A1quez_earthquake",
+    "https://en.wikipedia.org/wiki/2016_Ecuador_earthquake",
+    "https://www.sciencedaily.com/releases/2011/12/111208121016.htm",
+    "https://www.sciencedaily.com/releases/2010/10/101005131958.htm",
+    "https://www.ipgp.fr/~grandin/Raphael_Grandin_personal_web_page/Publications_files/Nocquet_2016.pdf"
+   ],
+   "titulos_opciones": [
+    "¿La LLUVIA puede despertar un TERREMOTO en Ecuador? Esto dice la ciencia",
+    "Bahía 1998 y Pedernales 2016 llegaron con El Niño… ¿casualidad?",
+    "¿Tanta lluvia puede provocar un sismo? La respuesta te va a sorprender",
+    "El MIT encontró sismos ligados a nieve y lluvia… ¿pasa lo mismo en Ecuador?",
+    "Dos TERREMOTOS en años de El Niño: lo que la ciencia sí sabe",
+    "La lluvia llega a 1 km… los terremotos nacen a 20: el Geofísico lo explica",
+    "¿El Niño trae TERREMOTOS? Lo que circula en Facebook vs. lo que dice la ciencia"
+   ],
+   "titulo_youtube": "¿La LLUVIA puede despertar un TERREMOTO en Ecuador? Esto dice la ciencia",
+   "descripcion_youtube": "¿Puede tanta lluvia despertar un terremoto? La ciencia dice que la lluvia puede ayudar a disparar sismos PEQUEÑOS y poco profundos en fallas a punto de romperse (MIT, Science Advances, 2024). Pero los grandes terremotos de la costa, como Bahía 1998 y Pedernales 2016, nacen de la subducción de la placa de Nazca: que coincidieran con El Niño no prueba que la lluvia los causara. Las escenas 3D son recreaciones.\nFuentes: MIT, IG-EPN, USGS, Nocquet et al. 2016.\n#Ecuador #terremoto #ElNiño #Manabí #ciencia #ridmer",
+   "etiquetas": [
+    "terremoto Ecuador",
+    "El Niño",
+    "Pedernales 2016",
+    "Bahía de Caráquez 1998",
+    "lluvia y sismos",
+    "Instituto Geofísico",
+    "Manabí",
+    "ciencia"
+   ],
+   "texto_facebook": "¿Tanta lluvia puede despertar un terremoto? 🌧️ Bahía 1998 y Pedernales 2016 llegaron en años de El Niño… pero la ciencia cuenta otra historia. La lluvia sí puede adelantar sismos pequeños y poco profundos; los grandes terremotos de la costa nacen a decenas de kilómetros, donde la placa de Nazca se mete bajo Sudamérica. Nadie puede predecirlos: ten lista tu mochila y tu plan familiar.\nFuentes: IG-EPN, MIT (Science Advances 2024), USGS. Escenas 3D: recreación.\n¿Tú sentiste el de 2016? 👇\n#Ecuador #Terremoto #ElNiño #Manabí #Ciencia",
+   "texto_tiktok": "¿La LLUVIA puede despertar un TERREMOTO en Ecuador? 🌧️ Bahía 1998 y Pedernales 2016 llegaron con El Niño… esto dice la ciencia. ¿Tú sentiste el de 2016? #ecuador #terremoto #elniño #manabi #ciencia",
+   "miniatura": {
+    "texto": "¿LA LLUVIA DESPIERTA TERREMOTOS?"
+   },
+   "segmentos": [
+    {
+     "texto": "Dos terremotos golpearon Manabí, y los dos llegaron en años de El Niño.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1998 · 2016",
+      "sub": "Manabí · años de El Niño"
+     }
+    },
+    {
+     "texto": "Bahía de Caráquez, cuatro de agosto de mil novecientos noventa y ocho.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Bahía de Caráquez",
+       "Bahia de Caraquez Ecuador",
+       "Manabí coast"
+      ]
+     }
+    },
+    {
+     "texto": "A la una y cincuenta y nueve de la tarde, un sismo de magnitud siete punto dos sacudió la costa.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "4 DE AGOSTO DE 1998",
+      "sub": "Bahía de Caráquez · magnitud 7,2 (USGS)"
+     }
+    },
+    {
+     "texto": "Ecuador venía de uno de los Niños más fuertes del siglo, el de mil novecientos noventa y siete y noventa y ocho.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "flood river brown water",
+       "heavy rain flood"
+      ],
+      "buscar": [
+       "Manabí Ecuador lluvia",
+       "Ecuador flood",
+       "heavy rain"
+      ]
+     }
+    },
+    {
+     "texto": "Dieciocho años después, el dieciséis de abril de dos mil dieciséis, a las seis y cincuenta y ocho de la noche...",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "16 DE ABRIL DE 2016",
+      "sub": "18:58 · Pedernales"
+     }
+    },
+    {
+     "texto": "un terremoto de magnitud siete punto ocho golpeó Pedernales y toda la costa norte.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 0.07,
+      "lon": -80.05,
+      "lugar": "Pedernales, Manabí",
+      "km": 60
+     }
+    },
+    {
+     "texto": "Más de seiscientas personas perdieron la vida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2016 Ecuador earthquake memorial",
+       "Pedernales Ecuador 2016",
+       "Manta Ecuador 2016 earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Y otra vez era un año de El Niño, el de dos mil quince y dos mil dieciséis.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "tropical rain storm",
+       "rain on street"
+      ],
+      "buscar": [
+       "Manabí Ecuador lluvia",
+       "Ecuador flood",
+       "heavy rain"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy, con este Niño y tanta lluvia, en redes circula una pregunta: ¿puede el agua despertar un terremoto?",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "heavy rain night street",
+       "tropical rain"
+      ],
+      "buscar": [
+       "Manabí Ecuador lluvia",
+       "Ecuador flood",
+       "heavy rain"
+      ]
+     }
+    },
+    {
+     "texto": "La respuesta sorprende: la lluvia sí puede mover la tierra, pero solo un poco.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "seismograph",
+       "seismometer drum recorder"
+      ],
+      "buscar": [
+       "Manabí Ecuador lluvia",
+       "Ecuador flood",
+       "heavy rain"
+      ]
+     }
+    },
+    {
+     "texto": "Bajo nuestros pies hay rocas llenas de grietas, y en esas grietas hay agua.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "GRIETAS CON AGUA",
+      "sub": "Bajo la superficie"
+     }
+    },
+    {
+     "texto": "Cuando llueve muchísimo, el agua se filtra y empuja desde adentro. Los geólogos lo llaman presión de poro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "PRESIÓN DE PORO",
+      "sub": "El agua empuja dentro de las grietas"
+     }
+    },
+    {
+     "texto": "Si una falla pequeña y poco profunda ya estaba a punto de romperse, ese empujón puede adelantar un temblor.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "FALLA A PUNTO DE ROMPERSE",
+      "sub": "Sismos pequeños y poco profundos"
+     }
+    },
+    {
+     "texto": "En Japón, científicos del MIT estudiaron un enjambre de pequeños sismos en la península de Noto.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 37.3,
+      "lon": 136.9,
+      "lugar": "Península de Noto, Japón",
+      "km": 60
+     }
+    },
+    {
+     "texto": "En mayo de dos mil veinticuatro publicaron que la nieve y la lluvia intensas probablemente ayudaron a dispararlos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "8 DE MAYO DE 2024",
+      "sub": "Science Advances · Wang, Frank y otros (MIT)"
+     }
+    },
+    {
+     "texto": "En Taiwán, el geólogo Shimon Wdowinski encontró sismos fuertes en los años siguientes a tifones muy lluviosos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "typhoon rain Taiwan",
+       "typhoon"
+      ],
+      "buscar": [
+       "Manabí Ecuador lluvia",
+       "Ecuador flood",
+       "heavy rain"
+      ]
+     }
+    },
+    {
+     "texto": "Y otros dos geólogos, Costain y Bollinger, reunieron estudios de todo el mundo en una idea: la hidrosismicidad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "HIDROSISMICIDAD",
+      "sub": "Costain y Bollinger · 2010"
+     }
+    },
+    {
+     "texto": "Pero aquí viene lo importante.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "ocean waves Ecuador",
+       "Pacific Ocean waves"
+      ],
+      "buscar": [
+       "Manabí Ecuador lluvia",
+       "Ecuador flood",
+       "heavy rain"
+      ]
+     }
+    },
+    {
+     "texto": "Los grandes terremotos de nuestra costa no nacen cerca de la superficie.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "PLACA DE NAZCA",
+      "sub": "bajo la placa Sudamericana"
+     }
+    },
+    {
+     "texto": "Nacen donde la placa de Nazca se mete debajo de la Sudamericana, unos cinco centímetros cada año.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "≈ 5 CM POR AÑO",
+      "sub": "Nazca bajo Sudamérica"
+     }
+    },
+    {
+     "texto": "Ese choque acumula energía durante décadas, como un resorte que se aprieta y se aprieta.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DÉCADAS DE ENERGÍA",
+      "sub": "acumulada en la zona de subducción"
+     }
+    },
+    {
+     "texto": "El de Pedernales empezó a unos veinte kilómetros de profundidad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "≈ 20 KM",
+      "sub": "de profundidad · Pedernales 2016"
+     }
+    },
+    {
+     "texto": "Y en mil novecientos cuarenta y dos, casi en el mismo lugar, ya había ocurrido un terremoto parecido.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1942 → 2016",
+      "sub": "casi la misma zona"
+     }
+    },
+    {
+     "texto": "El Instituto Geofísico de la Politécnica Nacional lo explica: la lluvia se filtra, como mucho, hasta cerca de un kilómetro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "≈ 1 KM",
+      "sub": "hasta ahí llega la lluvia · IG-EPN"
+     }
+    },
+    {
+     "texto": "Y los terremotos se producen a varios kilómetros de profundidad.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "seismograph recording earthquake",
+       "seismometer"
+      ],
+      "buscar": [
+       "Manabí Ecuador lluvia",
+       "Ecuador flood",
+       "heavy rain"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces, ¿por qué coincidieron con El Niño? Porque coincidir no es causar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "CORRELACIÓN ≠ CAUSA",
+      "sub": ""
+     }
+    },
+    {
+     "texto": "Además, el de Bahía llegó en agosto, cuando aquel Niño ya se había apagado.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "AGOSTO DE 1998",
+      "sub": "El Niño 1997–98 ya había terminado"
+     }
+    },
+    {
+     "texto": "Nadie, ni el Instituto Geofísico ni ningún científico, puede predecir un terremoto.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "ocean waves beach Ecuador",
+       "Pacific coast waves"
+      ],
+      "buscar": [
+       "Manabí Ecuador lluvia",
+       "Ecuador flood",
+       "heavy rain"
+      ]
+     }
+    },
+    {
+     "texto": "Pero sí puedes estar listo: una mochila de emergencia, un plan familiar y un punto de encuentro que todos conozcan.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "ESTAR LISTO",
+      "sub": "mochila · plan familiar · punto de encuentro"
+     }
+    },
+    {
+     "texto": "Comparte esto con quien crea que la lluvia trae terremotos, y sigue a Ridmer.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "rain drops puddle",
+       "rain"
+      ],
+      "buscar": [
+       "Manabí Ecuador lluvia",
+       "Ecuador flood",
+       "heavy rain"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
