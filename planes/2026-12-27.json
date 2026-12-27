@@ -3967,7 +3967,7 @@
    "encargo": "res1",
    "gancho": 1,
    "intro": false,
-   "omitir": false,
+   "omitir": true,
    "titulo_video": " ",
    "titulo_youtube": "material de apoyo (no publicar)",
    "segmentos": [
@@ -4111,7 +4111,7 @@
    "encargo": "res1",
    "gancho": 1,
    "intro": false,
-   "omitir": false,
+   "omitir": true,
    "titulo_video": " ",
    "titulo_youtube": "material de apoyo (no publicar)",
    "segmentos": [
@@ -4257,7 +4257,7 @@
    "encargo": "res1",
    "gancho": 1,
    "intro": false,
-   "omitir": false,
+   "omitir": true,
    "titulo_video": " ",
    "titulo_youtube": "material de apoyo (no publicar)",
    "segmentos": [
@@ -4395,7 +4395,7 @@
    "encargo": "res1",
    "gancho": 1,
    "intro": false,
-   "omitir": false,
+   "omitir": true,
    "titulo_video": " ",
    "titulo_youtube": "material de apoyo (no publicar)",
    "segmentos": [
