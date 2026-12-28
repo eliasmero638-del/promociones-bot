@@ -1494,6 +1494,274 @@
      }
     }
    ]
+  },
+  {
+   "eid": "apolo1",
+   "tipo": "fb",
+   "encargo": "apolo1",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "hora_fb": "23:50",
+   "hora_short": "23:50",
+   "musica": "misterio",
+   "nota": "PRUEBA del estilo nuevo 'sala de monitoreo' (28-dic). NO se publica hasta que el dueño lo apruebe.",
+   "articulo": "Apolo 13 (abril de 1970): explosión del tanque de oxígeno a las 55:54:53, 'Houston, we've had a problem', Aquarius como bote salvavidas, adaptador de CO2 'mailbox', récord de 400 171 km, amerizaje el 17 de abril cerca del USS Iwo Jima",
+   "fuente": "https://es.wikipedia.org/wiki/Apolo_13",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Apolo_13",
+    "https://www.nasa.gov/news-release/nasa-commemorates-50th-anniversary-of-apollo-13-a-successful-failure/",
+    "https://planetary.org/space-missions/apollo-13"
+   ],
+   "titulo_youtube": "Su nave EXPLOTÓ camino a la Luna… y los salvaron con CINTA ADHESIVA",
+   "titulos_opciones": [
+    "Su nave EXPLOTÓ camino a la Luna… y los salvaron con CINTA ADHESIVA",
+    "'Houston, tenemos un problema': lo que REALMENTE pasó en el Apolo 13",
+    "Se quedaban SIN AIRE a 400.000 km de la Tierra… así volvieron",
+    "3 astronautas atrapados en el espacio y solo 2 asientos de aire",
+    "El accidente que llevó a 3 hombres MÁS LEJOS que nadie",
+    "La NASA lo llamó un FRACASO EXITOSO… y tiene razón",
+    "Iban a la Luna… y terminaron luchando por respirar"
+   ],
+   "texto_facebook": "Iban a la Luna… y a medio camino su nave EXPLOTÓ 🚀 Lo que pasó después parece película, pero es real: el Apolo 13. ¿Tú habrías sobrevivido ahí arriba? 👇 #Apolo13 #NASA #Espacio #Ridmer",
+   "texto_tiktok": "Su nave EXPLOTÓ camino a la Luna… y los salvaron con cinta adhesiva 🚀 La historia real del Apolo 13. #apolo13 #nasa #espacio #historia #fyp",
+   "segmentos": [
+    {
+     "texto": "Camino a la Luna, tres astronautas escucharon un golpe seco… y su nave empezó a morir.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Apollo 13 launch",
+       "Saturn V launch Apollo 13",
+       "Apollo launch"
+      ],
+      "dur": 6,
+      "desde": 3
+     }
+    },
+    {
+     "texto": "Era abril de mil novecientos setenta, y la misión se llamaba Apolo trece.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 13 insignia",
+       "Apollo 13 patch"
+      ]
+     }
+    },
+    {
+     "texto": "Despegó el once de abril desde Florida, con Jim Lovell, Jack Swigert y Fred Haise a bordo.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Apollo 13 launch",
+       "Saturn V launch Apollo 13",
+       "Apollo launch"
+      ],
+      "dur": 6,
+      "desde": 8
+     }
+    },
+    {
+     "texto": "Swigert ni siquiera debía ir. Entró días antes, porque el piloto titular, Ken Mattingly, había estado expuesto a la rubéola.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 13 crew",
+       "Apollo 13 prime crew Lovell Swigert Haise"
+      ]
+     }
+    },
+    {
+     "texto": "Los primeros dos días todo salió bien. Tan bien, que la televisión casi no le prestaba atención.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Apollo 13 television broadcast",
+       "Apollo 13 TV"
+      ],
+      "dur": 6,
+      "desde": 0
+     }
+    },
+    {
+     "texto": "Hasta que, a las cincuenta y cinco horas y cincuenta y cuatro minutos de misión, un tanque de oxígeno explotó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 13 service module damage",
+       "Apollo 13 damaged service module"
+      ]
+     }
+    },
+    {
+     "texto": "Segundos después, Swigert habló por la radio: Houston, hemos tenido un problema aquí.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Apollo 13 mission control",
+       "Mission Control Houston Apollo 13",
+       "Apollo mission control"
+      ],
+      "dur": 6,
+      "desde": 0
+     }
+    },
+    {
+     "texto": "La nave principal, llamada Odyssey, empezó a perder oxígeno y energía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 13 Odyssey command module",
+       "Apollo 13 command module"
+      ]
+     }
+    },
+    {
+     "texto": "En el control de misión, en Houston, el director de vuelo Gene Kranz tomó una decisión.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Apollo 13 mission control",
+       "Mission Control Houston Apollo 13",
+       "Apollo mission control"
+      ],
+      "dur": 6,
+      "desde": 10
+     }
+    },
+    {
+     "texto": "Usar el módulo lunar, Aquarius, como bote salvavidas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 13 lunar module Aquarius",
+       "Apollo 13 LM Aquarius"
+      ]
+     }
+    },
+    {
+     "texto": "Pero Aquarius estaba hecho para dos hombres durante cuarenta y cinco horas, no para tres en el viaje de regreso.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 13 lunar module interior",
+       "Apollo lunar module cabin"
+      ]
+     }
+    },
+    {
+     "texto": "Y apareció un enemigo invisible: el dióxido de carbono, que se acumulaba con cada respiración.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 13 astronauts in spacecraft",
+       "Apollo 13 crew in lunar module"
+      ]
+     }
+    },
+    {
+     "texto": "Los filtros de la nave principal eran cuadrados. Los del módulo lunar, redondos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 13 lithium hydroxide canister",
+       "Apollo 13 CO2 filter"
+      ]
+     }
+    },
+    {
+     "texto": "Así que en Houston inventaron un adaptador con plástico, tapas de manuales y cinta adhesiva. Lo llamaron el buzón.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 13 mailbox",
+       "Apollo 13 carbon dioxide removal adapter"
+      ]
+     }
+    },
+    {
+     "texto": "Los astronautas lo armaron siguiendo instrucciones por radio. Y funcionó.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Apollo 13 mission control",
+       "Mission Control Houston Apollo 13",
+       "Apollo mission control"
+      ],
+      "dur": 6,
+      "desde": 20
+     }
+    },
+    {
+     "texto": "Para volver no podían dar media vuelta. Tenían que rodear la Luna y usar su gravedad como una honda.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Apollo 13 Moon far side",
+       "Apollo 13 views of the Moon"
+      ],
+      "dur": 6,
+      "desde": 5
+     }
+    },
+    {
+     "texto": "En ese giro llegaron a cuatrocientos mil ciento setenta y un kilómetros de la Tierra, un récord para seres humanos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 13 Moon photo",
+       "Apollo 13 view of Moon"
+      ]
+     }
+    },
+    {
+     "texto": "El diecisiete de abril, tres paracaídas aparecieron sobre el océano Pacífico.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Apollo 13 splashdown",
+       "Apollo 13 recovery",
+       "Apollo splashdown"
+      ],
+      "dur": 6,
+      "desde": 0
+     }
+    },
+    {
+     "texto": "La cápsula cayó a unos seis kilómetros del barco de rescate, el USS Iwo Jima. Los tres estaban vivos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Apollo 13 splashdown",
+       "Apollo 13 recovery",
+       "Apollo splashdown"
+      ],
+      "dur": 6,
+      "desde": 15
+     }
+    },
+    {
+     "texto": "Decenas de millones lo vieron en vivo. La NASA lo llamó un fracaso exitoso.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 13 crew aboard USS Iwo Jima",
+       "Apollo 13 crew recovery ship"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú habrías sobrevivido ahí arriba? Te leo en los comentarios. Y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apollo 13 mission control celebration",
+       "Apollo 13 splashdown mission control"
+      ]
+     }
+    }
+   ]
   }
  ],
  "radar": [
