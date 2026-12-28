@@ -1352,5 +1352,5 @@
    "elegido": "NO: no da para 3 min"
   }
  ],
- "nota_editor": "Sesión de la mañana (Claude): los 4 encargos del sistema eran crímenes/violencia (San Fernando, Operación Fénix, Addis, Rahn): no se usan. Temas propios del radar con material de res1. Sin largo (hay_largo=false). Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA prohíbe los avances 'historia completa en nuestra página' (3–8 vistas), igual que ayer. Guion recortado a ~395 palabras: la voz salió a 2,3–2,4 palabras/s (181–191 s)."
+ "nota_editor": "Sesión de la mañana (Claude): los 4 encargos del sistema eran crímenes/violencia (San Fernando, Operación Fénix, Addis, Rahn): no se usan. Temas propios del radar con material de res1. Sin largo (hay_largo=false). Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA prohíbe los avances 'historia completa en nuestra página'. La voz salió de 179–191 s: el servidor no rehace el material del mismo eid, así que se quitaron frases enteras del audio en las pausas (fb1 174 s, fb2 170 s, fb3 172 s); el guion real va en guion.txt de cada entrega. No llegó ningún fragmento de video real (el teléfono no bajó los links de YouTube y Commons no dio nada): videos con escenas 3D, fotos y tarjetas."
 }
