@@ -955,7 +955,14 @@
        "ring of fire eclipse",
        "eclipse anular",
        "annular eclipse 2023"
-      ]
+      ],
+      "centro": [
+       -40.0,
+       -66.0
+      ],
+      "km": 1400,
+      "lat": -40.0,
+      "lon": -66.0
      }
     },
     {
