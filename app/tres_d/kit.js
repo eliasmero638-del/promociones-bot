@@ -4064,3 +4064,47 @@ export function etapaStarship(sc, tipo = 'booster') {
     motor(on, t, k = 1) { fu.forEach((f, i) => { f.visible = on; f.position.set(Math.sin(t * 30 + i) * 0.3, -2 - i * 2.4 * k, 0); f.scale.setScalar((6 + i * 1.4) * (0.6 + 0.4 * k) * (0.9 + 0.2 * Math.sin(t * 40 + i))); }); luz.intensity = on ? 3000 * k : 0; },
     plasma(k, t = 0) { pl.forEach((p, i) => { p.visible = k > 0.01; const a = i / pl.length; p.position.set(-R - 1 - Math.sin(t * 20 + i) * 0.8, a * (L + 8), Math.sin(i * 2.1) * R * 0.6); p.material.opacity = k * (0.5 + 0.5 * Math.sin(t * 13 + i)); }); } };
 }
+
+// ======================= 28-dic: año viejo (monigote de paja ecuatoriano) y torre con reloj de plaza =======================
+/** Monigote de "año viejo" (Ecuador): muñeco de paja con careta pintada y sombrero, sentado en una silla. Frente hacia +Z, en (0,0). */
+export function monigote(sc, { camisa = 0x2f5fa8, pantalon = 0x3a3a40 } = {}) {
+  const g = new THREE.Group(); sc.add(g);
+  const paja = M.mat(0xc9a45a, { roughness: 1 }), cam = M.mat(camisa), pan = M.mat(pantalon);
+  const add = (geo, m, x, y, z, rx = 0, rz = 0) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.rotation.set(rx, 0, rz); o.castShadow = true; g.add(o); return o; };
+  add(new THREE.BoxGeometry(0.9, 0.08, 0.8), M.mat(0x6a4a2a), 0, 0.5, 0);                        // silla
+  for (const [x, z] of [[-0.4, -0.35], [0.4, -0.35], [-0.4, 0.35], [0.4, 0.35]]) add(new THREE.BoxGeometry(0.06, 0.5, 0.06), M.mat(0x5a3a20), x, 0.25, z);
+  add(new THREE.BoxGeometry(0.9, 0.9, 0.06), M.mat(0x6a4a2a), 0, 0.95, -0.38);
+  add(new THREE.CylinderGeometry(0.3, 0.34, 0.75, 12), cam, 0, 0.95, -0.05);                     // torso
+  for (const s of [-1, 1]) { add(new THREE.CylinderGeometry(0.1, 0.1, 0.6, 8), pan, s * 0.16, 0.6, 0.25, Math.PI / 2); add(new THREE.CylinderGeometry(0.1, 0.1, 0.5, 8), pan, s * 0.16, 0.3, 0.55);
+    add(new THREE.CylinderGeometry(0.08, 0.08, 0.6, 8), cam, s * 0.38, 0.95, 0.05, 0, s * 0.4); add(new THREE.SphereGeometry(0.09, 8, 6), paja, s * 0.5, 0.7, 0.08); }
+  const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d');
+  x.fillStyle = '#f0d2a8'; x.fillRect(0, 0, 256, 256); x.fillStyle = '#111'; x.beginPath(); x.ellipse(85, 110, 22, 14, 0, 0, 6.3); x.ellipse(171, 110, 22, 14, 0, 0, 6.3); x.fill();
+  x.strokeStyle = '#7a1a1a'; x.lineWidth = 10; x.beginPath(); x.arc(128, 160, 50, 0.2, Math.PI - 0.2); x.stroke(); x.fillStyle = '#d8846a'; x.beginPath(); x.arc(60, 150, 18, 0, 6.3); x.arc(196, 150, 18, 0, 6.3); x.fill();
+  x.strokeStyle = '#222'; x.lineWidth = 8; x.beginPath(); x.moveTo(55, 75); x.lineTo(110, 85); x.moveTo(146, 85); x.lineTo(201, 75); x.stroke();
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
+  const cabeza = add(new THREE.SphereGeometry(0.24, 24, 16), [paja], 0, 1.55, -0.02);
+  const cara = add(new THREE.CircleGeometry(0.22, 24), new THREE.MeshStandardMaterial({ map: t, roughness: 0.8 }), 0, 1.56, 0.215);
+  add(new THREE.CylinderGeometry(0.42, 0.42, 0.03, 20), paja, 0, 1.74, 0); add(new THREE.CylinderGeometry(0.2, 0.24, 0.18, 16), paja, 0, 1.84, 0);
+  for (let i = 0; i < 14; i++) add(new THREE.ConeGeometry(0.025, 0.18, 4), paja, Math.cos(i) * 0.3, 1.25 + (i % 3) * 0.05, Math.sin(i) * 0.15 + 0.15, 0, i);
+  cabeza.material = paja; return g;
+}
+
+/** Fachada de plaza antigua con torre y reloj (tipo Casa de Correos, Puerta del Sol). Frente hacia +Z en z0. r.agujas(t) mueve el minutero cerca de las 12. */
+export function torreReloj(sc, { z0 = -14, noche = true } = {}) {
+  const pared = M.matTex(M.TEX.concreto(), [6, 3], 0xc8b49a), oscuro = M.mat(0x2a2420);
+  M.caja(sc, 34, 12, 4, 0, 6, z0 - 2, pared);
+  for (let p = 0; p < 3; p++) for (let c = 0; c < 11; c++) { const x = -15 + c * 3, y = 2.2 + p * 3.4;
+    M.caja(sc, 1.3, 2.2, 0.1, x, y, z0 + 0.02, noche && (c + p) % 3 === 0 ? emis(0xffc070, 0.7) : oscuro, false); }
+  M.caja(sc, 6, 8, 3.6, 0, 16, z0 - 2, pared); M.caja(sc, 6.6, 0.5, 4.2, 0, 12.2, z0 - 2, M.mat(0xe8e0d0));
+  const c = document.createElement('canvas'); c.width = c.height = 512; const g = c.getContext('2d');
+  g.fillStyle = '#f4efe2'; g.beginPath(); g.arc(256, 256, 250, 0, 6.3); g.fill(); g.strokeStyle = '#222'; g.lineWidth = 14; g.stroke();
+  g.fillStyle = '#222'; g.font = 'bold 54px serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  ['XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI'].forEach((n, i) => { const a = i / 12 * 6.283 - Math.PI / 2; g.fillText(n, 256 + Math.cos(a) * 190, 256 + Math.sin(a) * 190); });
+  const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace;
+  const cara = new THREE.Mesh(new THREE.CircleGeometry(2.1, 48), new THREE.MeshStandardMaterial({ map: tx, emissive: 0xfff0d0, emissiveIntensity: noche ? 0.35 : 0, emissiveMap: tx })); cara.position.set(0, 16, z0 - 0.15); sc.add(cara);
+  const aguja = (largo, ancho) => { const m = new THREE.Mesh(new THREE.BoxGeometry(ancho, largo, 0.05), M.mat(0x111111)); m.geometry.translate(0, largo / 2, 0); m.position.set(0, 16, z0 - 0.08); sc.add(m); return m; };
+  const hor = aguja(1.1, 0.14), min = aguja(1.7, 0.09);
+  M.caja(sc, 2.2, 2.6, 2.2, 0, 21.3, z0 - 2, M.mat(0x6a6a70)); const bola = new THREE.Mesh(new THREE.SphereGeometry(0.9, 20, 14), emis(0xffd060, noche ? 1.4 : 0.3)); bola.position.set(0, 23.4, z0 - 2); sc.add(bola);
+  M.caja(sc, 60, 0.2, 40, 0, -0.1, z0 + 14, M.matTex(M.TEX.concreto(), [15, 10], 0x6a645c));
+  return { agujas(t) { min.rotation.z = -(55 + t * 0.9) / 60 * 6.283; hor.rotation.z = -((11 + (55 + t * 0.9) / 60) / 12) * 6.283; }, bola };
+}
