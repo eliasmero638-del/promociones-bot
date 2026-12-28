@@ -1,0 +1,1280 @@
+{
+ "fecha": "2026-12-28",
+ "modo": "claude",
+ "videos": [
+  {
+   "tipo": "fb",
+   "encargo": "res1",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "eid": "fb1",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "musica": "misterio",
+   "articulo": "Origen de las cábalas de Año Nuevo: 12 uvas (Madrid 1882/1894, Alicante 1909), lentejas, ropa interior de colores, maletas y la quema del año viejo (Guayaquil 1895 según MinTur; primer registro 1897, Enrico Festa)",
+   "fuente": "https://www.primicias.ec/guayaquil/primera-referencia-quema-monigote-ano-nuevo-ecuador-cortejo-funebre-enmascarados-112850/",
+   "fuentes": [
+    "https://www.que.es/2026/12/03/nochevieja-uvas-origen-burla/",
+    "https://www.theclinic.cl/2021/12/28/origen-cabalas-ano-nuevo/",
+    "https://www.vistazo.com/actualidad/nacional/como-nacio-la-tradicion-de-quemar-monigotes-en-ecuador-hace-126-anos-una-amenaza-viral-fue-el-motivo-BM1169311",
+    "https://www.primicias.ec/guayaquil/primera-referencia-quema-monigote-ano-nuevo-ecuador-cortejo-funebre-enmascarados-112850/"
+   ],
+   "titulo_youtube": "Las 12 UVAS empezaron como una BURLA… y el AÑO VIEJO nació por miedo a una EPIDEMIA",
+   "titulos_opciones": [
+    "Las 12 UVAS empezaron como una BURLA… y el AÑO VIEJO nació por miedo a una EPIDEMIA",
+    "¿Por qué quemamos el AÑO VIEJO? La historia que nadie te contó 🔥",
+    "Origen de las cábalas de Año Nuevo: uvas, maletas, ropa interior amarilla y año viejo",
+    "Las 12 uvas de Año Nuevo: el origen REAL (no es lo que crees)",
+    "El AÑO VIEJO nació en Guayaquil… con muñecos hechos con la ropa de los muertos",
+    "¿De dónde salió la ropa interior AMARILLA en Año Nuevo? Nadie lo sabe",
+    "Cábalas de Año Nuevo 2027: de dónde viene cada una",
+    "Quema del año viejo en Ecuador: su origen tiene más de 125 años"
+   ],
+   "descripcion_youtube": "Las 12 uvas, las lentejas, la maleta, la ropa interior amarilla y el monigote que arde a medianoche: ¿de dónde salió cada cábala de Año Nuevo? Una empezó como una burla en Madrid… y otra, según el Ministerio de Turismo de Ecuador, en medio del miedo a la fiebre amarilla en Guayaquil.\nLas escenas 3D son recreaciones. Fuentes: Primicias (historiador Ángel Emilio Hidalgo), Vistazo, Qué!, The Clinic.\n#añonuevo #cabalas #añoviejo #ecuador #ridmer",
+   "etiquetas": [
+    "cábalas de Año Nuevo",
+    "origen 12 uvas",
+    "año viejo",
+    "monigotes",
+    "quema del año viejo",
+    "Guayaquil",
+    "ropa interior amarilla",
+    "maleta Año Nuevo",
+    "Año Nuevo 2027"
+   ],
+   "texto_facebook": "Las 12 uvas empezaron como una BURLA 🍇 y el año viejo nació en Guayaquil cuando la ciudad le temía a la fiebre amarilla 🔥 El origen de las cábalas de Año Nuevo que repites cada 31 de diciembre. ¿Cuál de estas cábalas vas a hacer este año? 👇 #AñoNuevo #Cabalas #AñoViejo #Ecuador #Ridmer",
+   "texto_tiktok": "Las 12 UVAS empezaron como una BURLA… y el AÑO VIEJO nació por miedo a una EPIDEMIA 🔥 El origen real de las cábalas de Año Nuevo que haces cada 31. #añonuevo #cabalas #añoviejo #12uvas #ecuador #fyp",
+   "miniatura": {
+    "texto": "POR UNA EPIDEMIA"
+   },
+   "segmentos": [
+    {
+     "texto": "Lo que haces cada fin de año empezó como una burla… y otra, dicen, nació por miedo a una epidemia.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "31 DE DICIEMBRE",
+      "sub": "Latinoamérica",
+      "buscar": [
+       "quema año viejo Ecuador",
+       "monigotes Guayaquil",
+       "año viejo monigote",
+       "Calle 6 de Marzo Guayaquil monigotes"
+      ]
+     }
+    },
+    {
+     "texto": "Las doce uvas, la maleta, la ropa interior amarilla y el año viejo que arde a medianoche.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=eNjgh4NQ3oo",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "New Year fireworks",
+       "bonfire night"
+      ]
+     }
+    },
+    {
+     "texto": "Millones lo repiten en México, Ecuador, Perú, Colombia y Chile.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Año Nuevo celebración Latinoamérica",
+       "New Year Mexico City Zocalo",
+       "Año Nuevo Quito"
+      ]
+     }
+    },
+    {
+     "texto": "Pero casi nadie sabe de dónde salió cada una.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "uvas de la suerte",
+       "doce uvas",
+       "grapes New Year"
+      ]
+     }
+    },
+    {
+     "texto": "Empecemos por las uvas. Su origen está en Madrid, España.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Puerta del Sol Nochevieja",
+       "doce uvas Nochevieja",
+       "Puerta del Sol reloj Madrid",
+       "uvas de la suerte"
+      ]
+     }
+    },
+    {
+     "texto": "Hacia 1880, los ricos de Madrid copiaban una moda francesa: champán y uvas en la última cena del año.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Madrid siglo XIX",
+       "Puerta del Sol 1880",
+       "champagne grapes"
+      ]
+     }
+    },
+    {
+     "texto": "La versión más contada dice que en 1882 unos madrileños fueron a la Puerta del Sol a comer uvas con cada campanada, para burlarse de los ricos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Real Casa de Correos reloj Puerta del Sol",
+       "Puerta del Sol reloj Madrid",
+       "Puerta del Sol antigua"
+      ]
+     }
+    },
+    {
+     "texto": "En 1894, los periódicos de Madrid ya lo contaban como una costumbre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "El Imparcial periódico 1894",
+       "periódico antiguo Madrid",
+       "hemeroteca El Imparcial"
+      ]
+     }
+    },
+    {
+     "texto": "En 1909 hubo tanta uva en Alicante que los productores la vendieron en paquetes de doce, como uvas de la suerte. Una por cada mes.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "uva de Aledo",
+       "uvas Vinalopó Alicante",
+       "uva embolsada Vinalopó"
+      ]
+     }
+    },
+    {
+     "texto": "Esa cosecha la hizo famosa, y de España cruzó el océano hasta Latinoamérica.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=D4u4NSyMGpc",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Puerta del Sol New Year",
+       "Madrid New Year Eve"
+      ]
+     }
+    },
+    {
+     "texto": "Las lentejas son más antiguas: en Roma se regalaban en bolsas de cuero, porque su forma recordaba a las monedas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "lentejas",
+       "ancient Roman coins",
+       "Roman denarius"
+      ]
+     }
+    },
+    {
+     "texto": "Por eso hoy se comen para atraer el dinero.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "lentejas Año Nuevo",
+       "lentils"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y la ropa interior de colores? Nadie lo sabe con certeza.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ropa interior amarilla Año Nuevo",
+       "calzones amarillos Año Nuevo"
+      ]
+     }
+    },
+    {
+     "texto": "Una teoría habla de la Edad Media en Europa, cuando algunos usaban ropa interior roja escondida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "medieval Europe painting",
+       "Edad Media pintura"
+      ]
+     }
+    },
+    {
+     "texto": "Y el origen de la maleta para pedir viajes nadie lo ha podido rastrear.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=OJWzvBMZHf0",
+      "desde": 15,
+      "dur": 5,
+      "buscar_video": [
+       "suitcase street",
+       "rolling suitcase"
+      ]
+     }
+    },
+    {
+     "texto": "Pero hay una cábala que nació aquí, en Ecuador, y su historia es la más oscura de todas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "quema año viejo Ecuador",
+       "monigotes Guayaquil",
+       "año viejo monigote",
+       "Calle 6 de Marzo Guayaquil monigotes"
+      ]
+     }
+    },
+    {
+     "texto": "El año viejo. El muñeco de paja con careta que se quema a las doce de la noche.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=LAMC3xqVorQ",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "effigy burning",
+       "bonfire"
+      ]
+     }
+    },
+    {
+     "texto": "Según el Ministerio de Turismo de Ecuador, todo empezó en Guayaquil, en 1895, cuando la ciudad tenía miedo de la fiebre amarilla.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Guayaquil 1895",
+       "Guayaquil siglo XIX",
+       "Guayaquil antiguo fotografía"
+      ]
+     }
+    },
+    {
+     "texto": "Como medida sanitaria, se recomendó hacer muñecos de paja con la ropa de los familiares que habían muerto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "monigote de paja",
+       "año viejo monigote",
+       "Guayaquil siglo XIX"
+      ]
+     }
+    },
+    {
+     "texto": "Se ponían en la calle la última noche del año, y se quemaban a la medianoche, para dejar atrás lo malo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=quCwJn0Bpaw",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "effigy burning night",
+       "bonfire night street"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el historiador Ángel Emilio Hidalgo encontró algo más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ángel Emilio Hidalgo historiador",
+       "Guayaquil archivo histórico"
+      ]
+     }
+    },
+    {
+     "texto": "El registro escrito más antiguo es de 1897: el diario de viaje de un naturalista italiano, Enrico Festa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Enrico Festa naturalista",
+       "Enrico Festa",
+       "Nel Darien e nell Ecuador Festa"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche, en Guayaquil, vio a enmascarados cargando un muñeco de paja y ropa vieja, en un desfile que imitaba un funeral.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Guayaquil 1897",
+       "Guayaquil malecón antiguo",
+       "Guayaquil siglo XIX"
+      ]
+     }
+    },
+    {
+     "texto": "A medianoche lo quemaron entre petardos, salvas y el repique de las campanas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "quema año viejo Guayaquil",
+       "año viejo fuego"
+      ]
+     }
+    },
+    {
+     "texto": "Y los periódicos de esa época ya lo llamaban una costumbre antigua. El año viejo podría ser aún más viejo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "periódico antiguo Guayaquil",
+       "Guayaquil siglo XIX"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy se queman en todo el Ecuador, y también en Colombia y en partes del Perú.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Y22PeQqEu1k",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "bonfire New Year",
+       "fire night"
+      ]
+     }
+    },
+    {
+     "texto": "Si vas a quemar el tuyo, hazlo lejos de casas, cables y carros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "quema año viejo Ecuador",
+       "monigotes Guayaquil",
+       "año viejo monigote",
+       "Calle 6 de Marzo Guayaquil monigotes"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y tú, cuál de estas cábalas vas a hacer? Te leo en los comentarios. Sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Año Nuevo fuegos artificiales Guayaquil",
+       "New Year fireworks"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "fb",
+   "encargo": "res1",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "eid": "fb2",
+   "hora_fb": "17:00",
+   "hora_short": "17:00",
+   "musica": "triste",
+   "articulo": "San Vicente (Manabí): aluviones del 5 y 18 de diciembre de 2026, rescate de una familia por la FAE gracias a una bandera roja, y El Niño que llega a su pico en enero de 2027",
+   "fuente": "https://www.extra.ec/noticia/ecuador/bandera-roja-medio-lodo-dramatica-historia-familia-rescatada-san-vicente-171565.html",
+   "fuentes": [
+    "https://www.extra.ec/noticia/ecuador/bandera-roja-medio-lodo-dramatica-historia-familia-rescatada-san-vicente-171565.html",
+    "https://www.primicias.ec/sociedad/manabi-sanvicente-mapa-desbordamiento-quebradas-datos-elnino-emergencia-138820/",
+    "https://www.extra.ec/noticia/ecuador/san-vicente-llora-19-fallecidos-manta-retira-lodo-calcula-perdidas-millonarias-171495_amp.html",
+    "https://www.latintimes.com/ecuador-san-vicente-floods-19-dead-603194",
+    "https://www.primicias.ec/internacional/fenomeno-elnino-intensidad-maxima-enero2027-onu-lluvias-ecuador-140025/",
+    "https://www.extra.ec/noticia/ecuador/nino-mar-frente-ecuador-peru-estuvo-9-c-caliente-normal-171552.html",
+    "https://www.extra.ec/noticia/ecuador/el-nino-ecuador-maxima-intensidad-2027-pronostico-lluvias-171849.html",
+    "https://www.eluniverso.com/comunidad/ecuador/el-nino-en-ecuador-108-personas-fallecidas-y-dos-extraviadas-se-registran-tras-los-eventos-adversos-causados-por-las-lluvias-nota/"
+   ],
+   "titulo_youtube": "Una BANDERA ROJA en medio del lodo salvó a esta familia… y lo PEOR de El Niño llega en ENERO",
+   "titulos_opciones": [
+    "Una BANDERA ROJA en medio del lodo salvó a esta familia… y lo PEOR de El Niño llega en ENERO",
+    "Llevaban 2 DÍAS sin comer… hasta que el helicóptero vio su BANDERA ROJA",
+    "San Vicente, Manabí: así rescató la FAE a una familia atrapada por el lodo",
+    "El Niño 2027: lo PEOR llega en enero, dice la ONU ⚠️",
+    "Aluvión en San Vicente: la señal que salvó a una abuela y su nieto",
+    "El mar frente a Ecuador está 9 GRADOS más caliente… y esto es lo que viene",
+    "Fenómeno de El Niño en Ecuador: qué pasará en enero, febrero y marzo"
+   ],
+   "descripcion_youtube": "Dos aluviones sepultaron parte de San Vicente, en Manabí, en diciembre de 2026. Una familia aislada, dos días sin comer, y una bandera roja que vio desde el aire un helicóptero de la Fuerza Aérea Ecuatoriana. Y la OMM avisa: El Niño llega a su punto máximo en enero.\nLas escenas 3D son recreaciones. Fuentes: Diario Extra, Primicias, El Universo, Latin Times (AP/Al Jazeera), OMM, CIIFEN.\n#elniño #manabi #sanvicente #ecuador #ridmer",
+   "etiquetas": [
+    "San Vicente Manabí",
+    "aluvión",
+    "El Niño 2026",
+    "El Niño enero 2027",
+    "FAE rescate",
+    "Manabí",
+    "Ecuador lluvias",
+    "INAMHI"
+   ],
+   "texto_facebook": "Llevaban dos días sin comer, aislados por el lodo… hasta que alguien agitó una BANDERA ROJA 🚁 Así rescató la FAE a una familia en San Vicente, Manabí. Y la OMM avisa que lo peor de El Niño llega en enero ⚠️ ¿Cómo está la lluvia donde tú vives? 👇 #ElNiño #Manabí #SanVicente #Ecuador #Ridmer",
+   "texto_tiktok": "Una BANDERA ROJA en medio del lodo salvó a esta familia 🚁 San Vicente, Manabí: dos días sin comer hasta que la vio un helicóptero de la FAE. Y lo peor de El Niño llega en ENERO ⚠️ #elniño #manabi #sanvicente #ecuador #lluvias #fyp",
+   "miniatura": {
+    "texto": "LA BANDERA ROJA"
+   },
+   "segmentos": [
+    {
+     "texto": "Una bandera roja, agitada en medio del lodo, salvó a una familia entera.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DICIEMBRE 2026",
+      "sub": "San Vicente · Manabí",
+      "buscar": [
+       "San Vicente Manabí aluvión",
+       "San Vicente Manabí lodo",
+       "San Vicente Manabí inundación",
+       "Manabí El Niño lluvias"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó en San Vicente, en el norte de Manabí, en Ecuador, uno de los lugares más golpeados por El Niño.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -0.6,
+      "lon": -80.41,
+      "lugar": "SAN VICENTE · MANABÍ",
+      "km": 25,
+      "buscar": [
+       "San Vicente Manabí aluvión",
+       "San Vicente Manabí lodo",
+       "San Vicente Manabí inundación",
+       "Manabí El Niño lluvias"
+      ]
+     }
+    },
+    {
+     "texto": "La pesadilla empezó la noche del viernes cuatro de diciembre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "San Vicente Manabí aluvión",
+       "San Vicente Manabí lodo",
+       "San Vicente Manabí inundación",
+       "Manabí El Niño lluvias"
+      ]
+     }
+    },
+    {
+     "texto": "Llovió durante horas, y de madrugada tres quebradas se desbordaron al mismo tiempo: El Bálsamo, El Tillal y Rancho Rojo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=nQA_WBkvvHo",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "flood river brown water",
+       "flash flood"
+      ]
+     }
+    },
+    {
+     "texto": "El lodo cubrió el ochenta por ciento de la zona urbana.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "San Vicente Manabí aluvión",
+       "San Vicente Manabí lodo",
+       "San Vicente Manabí inundación",
+       "Manabí El Niño lluvias"
+      ]
+     }
+    },
+    {
+     "texto": "Arrastró casas y carros, tapó el cementerio y destruyó las cabañas de la playa.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=YkvKUGA9Y-g",
+      "desde": 30,
+      "dur": 5,
+      "buscar_video": [
+       "mud flood street",
+       "mudslide damage"
+      ]
+     }
+    },
+    {
+     "texto": "Más de nueve mil personas resultaron afectadas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "albergue San Vicente Manabí",
+       "San Vicente Manabí aluvión",
+       "San Vicente Manabí lodo",
+       "San Vicente Manabí inundación",
+       "Manabí El Niño lluvias"
+      ]
+     }
+    },
+    {
+     "texto": "Y cuando todavía sacaban el barro, el cielo volvió a abrirse.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=DTNCA53O1Gs",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "heavy rain",
+       "tropical rain storm"
+      ]
+     }
+    },
+    {
+     "texto": "El viernes dieciocho de diciembre, otra lluvia intensa bajó por los cerros con agua, lodo y rocas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "deslave Canoa San Vicente",
+       "San Vicente Manabí aluvión",
+       "San Vicente Manabí lodo",
+       "San Vicente Manabí inundación",
+       "Manabí El Niño lluvias"
+      ]
+     }
+    },
+    {
+     "texto": "En el sector Los Tres Ceibos, en la parroquia Canoa, al menos diez viviendas quedaron sepultadas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Los Tres Ceibos Canoa deslave",
+       "Canoa Manabí deslizamiento",
+       "San Vicente Manabí aluvión",
+       "San Vicente Manabí lodo",
+       "San Vicente Manabí inundación",
+       "Manabí El Niño lluvias"
+      ]
+     }
+    },
+    {
+     "texto": "Los rescatistas cavaron durante dos días. San Vicente llegó a diecinueve fallecidos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Aqk7G3QIhMA",
+      "desde": 25,
+      "dur": 5,
+      "buscar_video": [
+       "rescue workers mud",
+       "landslide rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Pero muchas familias seguían allá arriba, aisladas y sin caminos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "comunidades aisladas San Vicente Manabí",
+       "San Vicente Manabí aluvión",
+       "San Vicente Manabí lodo",
+       "San Vicente Manabí inundación",
+       "Manabí El Niño lluvias"
+      ]
+     }
+    },
+    {
+     "texto": "Ahí entró la Fuerza Aérea Ecuatoriana.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Fuerza Aérea Ecuatoriana helicóptero",
+       "FAE helicóptero rescate",
+       "Ecuadorian Air Force helicopter"
+      ]
+     }
+    },
+    {
+     "texto": "Sus helicópteros sobrevolaban la zona cero, buscando gente atrapada.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ofAJVnmOkzE",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "helicopter flying over flood",
+       "rescue helicopter"
+      ]
+     }
+    },
+    {
+     "texto": "Y entonces el piloto vio algo abajo: alguien agitaba una bandera roja.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "UNA BANDERA ROJA",
+      "sub": "Zona cero · San Vicente",
+      "buscar": [
+       "San Vicente Manabí aluvión",
+       "San Vicente Manabí lodo",
+       "San Vicente Manabí inundación",
+       "Manabí El Niño lluvias"
+      ]
+     }
+    },
+    {
+     "texto": "Era la señal de que había que sacar a alguien con urgencia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "FAE rescate San Vicente",
+       "San Vicente Manabí aluvión",
+       "San Vicente Manabí lodo",
+       "San Vicente Manabí inundación",
+       "Manabí El Niño lluvias"
+      ]
+     }
+    },
+    {
+     "texto": "La tripulación cambió el rumbo hacia un sector lejano, adonde casi ningún carro podía llegar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "San Vicente Manabí zona rural",
+       "Manabí campo cerros"
+      ]
+     }
+    },
+    {
+     "texto": "Ahí estaba una abuela con su nieto, la mamá del niño y otros familiares.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "familia rescatada San Vicente FAE",
+       "San Vicente Manabí aluvión",
+       "San Vicente Manabí lodo",
+       "San Vicente Manabí inundación",
+       "Manabí El Niño lluvias"
+      ]
+     }
+    },
+    {
+     "texto": "Llevaban dos días sin comer. Su casa había quedado completamente aislada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "San Vicente Manabí aluvión",
+       "San Vicente Manabí lodo",
+       "San Vicente Manabí inundación",
+       "Manabí El Niño lluvias"
+      ]
+     }
+    },
+    {
+     "texto": "Cuando escucharon el helicóptero, corrieron hacia él con unas pocas maletas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "FAE helicóptero rescate",
+       "Fuerza Aérea Ecuatoriana helicóptero"
+      ]
+     }
+    },
+    {
+     "texto": "El piloto tuvo que aterrizar con maniobras muy precisas, en un espacio pequeño y peligroso.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=iiE5N3dr-dE",
+      "desde": 10,
+      "dur": 5,
+      "buscar_video": [
+       "helicopter landing field",
+       "helicopter landing"
+      ]
+     }
+    },
+    {
+     "texto": "Juan Diego Montenegro, de la tripulación, recuerda al niño corriendo al lado de su madre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Juan Diego Montenegro FAE",
+       "FAE rescate familia"
+      ]
+     }
+    },
+    {
+     "texto": "Subieron llorando. Dejaron atrás su casa y casi todo lo que tenían.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "damnificados San Vicente Manabí",
+       "San Vicente Manabí aluvión",
+       "San Vicente Manabí lodo",
+       "San Vicente Manabí inundación",
+       "Manabí El Niño lluvias"
+      ]
+     }
+    },
+    {
+     "texto": "Así, las Fuerzas Armadas sacaron en helicóptero a cincuenta y cinco personas atrapadas, incluso con sus mascotas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Fuerzas Armadas Ecuador rescate helicóptero Manabí",
+       "FAE rescate"
+      ]
+     }
+    },
+    {
+     "texto": "Pero lo más preocupante es lo que viene.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "El Niño 2026 Ecuador",
+       "El Niño sea surface temperature anomaly"
+      ]
+     }
+    },
+    {
+     "texto": "La Organización Meteorológica Mundial dice que este es el Niño más intenso desde 1950, y que llegaría a su punto máximo en enero.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "World Meteorological Organization",
+       "El Niño sea surface temperature anomaly map"
+      ]
+     }
+    },
+    {
+     "texto": "Frente a Ecuador y Perú, el mar llegó a estar hasta nueve grados más caliente de lo normal.",
+     "escena": {
+      "tipo": "contador",
+      "n": 9,
+      "texto": "°C MÁS CALIENTE",
+      "sub": "Mar frente a Ecuador y Perú · noviembre 2026"
+     }
+    },
+    {
+     "texto": "Y los expertos en Ecuador marcan febrero, marzo y abril como meses críticos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=qRsyobvFc0Q",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "flood river",
+       "heavy rain flood"
+      ]
+     }
+    },
+    {
+     "texto": "En todo el país ya hay más de cien fallecidos por las lluvias.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "inundaciones Ecuador 2026",
+       "Manta inundación río",
+       "Manabí El Niño lluvias"
+      ]
+     }
+    },
+    {
+     "texto": "Si vives cerca de una quebrada o de un río, ten lista una mochila, y algo de color fuerte para pedir ayuda.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "mochila de emergencia",
+       "bandera roja"
+      ]
+     }
+    },
+    {
+     "texto": "¿Cómo está la lluvia donde tú vives? Cuéntanos en los comentarios. Y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "San Vicente Manabí aluvión",
+       "San Vicente Manabí lodo",
+       "San Vicente Manabí inundación",
+       "Manabí El Niño lluvias"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "fb",
+   "encargo": "res1",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "eid": "fb3",
+   "hora_fb": "20:00",
+   "hora_short": "20:00",
+   "musica": "epico",
+   "articulo": "Eclipse solar anular del 6 de febrero de 2027 (Chile, Argentina, Uruguay, Brasil; 7 min 51 s) y eclipse total del 2 de agosto de 2027 (Luxor)",
+   "fuente": "https://www.vanguardia.com/mundo/ciencia/2026/12/19/eclipse-solar-anular-de-febrero-de-2027-fecha-y-paises-donde-se-vera/",
+   "fuentes": [
+    "https://www.vanguardia.com/mundo/ciencia/2026/12/19/eclipse-solar-anular-de-febrero-de-2027-fecha-y-paises-donde-se-vera/",
+    "https://lanacion.com.ar/sociedad/eclipse-solar-anular-de-2027-las-localidades-argentinas-desde-donde-se-podra-ver-el-anillo-de-fuego-nid18122026",
+    "https://www.meteored.cl/noticias/astronomia/chiloe-sera-el-mejor-lugar-del-mundo-para-ver-el-eclipse-solar-anular-del-6-de-febrero-de.html",
+    "https://www.cronista.com/en/today/a-ring-of-fire-solar-eclipse-lasting-nearly-8-minutes-is-coming-in-february-2027-where-you-can-see-it/",
+    "https://www.extra.ec/noticia/buena-vida/eclipse-solar-sera-proximo-podra-ver-ecuador-170852.html"
+   ],
+   "titulo_youtube": "El SOL se volverá un ANILLO DE FUEGO sobre Sudamérica… casi 8 MINUTOS 😱",
+   "titulos_opciones": [
+    "El SOL se volverá un ANILLO DE FUEGO sobre Sudamérica… casi 8 MINUTOS 😱",
+    "Eclipse anular 6 de febrero de 2027: dónde y a qué hora se verá",
+    "ANILLO DE FUEGO 2027: los lugares exactos de Chile y Argentina para verlo",
+    "¿Se verá el eclipse de 2027 en Ecuador, Colombia o México? La respuesta",
+    "Eclipse 2027: el día se hará NOCHE por más de 6 minutos en Egipto",
+    "Eventos astronómicos 2027: los dos eclipses que nadie se puede perder",
+    "Chiloé, el mejor lugar del mundo para ver el eclipse de 2027"
+   ],
+   "descripcion_youtube": "El 6 de febrero de 2027 un eclipse solar anular convertirá el Sol en un anillo de fuego sobre Chile, Argentina y Uruguay, con hasta 7 minutos y 51 segundos. Te contamos por dónde pasa, desde dónde no se verá y cómo mirarlo sin dañarte los ojos.\nLas escenas 3D son recreaciones. Fuentes: Vanguardia, La Nación, Meteored, El Cronista, Diario Extra.\n#eclipse2027 #anillodefuego #eclipse #astronomia #ridmer",
+   "etiquetas": [
+    "eclipse 2027",
+    "eclipse anular",
+    "anillo de fuego",
+    "6 de febrero 2027",
+    "eclipse Chile",
+    "eclipse Argentina",
+    "eventos astronómicos 2027",
+    "eclipse total 2 agosto 2027"
+   ],
+   "texto_facebook": "El 6 de febrero el Sol se convertirá en un ANILLO DE FUEGO sobre Sudamérica 🔥☀️ Casi 8 minutos, de Chiloé a Mar del Plata. Pero desde Ecuador, Colombia y México no se verá. ¿Tú viajarías hasta el sur para verlo? 👇 #Eclipse2027 #AnilloDeFuego #Astronomía #Ridmer",
+   "texto_tiktok": "El SOL se volverá un ANILLO DE FUEGO sobre Sudamérica… casi 8 MINUTOS 😱 6 de febrero de 2027: Chile, Argentina y Uruguay. #eclipse2027 #anillodefuego #eclipse #astronomia #chile #argentina",
+   "miniatura": {
+    "texto": "ANILLO DE FUEGO"
+   },
+   "segmentos": [
+    {
+     "texto": "El seis de febrero, el Sol se va a convertir en un anillo de fuego sobre Sudamérica.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "6 DE FEBRERO DE 2027",
+      "sub": "Chile · Argentina · Uruguay",
+      "buscar": [
+       "annular solar eclipse",
+       "ring of fire eclipse",
+       "eclipse anular",
+       "annular eclipse 2023"
+      ]
+     }
+    },
+    {
+     "texto": "Y durará casi ocho minutos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=LlY79zjud-Q",
+      "desde": 3600,
+      "dur": 6,
+      "buscar_video": [
+       "annular solar eclipse",
+       "solar eclipse"
+      ]
+     }
+    },
+    {
+     "texto": "Es el primer gran espectáculo del cielo de 2027, y ya tiene a miles de personas buscando dónde verlo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "annular solar eclipse",
+       "ring of fire eclipse",
+       "eclipse anular",
+       "annular eclipse 2023"
+      ]
+     }
+    },
+    {
+     "texto": "Se llama eclipse solar anular, y no es lo mismo que un eclipse total.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "annular eclipse diagram",
+       "eclipse anular",
+       "annular solar eclipse",
+       "ring of fire eclipse",
+       "eclipse anular",
+       "annular eclipse 2023"
+      ]
+     }
+    },
+    {
+     "texto": "Pasa cuando la Luna se pone justo delante del Sol, pero está un poco más lejos de la Tierra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Moon apogee perigee comparison",
+       "Moon"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces se ve más pequeña, y no alcanza a tapar todo el Sol.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "annular solar eclipse",
+       "ring of fire eclipse",
+       "eclipse anular",
+       "annular eclipse 2023"
+      ]
+     }
+    },
+    {
+     "texto": "Queda un aro brillante alrededor de un círculo negro. Por eso le dicen anillo de fuego.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=dv_78Z3D5xs",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "annular solar eclipse",
+       "ring of fire eclipse"
+      ]
+     }
+    },
+    {
+     "texto": "Ese sábado, la sombra de la Luna entrará desde el océano Pacífico y cruzará el sur de Chile, por las regiones de Los Lagos y Aysén.",
+     "escena": {
+      "tipo": "ruta",
+      "a": [
+       -43.0,
+       -80.0
+      ],
+      "b": [
+       -35.5,
+       -53.0
+      ],
+      "na": "PACÍFICO",
+      "nb": "ATLÁNTICO",
+      "c": [
+       -43.1,
+       -73.6
+      ],
+      "nc": "CHILOÉ",
+      "buscar": [
+       "annular solar eclipse",
+       "ring of fire eclipse",
+       "eclipse anular",
+       "annular eclipse 2023"
+      ]
+     }
+    },
+    {
+     "texto": "En Chile dicen que Chiloé será uno de los mejores lugares del mundo para verlo, en pueblos como Queilén y Quellón.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chiloé",
+       "Quellón Chiloé",
+       "Queilén Chiloé",
+       "Castro Chiloé palafitos"
+      ]
+     }
+    },
+    {
+     "texto": "Después atravesará la Patagonia argentina: Esquel, Trevelin, El Bolsón y Viedma.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Esquel Chubut",
+       "Trevelin",
+       "El Bolsón Río Negro",
+       "Viedma"
+      ]
+     }
+    },
+    {
+     "texto": "Seguirá por la costa de Buenos Aires: Bahía Blanca, Tandil, Necochea y Mar del Plata.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mar del Plata",
+       "Necochea playa",
+       "Tandil"
+      ]
+     }
+    },
+    {
+     "texto": "Luego pasará por Uruguay y una pequeña parte de Brasil, y saldrá al Atlántico rumbo a África.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -34.5,
+      "lon": -56.0,
+      "lugar": "URUGUAY · ATLÁNTICO",
+      "km": 600,
+      "buscar": [
+       "annular solar eclipse",
+       "ring of fire eclipse",
+       "eclipse anular",
+       "annular eclipse 2023"
+      ]
+     }
+    },
+    {
+     "texto": "La franja donde se verá el anillo completo mide unos doscientos ochenta kilómetros de ancho. Fuera de ella, solo se verá un Sol mordido.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Moon shadow from space eclipse",
+       "eclipse shadow Earth from space"
+      ]
+     }
+    },
+    {
+     "texto": "Y el momento más largo, siete minutos y cincuenta y un segundos, será en pleno océano, frente al sur de Brasil.",
+     "escena": {
+      "tipo": "contador",
+      "n": 7,
+      "texto": "MIN 51 S",
+      "sub": "El anillo más largo · frente a Brasil"
+     }
+    },
+    {
+     "texto": "En Argentina, el eclipse parcial empezará cerca de las diez y veinte de la mañana, y terminará pasadas las dos de la tarde.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=sQ3sT4tibao",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "people watching solar eclipse",
+       "eclipse glasses crowd"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y en Ecuador, Colombia o México? Aquí viene la mala noticia: desde ahí no se verá.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Quito",
+       "Bogotá",
+       "Ciudad de México"
+      ]
+     }
+    },
+    {
+     "texto": "Pero 2027 guarda algo todavía más grande.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "total solar eclipse corona",
+       "total solar eclipse 2024"
+      ]
+     }
+    },
+    {
+     "texto": "El dos de agosto llegará un eclipse total, uno de los más largos del siglo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=0gx3lv3avjg",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "total solar eclipse",
+       "solar eclipse totality"
+      ]
+     }
+    },
+    {
+     "texto": "En Luxor, Egipto, el día se hará noche durante más de seis minutos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Luxor temple",
+       "Karnak Luxor",
+       "Luxor Egypt"
+      ]
+     }
+    },
+    {
+     "texto": "Su sombra cruzará el sur de España, Marruecos, Argelia, Túnez, Libia, Egipto y Arabia Saudita.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cádiz",
+       "Tarifa Spain",
+       "Luxor Egypt"
+      ]
+     }
+    },
+    {
+     "texto": "Pero desde Latinoamérica tampoco se podrá ver.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "total solar eclipse corona"
+      ]
+     }
+    },
+    {
+     "texto": "Por eso, el anillo de fuego de febrero es la gran cita de este lado del mundo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "annular solar eclipse",
+       "ring of fire eclipse",
+       "eclipse anular",
+       "annular eclipse 2023"
+      ]
+     }
+    },
+    {
+     "texto": "Y una advertencia muy seria: nunca mires el Sol directamente, ni siquiera durante el anillo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "eclipse glasses",
+       "solar eclipse glasses viewing"
+      ]
+     }
+    },
+    {
+     "texto": "Usa lentes certificados para eclipses, con la norma ISO 12312-2, o proyecta la imagen con un cartón que tenga un agujerito.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "pinhole projector eclipse",
+       "eclipse glasses ISO 12312-2"
+      ]
+     }
+    },
+    {
+     "texto": "Los vidrios ahumados o las gafas de sol comunes pueden dañar tus ojos para siempre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "sunglasses",
+       "eclipse glasses"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú viajarías hasta el sur para verlo? Te leo en los comentarios. Y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "annular solar eclipse",
+       "ring of fire eclipse",
+       "eclipse anular",
+       "annular eclipse 2023"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "encargo": "fb1",
+   "hora_foto": "15:30",
+   "titulo_youtube": "El año viejo nació con muñecos hechos con la ropa de los muertos",
+   "texto_foto": "El año viejo que quemas cada 31 nació con muñecos hechos con la ropa de los muertos 🔥\n\nSegún el Ministerio de Turismo de Ecuador, todo empezó en Guayaquil en 1895, cuando la ciudad temía a la fiebre amarilla. Como medida sanitaria se recomendó armar muñecos de paja con la ropa de los familiares fallecidos, ponerlos en la calle la última noche del año y quemarlos a las doce, para dejar atrás lo malo.\n\nPero el historiador Ángel Emilio Hidalgo encontró el registro escrito más antiguo: el diario del naturalista italiano Enrico Festa, que el 31 de diciembre de 1897 vio en Guayaquil a enmascarados cargando un muñeco de paja, aserrín y ropa vieja en un desfile que imitaba un funeral. A medianoche lo quemaron entre petardos, salvas y campanas. Y los periódicos de entonces ya lo llamaban una costumbre antigua.\n\nY las 12 uvas, la otra gran cábala, empezaron en Madrid… como una burla a los ricos.\n\n¿Tú vas a quemar año viejo este 31? 👇\n#AñoViejo #Ecuador #AñoNuevo"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "encargo": "fb3",
+   "hora_foto": "19:00",
+   "titulo_youtube": "El 6 de febrero el Sol será un anillo de fuego sobre Sudamérica",
+   "texto_foto": "El 6 de febrero de 2027 el Sol se convertirá en un ANILLO DE FUEGO sobre Sudamérica ☀️\n\nSerá un eclipse solar anular: la Luna pasará justo delante del Sol, pero como estará un poco más lejos de la Tierra, no alcanzará a taparlo entero. Quedará un aro brillante alrededor de un círculo negro.\n\nLa sombra entrará por el Pacífico y cruzará el sur de Chile (Chiloé será uno de los mejores lugares del mundo para verlo), la Patagonia argentina (Esquel, El Bolsón, Viedma), la costa de Buenos Aires (Bahía Blanca, Necochea, Mar del Plata), Uruguay y un poco de Brasil. En el mejor punto, en pleno océano frente a Brasil, el anillo durará 7 minutos y 51 segundos.\n\nDesde Ecuador, Colombia y México no se verá. Y nunca lo mires sin lentes certificados (ISO 12312-2): los vidrios ahumados y las gafas de sol no protegen.\n\n¿Tú viajarías hasta el sur para verlo? 👇\n#Eclipse2027 #AnilloDeFuego #Astronomía"
+  }
+ ],
+ "radar": [
+  {
+   "tema": "EE. UU. ataca instalaciones militares en el puerto de La Habana (anuncio de Trump, 27-28 dic)",
+   "por_que": "La noticia más grande del mundo hoy (EFE, Infobae, todos los medios)",
+   "paises": "Cuba, EE. UU., toda Latam, Europa",
+   "claves": [
+    "ataque Cuba",
+    "Trump Cuba",
+    "La Habana"
+   ],
+   "elegido": "NO: violencia/ataque militar (regla del dueño)"
+  },
+  {
+   "tema": "Origen de las cábalas de Año Nuevo (12 uvas, maletas, ropa interior amarilla) y del año viejo",
+   "por_que": "Búsqueda masiva de fin de año en toda Latam; notas del 23-dic en Chile, Ecuador, Colombia, España (que.es 3-dic 'las uvas nacieron como una burla')",
+   "paises": "México, Ecuador, Perú, Colombia, Chile, Argentina, España",
+   "claves": [
+    "cábalas de Año Nuevo",
+    "origen 12 uvas",
+    "año viejo origen",
+    "ropa interior amarilla",
+    "maleta año nuevo"
+   ],
+   "elegido": "fb1 14:00 + fb1f + carrusel 1"
+  },
+  {
+   "tema": "San Vicente (Manabí): dos aluviones, 19 fallecidos y una familia rescatada por la FAE gracias a una bandera roja; El Niño llega a su pico en enero (OMM)",
+   "por_que": "Tragedia y rescate en Ecuador esta semana (Extra, Primicias, AP, Al Jazeera, Euronews); OMM 22-dic: el Niño más intenso desde 1950",
+   "paises": "Ecuador, Perú, EE. UU. (prensa hispana), Europa",
+   "claves": [
+    "San Vicente Manabí",
+    "aluvión",
+    "El Niño enero 2027",
+    "FAE rescate"
+   ],
+   "elegido": "fb2 17:00 + carrusel 2"
+  },
+  {
+   "tema": "Eclipse anular 'anillo de fuego' del 6-feb-2027 en Chile/Argentina/Uruguay y eclipse total del 2-ago-2027",
+   "por_que": "Notas nuevas del 15 al 19-dic (La Nación, Vanguardia, Extra, El Universo, NTN24); 'eventos astronómicos 2027' sube a fin de año",
+   "paises": "Chile, Argentina, Uruguay, Colombia, Ecuador, México, España",
+   "claves": [
+    "eclipse 2027",
+    "anillo de fuego",
+    "eclipse anular 6 de febrero",
+    "eclipse más largo del siglo"
+   ],
+   "elegido": "fb3 20:00 + fb2f"
+  },
+  {
+   "tema": "Baba Vanga: predicciones 2027",
+   "por_que": "Viral en Milenio, El Tiempo, Pulzo, India, Turquía",
+   "paises": "México, Colombia, India, Turquía, Reino Unido",
+   "claves": [
+    "Baba Vanga 2027"
+   ],
+   "elegido": "NO: ya hecho el 17-dic"
+  },
+  {
+   "tema": "Inundaciones de El Niño en Chaco y Formosa (Argentina), más de 3.000 evacuados en Navidad; búsqueda de una mujer y dos niños en Chaco",
+   "por_que": "Infobae/EFE 28-dic, Canal 26, Perfil",
+   "paises": "Argentina, Paraguay",
+   "claves": [
+    "inundaciones Chaco",
+    "Formosa evacuados"
+   ],
+   "elegido": "NO: solo Argentina y búsqueda en curso"
+  },
+  {
+   "tema": "Sheikh Hasina vuelve a Bangladés y protestas",
+   "por_que": "EFE 28-dic",
+   "paises": "Bangladés, India",
+   "claves": [
+    "Sheikh Hasina"
+   ],
+   "elegido": "NO: política lejana"
+  },
+  {
+   "tema": "Descubrimientos científicos de 2026 (muestras del asteroide Bennu con trifosfato, arte rupestre de 67.800 años)",
+   "por_que": "Resúmenes de fin de año (PinkNews 27-dic, ScienceDaily)",
+   "paises": "Reino Unido, EE. UU., mundial",
+   "claves": [
+    "descubrimientos 2026",
+    "Bennu"
+   ],
+   "elegido": "reserva"
+  },
+  {
+   "tema": "Video viral de una foca 'tramando algo' (Tag24, 27-dic) y tendencias navideñas de TikTok",
+   "por_que": "Viral del día",
+   "paises": "EE. UU., Alemania",
+   "claves": [
+    "viral foca"
+   ],
+   "elegido": "NO: no da para 3 min"
+  }
+ ],
+ "nota_editor": "Sesión de la mañana (Claude): los 4 encargos del sistema eran crímenes/violencia (San Fernando, Operación Fénix, Addis, Rahn): no se usan. Temas propios del radar con material de res1. Sin largo (hay_largo=false). Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA prohíbe los avances 'historia completa en nuestra página' (3–8 vistas), igual que ayer."
+}
