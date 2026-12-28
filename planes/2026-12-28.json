@@ -64,7 +64,7 @@
      }
     },
     {
-     "texto": "Las doce uvas, la maleta, la ropa interior amarilla y el año viejo que arde a medianoche.",
+     "texto": "Las doce uvas, la maleta, la ropa amarilla y el año viejo que arde a medianoche.",
      "escena": {
       "tipo": "video",
       "url": "https://www.youtube.com/watch?v=eNjgh4NQ3oo",
@@ -77,7 +77,7 @@
      }
     },
     {
-     "texto": "Millones lo repiten en México, Ecuador, Perú, Colombia y Chile.",
+     "texto": "Millones lo repiten en toda Latinoamérica.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -144,7 +144,7 @@
      }
     },
     {
-     "texto": "En 1909 hubo tanta uva en Alicante que los productores la vendieron en paquetes de doce, como uvas de la suerte. Una por cada mes.",
+     "texto": "En 1909 sobró tanta uva en Alicante que la vendieron en paquetes de doce, como uvas de la suerte.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -168,7 +168,7 @@
      }
     },
     {
-     "texto": "Las lentejas son más antiguas: en Roma se regalaban en bolsas de cuero, porque su forma recordaba a las monedas.",
+     "texto": "Las lentejas vienen de Roma: se regalaban porque parecían monedas.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -179,7 +179,7 @@
      }
     },
     {
-     "texto": "Por eso hoy se comen para atraer el dinero.",
+     "texto": "Por eso atraen el dinero.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -199,7 +199,7 @@
      }
     },
     {
-     "texto": "Una teoría habla de la Edad Media en Europa, cuando algunos usaban ropa interior roja escondida.",
+     "texto": "Una teoría habla de la Edad Media, cuando algunos usaban ropa interior roja escondida.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -247,7 +247,7 @@
      }
     },
     {
-     "texto": "Según el Ministerio de Turismo de Ecuador, todo empezó en Guayaquil, en 1895, cuando la ciudad tenía miedo de la fiebre amarilla.",
+     "texto": "Según el Ministerio de Turismo, todo empezó en Guayaquil, en 1895, cuando la ciudad temía a la fiebre amarilla.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -258,7 +258,7 @@
      }
     },
     {
-     "texto": "Como medida sanitaria, se recomendó hacer muñecos de paja con la ropa de los familiares que habían muerto.",
+     "texto": "Se recomendó hacer muñecos de paja con la ropa de los familiares muertos.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -269,7 +269,7 @@
      }
     },
     {
-     "texto": "Se ponían en la calle la última noche del año, y se quemaban a la medianoche, para dejar atrás lo malo.",
+     "texto": "Se ponían en la calle la última noche del año y se quemaban a medianoche, para dejar atrás lo malo.",
      "escena": {
       "tipo": "video",
       "url": "https://www.youtube.com/watch?v=quCwJn0Bpaw",
@@ -286,8 +286,9 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "Ángel Emilio Hidalgo historiador",
-       "Guayaquil archivo histórico"
+       "Guayaquil 1890",
+       "Guayaquil siglo XIX",
+       "Malecón Guayaquil antiguo"
       ]
      }
     },
@@ -303,7 +304,7 @@
      }
     },
     {
-     "texto": "Esa noche, en Guayaquil, vio a enmascarados cargando un muñeco de paja y ropa vieja, en un desfile que imitaba un funeral.",
+     "texto": "Esa noche vio a enmascarados cargando un muñeco de paja, en un desfile que imitaba un funeral.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -324,7 +325,7 @@
      }
     },
     {
-     "texto": "Y los periódicos de esa época ya lo llamaban una costumbre antigua. El año viejo podría ser aún más viejo.",
+     "texto": "Y ya la llamaban una costumbre antigua. El año viejo podría ser aún más viejo.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -334,7 +335,7 @@
      }
     },
     {
-     "texto": "Hoy se queman en todo el Ecuador, y también en Colombia y en partes del Perú.",
+     "texto": "Hoy arden en Ecuador, Colombia y partes del Perú.",
      "escena": {
       "tipo": "video",
       "url": "https://www.youtube.com/watch?v=Y22PeQqEu1k",
@@ -359,7 +360,7 @@
      }
     },
     {
-     "texto": "¿Y tú, cuál de estas cábalas vas a hacer? Te leo en los comentarios. Sigue a Ridmer.",
+     "texto": "¿Cuál vas a hacer tú? Te leo en los comentarios. Sigue a Ridmer.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -426,15 +427,19 @@
       "texto": "DICIEMBRE 2026",
       "sub": "San Vicente · Manabí",
       "buscar": [
-       "San Vicente Manabí aluvión",
-       "San Vicente Manabí lodo",
-       "San Vicente Manabí inundación",
-       "Manabí El Niño lluvias"
+       "San Vicente Manabí",
+       "Manabí",
+       "Bahía de Caráquez",
+       "Canoa Ecuador",
+       "mudslide",
+       "flood Ecuador",
+       "mudflow",
+       "landslide houses"
       ]
      }
     },
     {
-     "texto": "Pasó en San Vicente, en el norte de Manabí, en Ecuador, uno de los lugares más golpeados por El Niño.",
+     "texto": "Pasó en San Vicente, Manabí, uno de los lugares más golpeados por El Niño en Ecuador.",
      "escena": {
       "tipo": "mapa",
       "lat": -0.6,
@@ -442,10 +447,14 @@
       "lugar": "SAN VICENTE · MANABÍ",
       "km": 25,
       "buscar": [
-       "San Vicente Manabí aluvión",
-       "San Vicente Manabí lodo",
-       "San Vicente Manabí inundación",
-       "Manabí El Niño lluvias"
+       "San Vicente Manabí",
+       "Manabí",
+       "Bahía de Caráquez",
+       "Canoa Ecuador",
+       "mudslide",
+       "flood Ecuador",
+       "mudflow",
+       "landslide houses"
       ]
      }
     },
@@ -454,15 +463,19 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "San Vicente Manabí aluvión",
-       "San Vicente Manabí lodo",
-       "San Vicente Manabí inundación",
-       "Manabí El Niño lluvias"
+       "San Vicente Manabí",
+       "Manabí",
+       "Bahía de Caráquez",
+       "Canoa Ecuador",
+       "mudslide",
+       "flood Ecuador",
+       "mudflow",
+       "landslide houses"
       ]
      }
     },
     {
-     "texto": "Llovió durante horas, y de madrugada tres quebradas se desbordaron al mismo tiempo: El Bálsamo, El Tillal y Rancho Rojo.",
+     "texto": "Llovió durante horas, y de madrugada tres quebradas se desbordaron a la vez.",
      "escena": {
       "tipo": "video",
       "url": "https://www.youtube.com/watch?v=nQA_WBkvvHo",
@@ -479,15 +492,19 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "San Vicente Manabí aluvión",
-       "San Vicente Manabí lodo",
-       "San Vicente Manabí inundación",
-       "Manabí El Niño lluvias"
+       "San Vicente Manabí",
+       "Manabí",
+       "Bahía de Caráquez",
+       "Canoa Ecuador",
+       "mudslide",
+       "flood Ecuador",
+       "mudflow",
+       "landslide houses"
       ]
      }
     },
     {
-     "texto": "Arrastró casas y carros, tapó el cementerio y destruyó las cabañas de la playa.",
+     "texto": "Arrastró casas y carros, y tapó hasta el cementerio.",
      "escena": {
       "tipo": "video",
       "url": "https://www.youtube.com/watch?v=YkvKUGA9Y-g",
@@ -505,10 +522,14 @@
       "tipo": "foto",
       "buscar": [
        "albergue San Vicente Manabí",
-       "San Vicente Manabí aluvión",
-       "San Vicente Manabí lodo",
-       "San Vicente Manabí inundación",
-       "Manabí El Niño lluvias"
+       "San Vicente Manabí",
+       "Manabí",
+       "Bahía de Caráquez",
+       "Canoa Ecuador",
+       "mudslide",
+       "flood Ecuador",
+       "mudflow",
+       "landslide houses"
       ]
      }
     },
@@ -526,15 +547,19 @@
      }
     },
     {
-     "texto": "El viernes dieciocho de diciembre, otra lluvia intensa bajó por los cerros con agua, lodo y rocas.",
+     "texto": "El viernes dieciocho, otra lluvia bajó por los cerros con agua, lodo y rocas.",
      "escena": {
       "tipo": "foto",
       "buscar": [
        "deslave Canoa San Vicente",
-       "San Vicente Manabí aluvión",
-       "San Vicente Manabí lodo",
-       "San Vicente Manabí inundación",
-       "Manabí El Niño lluvias"
+       "San Vicente Manabí",
+       "Manabí",
+       "Bahía de Caráquez",
+       "Canoa Ecuador",
+       "mudslide",
+       "flood Ecuador",
+       "mudflow",
+       "landslide houses"
       ]
      }
     },
@@ -545,10 +570,14 @@
       "buscar": [
        "Los Tres Ceibos Canoa deslave",
        "Canoa Manabí deslizamiento",
-       "San Vicente Manabí aluvión",
-       "San Vicente Manabí lodo",
-       "San Vicente Manabí inundación",
-       "Manabí El Niño lluvias"
+       "San Vicente Manabí",
+       "Manabí",
+       "Bahía de Caráquez",
+       "Canoa Ecuador",
+       "mudslide",
+       "flood Ecuador",
+       "mudflow",
+       "landslide houses"
       ]
      }
     },
@@ -571,10 +600,14 @@
       "tipo": "foto",
       "buscar": [
        "comunidades aisladas San Vicente Manabí",
-       "San Vicente Manabí aluvión",
-       "San Vicente Manabí lodo",
-       "San Vicente Manabí inundación",
-       "Manabí El Niño lluvias"
+       "San Vicente Manabí",
+       "Manabí",
+       "Bahía de Caráquez",
+       "Canoa Ecuador",
+       "mudslide",
+       "flood Ecuador",
+       "mudflow",
+       "landslide houses"
       ]
      }
     },
@@ -585,7 +618,9 @@
       "buscar": [
        "Fuerza Aérea Ecuatoriana helicóptero",
        "FAE helicóptero rescate",
-       "Ecuadorian Air Force helicopter"
+       "Ecuadorian Air Force helicopter",
+       "helicopter rescue flood",
+       "military helicopter"
       ]
      }
     },
@@ -609,10 +644,14 @@
       "texto": "UNA BANDERA ROJA",
       "sub": "Zona cero · San Vicente",
       "buscar": [
-       "San Vicente Manabí aluvión",
-       "San Vicente Manabí lodo",
-       "San Vicente Manabí inundación",
-       "Manabí El Niño lluvias"
+       "San Vicente Manabí",
+       "Manabí",
+       "Bahía de Caráquez",
+       "Canoa Ecuador",
+       "mudslide",
+       "flood Ecuador",
+       "mudflow",
+       "landslide houses"
       ]
      }
     },
@@ -622,15 +661,19 @@
       "tipo": "foto",
       "buscar": [
        "FAE rescate San Vicente",
-       "San Vicente Manabí aluvión",
-       "San Vicente Manabí lodo",
-       "San Vicente Manabí inundación",
-       "Manabí El Niño lluvias"
+       "San Vicente Manabí",
+       "Manabí",
+       "Bahía de Caráquez",
+       "Canoa Ecuador",
+       "mudslide",
+       "flood Ecuador",
+       "mudflow",
+       "landslide houses"
       ]
      }
     },
     {
-     "texto": "La tripulación cambió el rumbo hacia un sector lejano, adonde casi ningún carro podía llegar.",
+     "texto": "La tripulación cambió el rumbo hacia un sector adonde casi ningún carro llegaba.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -645,10 +688,14 @@
       "tipo": "foto",
       "buscar": [
        "familia rescatada San Vicente FAE",
-       "San Vicente Manabí aluvión",
-       "San Vicente Manabí lodo",
-       "San Vicente Manabí inundación",
-       "Manabí El Niño lluvias"
+       "San Vicente Manabí",
+       "Manabí",
+       "Bahía de Caráquez",
+       "Canoa Ecuador",
+       "mudslide",
+       "flood Ecuador",
+       "mudflow",
+       "landslide houses"
       ]
      }
     },
@@ -657,10 +704,14 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "San Vicente Manabí aluvión",
-       "San Vicente Manabí lodo",
-       "San Vicente Manabí inundación",
-       "Manabí El Niño lluvias"
+       "San Vicente Manabí",
+       "Manabí",
+       "Bahía de Caráquez",
+       "Canoa Ecuador",
+       "mudslide",
+       "flood Ecuador",
+       "mudflow",
+       "landslide houses"
       ]
      }
     },
@@ -670,7 +721,9 @@
       "tipo": "foto",
       "buscar": [
        "FAE helicóptero rescate",
-       "Fuerza Aérea Ecuatoriana helicóptero"
+       "Fuerza Aérea Ecuatoriana helicóptero",
+       "helicopter rescue",
+       "helicopter landing"
       ]
      }
     },
@@ -693,7 +746,9 @@
       "tipo": "foto",
       "buscar": [
        "Juan Diego Montenegro FAE",
-       "FAE rescate familia"
+       "FAE rescate familia",
+       "helicopter crew rescue",
+       "rescue helicopter"
       ]
      }
     },
@@ -703,20 +758,26 @@
       "tipo": "foto",
       "buscar": [
        "damnificados San Vicente Manabí",
-       "San Vicente Manabí aluvión",
-       "San Vicente Manabí lodo",
-       "San Vicente Manabí inundación",
-       "Manabí El Niño lluvias"
+       "San Vicente Manabí",
+       "Manabí",
+       "Bahía de Caráquez",
+       "Canoa Ecuador",
+       "mudslide",
+       "flood Ecuador",
+       "mudflow",
+       "landslide houses"
       ]
      }
     },
     {
-     "texto": "Así, las Fuerzas Armadas sacaron en helicóptero a cincuenta y cinco personas atrapadas, incluso con sus mascotas.",
+     "texto": "Así, las Fuerzas Armadas sacaron a cincuenta y cinco personas atrapadas, con sus mascotas.",
      "escena": {
       "tipo": "foto",
       "buscar": [
        "Fuerzas Armadas Ecuador rescate helicóptero Manabí",
-       "FAE rescate"
+       "FAE rescate",
+       "helicopter evacuation",
+       "rescue dog flood"
       ]
      }
     },
@@ -725,8 +786,9 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "El Niño 2026 Ecuador",
-       "El Niño sea surface temperature anomaly"
+       "El Niño sea surface temperature anomaly",
+       "El Niño 1997",
+       "El Niño"
       ]
      }
     },
@@ -736,6 +798,7 @@
       "tipo": "foto",
       "buscar": [
        "World Meteorological Organization",
+       "WMO headquarters Geneva",
        "El Niño sea surface temperature anomaly map"
       ]
      }
@@ -767,19 +830,21 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "inundaciones Ecuador 2026",
-       "Manta inundación río",
-       "Manabí El Niño lluvias"
+       "inundaciones Ecuador",
+       "Manta Ecuador",
+       "flood Ecuador",
+       "flooded street"
       ]
      }
     },
     {
-     "texto": "Si vives cerca de una quebrada o de un río, ten lista una mochila, y algo de color fuerte para pedir ayuda.",
+     "texto": "Si vives cerca de una quebrada, ten lista una mochila y algo de color fuerte para pedir ayuda.",
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "mochila de emergencia",
-       "bandera roja"
+       "emergency kit backpack",
+       "red flag",
+       "mochila de emergencia"
       ]
      }
     },
@@ -788,10 +853,14 @@
      "escena": {
       "tipo": "foto",
       "buscar": [
-       "San Vicente Manabí aluvión",
-       "San Vicente Manabí lodo",
-       "San Vicente Manabí inundación",
-       "Manabí El Niño lluvias"
+       "San Vicente Manabí",
+       "Manabí",
+       "Bahía de Caráquez",
+       "Canoa Ecuador",
+       "mudslide",
+       "flood Ecuador",
+       "mudflow",
+       "landslide houses"
       ]
      }
     }
@@ -871,7 +940,7 @@
      }
     },
     {
-     "texto": "Es el primer gran espectáculo del cielo de 2027, y ya tiene a miles de personas buscando dónde verlo.",
+     "texto": "Es el primer gran espectáculo del cielo de 2027.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -932,7 +1001,7 @@
      }
     },
     {
-     "texto": "Ese sábado, la sombra de la Luna entrará desde el océano Pacífico y cruzará el sur de Chile, por las regiones de Los Lagos y Aysén.",
+     "texto": "La sombra de la Luna entrará desde el Pacífico y cruzará el sur de Chile, por Los Lagos y Aysén.",
      "escena": {
       "tipo": "ruta",
       "a": [
@@ -1017,7 +1086,7 @@
      }
     },
     {
-     "texto": "La franja donde se verá el anillo completo mide unos doscientos ochenta kilómetros de ancho. Fuera de ella, solo se verá un Sol mordido.",
+     "texto": "El anillo completo se verá en una franja de unos doscientos ochenta kilómetros. Fuera de ella, solo un Sol mordido.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -1136,7 +1205,7 @@
      }
     },
     {
-     "texto": "Usa lentes certificados para eclipses, con la norma ISO 12312-2, o proyecta la imagen con un cartón que tenga un agujerito.",
+     "texto": "Usa lentes certificados para eclipses, o proyecta la imagen con un cartón con un agujerito.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -1283,5 +1352,5 @@
    "elegido": "NO: no da para 3 min"
   }
  ],
- "nota_editor": "Sesión de la mañana (Claude): los 4 encargos del sistema eran crímenes/violencia (San Fernando, Operación Fénix, Addis, Rahn): no se usan. Temas propios del radar con material de res1. Sin largo (hay_largo=false). Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA prohíbe los avances 'historia completa en nuestra página' (3–8 vistas), igual que ayer."
+ "nota_editor": "Sesión de la mañana (Claude): los 4 encargos del sistema eran crímenes/violencia (San Fernando, Operación Fénix, Addis, Rahn): no se usan. Temas propios del radar con material de res1. Sin largo (hay_largo=false). Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA prohíbe los avances 'historia completa en nuestra página' (3–8 vistas), igual que ayer. Guion recortado a ~395 palabras: la voz salió a 2,3–2,4 palabras/s (181–191 s)."
 }
