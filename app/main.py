@@ -12,7 +12,7 @@ except Exception as _e:          # si falla, el Clipero sigue funcionando
     diagramas = None
     print('diagramas no disponible:', _e, flush=True)
 
-VERSION = 'v52-diagramas'
+VERSION = 'v53-diagramas'
 cola = queue.Queue()
 historial = []          # (hora, puntaje) de clips enviados, para límites por hora
 stats = {'pedazos': 0, 'clips': 0, 'ult_puntaje': None, 'ult_pedazo': None}

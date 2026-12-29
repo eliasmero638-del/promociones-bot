@@ -40,6 +40,8 @@ fi
 if [ ! -d $DATA/venv ]; then python3 -m venv $DATA/venv; fi
 $DATA/venv/bin/pip install -q -U pip || echo 'pip no se pudo actualizar; sigo'
 $DATA/venv/bin/pip install -q -U -r $APP/app/requirements.txt || echo 'algún paquete falló; sigo con los que ya están'
+# aparte: si falla otro paquete de la lista, pip no instala ninguno (29-dic, diagramas de MEGA)
+$DATA/venv/bin/pip install -q --only-binary=:all: pycryptodome || echo 'pycryptodome falló; sigo sin los diagramas'
 # yt-dlp necesita un motor de JavaScript para YouTube
 if ! command -v deno >/dev/null; then curl -fsSL https://deno.land/install.sh | sh -s -- -y >/dev/null 2>&1; ln -sf /root/.deno/bin/deno /usr/local/bin/deno; fi
 # cookies subidas a /root
