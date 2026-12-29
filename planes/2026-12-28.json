@@ -1762,6 +1762,36 @@
      }
     }
    ]
+  },
+  {
+   "eid": "apolo1i",
+   "tipo": "fb",
+   "encargo": "apolo1",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "hora_fb": "23:59",
+   "hora_short": "23:59",
+   "nota": "Solo la frase de bienvenida para el video de prueba del Apolo 13. NO se publica.",
+   "titulo_youtube": "Bienvenida Apolo 13",
+   "segmentos": [
+    {
+     "texto": "Bienvenidos al video del Apolo trece.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "APOLO 13",
+      "sub": "1970"
+     }
+    },
+    {
+     "texto": "Una historia real.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "APOLO 13",
+      "sub": "1970"
+     }
+    }
+   ]
   }
  ],
  "radar": [
