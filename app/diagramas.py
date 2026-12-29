@@ -13,7 +13,7 @@ except Exception as _x:
 ARCHIVO = os.path.join(C.SECRETS, 'mega.json')     # el enlace lleva la clave: nunca a GitHub
 MARCAS = os.path.join(C.SECRETS, 'mega_marcas.json')   # para no perder las marcas si el bot se reinicia
 POR_PAGINA = 8
-MAX_TANDA = 100                                    # archivos por tanda; el resto queda marcado
+AVISO_CADA = 100                                   # Telegram deja seleccionar 100 a la vez: ahí va un separador
 PAUSA = 3                                          # segundos entre envíos (límite de Telegram)
 MAX_MB = 49                                        # límite de Telegram para bots
 PARTE_MB = 9                                       # PDF más pesados se parten (Drive solo deja leer hasta 10)
@@ -28,6 +28,10 @@ _marcados = {}                                     # id → Nodo (se conservan a
 _num_vista = itertools.count(int(time.time()))     # así los botones de antes de un reinicio no se confunden
 _bajando = threading.Lock()
 _parar = threading.Event()
+_otra = threading.Event()                          # tocó Descargar mientras ya bajaba: al terminar, sigue con lo marcado
+GENERICAS = set('and with the for diagram diagrams diagrama diagramas schematic schematics routing wiring electrical '
+                'electrico electricos electrica manual manuales system systems service repair pdf con para del los las '
+                'pindata motor engine'.split())
 
 
 def enlace_guardado():
@@ -249,14 +253,17 @@ def _tanda(carpeta, nodos, chat, v=0):
     """Baja los archivos uno por uno y los manda en grupos de 10, para marcarlos de un toque en Telegram.
     Lo que no salga queda marcado para reintentar."""
     if not _bajando.acquire(blocking=False):
-        return tg.texto('⏳ Ya estoy bajando otros. Cuando termine te aviso y sigues con estos (quedan marcados).', chat)
+        for n in nodos:
+            _marcados[n.id] = n
+        _guardar_marcas()
+        _otra.set()
+        return tg.texto('👍 Anotado. Ya estoy bajando otros; cuando termine sigo solo con estos.', chat)
     tmp = tempfile.mkdtemp(prefix='mega_', dir=C.DATA)
     try:
-        _parar.clear()
-        varios, tanda = len(nodos) > 1, nodos[:MAX_TANDA]
-        tg.texto(f'⏳ Bajando {len(tanda)} archivos ({_mb(sum(n.tam for n in tanda))}). Te llegan en grupos de {GRUPO}.'
-                 + (f'\nLos otros {len(nodos) - MAX_TANDA} quedan marcados para la siguiente tanda.'
-                    if len(nodos) > MAX_TANDA else '') if varios else
+        _parar.clear(); _otra.clear()
+        varios, tanda, avisado = len(nodos) > 1, nodos, 0
+        tg.texto(f'⏳ Bajando {len(tanda)} archivos ({_mb(sum(n.tam for n in tanda))}). Te llegan en grupos de {GRUPO} '
+                 'y sigo solo hasta terminar todos.' if varios else
                  f'⏳ Bajando {html.escape(tanda[0].nombre)} ({_mb(tanda[0].tam)})…', chat,
                  [[{'text': '🛑 Parar', 'callback_data': f'mg:{v}:x:'}]])
         r = {'listos': 0, 'fallas': [], 'grupo': []}     # grupo: [(nodo, [(ruta, nombre), …])]
@@ -285,6 +292,9 @@ def _tanda(carpeta, nodos, chat, v=0):
                 nuevo = sum(os.path.getsize(a) for a, _ in partes)
                 if r['grupo'] and (cuantos + len(partes) > GRUPO or peso + nuevo > GRUPO_MB * 1048576):
                     _mandar_grupo(r, chat)
+                    if r['listos'] // AVISO_CADA > avisado:
+                        avisado = r['listos'] // AVISO_CADA
+                        tg.texto(f'📦 Van {r["listos"]} de {len(tanda)}. Sigo con los demás…', chat)
                 r['grupo'].append((n, partes))
             if seguidas >= 3:
                 corte = 'Fallaron 3 seguidos, así que paré.'
@@ -306,14 +316,21 @@ def _tanda(carpeta, nodos, chat, v=0):
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
         _bajando.release()
+    if _otra.is_set() and not corte and _marcados and _e['carpeta'] is carpeta:
+        _tanda(carpeta, [n for n in _marcados.values() if n.id not in {f.id for f, _ in fallas}], chat, v)
 
 
 def _nombre(nodo):
     """Nombre del archivo; si no dice de qué carpeta es, se le pone delante (en Drive quedan todos juntos)."""
     nombre = nodo.nombre
     carpetas = nodo.ruta.split('/')[:-1]
-    if carpetas and not set(mega._plano(carpetas[-1]).split()) & set(mega._plano(nombre).split()):
-        nombre = f'{carpetas[-1]} - {nombre}'
+    dice = set(mega._plano(nombre).split())
+    for c in reversed(carpetas):
+        claves = {w for w in mega._plano(c).split() if len(w) > 2 and w.isalpha() and w not in GENERICAS}
+        if claves:                                 # la primera carpeta que diga algo (marca o modelo)
+            if not claves & dice:
+                nombre = f'{c} - {nombre}'
+            break
     return re.sub(r'[\\/\x00-\x1f]', '_', nombre)
 
 
