@@ -2760,5 +2760,5 @@
    "elegido": "NO: no da para historia de 3 min"
   }
  ],
- "nota_editor": "Sesión de la mañana (Claude): temas del radar viral (Harry Potter, familia de extraterrestres, Pandan View) con material propio; el único encargo del sistema (Terremoto de Puebla 2017, eid fb1) se usa para el largo (hay_largo=true) y su avance. Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (27-dic) mantiene prohibidos los avances 'historia completa en nuestra página' en Facebook."
+ "nota_editor": "Sesión de la mañana (Claude): temas del radar viral (Harry Potter, familia de extraterrestres, Pandan View) con material propio; el único encargo del sistema (Terremoto de Puebla 2017, eid fb1) se usa para el largo (hay_largo=true) y su avance. Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (27-dic) mantiene prohibidos los avances 'historia completa en nuestra página' en Facebook. Entregado a las 10:18: fb1, fb2, fb3, largo1 (con portada), largo1t, fb1f, fb2f; carruseles 14:30 y 16:30. No llegó ningún fragmento de video real (el teléfono no bajó los links de YouTube/X/Vimeo y Commons no dio nada): se compensó con 26 escenas 3D y fotos reales. fb1 quedó en 2:28 (la voz salió corta) y fb3 se recortó a 178,4 s. El largo falló por memoria al unir 75 escenas: se unió por tandas (cambio local en montaje.py, no subido)."
 }
