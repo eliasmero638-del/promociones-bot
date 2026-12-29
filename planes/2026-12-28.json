@@ -1792,6 +1792,278 @@
      }
     }
    ]
+  },
+  {
+   "eid": "mares1",
+   "tipo": "fb",
+   "encargo": "mares1",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "hora_fb": "23:59",
+   "hora_short": "23:59",
+   "musica": "misterio",
+   "nota": "PRUEBA estilo cine (29-dic). NO se publica hasta que el dueño lo apruebe.",
+   "articulo": "Los 'mares que no se mezclan': golfo de Alaska (agua de glaciar con sedimento vs agua salada; sí se mezclan con remolinos) y el Encuentro de las Aguas en Manaos (río Negro 28 °C, ~2 km/h; Solimões 22 °C, 4-6 km/h; 6 km sin mezclarse)",
+   "fuente": "https://en.wikipedia.org/wiki/Meeting_of_Waters",
+   "fuentes": [
+    "https://www.snopes.com/fact-check/merging-oceans",
+    "https://www.adn.com/science/article/mythbusting-place-where-two-oceans-meet-gulf-alaska/2013/02/05",
+    "https://earthobservatory.nasa.gov/images/79111/meeting-of-the-waters",
+    "https://en.wikipedia.org/wiki/Meeting_of_Waters"
+   ],
+   "titulo_youtube": "Los MARES que NO se mezclan… la verdad que nadie te contó",
+   "titulos_opciones": [
+    "Los MARES que NO se mezclan… la verdad que nadie te contó",
+    "Dicen que el Pacífico y el Atlántico NO se tocan… es MENTIRA",
+    "Una LÍNEA en medio del mar: esto es lo que REALMENTE pasa",
+    "Dos ríos que corren JUNTOS 6 km sin mezclarse… se ve desde el ESPACIO",
+    "El video VIRAL del océano dividido tiene una explicación increíble",
+    "¿Por qué estas aguas NO se mezclan? La ciencia lo explica"
+   ],
+   "texto_facebook": "¿Dos mares que se tocan pero no se mezclan? 🌊 El video viral tiene truco… y la verdad es todavía más impresionante. ¿Tú lo habías visto? 👇 #Océano #Ciencia #Ridmer",
+   "texto_tiktok": "Los MARES que NO se mezclan… la verdad que nadie te contó 🌊 #oceano #ciencia #curiosidades #fyp",
+   "segmentos": [
+    {
+     "texto": "Hay un video que millones de personas han compartido: dos mares que se tocan… pero no se mezclan.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Gulf of Alaska glacial sediment",
+       "Gulf of Alaska",
+       "Copper River Alaska",
+       "glacier river Alaska"
+      ],
+      "dur": 6,
+      "desde": 2
+     }
+    },
+    {
+     "texto": "Una línea perfecta en medio del océano. De un lado, agua clara. Del otro, agua oscura.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gulf of Alaska glacial sediment",
+       "Gulf of Alaska",
+       "Copper River Alaska",
+       "glacier river Alaska"
+      ]
+     }
+    },
+    {
+     "texto": "Dicen que es el Pacífico chocando con el Atlántico, y que nadie puede explicarlo.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "ocean waves",
+       "Pacific Ocean waves",
+       "sea waves"
+      ],
+      "dur": 6,
+      "desde": 0
+     }
+    },
+    {
+     "texto": "Pero eso no es verdad. Y lo que de verdad pasa ahí es todavía más interesante.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ocean aerial",
+       "sea aerial view"
+      ]
+     }
+    },
+    {
+     "texto": "Ese video se grabó en el golfo de Alaska, que es parte del océano Pacífico.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gulf of Alaska satellite",
+       "Gulf of Alaska"
+      ]
+     }
+    },
+    {
+     "texto": "Ahí no se juntan dos océanos. Lo que llega es agua de los glaciares que se derriten.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "glacier melting Alaska",
+       "glacier Alaska",
+       "glacier calving"
+      ],
+      "dur": 6,
+      "desde": 0
+     }
+    },
+    {
+     "texto": "Los ríos bajan de las montañas cargados de un polvo de roca finísimo, que los científicos llaman harina glaciar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "glacial flour river",
+       "glacial river sediment",
+       "Copper River delta"
+      ]
+     }
+    },
+    {
+     "texto": "Esa agua es dulce y viene llena de sedimento. El agua del mar es salada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "glacial river meets ocean",
+       "river plume ocean"
+      ]
+     }
+    },
+    {
+     "texto": "Y el agua salada es más densa que el agua dulce. Por eso, al encontrarse, no se mezclan de inmediato.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "sediment plume ocean satellite",
+       "river plume satellite"
+      ]
+     }
+    },
+    {
+     "texto": "Se forma una frontera que se ve a simple vista, como si alguien hubiera trazado una línea.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Gulf of Alaska glacial sediment",
+       "Gulf of Alaska",
+       "Copper River Alaska",
+       "glacier river Alaska"
+      ],
+      "dur": 6,
+      "desde": 8
+     }
+    },
+    {
+     "texto": "Pero esa línea no es fija. Las corrientes y los remolinos la mueven, y con el tiempo las dos aguas sí se mezclan.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ocean eddies satellite",
+       "eddies Gulf of Alaska"
+      ]
+     }
+    },
+    {
+     "texto": "Lo mismo pasa en uno de los lugares más impresionantes del mundo: Manaos, en Brasil.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Manaus aerial",
+       "Manaus Brazil"
+      ]
+     }
+    },
+    {
+     "texto": "Ahí se encuentran el río Negro, de aguas oscuras, y el río Solimões, de color café.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Meeting of Waters Manaus",
+       "Encontro das Águas",
+       "Rio Negro Solimões",
+       "Manaus river"
+      ],
+      "dur": 6,
+      "desde": 0
+     }
+    },
+    {
+     "texto": "Durante seis kilómetros corren uno al lado del otro sin mezclarse.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Meeting of Waters Manaus",
+       "Encontro das Águas",
+       "Rio Negro Solimões",
+       "Manaus river"
+      ]
+     }
+    },
+    {
+     "texto": "El río Negro va a unos dos kilómetros por hora y está a veintiocho grados.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rio Negro Amazon",
+       "Rio Negro Manaus"
+      ]
+     }
+    },
+    {
+     "texto": "El Solimões es más frío, unos veintidós grados, y corre entre cuatro y seis kilómetros por hora.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Solimões River",
+       "Amazon river Solimões"
+      ]
+     }
+    },
+    {
+     "texto": "Esa diferencia de temperatura, velocidad y sedimento los mantiene separados, hasta que, decenas de kilómetros después, terminan fundiéndose.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Meeting of Waters Manaus",
+       "Encontro das Águas",
+       "Rio Negro Solimões",
+       "Manaus river"
+      ],
+      "dur": 6,
+      "desde": 8
+     }
+    },
+    {
+     "texto": "La frontera es tan grande que se puede ver desde el espacio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Meeting of Waters satellite",
+       "Encontro das Aguas satellite NASA"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y el Pacífico y el Atlántico? Sí se juntan, al sur de Sudamérica, y sus aguas se mezclan sin ninguna línea mágica.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cape Horn",
+       "Drake Passage"
+      ]
+     }
+    },
+    {
+     "texto": "Así que la próxima vez que veas ese video, ya sabes: no son dos océanos peleando. Es la física del agua.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "ocean waves aerial",
+       "sea aerial"
+      ],
+      "dur": 6,
+      "desde": 4
+     }
+    },
+    {
+     "texto": "¿Tú lo habías visto? Te leo en los comentarios. Y sigue a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ocean sunset",
+       "sea horizon"
+      ]
+     }
+    }
+   ]
   }
  ],
  "radar": [
