@@ -51,18 +51,21 @@ videos() {
         timeout 2400 $YT -q --no-playlist -f "bv*[height<=1080]+ba/b[height<=1080]/b" \
           --merge-output-format mp4 -o "$D/vlisto/$ID.%(ext)s" "$U" 2>>$D/yt.log
       else
-        # 29-dic: --download-sections fallaba siempre (ffmpeg exited with code 8). Ahora: primero un archivo
-        # único de hasta 720p (sin unir audio/video) cortado por yt-dlp; si falla, se baja entero y se corta aquí.
-        timeout 300 $YT -q --no-playlist --download-sections "*$A-$B" -f "bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/bv*/b" \
-          -o "$D/vlisto/$ID.%(ext)s" "$U" 2>>$D/yt.log
-        if [ -z "$(ls $D/vlisto/$ID.* 2>/dev/null | grep -v part)" ]; then
+        # 29-dic: --download-sections fallaba (ffmpeg code 8) y con cookies YouTube no da formatos
+        # ("Requested format is not available"). Se prueba con y sin cookies; si el corte falla, se baja entero y se corta aquí.
+        FM="bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/bv*/b"
+        for Y in "$YT" "yt-dlp --no-warnings --js-runtimes node" "yt-dlp --no-warnings"; do
+          timeout 300 $Y -q --no-playlist --download-sections "*$A-$B" -f "$FM" -o "$D/vlisto/$ID.%(ext)s" "$U" 2>>$D/yt.log
+          [ -n "$(ls $D/vlisto/$ID.* 2>/dev/null | grep -v part)" ] && break
           rm -f $D/vlisto/$ID.*
-          timeout 900 $YT -q --no-playlist -f "bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/bv*/b" -o "$D/vtmp_$ID.%(ext)s" "$U" 2>>$D/yt.log
+          timeout 900 $Y -q --no-playlist -f "$FM" -o "$D/vtmp_$ID.%(ext)s" "$U" 2>>$D/yt.log
           T=$(ls $D/vtmp_$ID.* 2>/dev/null | grep -v part | head -1)
           [ -n "$T" ] && ffmpeg -v error -y -ss "$A" -i "$T" -t "$(awk "BEGIN{print $B-$A}")" -c:v libx264 -preset veryfast \
             -crf 22 -an "$D/vlisto/$ID.mp4" 2>>$D/yt.log
           rm -f $D/vtmp_$ID.*
-        fi
+          [ -n "$(ls $D/vlisto/$ID.* 2>/dev/null | grep -v part)" ] && break
+          rm -f $D/vlisto/$ID.*
+        done
       fi
       F=$(ls $D/vlisto/$ID.* 2>/dev/null | head -1)
       if [ -n "$F" ]; then
