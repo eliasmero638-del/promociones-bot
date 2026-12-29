@@ -1,0 +1,2764 @@
+{
+ "fecha": "2026-12-29",
+ "modo": "claude",
+ "videos": [
+  {
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "eid": "fb1",
+   "tipo": "fb",
+   "encargo": "res1",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "musica": "epico",
+   "articulo": "Serie de Harry Potter de HBO: estreno mundial del 25-dic-2026 y el casting de 40.000 videos",
+   "fuente": "https://www.infobae.com/entretenimiento/2026/12/26/harry-potter-logro-la-mayor-audiencia-en-reino-unido-para-una-serie-de-hbo-desde-game-of-thrones",
+   "fuentes": [
+    "https://www.infobae.com/entretenimiento/2026/12/26/harry-potter-logro-la-mayor-audiencia-en-reino-unido-para-una-serie-de-hbo-desde-game-of-thrones",
+    "https://www.eldiario.es/series/magico-agotador-viaje-encontrar-nuevo-harry-potter-dejamos-contar-recibimos-40-000-videos_1_13754577.html",
+    "https://www.tvguide.co.uk/articles/harry-potter-tv-show-reveals-dominic-mclaughlins-incredible-audition-tape/",
+    "https://potterish.com/32000-children-auditions-harry-potter-hbo-series/?lang=en",
+    "https://news.stv.tv/entertainment/daniel-radcliffe-writes-letter-to-young-scots-actor-playing-harry-potter-in-new-series"
+   ],
+   "titulo_youtube": "40.000 niños querían ser HARRY POTTER… y ganó el que leyó un POEMA sobre su fin de semana",
+   "titulos_opciones": [
+    "40.000 niños querían ser HARRY POTTER… y ganó el que leyó un POEMA sobre su fin de semana",
+    "Así encontraron al NUEVO Harry Potter de la serie de HBO 😱",
+    "Nuevo Harry Potter: mandó un video de 30 segundos… y le ganó a 40.000 niños",
+    "La ÚNICA regla para ser el nuevo Harry Potter era: “nada de Harry Potter”",
+    "Daniel Radcliffe le escribió una CARTA al nuevo Harry Potter",
+    "Serie de Harry Potter: la audiencia más grande de HBO desde Juego de Tronos",
+    "Quién es Dominic McLaughlin, el niño escocés que ahora es Harry Potter"
+   ],
+   "descripcion_youtube": "La nueva serie de Harry Potter se estrenó el 25 de diciembre en HBO Max y rompió récords en el Reino Unido. Pero lo más increíble es cómo encontraron a Harry, Hermione y Ron: más de 40.000 videos de niños de 9 a 11 años… y una sola regla.\nLas escenas 3D son recreaciones. Fuentes: Infobae/Deadline, eldiario.es, TV Guide UK, STV, Potterish.\n#harrypotter #hbomax #serieharrypotter #curiosidades #ridmer",
+   "etiquetas": [
+    "Harry Potter",
+    "serie Harry Potter",
+    "HBO Max",
+    "Dominic McLaughlin",
+    "nuevo Harry Potter",
+    "casting",
+    "curiosidades"
+   ],
+   "texto_facebook": "40.000 niños mandaron un video para ser el nuevo Harry Potter… y el elegido solo leyó un poema sobre su fin de semana 😱 La única regla del casting era: nada de Harry Potter. ¿Tú ya viste la nueva serie? 👇 #HarryPotter #HBOMax #Curiosidades #HistoriasReales",
+   "texto_tiktok": "40.000 niños querían ser HARRY POTTER… y ganó el del POEMA 😱 La única regla del casting era “nada de Harry Potter”. Así encontraron a los nuevos Harry, Hermione y Ron. #harrypotter #hbomax #serieharrypotter #dominicmclaughlin #curiosidades #parati",
+   "miniatura": {
+    "texto": "40.000 NIÑOS"
+   },
+   "segmentos": [
+    {
+     "texto": "Cuarenta mil niños mandaron un video para ser el nuevo Harry Potter.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "40.000 VIDEOS",
+      "sub": "Reino Unido",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Y el elegido no recitó nada de magia: leyó un poema suyo sobre su fin de semana.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "Glenfinnan Viaduct",
+       "Jacobite steam train",
+       "steam train viaduct Scotland"
+      ]
+     }
+    },
+    {
+     "texto": "Esta es la historia de cómo encontraron a los nuevos Harry, Hermione y Ron.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Hogwarts model studio tour",
+       "Hogwarts castle model",
+       "Warner Bros. Studio Tour London"
+      ]
+     }
+    },
+    {
+     "texto": "El veinticinco de diciembre, la nueva serie de Harry Potter se estrenó en todo el mundo a la vez.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "25 DE DICIEMBRE",
+      "sub": "Estreno mundial · HBO Max",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "En el Reino Unido la vieron en vivo dos millones setecientas mil personas esa misma noche.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2,7 MILLONES",
+      "sub": "en vivo · Reino Unido",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Es su mayor audiencia allí desde el final de Juego de Tronos.",
+     "escena": {
+      "tipo": "video",
+      "desde": 1,
+      "dur": 5,
+      "buscar_video": [
+       "King's Cross station London",
+       "London King's Cross",
+       "London train station crowd"
+      ]
+     }
+    },
+    {
+     "texto": "Las directoras de casting, Lucy Bevan y Emily Brockmann, pidieron niños de nueve a once años.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "DE 9 A 11 AÑOS",
+      "sub": "la convocatoria",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Cada uno debía grabar un video de treinta segundos, con un poema o un cuento que le gustara.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Había una sola regla: nada de Harry Potter.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "NADA DE HARRY POTTER",
+      "sub": "la única regla",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Para diciembre de dos mil veinticuatro ya habían llegado más de treinta y dos mil videos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "+32.000",
+      "sub": "diciembre de 2024",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Y siguieron llegando. Brockmann contó que dejaron de contar cuando llegaron a cuarenta mil.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Después viajaron a Londres, Mánchester, Escocia, Irlanda y Gales, buscando niños con magia de verdad.",
+     "escena": {
+      "tipo": "video",
+      "desde": 1,
+      "dur": 5,
+      "buscar_video": [
+       "Glasgow city",
+       "Glasgow street",
+       "Scotland city aerial"
+      ]
+     }
+    },
+    {
+     "texto": "En Glasgow, Escocia, apareció un niño llamado Dominic McLaughlin.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 55.8642,
+      "lon": -4.2518,
+      "lugar": "GLASGOW · ESCOCIA",
+      "km": 8,
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Era un poema que había escrito él mismo, sobre cómo pasaba su fin de semana.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Lucy Bevan dijo que tenía una especie de confianza tranquila en sí mismo.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Dom tenía una especie de confianza tranquila en sí mismo",
+      "autor": "Lucy Bevan, directora de casting"
+     }
+    },
+    {
+     "texto": "En Londres conocieron a Arabella Stanton, que en su video recitó el poema Invictus.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "London Tower Bridge",
+       "London city",
+       "Westminster London"
+      ]
+     }
+    },
+    {
+     "texto": "Dicen que la terminó de conquistar una risa espontánea, que mostró que además de estudiosa podía ser traviesa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Y para Ron eligieron a Alastair Stout.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Platform 9 3/4 King's Cross",
+       "Platform nine and three quarters",
+       "King's Cross station"
+      ]
+     }
+    },
+    {
+     "texto": "En mayo de dos mil veinticinco anunciaron a los tres, y en julio empezó el rodaje.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MAYO 2025",
+      "sub": "anuncian a los tres",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces pasó algo que Dominic no esperaba.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Daniel Radcliffe, el Harry Potter de las películas, le escribió una carta.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Daniel Radcliffe",
+      "sub": "El Harry de las películas",
+      "buscar": [
+       "Daniel Radcliffe",
+       "Daniel Radcliffe 2019",
+       "Daniel Radcliffe Comic-Con"
+      ]
+     }
+    },
+    {
+     "texto": "Le deseó que la pasara bien, incluso mejor de lo que él la pasó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Daniel Radcliffe",
+       "Daniel Radcliffe 2016"
+      ]
+     }
+    },
+    {
+     "texto": "Radcliffe contó que el niño le respondió con una nota muy tierna.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Dominic tenía once años cuando lo eligieron.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "11 AÑOS",
+      "sub": "Dominic McLaughlin",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy comparte la serie con John Lithgow, que hace de Dumbledore, y con Paapa Essiedu, que es Snape.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "John Lithgow",
+      "sub": "Dumbledore",
+      "buscar": [
+       "John Lithgow",
+       "John Lithgow 2019"
+      ]
+     }
+    },
+    {
+     "texto": "La primera temporada tiene ocho capítulos.",
+     "escena": {
+      "tipo": "video",
+      "desde": 8,
+      "dur": 5,
+      "buscar_video": [
+       "Glenfinnan Viaduct",
+       "Jacobite steam train",
+       "Hogwarts Express"
+      ]
+     }
+    },
+    {
+     "texto": "Después de los dos primeros, llega un capítulo cada domingo, desde el tres de enero hasta el siete de febrero.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "3 ENE → 7 FEB",
+      "sub": "un capítulo cada domingo",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Las directoras lo resumieron así: son niños comunes, pero todos son extraordinarios.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "Cuarenta mil videos, y el elegido solo habló de su fin de semana.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú la vas a ver? Síguenos en Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Warner Bros. Studio Tour London",
+       "Harry Potter studio tour",
+       "Hogwarts model studio tour",
+       "Glenfinnan Viaduct",
+       "Platform 9 3/4 King's Cross",
+       "Jacobite steam train"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "eid": "fb2",
+   "tipo": "fb",
+   "encargo": "res1",
+   "hora_fb": "17:00",
+   "hora_short": "17:00",
+   "musica": "misterio",
+   "articulo": "'Familia de extraterrestres' en Ciudad Juárez (video de Maussan, 24-dic-2026) y en Capiatá, Paraguay (23-dic-2026): qué se sabe",
+   "fuente": "https://www.aztecajalisco.com/tendenciayviral/una-familia-de-aliens-video-revela-extranas-figuras-en-cerro-de-ciudad-juarez/",
+   "fuentes": [
+    "https://www.aztecajalisco.com/tendenciayviral/una-familia-de-aliens-video-revela-extranas-figuras-en-cerro-de-ciudad-juarez/",
+    "https://www.record.com.mx/historia/video-aparece-familia-de-aliens-en-cerro-de-ciudad-juarez-esto-presento-jaime-maussan-2026122618534934905",
+    "https://www.extra.com.py/actualidad/mujer-en-capiata-grabo-a-una-supuesta-familia-de-extraterrestres",
+    "https://mexiconewsdaily.com/lifestyle/mexico-best-known-ufologists-latest-claim-humanoid-being-near-northern-border/",
+    "https://www.aztecaciudadjuarez.com/viral-y/captan-en-camara-figuras-en-bola-fuego-un-cerro-y-avivan-teorias-en-la-frontera/"
+   ],
+   "titulo_youtube": "¿Una FAMILIA DE EXTRATERRESTRES en Ciudad Juárez y en Paraguay? Esto es lo que se sabe 👽",
+   "titulos_opciones": [
+    "¿Una FAMILIA DE EXTRATERRESTRES en Ciudad Juárez y en Paraguay? Esto es lo que se sabe 👽",
+    "Una cámara trampa grabó 4 FIGURAS que brillan en un cerro de Ciudad Juárez",
+    "Familia de aliens en Ciudad Juárez: ¿es REAL el video de Jaime Maussan?",
+    "Sus perros ladraban hacia los árboles… y la cámara captó SILUETAS en Paraguay",
+    "Extraterrestres en Paraguay: la verdad del video viral de Capiatá",
+    "Ciudad Juárez, TERCERA vez este año: primero una criatura, ahora una familia de luz",
+    "¿Es verdad lo que te llegó? Los videos de aliens más virales de esta Navidad"
+   ],
+   "descripcion_youtube": "Dos videos de supuestos extraterrestres se hicieron virales esta Navidad: cuatro figuras luminosas en un cerro de Ciudad Juárez y unas siluetas entre los árboles en Capiatá, Paraguay. ¿Qué muestran de verdad y qué dicen las autoridades y los expertos?\nLas escenas 3D son recreaciones. Fuentes: Azteca Jalisco, Récord, Extra (Paraguay), Mexico News Daily.\n#extraterrestres #ovni #ciudadjuarez #paraguay #misterio #ridmer",
+   "etiquetas": [
+    "familia de extraterrestres",
+    "Ciudad Juárez",
+    "Jaime Maussan",
+    "Capiatá",
+    "Paraguay",
+    "ovni",
+    "misterio",
+    "es real"
+   ],
+   "texto_facebook": "Una cámara trampa grabó cuatro figuras que brillan en un cerro de Ciudad Juárez 👽 Y en Paraguay, unas siluetas entre los árboles mientras los perros ladraban. ¿Es verdad lo que te llegó? ¿Tú qué crees que son? 👇 #Extraterrestres #CiudadJuarez #Paraguay #Misterio",
+   "texto_tiktok": "¿FAMILIA DE EXTRATERRESTRES en Ciudad Juárez y en Paraguay? 👽 Cuatro figuras de luz en un cerro y siluetas entre los árboles. Esto es lo que se sabe de verdad. #extraterrestres #ovni #ciudadjuarez #paraguay #aliens #misterio",
+   "miniatura": {
+    "texto": "¿SON REALES?"
+   },
+   "segmentos": [
+    {
+     "texto": "Una cámara en un cerro de Ciudad Juárez grabó cuatro figuras que brillan en la oscuridad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "CIUDAD JUÁREZ",
+      "sub": "Chihuahua · México",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "Y en Paraguay, un video muestra lo que muchos llaman una familia de extraterrestres, a plena luz del día.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Capiatá",
+       "Capiatá Paraguay",
+       "Paraguay countryside",
+       "Departamento Central Paraguay",
+       "Paraguay forest"
+      ]
+     }
+    },
+    {
+     "texto": "Los dos videos se volvieron virales en toda Latinoamérica esta Navidad. Pero, ¿es verdad lo que muestran?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "Empecemos por México.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 31.69,
+      "lon": -106.42,
+      "lugar": "CIUDAD JUÁREZ",
+      "km": 20,
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "El veinticuatro de diciembre, el investigador de ovnis Jaime Maussan publicó un video de un minuto y medio.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Jaime Maussan",
+      "sub": "Investigador de ovnis",
+      "buscar": [
+       "Jaime Maussan",
+       "Jaime Maussan 2023"
+      ]
+     }
+    },
+    {
+     "texto": "Según él, una cámara trampa en el cerro del Pocito de Agua captó una serie de entidades no humanas luminosas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://x.com/jaimemaussan1/status/2136155695011832151",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "night sky lights mountain",
+       "desert night"
+      ]
+     }
+    },
+    {
+     "texto": "Se ven cuatro siluetas de pie, con una cabeza separada del cuerpo y los brazos abiertos hacia los lados.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://x.com/jaimemaussan1/status/2136155695011832151",
+      "desde": 45,
+      "dur": 6,
+      "buscar_video": [
+       "night lights",
+       "night desert"
+      ]
+     }
+    },
+    {
+     "texto": "Parecen tener luz propia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "Maussan asegura que Ciudad Juárez es un punto importante de contacto con seres de otros mundos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "Y no es la primera vez este año.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "En octubre, otra cámara trampa en el Valle de Juárez grabó a una criatura pálida, de cola larga, que trepaba una pared.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "OCTUBRE 2026",
+      "sub": "El Ser del Valle de Juárez",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "Maussan la llamó el Ser del Valle de Juárez y la relacionó con animales muertos en Samalayuca.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Samalayuca",
+       "Médanos de Samalayuca",
+       "Samalayuca dunes"
+      ]
+     }
+    },
+    {
+     "texto": "Pero Protección Civil de Juárez dijo que no tenía ningún reporte oficial de un animal misterioso atacando ganado.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "No hay reportes oficiales de un animal misterioso atacando ganado",
+      "autor": "Protección Civil de Ciudad Juárez"
+     }
+    },
+    {
+     "texto": "Ahora vamos a Paraguay.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -25.355,
+      "lon": -57.445,
+      "lugar": "CAPIATÁ · PARAGUAY",
+      "km": 15,
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "En Capiatá, cerca de Asunción, una mujer grababa a su hijo en una zona con árboles.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Capiatá",
+       "Capiatá Paraguay",
+       "Paraguay countryside",
+       "Departamento Central Paraguay",
+       "Paraguay forest"
+      ]
+     }
+    },
+    {
+     "texto": "De pronto sus perros empezaron a ladrar sin parar hacia el monte.",
+     "escena": {
+      "tipo": "video",
+      "desde": 1,
+      "dur": 5,
+      "buscar_video": [
+       "dog barking",
+       "dogs barking",
+       "barking dog"
+      ]
+     }
+    },
+    {
+     "texto": "Y entre los árboles, al fondo, se movían unas siluetas que ella no había visto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "Alguien lo publicó como una familia de extraterrestres, y se hizo viral.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el diario Extra, de Paraguay, revisó el caso.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Asunción Paraguay",
+       "Asunción city",
+       "Paraguay newspaper"
+      ]
+     }
+    },
+    {
+     "texto": "No se sabe quién grabó, ni cuándo, ni en qué lugar exacto de Capiatá.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "¿QUIÉN? ¿CUÁNDO? ¿DÓNDE?",
+      "sub": "sin datos verificables",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "No hay ningún reporte oficial de autoridades ni de científicos que confirme que el video es real.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "Y advierte que podría estar editado con efectos para ganar vistas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "Los expertos recuerdan que el zoom digital y las luces de autos, linternas o fogatas pueden formar siluetas que engañan al ojo.",
+     "escena": {
+      "tipo": "video",
+      "desde": 1,
+      "dur": 6,
+      "buscar_video": [
+       "car headlights night",
+       "flashlight night",
+       "campfire night"
+      ]
+     }
+    },
+    {
+     "texto": "Y hay un antecedente famoso.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "En dos mil siete, en Metepec, cerca de Toluca, apareció un supuesto extraterrestre atrapado en una trampa para ratas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "2007 · METEPEC",
+      "sub": "Estado de México",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "Lo llamaron el Ser de Metepec. Al final resultó ser un mono ardilla, alterado por un taxidermista.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Saimiri squirrel monkey",
+       "squirrel monkey",
+       "Saimiri sciureus"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces, ¿hay extraterrestres en Juárez y en Paraguay?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta hoy, no existe ninguna prueba científica de que lo sean. Son videos sin explicar, no pruebas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SIN PRUEBAS",
+      "sub": "hasta hoy",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú qué crees que son? Síguenos en Ridmer para más misterios reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ciudad Juárez",
+       "Sierra de Juárez Chihuahua",
+       "Cerro Bola Ciudad Juárez",
+       "Chihuahuan Desert night",
+       "Ciudad Juárez mountains",
+       "desert night sky"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "eid": "fb3",
+   "tipo": "fb",
+   "encargo": "res1",
+   "hora_fb": "20:00",
+   "hora_short": "20:00",
+   "musica": "suspenso",
+   "articulo": "Deslizamiento en el mirador Pandan View, Mandeh (Sumatra Occidental, Indonesia), 25-dic-2026: 25 vehículos arrastrados, sin muertos",
+   "fuente": "https://www.archyde.com/landslides-block-mandeh-coast-road-trap-25-vehicles-pandan/",
+   "fuentes": [
+    "https://www.archyde.com/landslides-block-mandeh-coast-road-trap-25-vehicles-pandan/",
+    "https://www.newday.id/post/detik-detik-longsor-terjang-pandan-view-mandeh-puluhan-kendaraan-jadi-korban",
+    "https://news.detik.com/berita/d-8814253/puluhan-kendaraan-tertimbun-longsor-di-pandan-view-mulai-dievakuasi",
+    "https://www.cnnindonesia.com/nasional/20261226070559-20-1443026/pandan-view-mandeh-sumbar-longsor-25-kendaraan-tertimbun"
+   ],
+   "titulo_youtube": "Un estacionamiento ENTERO se fue cerro abajo… con 25 vehículos adentro 😱",
+   "titulos_opciones": [
+    "Un estacionamiento ENTERO se fue cerro abajo… con 25 vehículos adentro 😱",
+    "La cámara grabó cómo el SUELO desaparecía bajo 25 vehículos en Navidad",
+    "Deslizamiento en Indonesia: el video del mirador que se fue al VACÍO",
+    "10 carros y 15 motos cayeron por un acantilado… y NO murió nadie",
+    "Se estacionaron para ver el mar… y el piso se los tragó",
+    "Pandan View: así se derrumbó el mirador más bonito de Sumatra",
+    "Llovió 5 días seguidos… y el borde del acantilado ya no aguantó"
+   ],
+   "descripcion_youtube": "El 25 de diciembre de 2026, el estacionamiento del mirador Pandan View, en Mandeh (Sumatra Occidental, Indonesia), se deslizó por el acantilado con 10 carros y 15 motos. Una cámara de seguridad lo grabó. Esto es lo que pasó y por qué.\nLas escenas 3D son recreaciones. Fuentes: CNN Indonesia, detik, New Day, Archyde.\n#indonesia #deslizamiento #landslide #videoviral #ridmer",
+   "etiquetas": [
+    "Pandan View",
+    "Mandeh",
+    "deslizamiento",
+    "Indonesia",
+    "landslide",
+    "video viral",
+    "Sumatra"
+   ],
+   "texto_facebook": "Un estacionamiento entero se fue cerro abajo con 25 vehículos adentro 😱 Pasó en Navidad, en un mirador de Indonesia, y una cámara lo grabó. Lo más increíble: no murió nadie. ¿Tú te habrías estacionado ahí? 👇 #Indonesia #Deslizamiento #VideoViral #HistoriasReales",
+   "texto_tiktok": "Un ESTACIONAMIENTO ENTERO se fue cerro abajo con 25 vehículos 😱 Pasó en Navidad en Indonesia y la cámara lo grabó todo. #deslizamiento #indonesia #landslide #videoviral #lluvias #parati",
+   "miniatura": {
+    "texto": "SE FUE AL VACÍO"
+   },
+   "segmentos": [
+    {
+     "texto": "Un estacionamiento entero se fue cerro abajo, con veinticinco vehículos adentro.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "25 VEHÍCULOS",
+      "sub": "Sumatra · Indonesia",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó el día de Navidad, en un mirador turístico de Indonesia, y una cámara lo grabó.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=IasxZFotPRg",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "landslide",
+       "mudslide"
+      ]
+     }
+    },
+    {
+     "texto": "Esta es la historia de Pandan View.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Mandeh es una costa de islas y aguas turquesa en Sumatra Occidental, al sur de la ciudad de Padang.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -1.21,
+      "lon": 100.43,
+      "lugar": "MANDEH · SUMATRA OCCIDENTAL",
+      "km": 30,
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Pandan View es un hospedaje construido en lo alto de un acantilado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Kawasan Mandeh",
+       "Mandeh island",
+       "Carocok Tarusan"
+      ]
+     }
+    },
+    {
+     "texto": "Su estacionamiento estaba justo al borde del precipicio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Desde hacía días llovía con fuerza en la zona.",
+     "escena": {
+      "tipo": "video",
+      "desde": 1,
+      "dur": 5,
+      "buscar_video": [
+       "heavy rain",
+       "tropical rain storm"
+      ]
+     }
+    },
+    {
+     "texto": "El lunes veintiuno de diciembre, cinco deslizamientos cayeron sobre la carretera de la costa.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LUNES 21 DE DICIEMBRE",
+      "sub": "5 deslizamientos en la vía",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Uno tapó con rocas y tierra unos ciento cincuenta metros de vía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Un grupo de sesenta turistas, con niños, quedó aislado. Cruzaron un cerro a pie y dejaron su bus abandonado tres días.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "La policía avisó que no había otro camino. Ni autos ni motos podían pasar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "landslide road Indonesia",
+       "landslide road",
+       "longsor"
+      ]
+     }
+    },
+    {
+     "texto": "Pero en Pandan View todavía había gente.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "El viernes veinticinco, a primera hora de la tarde, una familia de once personas seguía en el lugar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "VIERNES 25 · TARDE",
+      "sub": "Pandan View · Mandeh",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Lo que pasó después lo grabó una cámara de seguridad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "En el video se ve cómo el suelo del estacionamiento empieza a hundirse.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=KYd4mIFjiZM",
+      "desde": 3,
+      "dur": 6,
+      "buscar_video": [
+       "landslide",
+       "landslide video"
+      ]
+     }
+    },
+    {
+     "texto": "Los árboles y la reja de la entrada se inclinan.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=_WPAnpSSMLI",
+      "desde": 8,
+      "dur": 4,
+      "buscar_video": [
+       "landslide trees",
+       "landslide"
+      ]
+     }
+    },
+    {
+     "texto": "Y de pronto todo se desliza hacia el vacío.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Diez carros y quince motos fueron arrastrados por la pendiente.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "10 CARROS · 15 MOTOS",
+      "sub": "arrastrados cerro abajo",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Parte de la vía se partió, y donde estaba el estacionamiento quedó una pared de tierra desnuda.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://20.detik.com/detikupdate/20261226-261226004/video-detik-detik-longsor-di-wisata-mandeh-sumbar-sejumlah-mobil-tertimbun",
+      "desde": 10,
+      "dur": 5,
+      "buscar_video": [
+       "landslide aftermath",
+       "landslide"
+      ]
+     }
+    },
+    {
+     "texto": "¿Por qué pasó? La primera explicación es la lluvia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "El agua empapó la tierra durante días, la hizo más pesada y la volvió resbalosa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Y el borde del acantilado ya no aguantó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Lo más increíble: no murió nadie.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "CERO MUERTOS",
+      "sub": "según el gobierno local",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Todos los visitantes y huéspedes fueron llevados a un lugar seguro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "El sábado empezó el rescate de los vehículos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=_WPAnpSSMLI",
+      "desde": 40,
+      "dur": 5,
+      "buscar_video": [
+       "excavator",
+       "rescue workers mud"
+      ]
+     }
+    },
+    {
+     "texto": "Policías, bomberos y la agencia de desastres trabajaron con cuidado, porque la tierra seguía moviéndose.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Armen, jefe de la agencia de desastres de Pesisir Selatan, dijo que el suelo todavía era sensible a la maquinaria pesada.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "El suelo todavía es sensible a la maquinaria pesada",
+      "autor": "Armen, jefe del BPBD de Pesisir Selatan"
+     }
+    },
+    {
+     "texto": "El sábado por la tarde habían sacado cuatro carros. Calculan que sacarlos todos tomará unos cinco días.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Toda la zona de Mandeh quedó cerrada, en estado de emergencia por inundaciones y deslizamientos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "West Sumatra flood",
+       "Padang flood",
+       "Sumatra flood"
+      ]
+     }
+    },
+    {
+     "texto": "Y la agencia nacional de desastres advirtió que podría haber más, porque sigue lloviendo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "Un mirador para ver el mar, y en segundos el suelo desapareció.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú te habrías estacionado ahí? Síguenos en Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mandeh",
+       "Mandeh Pesisir Selatan",
+       "Kawasan Mandeh",
+       "Pesisir Selatan",
+       "West Sumatra coast",
+       "landslide Indonesia"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "encargo": "fb1",
+   "hora_foto": "15:30",
+   "titulo_youtube": "40.000 niños querían ser Harry Potter… y ganó el del poema",
+   "texto_foto": "40.000 niños mandaron un video para ser el nuevo Harry Potter… y el elegido solo leyó un poema sobre su fin de semana.\n\nLas directoras de casting Lucy Bevan y Emily Brockmann pidieron niños de 9 a 11 años: un video de 30 segundos con un poema o un cuento que les gustara. Había una sola regla: nada de Harry Potter. Para diciembre de 2024 ya habían llegado más de 32.000 videos; después dejaron de contar cuando pasaron los 40.000.\n\nEn Glasgow, Escocia, encontraron a Dominic McLaughlin, de 11 años. No hizo hechizos: recitó un poema que él mismo escribió sobre cómo pasaba su fin de semana. “Tenía una especie de confianza tranquila”, dijo Bevan. Daniel Radcliffe, el Harry de las películas, le escribió una carta para desearle que la pasara incluso mejor que él.\n\nLa serie se estrenó el 25 de diciembre en HBO Max y en el Reino Unido la vieron en vivo 2,7 millones de personas: la mayor audiencia de HBO allí desde el final de Juego de Tronos.\n\n¿Tú la vas a ver? 👇\n#HarryPotter #HBOMax #Curiosidades"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "encargo": "fb3",
+   "hora_foto": "19:00",
+   "titulo_youtube": "Un estacionamiento entero se fue por el acantilado con 25 vehículos",
+   "texto_foto": "Un estacionamiento entero se fue cerro abajo… con 25 vehículos adentro 😱\n\nPasó el 25 de diciembre en Pandan View, un hospedaje en lo alto de un acantilado en Mandeh, Sumatra Occidental (Indonesia). Llevaba días lloviendo: el 21 de diciembre cinco deslizamientos ya habían cerrado la carretera de la costa y 60 turistas tuvieron que cruzar un cerro a pie.\n\nEl viernes de Navidad, en la tarde, una cámara de seguridad grabó cómo el suelo del estacionamiento se hundía, los árboles y la reja se inclinaban… y todo se deslizaba al vacío. Diez carros y quince motos fueron arrastrados por la pendiente. Donde estaba el estacionamiento quedó una pared de tierra.\n\nLo más increíble: no murió nadie. Todos los visitantes fueron evacuados a tiempo. El rescate de los vehículos podría tardar unos cinco días y la zona sigue en emergencia porque sigue lloviendo.\n\n¿Tú te habrías estacionado ahí? 👇\n#Indonesia #Deslizamiento #HistoriasReales"
+  },
+  {
+   "eid": "largo1",
+   "tipo": "largo",
+   "encargo": "fb1",
+   "hora_youtube": "18:00",
+   "intro": true,
+   "gancho": 2,
+   "titulo_video": " ",
+   "musica": "suspenso",
+   "articulo": "Terremoto de Puebla del 19 de septiembre de 2017",
+   "fuente": "https://es.wikipedia.org/wiki/Terremoto_de_Puebla_de_2017",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Terremoto_de_Puebla_de_2017",
+    "https://politica.expansion.mx/mexico/2024/09/19/sismos-19-septiembre-1985-2017-y-2022",
+    "https://www.bluradio.com/mundo/murio-la-perrita-frida-simbolo-del-terremoto-de-mexico-de-2017-que-salvo-la-vida-de-12-personas-cb20"
+   ],
+   "titulo_youtube": "Hicieron el SIMULACRO a las 11… y a la 1:14 llegó el TERREMOTO de verdad: el 19-S de 2017",
+   "titulos_opciones": [
+    "Hicieron el SIMULACRO a las 11… y a la 1:14 llegó el TERREMOTO de verdad: el 19-S de 2017",
+    "La ALERTA SÍSMICA no sonó: la historia completa del terremoto del 19 de septiembre de 2017",
+    "Tres TERREMOTOS el mismo día: el misterio del 19 de septiembre en México",
+    "Lo que NADIE te contó de la perrita FRIDA y el sismo de 2017",
+    "19 de septiembre: ¿maldición o coincidencia? Lo que dicen los científicos",
+    "Sismo 19S 2017: minuto a minuto del terremoto que paralizó México",
+    "Por qué la Ciudad de México tiembla tanto: el lago escondido bajo sus calles"
+   ],
+   "descripcion_youtube": "El 19 de septiembre de 2017, dos horas después del simulacro nacional, un terremoto de magnitud 7,1 sacudió el centro de México. La alerta sísmica sonó tarde por primera vez, decenas de edificios cayeron y miles de voluntarios salieron a rescatar. Te contamos paso a paso qué pasó, la verdad sobre la perrita Frida y el misterio de los tres sismos del 19 de septiembre.\nLas escenas 3D son recreaciones. Fuentes: Wikipedia, Expansión Política, Blu Radio, SSN.\n#sismo #19deseptiembre #terremoto #mexico #perritafrida #ridmer",
+   "etiquetas": [
+    "sismo 19 de septiembre",
+    "terremoto 2017",
+    "Puebla",
+    "Ciudad de México",
+    "perrita Frida",
+    "alerta sísmica",
+    "historias reales"
+   ],
+   "texto_facebook": "Hicieron el simulacro a las 11… y a la 1:14 llegó el terremoto de verdad 😱 La historia completa del 19 de septiembre de 2017, la verdad sobre la perrita Frida y el misterio de los tres sismos en la misma fecha. ¿Tú dónde estabas? 👇 #Sismo #19S #Mexico #HistoriasReales",
+   "miniatura": {
+    "texto": "LA ALERTA NO SONÓ"
+   },
+   "segmentos": [
+    {
+     "texto": "A las once de la mañana, todo México practicó qué hacer en un terremoto.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "19 DE SEPTIEMBRE · 11:00",
+      "sub": "Simulacro nacional",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Dos horas y catorce minutos después, llegó uno de verdad.",
+     "escena": {
+      "tipo": "foto",
+      "img": 3
+     }
+    },
+    {
+     "texto": "Martes diecinueve de septiembre de dos mil diecisiete.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MARTES 19 DE SEPTIEMBRE",
+      "sub": "2017 · México",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Esa fecha ya era una herida para los mexicanos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Treinta y dos años antes, el diecinueve de septiembre de mil novecientos ochenta y cinco, a las siete y diecisiete de la mañana, un terremoto de magnitud ocho punto uno golpeó la Ciudad de México.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "1985 Mexico City earthquake",
+       "Terremoto de México de 1985",
+       "1985 Mexico earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Duró unos cuatro minutos. La cifra oficial habló de seis mil muertos, aunque el número exacto nunca se supo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "1985 Mexico City earthquake building",
+       "1985 Mexico City earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "Desde entonces, cada diecinueve de septiembre el país recuerda aquel día con un simulacro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Y en dos mil diecisiete no fue la excepción.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 5,
+      "buscar_video": [
+       "Mexico City street",
+       "Mexico City Reforma",
+       "Mexico City traffic"
+      ]
+     }
+    },
+    {
+     "texto": "A las once de la mañana sonaron las alarmas en oficinas, escuelas y edificios.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Millones de personas salieron a la calle, como en un ensayo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Después, volvieron a sus escritorios.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "El país todavía estaba nervioso: doce días antes, un terremoto de magnitud ocho punto dos había sacudido Chiapas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "7 DE SEPTIEMBRE · 8,2",
+      "sub": "Terremoto de Chiapas",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "A la una de la tarde con catorce minutos y cuarenta segundos, la tierra empezó a moverse.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "13:14:40",
+      "sub": "Hora del centro de México",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Magnitud siete punto uno.",
+     "escena": {
+      "tipo": "foto",
+      "img": 7
+     }
+    },
+    {
+     "texto": "El epicentro estaba en el límite entre Puebla y Morelos, a unos cincuenta kilómetros de profundidad.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 18.3,
+      "lon": -98.6,
+      "lugar": "EPICENTRO · PUEBLA–MORELOS",
+      "km": 90,
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy, el Servicio Sismológico Nacional lo ubica cerca de Chiautla de Tapia, en Puebla.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Y aquí viene el detalle que lo cambió todo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "La Ciudad de México tiene una alerta sísmica que suele avisar segundos antes de que lleguen las ondas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Funciona con sensores lejos de la ciudad: detectan el temblor, y la señal viaja más rápido que el movimiento.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Pero esta vez el epicentro estaba a solo ciento veintiún kilómetros de la capital, y no había sensores cerca.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Por primera vez desde que se instaló, la alerta no sonó antes.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA ALERTA NO SONÓ",
+      "sub": "por primera vez",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Se activó once segundos después de que empezó el sismo, justo cuando las ondas ya llegaban a la ciudad.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "+11 SEGUNDOS",
+      "sub": "tarde",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "No hubo tiempo de evacuar todos los edificios.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "¿Por qué se mueve tanto la Ciudad de México? La respuesta está bajo el suelo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mexico City aerial",
+       "Mexico City skyline",
+       "Ciudad de México panorámica"
+      ]
+     }
+    },
+    {
+     "texto": "La ciudad está construida sobre lo que alguna vez fue el lago de Texcoco.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lake Texcoco",
+       "Lago de Texcoco",
+       "Valley of Mexico lakes map"
+      ]
+     }
+    },
+    {
+     "texto": "Es un suelo fangoso y blando que amplifica las ondas sísmicas, como una gelatina que tiembla.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Este terremoto, además, fue distinto al de mil novecientos ochenta y cinco.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Aquel nació en la costa de Michoacán, a quince kilómetros de profundidad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Este fue un sismo intraplaca: una ruptura dentro de la placa de Cocos, que se hunde lentamente debajo de México, unos siete centímetros y medio por año.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Los expertos lo describen como el deslizamiento de una superficie de unos cincuenta por veinte kilómetros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "En segundos, decenas de edificios se vinieron abajo en la Ciudad de México.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://vimeo.com/236039829",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "2017 Puebla earthquake",
+       "earthquake damage Mexico",
+       "collapsed building"
+      ]
+     }
+    },
+    {
+     "texto": "Las muertes se concentraron en las delegaciones Cuauhtémoc y Benito Juárez.",
+     "escena": {
+      "tipo": "foto",
+      "img": 3
+     }
+    },
+    {
+     "texto": "En Morelos, Jojutla fue una de las localidades más afectadas.",
+     "escena": {
+      "tipo": "foto",
+      "img": 11
+     }
+    },
+    {
+     "texto": "En Puebla se dañaron la Mixteca, los valles de Izúcar y Atlixco y el centro histórico de la capital.",
+     "escena": {
+      "tipo": "foto",
+      "img": 6
+     }
+    },
+    {
+     "texto": "Muchas iglesias antiguas quedaron dañadas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake church",
+       "Puebla earthquake church damage",
+       "Atlixco earthquake"
+      ]
+     }
+    },
+    {
+     "texto": "La red de teléfonos se cayó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Y entonces pasó algo que nadie organizó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Cientos de personas corrieron hacia los edificios caídos para sacar escombros con sus propias manos.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    },
+    {
+     "texto": "Se formaron cadenas humanas para pasar piedras, cubetas y agua.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "rescue volunteers rubble",
+       "earthquake volunteers",
+       "rubble removal"
+      ]
+     }
+    },
+    {
+     "texto": "Vecinos abrieron sus redes de wifi para que otros pudieran comunicarse.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Colectivos de ciclistas y motociclistas llevaban comida, medicinas y herramientas a donde hacían falta.",
+     "escena": {
+      "tipo": "video",
+      "desde": 2,
+      "dur": 5,
+      "buscar_video": [
+       "bicycle Mexico City",
+       "cyclists Mexico City",
+       "motorcycle city"
+      ]
+     }
+    },
+    {
+     "texto": "Y cuando alguien levantaba el puño, todos se callaban.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Era la señal para pedir silencio total y escuchar si alguien pedía ayuda bajo los escombros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Las autoridades abrieron decenas de albergues y el gobierno decretó tres días de luto nacional.",
+     "escena": {
+      "tipo": "foto",
+      "img": 13
+     }
+    },
+    {
+     "texto": "En medio de todo eso apareció una heroína de cuatro patas.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Se llamaba Frida. Una perra labrador de color miel, de la Secretaría de Marina.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Frida",
+      "sub": "Perra rescatista · Marina",
+      "img": 1,
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Había nacido el doce de abril de dos mil nueve.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Terminó su entrenamiento de búsqueda y rescate en unos ocho meses, cuando normalmente toma doce.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Trabajaba con gafas protectoras, chaleco y protección en las patas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Frida rescue dog",
+       "Frida perra rescatista",
+       "Frida (dog)"
+      ]
+     }
+    },
+    {
+     "texto": "Su imagen dio la vuelta al mundo y se volvió un símbolo de esperanza.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Pero hay algo que casi nadie sabe.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Muchos creen que Frida salvó a doce personas en este terremoto. No fue así.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "¿12 VIDAS EN 2017?",
+      "sub": "lo que casi nadie sabe",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Esas doce personas con vida las encontró en Haití, en el terremoto de dos mil diez.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2010 Haiti earthquake rescue",
+       "2010 Haiti earthquake",
+       "Port-au-Prince earthquake 2010"
+      ]
+     }
+    },
+    {
+     "texto": "En el sismo del diecinueve de septiembre, en la Ciudad de México, ayudó a localizar a dos personas que ya no tenían vida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "También buscó en la explosión de la torre de Pemex en dos mil trece y en un deslave en Ecuador en dos mil diecisiete.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "En toda su carrera ayudó a salvar al menos doce vidas y a localizar más de cuarenta cuerpos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "12 VIDAS · +40",
+      "sub": "en toda su carrera",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Se retiró el veinticuatro de junio de dos mil diecinueve y entregó sus gafas, su chaleco y su equipo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Murió el quince de noviembre de dos mil veintidós, a los trece años.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "El cinco de octubre, Protección Civil dio la cifra final.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "5 DE OCTUBRE DE 2017",
+      "sub": "Cifra final",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Trescientas sesenta y nueve personas perdieron la vida.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "369",
+      "sub": "personas perdieron la vida",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Doscientas veintiocho en la Ciudad de México, setenta y cuatro en Morelos y cuarenta y cinco en Puebla.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Más de seis mil resultaron heridas.",
+     "escena": {
+      "tipo": "foto",
+      "img": 12
+     }
+    },
+    {
+     "texto": "Las pérdidas se calcularon entre cuatro mil y ocho mil millones de dólares.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Y después vino otra polémica: la Auditoría Superior de la Federación no pudo saber cómo se usaron todas las donaciones.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Pero la historia del diecinueve de septiembre no terminó ahí.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Cinco años después, el diecinueve de septiembre de dos mil veintidós, México volvió a hacer su simulacro, a las doce y diecinueve.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "19 SEPT 2022 · 12:19",
+      "sub": "Otro simulacro",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Pocos minutos después de la una de la tarde, la tierra volvió a temblar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Magnitud siete punto siete, frente a Coalcomán, Michoacán.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 18.4,
+      "lon": -103.2,
+      "lugar": "COALCOMÁN · MICHOACÁN",
+      "km": 80,
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Esta vez murieron dos personas. Pero el país no lo podía creer: tres grandes sismos en la misma fecha.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "¿Es una maldición? Los científicos dicen que no.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1985 · 2017 · 2022",
+      "sub": "tres 19 de septiembre",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Víctor Hugo Espíndola, del Servicio Sismológico Nacional, explicó que la probabilidad era muy pequeña, como ganarse la lotería tres veces seguidas.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Es como ganarse la lotería tres veces seguidas",
+      "autor": "Víctor Hugo Espíndola, SSN"
+     }
+    },
+    {
+     "texto": "El Servicio Sismológico dijo que es una coincidencia que no se puede predecir, y la UNAM pidió investigarla más.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "México registra en promedio unos cuarenta sismos al día, porque está sobre el Cinturón de Fuego del Pacífico, donde se juntan cinco placas.",
+     "escena": {
+      "tipo": "foto",
+      "img": 5
+     }
+    },
+    {
+     "texto": "Por eso los simulacros no son un ensayo inútil. Son lo que salva vidas cuando la alarma suena de verdad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú dónde estabas el diecinueve de septiembre? Cuéntanos en los comentarios y suscríbete a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    }
+   ]
+  },
+  {
+   "eid": "largo1t",
+   "tipo": "tiktok",
+   "encargo": "fb1",
+   "gancho": 1,
+   "titulo_video": " ",
+   "musica": "suspenso",
+   "hora_youtube": "18:00",
+   "intro": false,
+   "articulo": "Terremoto de Puebla del 19 de septiembre de 2017",
+   "fuente": "https://es.wikipedia.org/wiki/Terremoto_de_Puebla_de_2017",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Terremoto_de_Puebla_de_2017",
+    "https://politica.expansion.mx/mexico/2024/09/19/sismos-19-septiembre-1985-2017-y-2022",
+    "https://www.bluradio.com/mundo/murio-la-perrita-frida-simbolo-del-terremoto-de-mexico-de-2017-que-salvo-la-vida-de-12-personas-cb20"
+   ],
+   "titulos_opciones": [
+    "Hicieron el SIMULACRO a las 11… y a la 1:14 llegó el TERREMOTO de verdad: el 19-S de 2017",
+    "La ALERTA SÍSMICA no sonó: la historia completa del terremoto del 19 de septiembre de 2017",
+    "Tres TERREMOTOS el mismo día: el misterio del 19 de septiembre en México",
+    "Lo que NADIE te contó de la perrita FRIDA y el sismo de 2017",
+    "19 de septiembre: ¿maldición o coincidencia? Lo que dicen los científicos",
+    "Sismo 19S 2017: minuto a minuto del terremoto que paralizó México",
+    "Por qué la Ciudad de México tiembla tanto: el lago escondido bajo sus calles"
+   ],
+   "titulo_youtube": "Hicieron el SIMULACRO a las 11… y a la 1:14 llegó el TERREMOTO de verdad: el 19-S de 2017",
+   "descripcion_youtube": "El 19 de septiembre de 2017, dos horas después del simulacro nacional, un terremoto de magnitud 7,1 sacudió el centro de México. La alerta sísmica sonó tarde por primera vez, decenas de edificios cayeron y miles de voluntarios salieron a rescatar. Te contamos paso a paso qué pasó, la verdad sobre la perrita Frida y el misterio de los tres sismos del 19 de septiembre.\nLas escenas 3D son recreaciones. Fuentes: Wikipedia, Expansión Política, Blu Radio, SSN.\n#sismo #19deseptiembre #terremoto #mexico #perritafrida #ridmer\nVideo completo en YouTube: Ridmer",
+   "etiquetas": [
+    "sismo 19 de septiembre",
+    "terremoto 2017",
+    "Puebla",
+    "Ciudad de México",
+    "perrita Frida",
+    "alerta sísmica",
+    "historias reales"
+   ],
+   "texto_facebook": "Hicieron el simulacro a las 11… y a la 1:14 llegó el terremoto de verdad 😱 La historia completa del 19 de septiembre de 2017, la verdad sobre la perrita Frida y el misterio de los tres sismos en la misma fecha. ¿Tú dónde estabas? 👇 #Sismo #19S #Mexico #HistoriasReales",
+   "texto_tiktok": "Hicieron el SIMULACRO a las 11… y a la 1:14 llegó el TERREMOTO de verdad 😱 Video completo en YouTube: Ridmer. #sismo #19deseptiembre #terremoto #mexico #perritafrida #historiasreales",
+   "miniatura": {
+    "texto": "LA ALERTA NO SONÓ"
+   },
+   "segmentos": [
+    {
+     "texto": "A las once de la mañana, todo México practicó qué hacer en un terremoto.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "19 DE SEPTIEMBRE · 11:00",
+      "sub": "Simulacro nacional",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Dos horas y catorce minutos después, llegó uno de verdad.",
+     "escena": {
+      "tipo": "foto",
+      "img": 3
+     }
+    },
+    {
+     "texto": "Martes diecinueve de septiembre de dos mil diecisiete, en México.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "MARTES 19 DE SEPTIEMBRE",
+      "sub": "2017 · México",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Treinta y dos años antes, en esa misma fecha, un terremoto de ocho punto uno había golpeado la Ciudad de México.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Desde entonces, cada diecinueve de septiembre el país hace un simulacro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "A las once de la mañana sonaron las alarmas. Millones salieron a la calle, como en un ensayo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Después, volvieron a sus escritorios.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "A la una con catorce minutos, la tierra empezó a moverse. Magnitud siete punto uno.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "13:14:40 · 7,1",
+      "sub": "Puebla–Morelos",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "El epicentro estaba a solo ciento veintiún kilómetros de la capital.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Y por primera vez, la alerta sísmica no sonó antes.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "LA ALERTA NO SONÓ",
+      "sub": "por primera vez",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Se activó once segundos tarde, cuando las ondas ya estaban llegando.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "En segundos, decenas de edificios se vinieron abajo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://vimeo.com/236039829",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "2017 Puebla earthquake",
+       "collapsed building"
+      ]
+     }
+    },
+    {
+     "texto": "Cientos de personas corrieron a sacar escombros con las manos.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    },
+    {
+     "texto": "Y cuando alguien levantaba el puño, todos se callaban, para escuchar si alguien pedía ayuda.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces apareció Frida, una perra rescatista de la Marina, con gafas y botas.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Se volvió un símbolo mundial. Pero lo que casi nadie sabe es que la historia que todos cuentan de ella no es exacta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "Y cinco años después, en esa misma fecha, pasó algo que nadie pudo explicar.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "19 DE SEPTIEMBRE DE 2022",
+      "sub": "otra vez",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué pasó después? Lo que viene te va a dejar sin palabras. Mira el video completo en YouTube, en el canal Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "2017 Puebla earthquake",
+       "2017 Central Mexico earthquake",
+       "Sismo 19 septiembre 2017",
+       "Mexico City earthquake 2017 damage",
+       "Jojutla earthquake 2017"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "radar": [
+  {
+   "tema": "Nueva serie de Harry Potter (HBO Max, estreno mundial 25-dic): 2,7 millones en vivo en Reino Unido, mayor audiencia de HBO allí desde Juego de Tronos; el casting de 40.000 videos",
+   "por_que": "Tendencia global en Virlo (324 mil vistas/hora el 28-dic), Infobae, Deadline, Metrópoles, Serienjunkies",
+   "paises": "Reino Unido, EE. UU., México, Brasil, España, Alemania, toda Latam",
+   "claves": [
+    "Harry Potter serie",
+    "Harry Potter HBO Max",
+    "nuevo Harry Potter",
+    "Dominic McLaughlin",
+    "casting Harry Potter 40.000"
+   ],
+   "elegido": "fb1 14:00 + fb1f + carrusel 1"
+  },
+  {
+   "tema": "'Familia de extraterrestres': cámara trampa en el cerro del Pocito de Agua (Ciudad Juárez, video de Maussan 24-dic) y video de Capiatá (Paraguay, 23-dic)",
+   "por_que": "Viral en toda Latam esta Navidad (Heraldo de México, Récord, TV Azteca, Extra Paraguay, Expreso); formato '¿es verdad?' que pide la táctica",
+   "paises": "México, Paraguay, Colombia, Argentina, EE. UU. hispano",
+   "claves": [
+    "familia de extraterrestres",
+    "aliens Ciudad Juárez",
+    "Jaime Maussan video",
+    "extraterrestres Paraguay Capiatá",
+    "es real"
+   ],
+   "elegido": "fb2 17:00 + carrusel 2"
+  },
+  {
+   "tema": "Deslizamiento en el mirador Pandan View (Mandeh, Sumatra, 25-dic): 25 vehículos arrastrados al vacío, captado por cámara de seguridad, sin muertos",
+   "por_que": "Video viral en Indonesia, Singapur (Virlo 85 mil/h), Grecia (Skai), CNN Indonesia, detik, CNBC",
+   "paises": "Indonesia, Singapur, Malasia, Grecia, mundial",
+   "claves": [
+    "Pandan View",
+    "deslizamiento Indonesia video",
+    "landslide cars swept",
+    "longsor Mandeh"
+   ],
+   "elegido": "fb3 20:00 + fb2f"
+  },
+  {
+   "tema": "Terremoto de Puebla del 19-S de 2017 (encargo del sistema): el simulacro de las 11:00, la alerta que no sonó, la perrita Frida y los tres 19 de septiembre",
+   "por_que": "Encargo del día con largo; México es el 26 % del público",
+   "paises": "México, Latam",
+   "claves": [
+    "sismo 19 de septiembre",
+    "terremoto 2017 México",
+    "perrita Frida",
+    "alerta sísmica no sonó",
+    "tres sismos 19 de septiembre"
+   ],
+   "elegido": "largo1 18:00 + largo1t"
+  },
+  {
+   "tema": "Ataques de EE. UU. contra Cuba",
+   "por_que": "Lo más comentado del mundo (Virlo 1,1 M/h)",
+   "paises": "mundial",
+   "claves": [
+    "Trump Cuba"
+   ],
+   "elegido": "NO: violencia/ataque militar"
+  },
+  {
+   "tema": "Ciclón bomba / nor'easter en la costa este de EE. UU. antes de Año Nuevo",
+   "por_que": "Newsweek, Fox Weather, CBS",
+   "paises": "EE. UU.",
+   "claves": [
+    "bomb cyclone",
+    "ciclón bomba"
+   ],
+   "elegido": "NO: solo EE. UU., sin historia todavía"
+  },
+  {
+   "tema": "Anfiteatro romano para 25.000 personas hallado bajo un jardín de Limoges (Francia)",
+   "por_que": "Infobae 29-dic, Archaeology Magazine",
+   "paises": "Francia, España, Latam",
+   "claves": [
+    "anfiteatro romano Limoges",
+    "descubrimiento arqueológico"
+   ],
+   "elegido": "reserva"
+  },
+  {
+   "tema": "Seis hombres atrapados por una crecida en las sierras de Córdoba (Argentina) y rescatados tras casi 3 días",
+   "por_que": "Argentina, 8-dic",
+   "paises": "Argentina",
+   "claves": [
+    "rescate Traslasierra",
+    "Dique La Viña"
+   ],
+   "elegido": "reserva (no es de esta semana)"
+  },
+  {
+   "tema": "Hombre que sobrevivió dos semanas en la Cueva del Diablo (Orizaba)",
+   "por_que": "México, 5-dic",
+   "paises": "México",
+   "claves": [
+    "Cueva del Diablo Orizaba"
+   ],
+   "elegido": "NO: lo halló un colectivo de búsqueda de desaparecidos (contexto de violencia)"
+  },
+  {
+   "tema": "Video viral del gato al que le cantan villancicos / trends navideños de TikTok",
+   "por_que": "Tag24 28-dic",
+   "paises": "EE. UU.",
+   "claves": [
+    "viral cat carolers"
+   ],
+   "elegido": "NO: no da para historia de 3 min"
+  }
+ ],
+ "nota_editor": "Sesión de la mañana (Claude): temas del radar viral (Harry Potter, familia de extraterrestres, Pandan View) con material propio; el único encargo del sistema (Terremoto de Puebla 2017, eid fb1) se usa para el largo (hay_largo=true) y su avance. Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (27-dic) mantiene prohibidos los avances 'historia completa en nuestra página' en Facebook."
+}
