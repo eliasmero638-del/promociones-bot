@@ -52,11 +52,11 @@ videos() {
       else
         # 29-dic: --download-sections fallaba siempre (ffmpeg exited with code 8). Ahora: primero un archivo
         # único de hasta 720p (sin unir audio/video) cortado por yt-dlp; si falla, se baja entero y se corta aquí.
-        timeout 300 $YT -q --no-playlist --download-sections "*$A-$B" -f "b[height<=720]/18/b" \
+        timeout 300 $YT -q --no-playlist --download-sections "*$A-$B" -f "bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/bv*/b" \
           -o "$D/vlisto/$ID.%(ext)s" "$U" 2>>$D/yt.log
         if [ -z "$(ls $D/vlisto/$ID.* 2>/dev/null | grep -v part)" ]; then
           rm -f $D/vlisto/$ID.*
-          timeout 900 $YT -q --no-playlist -f "b[height<=720]/18/b" -o "$D/vtmp_$ID.%(ext)s" "$U" 2>>$D/yt.log
+          timeout 900 $YT -q --no-playlist -f "bv*[height<=720][ext=mp4]/bv*[height<=720]/b[height<=720]/bv*/b" -o "$D/vtmp_$ID.%(ext)s" "$U" 2>>$D/yt.log
           T=$(ls $D/vtmp_$ID.* 2>/dev/null | grep -v part | head -1)
           [ -n "$T" ] && ffmpeg -v error -y -ss "$A" -i "$T" -t "$(awk "BEGIN{print $B-$A}")" -c:v libx264 -preset veryfast \
             -crf 22 -an "$D/vlisto/$ID.mp4" 2>>$D/yt.log
