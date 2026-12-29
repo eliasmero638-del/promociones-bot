@@ -58,7 +58,7 @@ videos() {
           rm -f $D/vlisto/$ID.*
           timeout 900 $YT -q --no-playlist -f "b[height<=720]/18/b" -o "$D/vtmp_$ID.%(ext)s" "$U" 2>>$D/yt.log
           T=$(ls $D/vtmp_$ID.* 2>/dev/null | grep -v part | head -1)
-          [ -n "$T" ] && ffmpeg -v error -y -ss "$A" -i "$T" -t "$(echo "$B - $A" | bc)" -c:v libx264 -preset veryfast \
+          [ -n "$T" ] && ffmpeg -v error -y -ss "$A" -i "$T" -t "$(awk "BEGIN{print $B-$A}")" -c:v libx264 -preset veryfast \
             -crf 22 -an "$D/vlisto/$ID.mp4" 2>>$D/yt.log
           rm -f $D/vtmp_$ID.*
         fi
