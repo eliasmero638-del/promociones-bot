@@ -9,8 +9,8 @@
    "gancho": 1,
    "titulo_video": " ",
    "eid": "fb1",
-   "hora_fb": "14:00",
-   "hora_short": "14:00",
+   "hora_fb": "20:45",
+   "hora_short": "20:45",
    "musica": "misterio",
    "articulo": "Origen de las cábalas de Año Nuevo: 12 uvas (Madrid 1882/1894, Alicante 1909), lentejas, ropa interior de colores, maletas y la quema del año viejo (Guayaquil 1895 según MinTur; primer registro 1897, Enrico Festa)",
    "fuente": "https://www.primicias.ec/guayaquil/primera-referencia-quema-monigote-ano-nuevo-ecuador-cortejo-funebre-enmascarados-112850/",
@@ -378,8 +378,8 @@
    "gancho": 1,
    "titulo_video": " ",
    "eid": "fb2",
-   "hora_fb": "17:00",
-   "hora_short": "17:00",
+   "hora_fb": "21:15",
+   "hora_short": "21:15",
    "musica": "triste",
    "articulo": "San Vicente (Manabí): aluviones del 5 y 18 de diciembre de 2026, rescate de una familia por la FAE gracias a una bandera roja, y El Niño que llega a su pico en enero de 2027",
    "fuente": "https://www.extra.ec/noticia/ecuador/bandera-roja-medio-lodo-dramatica-historia-familia-rescatada-san-vicente-171565.html",
@@ -873,8 +873,8 @@
    "gancho": 1,
    "titulo_video": " ",
    "eid": "fb3",
-   "hora_fb": "20:00",
-   "hora_short": "20:00",
+   "hora_fb": "21:45",
+   "hora_short": "21:45",
    "musica": "epico",
    "articulo": "Eclipse solar anular del 6 de febrero de 2027 (Chile, Argentina, Uruguay, Brasil; 7 min 51 s) y eclipse total del 2 de agosto de 2027 (Luxor)",
    "fuente": "https://www.vanguardia.com/mundo/ciencia/2026/12/19/eclipse-solar-anular-de-febrero-de-2027-fecha-y-paises-donde-se-vera/",
@@ -1242,7 +1242,7 @@
    "eid": "fb1f",
    "tipo": "foto",
    "encargo": "fb1",
-   "hora_foto": "15:30",
+   "hora_foto": "22:15",
    "titulo_youtube": "El año viejo nació con muñecos hechos con la ropa de los muertos",
    "texto_foto": "El año viejo que quemas cada 31 nació con muñecos hechos con la ropa de los muertos 🔥\n\nSegún el Ministerio de Turismo de Ecuador, todo empezó en Guayaquil en 1895, cuando la ciudad temía a la fiebre amarilla. Como medida sanitaria se recomendó armar muñecos de paja con la ropa de los familiares fallecidos, ponerlos en la calle la última noche del año y quemarlos a las doce, para dejar atrás lo malo.\n\nPero el historiador Ángel Emilio Hidalgo encontró el registro escrito más antiguo: el diario del naturalista italiano Enrico Festa, que el 31 de diciembre de 1897 vio en Guayaquil a enmascarados cargando un muñeco de paja, aserrín y ropa vieja en un desfile que imitaba un funeral. A medianoche lo quemaron entre petardos, salvas y campanas. Y los periódicos de entonces ya lo llamaban una costumbre antigua.\n\nY las 12 uvas, la otra gran cábala, empezaron en Madrid… como una burla a los ricos.\n\n¿Tú vas a quemar año viejo este 31? 👇\n#AñoViejo #Ecuador #AñoNuevo"
   },
@@ -1250,7 +1250,7 @@
    "eid": "fb2f",
    "tipo": "foto",
    "encargo": "fb3",
-   "hora_foto": "19:00",
+   "hora_foto": "22:45",
    "titulo_youtube": "El 6 de febrero el Sol será un anillo de fuego sobre Sudamérica",
    "texto_foto": "El 6 de febrero de 2027 el Sol se convertirá en un ANILLO DE FUEGO sobre Sudamérica ☀️\n\nSerá un eclipse solar anular: la Luna pasará justo delante del Sol, pero como estará un poco más lejos de la Tierra, no alcanzará a taparlo entero. Quedará un aro brillante alrededor de un círculo negro.\n\nLa sombra entrará por el Pacífico y cruzará el sur de Chile (Chiloé será uno de los mejores lugares del mundo para verlo), la Patagonia argentina (Esquel, El Bolsón, Viedma), la costa de Buenos Aires (Bahía Blanca, Necochea, Mar del Plata), Uruguay y un poco de Brasil. En el mejor punto, en pleno océano frente a Brasil, el anillo durará 7 minutos y 51 segundos.\n\nDesde Ecuador, Colombia y México no se verá. Y nunca lo mires sin lentes certificados (ISO 12312-2): los vidrios ahumados y las gafas de sol no protegen.\n\n¿Tú viajarías hasta el sur para verlo? 👇\n#Eclipse2027 #AnilloDeFuego #Astronomía"
   },
@@ -1861,5 +1861,6 @@
    "elegido": "NO: no da para 3 min"
   }
  ],
- "nota_editor": "Sesión de la mañana (Claude): los 4 encargos del sistema eran crímenes/violencia (San Fernando, Operación Fénix, Addis, Rahn): no se usan. Temas propios del radar con material de res1. Sin largo (hay_largo=false). Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA prohíbe los avances 'historia completa en nuestra página'. La voz salió de 179–191 s: el servidor no rehace el material del mismo eid, así que se quitaron frases enteras del audio en las pausas (fb1 174 s, fb2 170 s, fb3 172 s); el guion real va en guion.txt de cada entrega. No llegó ningún fragmento de video real (el teléfono no bajó los links de YouTube y Commons no dio nada): videos con escenas 3D, fotos y tarjetas."
+ "nota_editor": "Sesión de la mañana (Claude): los 4 encargos del sistema eran crímenes/violencia (San Fernando, Operación Fénix, Addis, Rahn): no se usan. Temas propios del radar con material de res1. Sin largo (hay_largo=false). Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA prohíbe los avances 'historia completa en nuestra página'. La voz salió de 179–191 s: el servidor no rehace el material del mismo eid, así que se quitaron frases enteras del audio en las pausas (fb1 174 s, fb2 170 s, fb3 172 s); el guion real va en guion.txt de cada entrega. No llegó ningún fragmento de video real (el teléfono no bajó los links de YouTube y Commons no dio nada): videos con escenas 3D, fotos y tarjetas.",
+ "nota_reprogramacion": "28-dic 20:25: el servidor estuvo suspendido por falta de pago (desde el 27 en la noche). El dueño pidió publicar lo de hoy de 30 en 30 minutos al reactivarse."
 }
