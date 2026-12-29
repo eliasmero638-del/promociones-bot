@@ -19,13 +19,16 @@ MAX_MB = 49                                        # límite de Telegram para bo
 PARTE_MB = 9                                       # PDF más pesados se parten (Drive solo deja leer hasta 10)
 PDF_MAX_MB = 150                                   # más que esto no se parte (memoria del servidor)
 GRUPO = 10                                         # Telegram manda hasta 10 archivos juntos
-GRUPO_MB = 45
+GRUPO_MB = 30
+NOMBRE_MAX = 58                                    # Telegram corta los nombres más largos y quedan todos iguales
 LIBRE_GB = 2                                       # espacio que siempre se le deja al Clipero
 _candado = threading.Lock()
 _e = {'url': None, 'carpeta': None, 'opciones': []}
 _vistas = {}                                       # cada lista enviada: {'nodos', 'titulo', 'pag', 'padre'}
 _marcados = {}                                     # id → Nodo (se conservan al cambiar de lista)
 _num_vista = itertools.count(int(time.time()))     # así los botones de antes de un reinicio no se confunden
+ENVIADOS = os.path.join(C.SECRETS, 'mega_enviados.json')
+LISTA = os.path.join(C.SECRETS, 'mega_lista.json')
 _bajando = threading.Lock()
 _parar = threading.Event()
 _otra = threading.Event()                          # tocó Descargar mientras ya bajaba: al terminar, sigue con lo marcado
@@ -95,6 +98,17 @@ def _cargar(url):
     return _e['carpeta']
 
 
+def _leer(ruta, defecto):
+    try:
+        with open(ruta) as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return defecto
+
+
+_enviados = set(_leer(ENVIADOS, []))               # ids que ya llegaron a Telegram
+
+
 def _guardar_marcas():
     with open(MARCAS, 'w') as f:
         json.dump({'url': _e.get('ultimo'), 'ids': list(_marcados)}, f)
@@ -138,6 +152,9 @@ def _texto(texto, chat):
             return _mostrar(carpeta.contenido(nodo.id), '📁 ' + nodo.ruta, chat, nodo.id)
         threading.Thread(target=_tanda, args=(carpeta, [nodo], chat), daemon=True).start()
         return
+    m = re.fullmatch(r'(?:/)?marcar\s+([\d\s,\-]+)', texto, re.I)
+    if m:
+        return _marcar_numeros(carpeta, m.group(1), chat)
     nodos, sin_anio = carpeta.buscar(texto)
     if not nodos:
         return tg.texto(f'No encontré «{html.escape(texto[:60])}» en los diagramas. Prueba solo con la marca o el '
@@ -154,6 +171,37 @@ def _mostrar(nodos, titulo, chat, carpeta_id=None):
     _e['opciones'] = nodos
     texto, botones = _pintar(v)
     tg.texto(texto, chat, botones)
+
+
+def _marcar_numeros(carpeta, numeros, chat):
+    lista = _leer(LISTA, [])
+    if not lista:
+        return tg.texto('Primero abre la carpeta y toca 📋 Lista. Después me mandas: marcar 5, 12, 40-45', chat)
+    pedidos = set()
+    for a, b in re.findall(r'(\d+)(?:\s*-\s*(\d+))?', numeros):
+        pedidos |= set(range(int(a), min(int(b or a), len(lista)) + 1))
+    nodos = [carpeta.nodos[lista[i - 1]] for i in sorted(pedidos) if 1 <= i <= len(lista) and lista[i - 1] in carpeta.nodos]
+    nodos = [n for n in nodos if _se_puede(n)]
+    if not nodos:
+        return tg.texto(f'No encontré esos números. La lista va del 1 al {len(lista)}.', chat)
+    _marcados.clear()
+    _marcados.update({n.id: n for n in nodos})
+    _guardar_marcas()
+    _mostrar(nodos, f'✅ Marqué solo estos {len(nodos)} de la lista. Toca Descargar', chat)
+
+
+def _mandar_lista(nodos, titulo, chat):
+    """Un .txt numerado con todos los archivos, para comparar con lo que hay en Drive."""
+    with open(LISTA, 'w') as f:
+        json.dump([n.id for n in nodos], f)
+    texto = f'{titulo}\n{len(nodos)} archivos\n\n' + '\n'.join(
+        f'{i}\t{n.tam}\t{"enviado" if n.id in _enviados else "-"}\t{_nombre(n)}\t{n.ruta}' for i, n in enumerate(nodos, 1))
+    r = tg._api('sendDocument', files={'document': ('LISTA diagramas.txt', texto.encode('utf-8'))}, chat_id=chat)
+    if r and r.get('ok'):
+        tg.texto('📋 Ahí está la lista numerada. Guárdala en Drive o pásasela a Claude y te dice cuáles faltan. '
+                 'Para marcar solo unos: marcar 5, 12, 40-45', chat)
+    else:
+        tg.texto('❌ No pude mandarte la lista. Toca el botón otra vez.', chat)
 
 
 def _mb(b):
@@ -180,7 +228,7 @@ def _pintar(v):
         else:
             grande = not _se_puede(n)
             lineas.append(f'{i}. {ruta} ({_mb(n.tam)})' + (' ⚠️ muy pesado para Telegram' if grande else ''))
-            casilla = '⚠️' if grande else '✅' if n.id in _marcados else '⬜'
+            casilla = '⚠️' if grande else '✅' if n.id in _marcados else '📨' if n.id in _enviados else '⬜'
             botones.append([{'text': f'{casilla} {i}. {_corto(n.nombre, 40)}', 'callback_data': f'mg:{v}:t:{n.id}'}])
     if paginas > 1:
         botones.append([{'text': '◀️ Atrás', 'callback_data': f'mg:{v}:p:{(pag - 1) % paginas}'},
@@ -188,6 +236,9 @@ def _pintar(v):
     if any(not n.es_carpeta for n in nodos) or vista['carpeta']:
         botones.append([{'text': '☑️ Marcar todo', 'callback_data': f'mg:{v}:a:'},
                         {'text': '🧹 Quitar marcas', 'callback_data': f'mg:{v}:l:'}])
+        botones.append([{'text': '📋 Lista', 'callback_data': f'mg:{v}:i:'}])
+    if any(n.id in _enviados for n in nodos[ini:ini + POR_PAGINA]):
+        lineas.append('\n📨 = ya te lo mandé (Marcar todo se lo salta; tócalo si lo quieres otra vez)')
     if _marcados:
         total = sum(n.tam for n in _marcados.values())
         lineas.append(f'\n✅ Marcados: {len(_marcados)} ({_mb(total)})')
@@ -226,6 +277,9 @@ def _toque(dato, chat, raw):
             return tg.texto('No hay nada marcado.', chat)
         threading.Thread(target=_tanda, args=(carpeta, list(_marcados.values()), chat, v), daemon=True).start()
         return
+    if accion == 'i':
+        lista = _dentro(carpeta, vista['carpeta']) if vista['carpeta'] else [n for n in vista['nodos'] if not n.es_carpeta]
+        return _mandar_lista(sorted(lista, key=lambda n: mega._plano(n.ruta)), vista['titulo'], chat)
     if accion == 't':
         nodo = carpeta.nodos[valor]
         if not _se_puede(nodo):
@@ -239,9 +293,10 @@ def _toque(dato, chat, raw):
         _marcados.clear()
     elif accion == 'a':
         lista = _dentro(carpeta, vista['carpeta']) if vista['carpeta'] else [n for n in vista['nodos'] if not n.es_carpeta]
-        for n in lista:
-            if _se_puede(n):
-                _marcados[n.id] = n
+        nuevos = [n for n in lista if _se_puede(n) and n.id not in _enviados]
+        if lista and not nuevos:
+            return tg.texto('📨 Todos esos ya te los mandé. Si quieres alguno otra vez, tócalo en la lista.', chat)
+        _marcados.update({n.id: n for n in nuevos})
     _guardar_marcas()
     texto, botones = _pintar(int(v))
     m = raw['message']
@@ -310,7 +365,7 @@ def _tanda(carpeta, nodos, chat, v=0):
             texto += ('\n\n📂 Para guardarlos en Drive: deja presionado un grupo → Seleccionar → toca los demás grupos '
                       '→ Compartir → Drive → Diagramas.')
         if _marcados:
-            texto += f'\n\nQuedan {len(_marcados)} marcados. Manda /mega y toca Descargar para seguir.'
+            texto += f'\n\nQuedan {len(_marcados)} marcados (los que faltaron). Manda /mega y toca Descargar: baja solo esos.'
         if varios or corte or fallas:
             tg.texto(html.escape(texto[:3900], quote=False), chat)
     finally:
@@ -331,7 +386,13 @@ def _nombre(nodo):
             if not claves & dice:
                 nombre = f'{c} - {nombre}'
             break
-    return re.sub(r'[\\/\x00-\x1f]', '_', nombre)
+    nombre = re.sub(r'[\\/\x00-\x1f]', '_', nombre)
+    raiz, ext = os.path.splitext(nombre)
+    if len(nombre) > NOMBRE_MAX:                   # se quita del medio: lo que distingue suele ir al final
+        codigo = '-' + re.sub(r'\W', '', nodo.id)[-4:]    # para que nunca queden dos iguales
+        libre = NOMBRE_MAX - len(ext) - len(codigo) - 1
+        nombre = raiz[:libre * 2 // 5].rstrip() + '~' + raiz[-(libre - libre * 2 // 5):].lstrip() + codigo + ext
+    return nombre
 
 
 def _preparar(carpeta, nodo, base):
@@ -349,7 +410,7 @@ def _preparar(carpeta, nodo, base):
         if len(trozos) > 1:
             os.remove(ruta)
             raiz = nombre[:-4]
-            return [(t, f'{raiz} (parte {i} de {len(trozos)}).pdf') for i, t in enumerate(trozos, 1)]
+            return [(t, f'{raiz[:NOMBRE_MAX - 20]} (parte {i} de {len(trozos)}).pdf') for i, t in enumerate(trozos, 1)]
     if nodo.tam > MAX_MB * 1048576:
         raise mega.MegaError(f'pesa {_mb(nodo.tam)} y no lo pude partir; bájalo con la app de MEGA')
     return [(ruta, nombre)]
@@ -389,7 +450,12 @@ def _mandar_grupo(r, chat):
                 break
             lote.append(archivos.pop(0))
         if not _enviar([(a, nom) for _, a, nom in lote], chat):
-            malos |= {n.id for n, _, _ in lote}
+            for n, a, nom in lote if len(lote) > 1 else []:      # falló el grupo: uno por uno
+                time.sleep(PAUSA)
+                if not _enviar([(a, nom)], chat):
+                    malos.add(n.id)
+            if len(lote) == 1:
+                malos.add(lote[0][0].id)
         time.sleep(PAUSA)
     for n, partes in grupo:
         if n.id in malos:
@@ -397,14 +463,18 @@ def _mandar_grupo(r, chat):
         else:
             r['listos'] += 1
             _marcados.pop(n.id, None)
+            _enviados.add(n.id)
         for a, _ in partes:
             if os.path.exists(a):
                 os.remove(a)
     _guardar_marcas()
+    with open(ENVIADOS, 'w') as f:
+        json.dump(sorted(_enviados), f)
 
 
 def _enviar(lote, chat):
     """Un archivo suelto o un grupo de hasta 10. Sin texto al pie: al compartir, cada texto creaba un .txt en Drive."""
+    cortes = 0
     for _ in range(4):
         abiertos = [open(a, 'rb') for a, _ in lote]
         try:
@@ -419,6 +489,10 @@ def _enviar(lote, chat):
                 f.close()
         if r and r.get('ok'):
             return True
+        if r is None and not cortes:                 # se cortó la conexión: un intento más
+            cortes += 1
+            time.sleep(PAUSA)
+            continue
         espera = ((r or {}).get('parameters') or {}).get('retry_after')
         if not espera:
             print('telegram no aceptó el grupo', (r or {}).get('description'), flush=True)
