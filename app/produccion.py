@@ -3,7 +3,7 @@
 5:30  Claude (tarea programada) lee los encargos y escribe el PLAN de edición en la rama `planes` de GitHub
 luego el servidor baja el plan, hace la voz (Algenib), arma Facebook / Short / largo con las decisiones de Claude
 y los entrega a su hora: Facebook se avisa 20 min antes y se publica solo; YouTube se avisa para subir a mano."""
-import json, os, re, secrets, shutil, subprocess, threading, time
+import json, os, re, secrets, shutil, subprocess, sys, threading, time
 import requests
 import config as C, montaje, editor, fb, tg, ntfy, radar
 import fabrica as F
@@ -547,7 +547,7 @@ def _fragmento(esc, carpeta, i):
                 base = os.path.join(carpeta, f'src_{len(_videos_bajados):02d}')
                 ck = ['--cookies', C.COOKIES] if os.path.exists(C.COOKIES) else []
                 try:
-                    subprocess.run(['yt-dlp', '-q', '--no-playlist'] + ck + ['-f', 'bv*[height<=1080]+ba/b[height<=1080]/b',
+                    subprocess.run([sys.executable, '-m', 'yt_dlp', '-q', '--no-playlist'] + ck + ['-f', 'bv*[height<=1080]+ba/b[height<=1080]/b',
                                     '--merge-output-format', 'mp4', '-o', base + '.%(ext)s', url], timeout=300, check=True)
                     src = (glob.glob(base + '.*') or [None])[0]
                     _videos_bajados[url] = src
