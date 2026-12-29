@@ -12,7 +12,7 @@ except Exception as _e:          # si falla, el Clipero sigue funcionando
     diagramas = None
     print('diagramas no disponible:', _e, flush=True)
 
-VERSION = 'v53-diagramas'
+VERSION = 'v54-diagramas'
 cola = queue.Queue()
 historial = []          # (hora, puntaje) de clips enviados, para límites por hora
 stats = {'pedazos': 0, 'clips': 0, 'ult_puntaje': None, 'ult_pedazo': None}
@@ -533,6 +533,10 @@ _esperando_portada = {}
 
 def comandos(tipo, chat, dato, raw):
     cfg = C.get()
+    if tipo == 'boton' and dato.startswith('mg:'):                  # 29-dic: casillas de los diagramas
+        if diagramas and chat in cfg['chat_ids']:
+            diagramas.boton(dato, chat, raw)
+        return
     if chat in cfg['chat_ids'] and tipo == 'boton' and dato.startswith('yport:'):      # 11-nov: cambiar portada
         _esperando_portada[chat] = dato.split(':', 1)[1]
         return tg.texto('🖼️ Mándame ahora la nueva portada como foto (1280x720 es lo ideal) y la pongo en YouTube.', chat)
