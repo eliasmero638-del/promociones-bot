@@ -6,8 +6,13 @@ try:
 except Exception as _e:          # si la fábrica falla, el Clipero sigue funcionando
     fabrica = None
     print('fabrica no disponible:', _e, flush=True)
+try:
+    import diagramas             # 29-dic: diagramas eléctricos en MEGA
+except Exception as _e:          # si falla, el Clipero sigue funcionando
+    diagramas = None
+    print('diagramas no disponible:', _e, flush=True)
 
-VERSION = 'v51-mansion'
+VERSION = 'v52-diagramas'
 cola = queue.Queue()
 historial = []          # (hora, puntaje) de clips enviados, para límites por hora
 stats = {'pedazos': 0, 'clips': 0, 'ult_puntaje': None, 'ult_pedazo': None}
@@ -607,6 +612,8 @@ def comandos(tipo, chat, dato, raw):
                      '/umbral 70 – más alto = menos clips pero más fuertes', chat)
         else:
             tg.texto('Este bot es privado.', chat)
+        return
+    if diagramas and diagramas.atender(dato, chat):
         return
     lk = re.search(r'https?://\S+', dato)
     if lk and (dato.lower().startswith('/subir') or re.search(r'(facebook\.com|fb\.watch|tiktok\.com|instagram\.com)', lk.group(0))):
