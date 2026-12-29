@@ -16,6 +16,8 @@ guarda en un repositorio **privado** de GitHub, numerados en orden de llegada.
 | `/lista` | Lista los archivos del proyecto actual |
 | `/estado` | Proyecto actual y cuántos archivos tiene |
 | `/redes` | Lo siguiente va a la rama PÚBLICA y el bot responde con el enlace directo (para Metricool). `/proyecto NOMBRE` vuelve al modo normal |
+| Enlace de carpeta de MEGA | Muestra la lista sin bajar nada. Luego, un texto busca (`kia rio 2004`) y un número abre la carpeta o baja ese archivo por Telegram |
+| `/mega` / `/mega salir` | Vuelve a mostrar la carpeta guardada / la cierra |
 
 - Archivos de menos de 90 MB → carpeta del proyecto en el repositorio.
 - Archivos más grandes → *asset* del Release con el nombre del proyecto

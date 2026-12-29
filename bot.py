@@ -14,6 +14,7 @@ from telegram.ext import (Application, CommandHandler, ContextTypes, MessageHand
                           filters)
 
 import downloader
+import mega
 from envio_grande import LIMITE_MB as LIMITE_GRANDE_MB, EnvioGrande
 from github_store import GitHubStore, GitHubError, LIMITE_REPO_MB, tag_de
 
@@ -244,7 +245,8 @@ async def cmd_start(update: Update, context: ContextTypes.DEFAULT_TYPE):
         "• /proyecto NOMBRE — elegir carpeta\n"
         "• /estado — proyecto actual y cuántos archivos tiene\n"
         "• /lista — ver los archivos del proyecto\n"
-        "• /redes — subir a la carpeta pública y darte el enlace para Metricool\n\n"
+        "• /redes — subir a la carpeta pública y darte el enlace para Metricool\n"
+        "• /mega — ver la carpeta de diagramas de MEGA\n\n"
         "Para ponerle nombre: «R1 https://...»\n"
         f"📁 Proyecto actual: {estado['proyecto']}")
 
@@ -329,13 +331,134 @@ async def cmd_lista(update: Update, context: ContextTypes.DEFAULT_TYPE):
 # ====================================================================== mensajes
 async def al_recibir_texto(update: Update, context: ContextTypes.DEFAULT_TYPE):
     enlaces = separar_enlaces(update.message.text or "")
+    if not enlaces and estado.get("mega"):
+        await mega_texto(update, update.message.text or "")
+        return
     if not enlaces:
         await update.message.reply_text(
             "No vi ningún enlace. Mándame un enlace (puedes poner un nombre antes, "
             "ej.: «R1 https://...»), o una foto/video/audio.")
         return
     for etiqueta, url in enlaces:
-        await procesar_enlace(update, etiqueta, url)
+        if mega.es_enlace(url):
+            await mega_abrir(update, url)
+        else:
+            await procesar_enlace(update, etiqueta, url)
+
+
+# ====================================================================== carpetas de MEGA
+MEGA_MAX_LISTA = 40
+_mega = {"url": None, "carpeta": None, "opciones": []}
+
+
+async def mega_cargar(url):
+    if _mega["url"] != url or _mega["carpeta"] is None:
+        carpeta = await asyncio.to_thread(mega.abrir, url)
+        _mega.update(url=url, carpeta=carpeta, opciones=[])
+    return _mega["carpeta"]
+
+
+async def mega_mostrar(aviso, nodos, titulo):
+    _mega["opciones"] = nodos[:MEGA_MAX_LISTA]
+    lineas = [titulo, ""]
+    for i, n in enumerate(_mega["opciones"], 1):
+        ruta = n.ruta if len(n.ruta) <= 80 else "…" + n.ruta[-79:]
+        lineas.append(f"{i}. 📁 {ruta}" if n.es_carpeta else f"{i}. {ruta} ({mb(n.tam)})")
+    if len(nodos) > MEGA_MAX_LISTA:
+        lineas.append(f"\n…y {len(nodos) - MEGA_MAX_LISTA} más. Escribe más palabras para afinar.")
+    lineas.append("\n👉 Manda el número para abrir la carpeta o bajar el archivo, o escribe "
+                  "el carro (ej.: kia rio 2004).")
+    await responder(aviso, "\n".join(lineas))
+
+
+async def mega_abrir(update: Update, url: str):
+    aviso = await update.message.reply_text("⏳ Leyendo la lista de MEGA (no bajo nada todavía)…")
+    try:
+        _mega["url"] = None  # si vuelve a mandar el enlace, se lee de nuevo
+        carpeta = await mega_cargar(url)
+    except mega.MegaError as e:
+        await responder(aviso, f"❌ {e}")
+        return
+    except Exception as e:
+        log.exception("Error leyendo la carpeta de MEGA")
+        await responder(aviso, f"❌ Error inesperado con MEGA: {type(e).__name__}")
+        return
+    estado["mega"] = url
+    await guardar_numeros()
+    archivos = carpeta.archivos()
+    total = sum(n.tam for n in archivos) / 1024 ** 3
+    await mega_mostrar(aviso, carpeta.contenido(),
+                       f"📚 {len(archivos)} archivos, {total:.1f} GB")
+
+
+async def mega_texto(update: Update, texto: str):
+    """Con una carpeta de MEGA abierta: un número elige y lo demás busca."""
+    aviso = await update.message.reply_text("🔎 Buscando…")
+    texto = texto.strip()
+    try:
+        carpeta = await mega_cargar(estado["mega"])
+        if re.fullmatch(r"\d{1,2}", texto):
+            opciones = _mega["opciones"]
+            if not 1 <= int(texto) <= len(opciones):
+                await responder(aviso, "No tengo ese número en la lista. Escribe el carro "
+                                       "otra vez (ej.: kia rio 2004).")
+                return
+            nodo = opciones[int(texto) - 1]
+            if nodo.es_carpeta:
+                await mega_mostrar(aviso, carpeta.contenido(nodo.id), f"📁 {nodo.ruta}")
+            else:
+                await mega_bajar(update, aviso, carpeta, nodo)
+            return
+        nodos, sin_anio = carpeta.buscar(texto)
+        if not nodos:
+            await responder(aviso, f"No encontré «{texto[:60]}». Prueba con menos palabras, "
+                                   "solo la marca o el modelo.")
+            return
+        titulo = f"🔎 {len(nodos)} encontrados"
+        if sin_anio:
+            titulo += " (ninguno dice ese año; te muestro todos)"
+        await mega_mostrar(aviso, nodos, titulo)
+    except mega.MegaError as e:
+        await responder(aviso, f"❌ {e}")
+    except Exception as e:
+        log.exception("Error con MEGA")
+        await responder(aviso, f"❌ Error inesperado con MEGA: {type(e).__name__}")
+
+
+async def mega_bajar(update: Update, aviso, carpeta, nodo):
+    """Baja un solo archivo y lo manda por Telegram. No se sube a GitHub."""
+    if nodo.tam > grande_limite():
+        await responder(aviso, f"❌ {nodo.nombre} pesa {mb(nodo.tam)} y por aquí solo puedo "
+                               f"mandarte hasta {mb(grande_limite())}.")
+        return
+    await responder(aviso, f"⏳ Bajando {nodo.nombre} ({mb(nodo.tam)})…")
+    tmp = tempfile.mkdtemp(prefix="mega_")
+    try:
+        ruta = await asyncio.to_thread(carpeta.bajar, nodo, os.path.join(tmp, "archivo"))
+        nombre = re.sub(r"[\\/\x00-\x1f]", "_", nodo.nombre)
+        if nodo.tam > 50 * 1024 * 1024:
+            await grande.enviar(update.effective_chat.id, ruta, nombre, f"📎 {nombre}", aviso)
+        else:
+            with open(ruta, "rb") as fh:
+                await update.message.reply_document(
+                    fh, filename=nombre, caption=f"📎 {nodo.ruta}"[:1000],
+                    read_timeout=600, write_timeout=600, connect_timeout=60)
+        await responder(aviso, f"✅ Listo: {nombre}")
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
+async def cmd_mega(update: Update, context: ContextTypes.DEFAULT_TYPE):
+    if context.args and context.args[0].lower() in ("salir", "cerrar"):
+        estado["mega"] = None
+        _mega.update(url=None, carpeta=None, opciones=[])
+        await guardar_numeros()
+        await update.message.reply_text("📚 Carpeta de MEGA cerrada.")
+    elif estado.get("mega"):
+        await mega_abrir(update, estado["mega"])
+    else:
+        await update.message.reply_text("Mándame el enlace de una carpeta de MEGA y te "
+                                        "muestro la lista.")
 
 
 async def procesar_enlace(update: Update, etiqueta: str, url: str):
@@ -456,6 +579,7 @@ async def al_iniciar(app: Application):
             estado["proyecto"] = guardado["proyecto"]
         estado["numeros"].update(guardado.get("numeros") or {})
         estado["modo"] = guardado.get("modo")
+        estado["mega"] = guardado.get("mega")
         aviso = f"🤖 Bot en línea. 📁 Proyecto actual: {estado['proyecto']}"
         if estado["modo"] == "redes":
             aviso += "\n🌐 Modo redes activo (carpeta pública). Para salir: /proyecto NOMBRE"
@@ -494,6 +618,7 @@ def main():
     app.add_handler(CommandHandler("estado", cmd_estado, filters=yo))
     app.add_handler(CommandHandler("lista", cmd_lista, filters=yo))
     app.add_handler(CommandHandler("redes", cmd_redes, filters=yo))
+    app.add_handler(CommandHandler("mega", cmd_mega, filters=yo))
     app.add_handler(MessageHandler(
         yo & (filters.PHOTO | filters.VIDEO | filters.AUDIO | filters.VOICE
               | filters.ANIMATION | filters.VIDEO_NOTE | filters.Document.ALL),
