@@ -486,6 +486,10 @@ def _por_telefono(url, desde, dur, espera=900):
         log('fragmento: el teléfono no está conectado', url)
         return None
     a, b = max(0.0, desde - 1.0), desde + dur + 1.0
+    try:   # 29-dic: una falla vieja no debe bloquear el pedido para siempre
+        os.remove(os.path.join(lis, vid + '.falla'))
+    except Exception:
+        pass
     with open(os.path.join(ped, vid + '.txt'), 'w') as f:
         f.write(f'{url} {a:.1f} {b:.1f}\n')
     log('fragmento pedido al teléfono', vid, url)

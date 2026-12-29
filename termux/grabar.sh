@@ -37,6 +37,7 @@ SP=$!
 # Videos que pide el servidor para la edición de Ridmer (YouTube bloquea al servidor; el teléfono sí puede bajarlos)
 videos() {
   mkdir -p $D/vped $D/vlisto $D/vhecho
+  rm -f $D/vhecho/*   # 29-dic: al arrancar se reintentan los pedidos que fallaron con la versión anterior
   while true; do
     rsync -a --delete -e "$SSH" root@$S:/var/lib/clipero/pedidos_video/ $D/vped/ 2>/dev/null
     for f in $D/vped/*.txt; do
