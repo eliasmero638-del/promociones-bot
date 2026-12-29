@@ -2648,6 +2648,164 @@
      }
     }
    ]
+  },
+  {
+   "eid": "mares2",
+   "tipo": "fb",
+   "encargo": "mares2",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "hora_fb": "23:59",
+   "hora_short": "23:59",
+   "musica": "misterio",
+   "nota": "SOLO MATERIAL: clips reales para el video de los mares (29-dic). NO se publica.",
+   "segmentos": [
+    {
+     "texto": "El video viral del golfo de Alaska.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=JXHqqzapUR0",
+      "desde": 3,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Una línea en medio del mar.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=JXHqqzapUR0",
+      "desde": 15,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Dos colores de agua.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=boBjEaipGD0",
+      "desde": 10,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Glaciares de Alaska.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a013200/a013299/YOUTUBE_1080_13299_Alaska_Aerials_4K_VX-305506_youtube_1080.mp4",
+      "desde": 5,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Un glaciar enorme.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a013200/a013299/YOUTUBE_1080_13299_4K_Large_Glacier_youtube_1080.mp4",
+      "desde": 5,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "El agua del deshielo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a013200/a013298/YOUTUBE_1080_13298_Glaciers_4K_Waterfall_youtube_1080.mp4",
+      "desde": 3,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Ríos que bajan de la montaña.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a013200/a013298/YOUTUBE_1080_13298_Alaska_Aerials_4K_Landforms_1_youtube_1080.mp4",
+      "desde": 10,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "El océano Pacífico.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a013200/a013298/YOUTUBE_1080_13298_Alaska_Aerials_4K_Whale_youtube_1080.mp4",
+      "desde": 2,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Un glaciar se rompe.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a013400/a013469/13469_2019_GoPro_Front_Calving_4K_2.webm",
+      "desde": 5,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "El encuentro de las aguas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=vwS76LVPvLY",
+      "desde": 15,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Río Negro y Solimões.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=vwS76LVPvLY",
+      "desde": 40,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Visto desde un dron.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=tVjebiGC59g",
+      "desde": 20,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Seis kilómetros juntos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=tVjebiGC59g",
+      "desde": 60,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Desde el bote.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=w3wsBgRvAxQ",
+      "desde": 30,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Desde el espacio.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=yl4GfZqQvtg",
+      "desde": 15,
+      "dur": 7
+     }
+    },
+    {
+     "texto": "Las dos aguas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=679kfjUcT4g",
+      "desde": 20,
+      "dur": 7
+     }
+    }
+   ]
   }
  ],
  "radar": [
