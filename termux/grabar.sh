@@ -50,8 +50,18 @@ videos() {
         timeout 2400 $YT -q --no-playlist -f "bv*[height<=1080]+ba/b[height<=1080]/b" \
           --merge-output-format mp4 -o "$D/vlisto/$ID.%(ext)s" "$U" 2>>$D/yt.log
       else
-        timeout 900 $YT -q --no-playlist --download-sections "*$A-$B" -f "bv*[height<=720]+ba/b[height<=720]/b" \
-          --merge-output-format mp4 -o "$D/vlisto/$ID.%(ext)s" "$U" 2>>$D/yt.log
+        # 29-dic: --download-sections fallaba siempre (ffmpeg exited with code 8). Ahora: primero un archivo
+        # único de hasta 720p (sin unir audio/video) cortado por yt-dlp; si falla, se baja entero y se corta aquí.
+        timeout 300 $YT -q --no-playlist --download-sections "*$A-$B" -f "b[height<=720]/18/b" \
+          -o "$D/vlisto/$ID.%(ext)s" "$U" 2>>$D/yt.log
+        if [ -z "$(ls $D/vlisto/$ID.* 2>/dev/null | grep -v part)" ]; then
+          rm -f $D/vlisto/$ID.*
+          timeout 900 $YT -q --no-playlist -f "b[height<=720]/18/b" -o "$D/vtmp_$ID.%(ext)s" "$U" 2>>$D/yt.log
+          T=$(ls $D/vtmp_$ID.* 2>/dev/null | grep -v part | head -1)
+          [ -n "$T" ] && ffmpeg -v error -y -ss "$A" -i "$T" -t "$(echo "$B - $A" | bc)" -c:v libx264 -preset veryfast \
+            -crf 22 -an "$D/vlisto/$ID.mp4" 2>>$D/yt.log
+          rm -f $D/vtmp_$ID.*
+        fi
       fi
       F=$(ls $D/vlisto/$ID.* 2>/dev/null | head -1)
       if [ -n "$F" ]; then
