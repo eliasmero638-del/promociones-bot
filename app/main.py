@@ -666,13 +666,15 @@ def comandos(tipo, chat, dato, raw):
         q = editor._norm(dato.partition(' ')[2].strip())
         if q.startswith('mansi'):
             C.save(perfil_forzado='mansion')
+        elif q.startswith('alof'):
+            C.save(perfil_forzado='alofoke')
         elif q.startswith('casa'):
             C.save(perfil_forzado='casa593')
         elif q.startswith('auto'):
             C.save(perfil_forzado='')
         tg.texto(f"🎥 Reality actual: <b>{C.get()['reality']}</b> "
                  f"({'fijado a mano' if C.get().get('perfil_forzado') else 'automático según el en vivo que graba el teléfono'})\n"
-                 '/reality mansion · /reality casa · /reality auto', chat)
+                 '/reality mansion · /reality alofoke · /reality casa · /reality auto', chat)
     elif cmd in ('/participantes', '/lista'):
         ps = cfg['participantes']
         ex = cfg.get('exparticipantes') or {}

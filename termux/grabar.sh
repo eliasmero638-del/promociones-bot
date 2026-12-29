@@ -3,7 +3,8 @@
 S=173.249.44.95; P=443; D=$HOME/clipero; C=$D/cookies.txt
 # 24-nov: por ahora SOLO La Mansión VIP 2 (el dueño dejó La Casa de Alofoke 3 para después; su perfil ya está
 # listo en config.py: para activarla, poner primero https://www.youtube.com/channel/UCvDvBAOuJIHKWK59duvM0JQ/streams).
-CANALES="https://www.youtube.com/@hotspanishvlogs/streams"
+# 29-dic: el dueño pidió cambiar a La Casa de Alofoke 3 (en vez de La Mansión).
+CANALES="https://www.youtube.com/channel/UCvDvBAOuJIHKWK59duvM0JQ/streams"
 PRIMERO=${CANALES%% *}
 URL=https://raw.githubusercontent.com/eliasmero638-del/promociones-bot/clipero/termux/grabar.sh
 SSH="ssh -p $P -o BatchMode=yes -o ServerAliveInterval=30 -o ConnectTimeout=20"
