@@ -1,0 +1,1376 @@
+{
+ "fecha": "2026-12-30",
+ "modo": "claude",
+ "videos": [
+  {
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "tipo": "fb",
+   "eid": "fb1",
+   "encargo": "fb3",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "musica": "tension",
+   "articulo": "Avalancha en Minamarg (Drass, Ladakh, India), 26-dic-2026: Fayaz Ahmad Tantray, 38 años, rescatado vivo tras más de 4 días bajo la nieve",
+   "fuente": "https://thekashmirimages.com/2026/12/30/four-days-under-snow-budgam-man-found-alive-in-minamaeg/",
+   "fuentes": [
+    "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir",
+    "https://thekashmirimages.com/2026/12/30/four-days-under-snow-budgam-man-found-alive-in-minamaeg/",
+    "https://www.greaterkashmir.com/ladakh/2-dead-14-rescued-6-missing-as-avalanche-strikes-near-minamarg-12952282",
+    "https://www.freepressjournal.in/india/jammu-man-rescued-after-remaining-trapped-in-snow-for-3-days-following-avalanche-in-ladakh",
+    "https://eng.pressbee.net/show5024987.html"
+   ],
+   "titulo_youtube": "Pasó 4 DÍAS enterrado bajo la NIEVE… y lo sacaron VIVO 😱",
+   "titulos_opciones": [
+    "Pasó 4 DÍAS enterrado bajo la NIEVE… y lo sacaron VIVO 😱",
+    "Avalancha en la India: lo encontraron vivo bajo 3 METROS de nieve",
+    "\"Es un MILAGRO\": chofer sobrevive 4 días sepultado por una avalancha",
+    "La montaña cayó a las 3 de la mañana sobre 7 camiones… y él seguía vivo",
+    "Sobreviviente de avalancha en Cachemira: 4 días bajo la nieve",
+    "Lo dieron por desaparecido 4 DÍAS… y apareció vivo bajo la nieve",
+    "Avalancha en Ladakh: 68 rescatados y un sobreviviente increíble"
+   ],
+   "descripcion_youtube": "El 26 de diciembre de 2026, a las 3 de la madrugada, una avalancha sepultó siete vehículos cerca de Minamarg, en Ladakh (India). Más de cuatro días después, bajo más de tres metros de nieve, encontraron vivo al chofer Fayaz Ahmad Tantray.\nFuentes: Al Jazeera, Greater Kashmir, The Kashmir Images, Free Press Journal, RT.\n#avalancha #sobreviviente #india #historiasreales #ridmer",
+   "etiquetas": [
+    "avalancha",
+    "sobrevivió",
+    "bajo la nieve",
+    "India",
+    "Cachemira",
+    "Ladakh",
+    "rescate",
+    "milagro",
+    "historias reales"
+   ],
+   "texto_facebook": "Pasó 4 días enterrado bajo la nieve… y lo sacaron vivo 😱 Una avalancha cayó a las 3 de la mañana sobre siete vehículos en las montañas de la India. La policía lo llamó un milagro. ¿Tú habrías aguantado? 👇 #Avalancha #Sobreviviente #HistoriasReales #India",
+   "texto_tiktok": "Pasó 4 DÍAS enterrado bajo la NIEVE y lo sacaron VIVO 😱 La avalancha cayó a las 3 de la mañana sobre 7 vehículos. \"Es un milagro\", dijo la policía. #avalancha #sobreviviente #historiasreales #india #rescate #milagro",
+   "miniatura": {
+    "texto": "4 DÍAS BAJO LA NIEVE"
+   },
+   "segmentos": [
+    {
+     "texto": "Pasó cuatro días enterrado bajo la nieve… y lo sacaron vivo.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "avalanche",
+       "snow avalanche",
+       "heavy snowfall",
+       "snow storm mountain"
+      ],
+      "buscar": [
+       "Drass Ladakh snow",
+       "Zoji La",
+       "Srinagar Leh highway snow",
+       "Sonamarg snow",
+       "Kargil snow",
+       "avalanche Kashmir"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó esta semana, en las montañas del norte de la India, y la policía lo llamó un milagro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Drass Ladakh snow",
+       "Zoji La",
+       "Srinagar Leh highway snow",
+       "Sonamarg snow",
+       "Kargil snow",
+       "avalanche Kashmir"
+      ]
+     }
+    },
+    {
+     "texto": "Esta es la historia de Fayaz Ahmad Tantray, un chofer de treinta y ocho años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ladakh truck snow",
+       "truck snow road India",
+       "Srinagar Leh highway"
+      ]
+     }
+    },
+    {
+     "texto": "Fayaz manejaba por la carretera que une Srinagar con Leh, una de las rutas más altas y peligrosas del mundo.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 34.28,
+      "lon": 75.53,
+      "lugar": "MINAMARG · LADAKH",
+      "km": 30,
+      "buscar": [
+       "Drass Ladakh snow",
+       "Zoji La",
+       "Srinagar Leh highway snow",
+       "Sonamarg snow",
+       "Kargil snow",
+       "avalanche Kashmir"
+      ]
+     }
+    },
+    {
+     "texto": "Cerca de Minamarg, junto al paso de Zoji La, hay una parada de camiones pesados.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Zoji La",
+       "Zojila pass",
+       "Minamarg"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche nevaba sin parar, y varios choferes esperaban ahí a que se abriera la vía.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "snowfall night",
+       "heavy snowfall",
+       "snow falling"
+      ],
+      "buscar": [
+       "Drass Ladakh snow",
+       "Zoji La",
+       "Srinagar Leh highway snow",
+       "Sonamarg snow",
+       "Kargil snow",
+       "avalanche Kashmir"
+      ]
+     }
+    },
+    {
+     "texto": "El sábado veintiséis de diciembre, a las tres de la madrugada, la montaña se vino abajo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "SÁBADO 26 · 3:00 A. M.",
+      "sub": "Minamarg · Ladakh",
+      "buscar": [
+       "Drass Ladakh snow",
+       "Zoji La",
+       "Srinagar Leh highway snow",
+       "Sonamarg snow",
+       "Kargil snow",
+       "avalanche Kashmir"
+      ]
+     }
+    },
+    {
+     "texto": "Una avalancha enorme cayó sobre la parada y sepultó siete vehículos.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "avalanche",
+       "avalanche mountain",
+       "snow avalanche video"
+      ],
+      "buscar": [
+       "Drass Ladakh snow",
+       "Zoji La",
+       "Srinagar Leh highway snow",
+       "Sonamarg snow",
+       "Kargil snow",
+       "avalanche Kashmir"
+      ]
+     }
+    },
+    {
+     "texto": "Los choferes estaban adentro. Muchos, dormidos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "truck buried snow",
+       "avalanche debris road",
+       "snow covered truck"
+      ]
+     }
+    },
+    {
+     "texto": "Cuando una avalancha se detiene, la nieve se compacta y se pone dura, casi como cemento.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "avalanche debris",
+       "avalanche snow block",
+       "compacted snow"
+      ]
+     }
+    },
+    {
+     "texto": "El rescate empezó apenas amaneció, con policías, soldados y siete excavadoras.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "snow clearing excavator",
+       "snow plow mountain road",
+       "snow removal"
+      ],
+      "buscar": [
+       "Border Roads Organisation snow",
+       "snow clearance Zojila",
+       "JCB snow"
+      ]
+     }
+    },
+    {
+     "texto": "Pero casi nada ayudaba: seguía nevando, los teléfonos fallaban y los helicópteros no podían volar. Hasta la carretera hacia Kargil quedó bloqueada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Zoji La snow",
+       "blizzard mountain road",
+       "Kashmir snowfall"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces los propios choferes que estaban varados en la ruta se pusieron a cavar junto a la policía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rescue snow digging",
+       "people digging snow",
+       "avalanche rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Ese primer día sacaron vivas a catorce personas. Encontraron dos muertos. Y seis seguían desaparecidos.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "14 VIVOS · 6 DESAPARECIDOS",
+      "sub": "primer día de rescate",
+      "buscar": [
+       "Drass Ladakh snow",
+       "Zoji La",
+       "Srinagar Leh highway snow",
+       "Sonamarg snow",
+       "Kargil snow",
+       "avalanche Kashmir"
+      ]
+     }
+    },
+    {
+     "texto": "Fayaz era uno de ellos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "avalanche Kashmir",
+       "snow mountains Ladakh"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó el domingo. Y el lunes, los rescatistas encontraron con vida a Nawaz, otro hombre que llevaba tres días atrapado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "avalanche rescue team",
+       "rescue snow India",
+       "Ladakh police snow"
+      ]
+     }
+    },
+    {
+     "texto": "Eso les dio esperanza. Siguieron cavando.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "digging snow",
+       "avalanche rescue training",
+       "snow shovel"
+      ],
+      "buscar": [
+       "Drass Ladakh snow",
+       "Zoji La",
+       "Srinagar Leh highway snow",
+       "Sonamarg snow",
+       "Kargil snow",
+       "avalanche Kashmir"
+      ]
+     }
+    },
+    {
+     "texto": "Y más de cuatro días después de la avalancha, debajo de más de tres metros de nieve, apareció Fayaz.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "deep snow",
+       "snow wall road",
+       "avalanche debris"
+      ]
+     }
+    },
+    {
+     "texto": "Estaba vivo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "avalanche rescue",
+       "rescue snow"
+      ]
+     }
+    },
+    {
+     "texto": "Cómo resistió tanto tiempo, todavía no se ha contado. Un jefe de la policía solo dijo esto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ladakh police",
+       "police snow India"
+      ]
+     }
+    },
+    {
+     "texto": "Es un milagro que una persona siga viva después de estar tanto tiempo bajo la nieve.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Es un milagro que una persona siga viva después de estar tanto tiempo bajo la nieve",
+      "autor": "Oficial de la policía de Ladakh"
+     }
+    },
+    {
+     "texto": "La Fuerza Aérea lo llevó por aire, junto con Nawaz, a un hospital militar en Drass. Según los reportes, está estable.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "military helicopter snow",
+       "helicopter mountains",
+       "Indian Air Force helicopter"
+      ],
+      "buscar": [
+       "Indian Air Force helicopter",
+       "Drass"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta ahora suman sesenta y ocho personas rescatadas en esa zona.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "68 RESCATADOS",
+      "sub": "Minamarg y Drass",
+      "buscar": [
+       "Drass Ladakh snow",
+       "Zoji La",
+       "Srinagar Leh highway snow",
+       "Sonamarg snow",
+       "Kargil snow",
+       "avalanche Kashmir"
+      ]
+     }
+    },
+    {
+     "texto": "Y no fue la única avalancha. Las nevadas en Cachemira y Ladakh ya dejan al menos veinticinco muertos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Kashmir snowfall",
+       "Gurez snow",
+       "Sonamarg snow"
+      ]
+     }
+    },
+    {
+     "texto": "Más de mil turistas y vecinos tuvieron que ser evacuados de Sonamarg.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Sonamarg",
+       "Sonamarg winter",
+       "Srinagar snow"
+      ]
+     }
+    },
+    {
+     "texto": "Según el servicio meteorológico de la India, este diciembre fue el más lluvioso y nevado en cincuenta años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Kashmir snow",
+       "Srinagar snowfall",
+       "Dal Lake snow"
+      ]
+     }
+    },
+    {
+     "texto": "Y anuncian más nieve para el tres y el cuatro de enero.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "snowfall",
+       "snow falling trees"
+      ],
+      "buscar": [
+       "Drass Ladakh snow",
+       "Zoji La",
+       "Srinagar Leh highway snow",
+       "Sonamarg snow",
+       "Kargil snow",
+       "avalanche Kashmir"
+      ]
+     }
+    },
+    {
+     "texto": "Cuatro días bajo tres metros de nieve, y salió con vida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "snow mountains Ladakh",
+       "Zoji La"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú habrías aguantado? Síguenos en Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Drass Ladakh snow",
+       "Zoji La",
+       "Srinagar Leh highway snow",
+       "Sonamarg snow",
+       "Kargil snow",
+       "avalanche Kashmir"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "tipo": "fb",
+   "eid": "fb2",
+   "encargo": "fb3",
+   "hora_fb": "17:00",
+   "hora_short": "17:00",
+   "musica": "misterio",
+   "articulo": "El viernes 30 de diciembre de 2011 que no existió en Samoa (cambio de lado de la línea internacional de fecha) y quién recibe primero y último el Año Nuevo 2027",
+   "fuente": "https://earthsky.org/human-world/friday-december-30-2011-struck-from-samoan-calendar/",
+   "fuentes": [
+    "https://earthsky.org/human-world/friday-december-30-2011-struck-from-samoan-calendar/",
+    "https://en.wikipedia.org/wiki/Time_in_Samoa",
+    "https://www.aljazeera.com/news/2011/12/30/pacific-islands-lose-a-day-in-dateline-warp",
+    "https://nzherald.co.nz/world/december-30-2011-the-day-no-one-in-samoa-will-ever-see/LIDCAXKOOVYFGAHDWYUBHRLX6U",
+    "https://www.noticiasrcn.com/tendencias/que-pais-recibe-primero-ano-nuevo-2027-ultimo-1094859"
+   ],
+   "titulo_youtube": "Un país entero se SALTÓ el 30 de diciembre… y por eso recibe el AÑO NUEVO antes que nadie",
+   "titulos_opciones": [
+    "Un país entero se SALTÓ el 30 de diciembre… y por eso recibe el AÑO NUEVO antes que nadie",
+    "¿Qué país recibe primero el Año Nuevo 2027? A las 5 A. M. de Ecuador ya será 2027 allá",
+    "Se durmieron el JUEVES y despertaron el SÁBADO: el día que Samoa borró del calendario",
+    "El viernes que NUNCA EXISTIÓ: lo que hizo Samoa en 2011",
+    "Año Nuevo 2027: el primer y el último país en recibirlo (hora de Ecuador, Perú, Colombia y México)",
+    "Dos islas vecinas con 24 HORAS de diferencia: la locura de la línea de fecha",
+    "Kiribati, Samoa y el día borrado: a qué hora llega el 2027 al otro lado del mundo"
+   ],
+   "descripcion_youtube": "En 2011, Samoa pasó del jueves 29 al sábado 31 de diciembre: el viernes 30 nunca existió allí. Por qué lo hizo, qué pasó con los sueldos y por qué hoy Kiritimati (Kiribati) y Samoa reciben el Año Nuevo antes que nadie. Horas para Ecuador, Perú, Colombia y México.\nFuentes: EarthSky, Al Jazeera, NZ Herald, Noticias RCN.\n#añonuevo2027 #samoa #kiribati #curiosidades #ridmer",
+   "etiquetas": [
+    "Año Nuevo 2027",
+    "primer país en recibir el año nuevo",
+    "Kiribati",
+    "Samoa",
+    "línea internacional de cambio de fecha",
+    "curiosidades",
+    "30 de diciembre"
+   ],
+   "texto_facebook": "Hace 15 años, un país entero se saltó el 30 de diciembre 🗓️ Se durmieron el jueves y despertaron el sábado. Y por eso hoy recibe el Año Nuevo casi antes que nadie: mañana a las 5 A. M. de Ecuador allá ya será 2027. ¿Desde qué país vas a recibir tú el 2027? 👇 #AñoNuevo2027 #Curiosidades #Samoa #Kiribati",
+   "texto_tiktok": "Un país entero se SALTÓ el 30 de diciembre 🗓️ Se durmieron el jueves y despertaron el sábado. Y mañana a las 5 A. M. (hora Ecuador) allá ya será 2027. #añonuevo2027 #curiosidades #samoa #kiribati #sabiasque #datoscuriosos",
+   "miniatura": {
+    "texto": "ESTE DÍA NO EXISTIÓ"
+   },
+   "segmentos": [
+    {
+     "texto": "Hace quince años, un país entero se saltó este día.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Samoa",
+       "Pacific island beach",
+       "tropical beach waves"
+      ],
+      "buscar": [
+       "Samoa",
+       "Apia Samoa",
+       "Upolu Samoa",
+       "Samoa beach",
+       "Samoa village"
+      ]
+     }
+    },
+    {
+     "texto": "Se fueron a dormir el jueves veintinueve de diciembre… y despertaron el sábado treinta y uno.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "JUEVES 29 → SÁBADO 31",
+      "sub": "Samoa · diciembre de 2011",
+      "buscar": [
+       "Samoa",
+       "Apia Samoa",
+       "Upolu Samoa",
+       "Samoa beach",
+       "Samoa village"
+      ]
+     }
+    },
+    {
+     "texto": "Para ellos, el viernes treinta de diciembre de dos mil once nunca existió.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Samoa",
+       "Apia Samoa",
+       "Upolu Samoa",
+       "Samoa beach",
+       "Samoa village"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó en Samoa, un país de islas en medio del océano Pacífico, con unos ciento ochenta y seis mil habitantes.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -13.76,
+      "lon": -172.1,
+      "lugar": "SAMOA",
+      "km": 120,
+      "buscar": [
+       "Samoa",
+       "Apia Samoa",
+       "Upolu Samoa",
+       "Samoa beach",
+       "Samoa village"
+      ]
+     }
+    },
+    {
+     "texto": "¿Por qué un país borraría un día del calendario?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apia Samoa",
+       "Apia clock tower",
+       "Samoa government building"
+      ]
+     }
+    },
+    {
+     "texto": "Por una línea invisible: la línea internacional de cambio de fecha.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "Earth rotation",
+       "Earth from space rotating",
+       "globe rotating"
+      ],
+      "buscar": [
+       "International Date Line",
+       "International Date Line map"
+      ]
+     }
+    },
+    {
+     "texto": "Cuando la cruzas, el calendario salta un día hacia adelante o hacia atrás.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "International Date Line map",
+       "time zones map world"
+      ]
+     }
+    },
+    {
+     "texto": "Desde mil ochocientos noventa y dos, Samoa vivía del mismo lado que Estados Unidos, para comerciar con ellos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Samoa 1890s",
+       "Apia harbour 1890",
+       "Samoa history"
+      ]
+     }
+    },
+    {
+     "texto": "Pero con los años, sus socios más importantes pasaron a ser Nueva Zelanda y Australia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Auckland",
+       "Sydney Harbour",
+       "Wellington New Zealand"
+      ]
+     }
+    },
+    {
+     "texto": "Y ahí estaba el problema: Samoa iba veintitrés horas detrás de Nueva Zelanda.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "23 HORAS DE ATRASO",
+      "sub": "Samoa frente a Nueva Zelanda",
+      "buscar": [
+       "Samoa",
+       "Apia Samoa",
+       "Upolu Samoa",
+       "Samoa beach",
+       "Samoa village"
+      ]
+     }
+    },
+    {
+     "texto": "Cuando en Samoa era viernes, en Nueva Zelanda ya era sábado. Y cuando en Samoa llegaba el lunes, allá ya era martes.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Auckland city",
+       "Auckland skyline"
+      ]
+     }
+    },
+    {
+     "texto": "El primer ministro, Tuilaepa Sailele Malielegaoi, dijo que así perdían dos días de trabajo por semana.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "Tuilaepa Sailele Malielegaoi",
+      "sub": "Primer ministro de Samoa",
+      "buscar": [
+       "Tuilaepa Sailele Malielegaoi",
+       "Tuilaepa Malielegaoi"
+      ]
+     }
+    },
+    {
+     "texto": "En mayo de dos mil once, el parlamento votó cambiarse de lado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Parliament of Samoa",
+       "Samoa parliament building",
+       "Apia"
+      ]
+     }
+    },
+    {
+     "texto": "Y a la medianoche del jueves veintinueve de diciembre, el calendario saltó directo al sábado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apia night",
+       "Samoa night",
+       "fireworks Apia"
+      ]
+     }
+    },
+    {
+     "texto": "A los trabajadores les pagaron el viernes que no existió. Y los bancos no pudieron cobrar intereses por ese día.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Apia market",
+       "Samoa people",
+       "Samoa bank"
+      ]
+     }
+    },
+    {
+     "texto": "Las islas de Tokelau, con unas mil quinientas personas, también se saltaron el día.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tokelau",
+       "Tokelau atoll",
+       "Fakaofo"
+      ]
+     }
+    },
+    {
+     "texto": "Y no fueron los primeros: en mil novecientos noventa y cinco, Kiribati movió la línea para que todas sus islas tuvieran la misma fecha.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 1.87,
+      "lon": -157.4,
+      "lugar": "KIRITIMATI · KIRIBATI",
+      "km": 60,
+      "buscar": [
+       "Kiritimati",
+       "Kiribati",
+       "Christmas Island Kiribati",
+       "Tarawa"
+      ]
+     }
+    },
+    {
+     "texto": "Por eso hoy, la isla de Kiritimati es el primer lugar habitado del mundo en recibir el Año Nuevo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Kiritimati",
+       "Kiritimati island",
+       "Kiribati beach"
+      ]
+     }
+    },
+    {
+     "texto": "Y aquí viene lo curioso: mañana, cuando en Ecuador, Colombia y Perú sean las cinco de la mañana, allá ya será dos mil veintisiete.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "5:00 A. M. · 31 DE DICIEMBRE",
+      "sub": "hora de Ecuador, Colombia y Perú",
+      "buscar": [
+       "Kiritimati",
+       "Kiribati"
+      ]
+     }
+    },
+    {
+     "texto": "En el centro de México serán apenas las cuatro de la mañana.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mexico City night",
+       "Zócalo Mexico City night",
+       "Ciudad de México"
+      ]
+     }
+    },
+    {
+     "texto": "Una hora después le toca a Samoa, que hoy va casi primera.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Samoa",
+       "Apia Samoa",
+       "Upolu Samoa",
+       "Samoa beach",
+       "Samoa village",
+       "fireworks Samoa"
+      ]
+     }
+    },
+    {
+     "texto": "Pero a solo unos ciento treinta kilómetros está Samoa Americana, que se quedó del otro lado de la línea.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -14.28,
+      "lon": -170.7,
+      "lugar": "SAMOA AMERICANA",
+      "km": 120,
+      "buscar": [
+       "American Samoa",
+       "Pago Pago",
+       "Tutuila"
+      ]
+     }
+    },
+    {
+     "texto": "Las dos Samoas, casi vecinas, viven con veinticuatro horas de diferencia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pago Pago",
+       "Pago Pago harbor",
+       "American Samoa"
+      ]
+     }
+    },
+    {
+     "texto": "Samoa Americana es de los últimos lugares habitados en recibir el año: a las seis de la mañana del primero de enero, hora de Ecuador.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "6:00 A. M. · 1 DE ENERO",
+      "sub": "Año Nuevo en Samoa Americana (hora de Ecuador)",
+      "buscar": [
+       "American Samoa",
+       "Pago Pago"
+      ]
+     }
+    },
+    {
+     "texto": "Entre el primer brindis y el último pasan unas veinticinco horas.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "fireworks",
+       "New Year fireworks",
+       "fireworks night"
+      ],
+      "buscar": [
+       "fireworks New Year"
+      ]
+     }
+    },
+    {
+     "texto": "Un día borrado del calendario, para que un país pudiera estar al día con sus vecinos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Samoa",
+       "Apia Samoa",
+       "Upolu Samoa",
+       "Samoa beach",
+       "Samoa village"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y tú, desde qué país vas a recibir el dos mil veintisiete? Síguenos en Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "fireworks",
+       "New Year fireworks"
+      ],
+      "buscar": [
+       "fireworks"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "tipo": "fb",
+   "eid": "fb3",
+   "encargo": "fb3",
+   "hora_fb": "20:00",
+   "hora_short": "20:00",
+   "musica": "suspenso",
+   "articulo": "El Niño 2026-2027, el más fuerte desde 1950, llega a su pico en enero: qué se espera para Ecuador (OMM, INAMHI, CIIFEN, SGR)",
+   "fuente": "https://www.primicias.ec/internacional/fenomeno-elnino-intensidad-maxima-enero2027-onu-lluvias-ecuador-140025/",
+   "fuentes": [
+    "https://www.primicias.ec/internacional/fenomeno-elnino-intensidad-maxima-enero2027-onu-lluvias-ecuador-140025/",
+    "https://www.extra.ec/noticia/ecuador/nino-mar-frente-ecuador-peru-estuvo-9-c-caliente-normal-171552.html",
+    "https://www.extra.ec/noticia/ecuador/acaba-2026-no-pesadilla-nino-seguira-golpeando-2027-172102.html"
+   ],
+   "titulo_youtube": "El NIÑO más fuerte desde 1950 llega a su PICO en ENERO: esto es lo que viene para Ecuador",
+   "titulos_opciones": [
+    "El NIÑO más fuerte desde 1950 llega a su PICO en ENERO: esto es lo que viene para Ecuador",
+    "El mar frente a Ecuador está 9 GRADOS más caliente… y lo peor llega en enero",
+    "Fenómeno de El Niño 2027: ¿hasta cuándo va a llover en Ecuador?",
+    "El Niño en enero 2027: las 6 provincias en alerta y lo que dice el INAMHI",
+    "¿Cuándo se acaba El Niño? Esto dicen la OMM y los científicos",
+    "Más de 400 LITROS por metro cuadrado: lo que se espera de El Niño en la Costa",
+    "El Niño \"EXTRAORDINARIO\": 108 muertos en Ecuador y todavía no llega el pico"
+   ],
+   "descripcion_youtube": "La Organización Meteorológica Mundial dice que este Niño es el más fuerte desde 1950 y que llegará a su máxima intensidad alrededor de enero de 2027. Qué es, por qué golpea a Ecuador y Perú, cuánto ha dejado ya y qué esperar en enero según el INAMHI y el CIIFEN.\nFuentes: Primicias/AFP, Diario Extra, OMM, INAMHI, CIIFEN, SGR.\n#fenomenodelniño #ecuador #elniño2027 #lluvias #ridmer",
+   "etiquetas": [
+    "El Niño",
+    "fenómeno de El Niño",
+    "Ecuador",
+    "El Niño 2027",
+    "lluvias Ecuador",
+    "INAMHI",
+    "hasta cuándo",
+    "Costa"
+   ],
+   "texto_facebook": "El mar frente a Ecuador llegó a estar 9 °C más caliente de lo normal 🌊 Y la OMM dice que lo peor de este Niño, el más fuerte desde 1950, llega en enero. Esto es lo que viene para la Costa. ¿Cómo está el clima en tu ciudad? 👇 #FenómenoDelNiño #Ecuador #Lluvias #ElNiño2027",
+   "texto_tiktok": "El mar frente a Ecuador está 9 °C más CALIENTE de lo normal 🌊 y lo peor de El Niño llega en ENERO. Esto dicen la OMM y el INAMHI. #elniño #ecuador #lluvias #fenomenodelniño #clima #guayaquil",
+   "miniatura": {
+    "texto": "LO PEOR LLEGA EN ENERO"
+   },
+   "segmentos": [
+    {
+     "texto": "El mar frente a Ecuador llegó a estar nueve grados más caliente de lo normal.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "ocean waves",
+       "Pacific Ocean waves",
+       "sea waves"
+      ],
+      "buscar": [
+       "Pacific Ocean Ecuador",
+       "Ecuador coast",
+       "Montañita beach",
+       "Salinas Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "Y lo peor de este Niño todavía no llega. Llega en enero.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "EL NIÑO · PICO EN ENERO",
+      "sub": "lo que viene para Ecuador",
+      "buscar": [
+       "El Niño Ecuador",
+       "Esmeraldas inundación",
+       "Manabí lluvias",
+       "flood Ecuador",
+       "Guayaquil lluvia",
+       "Ecuador flood"
+      ]
+     }
+    },
+    {
+     "texto": "La Organización Meteorológica Mundial dice que es el Niño más fuerte desde que hay registros, en mil novecientos cincuenta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "World Meteorological Organization",
+       "WMO headquarters Geneva"
+      ]
+     }
+    },
+    {
+     "texto": "Y la llama un episodio extraordinario.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "El Niño sea surface temperature",
+       "El Niño 2015 map",
+       "NOAA El Niño"
+      ]
+     }
+    },
+    {
+     "texto": "Pero, ¿qué es El Niño y por qué golpea tan fuerte a Ecuador y Perú?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "El Niño Ecuador",
+       "Esmeraldas inundación",
+       "Manabí lluvias",
+       "flood Ecuador",
+       "Guayaquil lluvia",
+       "Ecuador flood"
+      ]
+     }
+    },
+    {
+     "texto": "Es un fenómeno natural que aparece cada dos a siete años.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -1.5,
+      "lon": -90.0,
+      "lugar": "PACÍFICO ECUATORIAL",
+      "km": 1500,
+      "buscar": [
+       "Pacific Ocean",
+       "Galápagos"
+      ]
+     }
+    },
+    {
+     "texto": "El agua de la superficie del Pacífico se calienta, y cambia los vientos y las lluvias en medio mundo.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "El Niño",
+       "sea surface temperature animation",
+       "ocean currents"
+      ],
+      "buscar": [
+       "El Niño sea surface temperature",
+       "NOAA El Niño"
+      ]
+     }
+    },
+    {
+     "texto": "Frente a Ecuador y Perú, el mar llegó en noviembre a estar hasta nueve grados por encima de lo normal.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ecuador coast",
+       "Manta Ecuador",
+       "Pacific Ocean Ecuador"
+      ]
+     }
+    },
+    {
+     "texto": "Agua más caliente se evapora más. Y esa humedad cae como aguaceros sobre la costa.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "heavy rain",
+       "tropical rain storm",
+       "rain storm"
+      ],
+      "buscar": [
+       "El Niño Ecuador",
+       "Esmeraldas inundación",
+       "Manabí lluvias",
+       "flood Ecuador",
+       "Guayaquil lluvia",
+       "Ecuador flood"
+      ]
+     }
+    },
+    {
+     "texto": "Además, este Niño coincidió con la temporada de lluvias de la Costa. Según los expertos, eso casi duplica el riesgo de inundaciones.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "El Niño Ecuador",
+       "Esmeraldas inundación",
+       "Manabí lluvias",
+       "flood Ecuador",
+       "Guayaquil lluvia",
+       "Ecuador flood"
+      ]
+     }
+    },
+    {
+     "texto": "Y ya se ha sentido.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "El Niño Ecuador",
+       "Esmeraldas inundación",
+       "Manabí lluvias",
+       "flood Ecuador",
+       "Guayaquil lluvia",
+       "Ecuador flood"
+      ]
+     }
+    },
+    {
+     "texto": "Desde el veintinueve de agosto, la Secretaría de Gestión de Riesgos cuenta ciento ocho fallecidos y más de trescientas ochenta mil personas afectadas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "108 FALLECIDOS",
+      "sub": "Ecuador · desde el 29 de agosto (SGR)",
+      "buscar": [
+       "El Niño Ecuador",
+       "Esmeraldas inundación",
+       "Manabí lluvias",
+       "flood Ecuador",
+       "Guayaquil lluvia",
+       "Ecuador flood"
+      ]
+     }
+    },
+    {
+     "texto": "El veinte de diciembre, un aluvión en El Tillal, en San Vicente, Manabí, dejó veinte muertos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "San Vicente Manabí",
+       "Manabí lluvias",
+       "Ecuador mudslide"
+      ]
+     }
+    },
+    {
+     "texto": "Y en Navidad, las lluvias en Esmeraldas y Atacames dejaron dieciocho muertos y casas destruidas.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "flood",
+       "flooding street",
+       "mudslide"
+      ],
+      "buscar": [
+       "Esmeraldas Ecuador",
+       "Atacames",
+       "Esmeraldas inundación"
+      ]
+     }
+    },
+    {
+     "texto": "El COE ordenó evacuar a las familias de las zonas de mayor riesgo en Esmeraldas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Esmeraldas Ecuador",
+       "Esmeraldas ciudad"
+      ]
+     }
+    },
+    {
+     "texto": "Ahora viene enero.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "El Niño Ecuador",
+       "Esmeraldas inundación",
+       "Manabí lluvias",
+       "flood Ecuador",
+       "Guayaquil lluvia",
+       "Ecuador flood"
+      ]
+     }
+    },
+    {
+     "texto": "La Organización Meteorológica Mundial calcula que El Niño llegará a su máxima fuerza alrededor de enero, y seguirá muy intenso hasta marzo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "El Niño sea surface temperature",
+       "NOAA El Niño",
+       "El Niño map"
+      ]
+     }
+    },
+    {
+     "texto": "El INAMHI prevé más lluvia de lo normal en la Costa hasta febrero, sobre todo en seis provincias.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "INAMHI",
+       "Guayaquil lluvia",
+       "Ecuador rain"
+      ]
+     }
+    },
+    {
+     "texto": "Los Ríos, Guayas, Manabí, Esmeraldas, El Oro y Santo Domingo de los Tsáchilas.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -1.3,
+      "lon": -79.8,
+      "lugar": "COSTA DE ECUADOR",
+      "km": 250,
+      "buscar": [
+       "Ecuador coast map",
+       "Guayas"
+      ]
+     }
+    },
+    {
+     "texto": "En algunos lugares podrían caer más de cuatrocientos litros de agua por metro cuadrado en un solo mes.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "+400 LITROS POR M²",
+      "sub": "en un mes · INAMHI",
+      "buscar": [
+       "El Niño Ecuador",
+       "Esmeraldas inundación",
+       "Manabí lluvias",
+       "flood Ecuador",
+       "Guayaquil lluvia",
+       "Ecuador flood"
+      ]
+     }
+    },
+    {
+     "texto": "La tierra se satura, los ríos se desbordan y los cerros se deslizan.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "river flood",
+       "flood river overflow",
+       "landslide"
+      ],
+      "buscar": [
+       "El Niño Ecuador",
+       "Esmeraldas inundación",
+       "Manabí lluvias",
+       "flood Ecuador",
+       "Guayaquil lluvia",
+       "Ecuador flood"
+      ]
+     }
+    },
+    {
+     "texto": "Y además hará más calor: entre dos grados y medio y cuatro grados por encima de lo normal, de enero a marzo.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "+2,5 A +4 °C",
+      "sub": "enero a marzo · modelo europeo",
+      "buscar": [
+       "Guayaquil",
+       "Guayaquil malecón"
+      ]
+     }
+    },
+    {
+     "texto": "En la Amazonía será al revés: en enero se espera menos lluvia, sobre todo en Orellana y Pastaza.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Orellana Ecuador",
+       "Amazon river Ecuador",
+       "Yasuni"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y cuándo se acaba? El Niño empezaría a debilitarse después de enero, pero hay ochenta por ciento de probabilidad de que siga hasta mayo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "El Niño Ecuador",
+       "Esmeraldas inundación",
+       "Manabí lluvias",
+       "flood Ecuador",
+       "Guayaquil lluvia",
+       "Ecuador flood"
+      ]
+     }
+    },
+    {
+     "texto": "En Perú calculan que el Niño de la costa podría terminar recién entre julio y agosto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Lima coast",
+       "Peru coast",
+       "Piura"
+      ]
+     }
+    },
+    {
+     "texto": "Y los científicos creen que, por este Niño, dos mil veintisiete podría ser el año más caluroso jamás registrado.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "sun heat",
+       "sunset sea",
+       "heat wave"
+      ],
+      "buscar": [
+       "sun",
+       "heat"
+      ]
+     }
+    },
+    {
+     "texto": "El mar está más caliente que nunca, y enero será la prueba más dura.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pacific Ocean Ecuador",
+       "Ecuador coast"
+      ]
+     }
+    },
+    {
+     "texto": "¿Cómo está el clima en tu ciudad? Cuéntanos y síguenos en Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "El Niño Ecuador",
+       "Esmeraldas inundación",
+       "Manabí lluvias",
+       "flood Ecuador",
+       "Guayaquil lluvia",
+       "Ecuador flood"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "encargo": "fb1",
+   "hora_foto": "15:30",
+   "titulo_youtube": "Pasó 4 días enterrado bajo la nieve… y lo sacaron vivo",
+   "texto_foto": "Pasó más de cuatro días enterrado bajo la nieve… y lo sacaron vivo.\n\nEl sábado 26 de diciembre, a las 3 de la madrugada, una avalancha cayó sobre una parada de camiones cerca de Minamarg, en Ladakh, al norte de la India. Siete vehículos quedaron sepultados con los choferes adentro.\n\nEl rescate fue durísimo: seguía nevando, los teléfonos fallaban y los helicópteros no podían volar. Policías, soldados, siete excavadoras y los mismos choferes varados cavaron sin parar. El primer día salieron 14 personas con vida; seis seguían desaparecidas.\n\nUna de ellas era Fayaz Ahmad Tantray, un chofer de 38 años. Más de cuatro días después lo encontraron vivo, debajo de más de tres metros de nieve. \"Es un milagro\", dijo un jefe de la policía. La Fuerza Aérea lo llevó a un hospital militar y, según los reportes, está estable.\n\nLas nevadas en Cachemira y Ladakh ya dejan al menos 25 muertos.\n\n¿Tú habrías aguantado? 👇\n#Avalancha #Sobreviviente #HistoriasReales"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "encargo": "fb3",
+   "hora_foto": "19:00",
+   "titulo_youtube": "El Niño más fuerte desde 1950 llega a su pico en enero",
+   "texto_foto": "El mar frente a Ecuador llegó a estar 9 °C más caliente de lo normal… y lo peor todavía no llega.\n\nLa Organización Meteorológica Mundial dice que este Niño es el más fuerte desde que hay registros (1950) y que llegará a su máxima fuerza alrededor de enero de 2027. Seguirá muy intenso hasta marzo, y hay 80 % de probabilidad de que dure hasta mayo.\n\nEl INAMHI prevé más lluvia de lo normal en la Costa hasta febrero, sobre todo en Los Ríos, Guayas, Manabí, Esmeraldas, El Oro y Santo Domingo. En algunos sectores podrían caer más de 400 litros por metro cuadrado en un mes.\n\nYa se ha sentido: la Secretaría de Gestión de Riesgos cuenta 108 fallecidos y más de 380.000 personas afectadas desde el 29 de agosto. Y además hará más calor: de 2,5 a 4 °C por encima de lo normal entre enero y marzo.\n\n¿Cómo está el clima en tu ciudad? 👇\n#FenómenoDelNiño #Ecuador #Lluvias"
+  }
+ ],
+ "radar": [
+  {
+   "tema": "Avalanchas en Cachemira y Ladakh: chofer rescatado vivo tras más de 4 días bajo la nieve (Minamarg, 26-29 dic)",
+   "por_que": "Al Jazeera, RT, Greater Kashmir, Free Press Journal; video viral del rescate; 25 muertos y 1.000 evacuados",
+   "paises": "India, Pakistán, Reino Unido, Qatar, Rusia, EE. UU.",
+   "claves": [
+    "avalancha India",
+    "sobrevivió bajo la nieve",
+    "4 días bajo la nieve",
+    "avalanche Kashmir"
+   ]
+  },
+  {
+   "tema": "¿Qué país recibe primero el Año Nuevo 2027? Kiritimati a las 5 a. m. de Ecuador; Samoa se saltó el 30-dic-2011",
+   "por_que": "Búsqueda que explota cada 30-31 dic en toda Latam (RCN, ADN40, AGN, CDN); hoy se cumplen 15 años del día borrado de Samoa",
+   "paises": "México, Colombia, Ecuador, Perú, Guatemala, R. Dominicana, España",
+   "claves": [
+    "primer país en recibir el año nuevo 2027",
+    "Kiribati año nuevo hora",
+    "qué país recibe primero el año nuevo"
+   ]
+  },
+  {
+   "tema": "El Niño 2026-27, el más fuerte desde 1950, llega a su pico en enero (OMM, INAMHI, CIIFEN)",
+   "por_que": "Tema n.º 1 en Ecuador y Perú esta semana; 108 muertos en Ecuador, 200 en Latam (EFE); el TikTok de El Niño fue el mejor de la semana",
+   "paises": "Ecuador, Perú, Colombia, Chile, Latam",
+   "claves": [
+    "fenómeno de El Niño 2027",
+    "hasta cuándo va a llover en Ecuador",
+    "El Niño enero 2027"
+   ]
+  },
+  {
+   "tema": "Objeto misterioso junto al Sol captado por SOHO (15-dic, viral 28-dic)",
+   "por_que": "Reddit y SWNS; debate OVNI vs. partícula de pintura",
+   "paises": "Reino Unido, EE. UU.",
+   "claves": [
+    "objeto junto al sol",
+    "SOHO UFO"
+   ],
+   "descartado": "repite el OVNI junto al Sol del 19-dic"
+  },
+  {
+   "tema": "Planeta X2: un planeta oculto más allá de Neptuno (estudio MNRAS, 25-dic)",
+   "por_que": "BBC Science Focus y medios de ciencia",
+   "paises": "Reino Unido, Japón, Brasil, EE. UU.",
+   "claves": [
+    "Planeta X2",
+    "planeta oculto",
+    "Planeta Nueve"
+   ],
+   "descartado": "el \"NASA borde del sistema solar\" del 20-dic dio 2 vistas"
+  },
+  {
+   "tema": "Lluvia de estrellas Cuadrántidas 3-4 ene 2027 (constelación que ya no existe)",
+   "por_que": "Primera del año; pico 3:30 UTC del 4-ene",
+   "paises": "EE. UU., Reino Unido, España, México",
+   "claves": [
+    "Cuadrántidas 2027",
+    "lluvia de estrellas enero 2027"
+   ],
+   "descartado": "se ve poco desde Ecuador y el hemisferio sur; candidato para el 2 o 3 de enero"
+  },
+  {
+   "tema": "Avión de XEJet cae en Owerri (Nigeria, 28-dic): 4 muertos, la copiloto sobrevive",
+   "por_que": "Medios de Nigeria",
+   "paises": "Nigeria, Ucrania",
+   "claves": [
+    "Owerri plane crash"
+   ],
+   "descartado": "poco interés fuera de Nigeria y con muertos"
+  },
+  {
+   "tema": "Hackers de Corea del Norte usaron IA para robar 400 millones de dólares",
+   "por_que": "Tecnología, FBI",
+   "paises": "EE. UU., Corea del Sur",
+   "claves": [
+    "hackers Corea del Norte IA"
+   ],
+   "descartado": "es un delito"
+  },
+  {
+   "tema": "Momias vendidas por internet con esporas de hongos y químicos tóxicos (27-dic)",
+   "por_que": "ScienceDaily, curiosidades",
+   "paises": "EE. UU., Reino Unido",
+   "claves": [
+    "momias vendidas en internet"
+   ],
+   "descartado": "poco alcance"
+  },
+  {
+   "tema": "Encargos del sistema: desaparición de Loan Peña y familia Godard (crimen/secuestro) y terremotos de Ecuador de 1868",
+   "por_que": "Sugerencias del servidor",
+   "paises": "-",
+   "claves": [],
+   "descartado": "Loan y Godard prohibidos (crimen/secuestro); 1868 no está en tendencia"
+  }
+ ],
+ "nota_editor": "Sesión de la mañana (Claude): fb1 avalancha de Ladakh, fb2 Samoa/Año Nuevo 2027, fb3 El Niño en enero. Encargos del sistema no usados (Loan y Godard son crimen; 1868 fuera de tendencia); sus fotos no se usan, todo con \"buscar\". Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (27-dic) mantiene prohibidos los avances \"historia completa en nuestra página\". No hay largo (hay_largo=false)."
+}
