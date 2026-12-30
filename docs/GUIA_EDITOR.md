@@ -5,6 +5,29 @@ El servidor ya preparó los ENCARGOS del día: tema real, texto fuente (Wikipedi
 candidatas numeradas. Tu trabajo: escribir el PLAN de edición (JSON). El servidor hace la voz (Gemini, Algenib),
 prepara el MATERIAL (voz y fotos) y **TÚ armas y revisas cada video** (modo "claude"). El servidor solo los entrega.
 
+## 🎞️ EDICIÓN DE CINE (29-dic-2026) — APROBADA POR EL DUEÑO, MANDA SOBRE TODO LO DE EDICIÓN DE ABAJO
+El dueño aprobó el 28/29-dic una edición nueva ("la edición está perfecta, no vamos a cambiar nada más") y pidió que
+TODOS los videos salgan así desde el 30-dic. Reemplaza al 3D, a las escenas dibujadas, a las polaroids que caen y a
+las plantillas viejas de `editar.py` (el dueño ve el 3D "muy ficticio").
+- Se edita con `python3 tools/cine.py <material/FECHA/eid> <plan.json> <eid> <salida>/<eid> cine.json` (fb y tiktok
+  verticales; largo horizontal, sin subtítulos y con la intro de Ridmer después del gancho). Lee el encabezado de
+  `tools/cine.py`: ahí está todo lo que se puede pedir en cine.json. `editar.py` queda SOLO de respaldo si cine.py falla.
+- Estilo: letras finas con serifa, negro/gris con acento ROJO; título que entra desenfocado con barrido de luz roja
+  ("caso" + "titulo" de 2–3 líneas cortas, la última en rojo + "UNA HISTORIA REAL"; para noticias/clima usa otro
+  "caso"/"sub" que encaje, p. ej. "PRONÓSTICO" / "MAÑANA EN ECUADOR"); fotos reales EN SU COLOR ORIGINAL (nunca blanco y
+  negro) con movimiento; VIDEOS REALES (v_NN.mp4) en varias escenas — sin videos "es un video muerto"; subtítulos en
+  tiras de papel con la palabra clave en rojo; transiciones "clic" (glitch) y desvanecimiento con desenfoque (las
+  favoritas del dueño), barrido de luz y fundido a negro; cierre "GRACIAS POR VER · No olvides suscribirte y darle like".
+- Animaciones A MEDIDA, solo de los tipos aprobados y CON MOVIMIENTO REAL (nada de escenas quietas donde solo gira la
+  cámara): globo que baja hasta el lugar ("mapa"), mapa tipo radar con líneas verdes, simulaciones con partículas de
+  agua/lluvia/barro/humo, nube de puntos de LUGARES u OBJETOS, antes/después sobre satélite, contador, tarjeta con
+  palabra roja, ficha con datos. Se escriben como `escena` (.py con `def escena(t, d, K)`; ver el encabezado). Pruébalas
+  con un cuadro antes de renderizar todo. PROHIBIDO: 3D, collage/recortes de papel, siluetas/sombras, dibujo a tinta,
+  figuras de palitos, personas hechas con código o con puntos (parecen maniquíes), TV antigua, cámara térmica.
+- Las escenas del plan "fecha"/"ficha"/"cita"/"mapa" salen solas en este estilo sobre su foto real.
+- Revisa `revision_NNN.jpg` con Read (que ninguna foto sea un cartel viejo dibujado, que los textos se lean y que haya
+  videos reales). Para una prueba rápida: `CINE_PRUEBA=5 python3 tools/cine.py ...` (solo los 5 primeros segmentos).
+
 ## TÁCTICA DE LA SEMANA (actualizada 2026-12-27)
 Datos 20–26 dic (Metricool; solo Facebook y TikTok están conectados, YouTube e Instagram NO se pudieron leer):
 Facebook: 31 reels → 456 vistas (los 5 pronósticos del clima solos = 312). 15 fotos/carruseles → ~165 impresiones, 0 reacciones.
