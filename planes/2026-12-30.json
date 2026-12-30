@@ -1419,7 +1419,8 @@
       ]
      }
     }
-   ]
+   ],
+   "omitir": true
   },
   {
    "eid": "vid2",
@@ -1604,6 +1605,95 @@
       "buscar": [
        "river flood"
       ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vid4",
+   "tipo": "fb",
+   "encargo": "fb3",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Snowfall.webm",
+      "desde": 1,
+      "dur": 7,
+      "buscar_video": [
+       "snowfall"
+      ],
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Snowing_video_samye_ling_1.ogv",
+      "desde": 1,
+      "dur": 7,
+      "buscar_video": [
+       "snowing"
+      ],
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Video_of_manual_snow_removal.webm",
+      "desde": 1,
+      "dur": 7,
+      "buscar_video": [
+       "snow shovel"
+      ],
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Video_of_manual_snow_removal.webm",
+      "desde": 9,
+      "dur": 7,
+      "buscar_video": [
+       "snow removal"
+      ],
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Video_of_manual_snow_removal.webm",
+      "desde": 17,
+      "dur": 7,
+      "buscar_video": [
+       "digging snow"
+      ],
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Snowfall-240fps.webm",
+      "desde": 1,
+      "dur": 7,
+      "buscar_video": [
+       "snow falling"
+      ],
+      "buscar": []
      }
     }
    ]
