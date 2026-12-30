@@ -1750,9 +1750,12 @@
     {
      "texto": "Mañana jueves treinta y uno, el último día del año, sigue la alerta del INAMHI por lluvias fuertes en la Costa y la Sierra.",
      "escena": {
-      "tipo": "fecha",
-      "texto": "JUEVES 31",
-      "sub": "INAMHI"
+      "tipo": "foto",
+      "buscar": [
+       "lluvia Ecuador calle inundada",
+       "inundación Manabí 2026",
+       "heavy rain tropical street"
+      ]
      }
     },
     {
@@ -1763,11 +1766,11 @@
       "desde": 20,
       "dur": 5,
       "buscar_video": [
-       "heavy rain night street",
+       "heavy rain street",
        "tropical rain storm"
       ],
       "buscar": [
-       "lluvia Manta Ecuador"
+       "lluvia Manta"
       ]
      }
     },
@@ -1784,7 +1787,7 @@
      "escena": {
       "tipo": "video",
       "url": "https://www.youtube.com/watch?v=m8YXdskhlG0",
-      "desde": 30,
+      "desde": 60,
       "dur": 5,
       "buscar_video": [
        "flood drone aerial",
@@ -1798,26 +1801,27 @@
     {
      "texto": "Y en Portoviejo, Manta, Chone, Jaramijó y Montecristi, las lluvias serían moderadas.",
      "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "lluvia Portoviejo Manabí",
-       "inundación Manta Ecuador"
-      ]
-     }
-    },
-    {
-     "texto": "En Esmeraldas, lluvia fuerte en Esmeraldas, Atacames, Muisne, Quinindé, Río Verde y Eloy Alfaro. En San Lorenzo, moderada.",
-     "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=tyocIe0bsJI",
-      "desde": 5,
+      "url": "https://www.youtube.com/watch?v=vJy29XIXLKA",
+      "desde": 90,
       "dur": 5,
       "buscar_video": [
        "flooded street",
        "flood water town"
       ],
       "buscar": [
-       "inundación Esmeraldas Ecuador"
+       "inundación Manta"
+      ]
+     }
+    },
+    {
+     "texto": "En Esmeraldas, lluvia fuerte en Esmeraldas, Atacames, Muisne, Quinindé, Río Verde y Eloy Alfaro. En San Lorenzo, moderada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "inundación Esmeraldas Ecuador",
+       "lluvia Esmeraldas",
+       "flooded street tropical"
       ]
      }
     },
@@ -1844,16 +1848,11 @@
     {
      "texto": "En El Oro, lluvia fuerte en Machala, Santa Rosa, Huaquillas, Arenillas, El Guabo y Marcabelí. Y en Las Lajas, tormenta.",
      "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=ThNDFHQQhJs",
-      "desde": 40,
-      "dur": 5,
-      "buscar_video": [
-       "flooded street",
-       "flood water town"
-      ],
+      "tipo": "foto",
       "buscar": [
-       "inundación Machala"
+       "lluvia Machala El Oro",
+       "inundación Machala",
+       "flooded street tropical"
       ]
      }
     },
@@ -1907,25 +1906,27 @@
      "texto": "Y la advertencia número noventa y cinco del INAMHI sigue vigente hasta las cuatro de la tarde del viernes uno de enero, con riesgo de crecidas de ríos, inundaciones y deslizamientos.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=Yug_o4p9jrg",
-      "desde": 30,
+      "url": "https://www.youtube.com/watch?v=7ssqAsHQevw",
+      "desde": 40,
       "dur": 5,
       "buscar_video": [
        "river flood water",
        "flooded river"
       ],
       "buscar": [
-       "río desbordado Ecuador"
+       "río Portoviejo crecido"
       ]
      }
     },
     {
      "texto": "Según la Secretaría de Gestión de Riesgos, con corte al veintinueve de diciembre, las lluvias de El Niño dejan ciento once fallecidos y más de ciento noventa y un mil damnificados.",
      "escena": {
-      "tipo": "contador",
-      "n": 111,
-      "texto": "FALLECIDOS",
-      "sub": "SGR · corte 29 de diciembre"
+      "tipo": "foto",
+      "buscar": [
+       "inundación Ecuador El Niño 2026",
+       "damnificados lluvias Ecuador",
+       "flood rescue tropical"
+      ]
      }
     },
     {
@@ -1941,9 +1942,12 @@
     {
      "texto": "Infórmate solo por canales oficiales. Si las autoridades ordenan evacuar, hazlo. Y ante una emergencia, llama al ECU nueve uno uno.",
      "escena": {
-      "tipo": "fecha",
-      "texto": "EMERGENCIAS: 911",
-      "sub": "ECU 911 · SGR"
+      "tipo": "foto",
+      "buscar": [
+       "ECU 911 Ecuador",
+       "emergency rescue flood",
+       "rescate inundación Ecuador"
+      ]
      }
     },
     {
