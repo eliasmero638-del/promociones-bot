@@ -1800,5 +1800,5 @@
    "descartado": "Loan y Godard prohibidos (crimen/secuestro); 1868 no está en tendencia"
   }
  ],
- "nota_editor": "Sesión de la mañana (Claude): fb1 avalancha de Ladakh, fb2 Samoa/Año Nuevo 2027, fb3 El Niño en enero. Encargos del sistema no usados (Loan y Godard son crimen; 1868 fuera de tendencia); sus fotos no se usan, todo con \"buscar\". Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (27-dic) mantiene prohibidos los avances \"historia completa en nuestra página\". No hay largo (hay_largo=false)."
+ "nota_editor": "Sesión de la mañana (Claude), entregado 09:05: fb1 avalancha de Ladakh (158,6 s), fb2 Samoa/Año Nuevo 2027 (165,8 s), fb3 El Niño en enero (173,2 s; se quitaron 2 segmentos —Amazonía y Perú— del audio para no pasar de 178 s), fb1f, fb2f; carruseles 14:30 y 16:30. Videos reales: Wikimedia Commons y NASA SVS pedidos como material de apoyo vid2–vid4 (vid1 falló: archivo de 112 MB); recortados a mano. Encargos del sistema no usados (Loan y Godard = crimen; 1868 fuera de tendencia). Sin reels fb1r/fb2r/fb3r: la TÁCTICA DE LA SEMANA (27-dic) prohíbe los avances \"historia completa en nuestra página\". OJO servidor: el material de un eid no se rehace si cambia el plan; y la rama material falla si un archivo u_NN pasa de 100 MB."
 }
