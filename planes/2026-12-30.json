@@ -66,7 +66,10 @@
        "Sonamarg snow",
        "Kargil snow",
        "avalanche Kashmir"
-      ]
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Snowfall.webm",
+      "desde": 1,
+      "dur": 5
      }
     },
     {
@@ -115,12 +118,15 @@
     {
      "texto": "Cerca de Minamarg, junto al paso de Zoji La, hay una parada de camiones pesados.",
      "escena": {
-      "tipo": "foto",
+      "tipo": "video",
       "buscar": [
        "Zoji La",
        "Zojila pass",
        "Minamarg"
-      ]
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Aerial_views_of_a_car_driving_in_snow_through_a_forest.webm",
+      "desde": 2,
+      "dur": 6
      }
     },
     {
@@ -139,7 +145,10 @@
        "Sonamarg snow",
        "Kargil snow",
        "avalanche Kashmir"
-      ]
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Snowing_video_samye_ling_1.ogv",
+      "desde": 1,
+      "dur": 6
      }
     },
     {
@@ -212,7 +221,10 @@
        "Border Roads Organisation snow",
        "snow clearance Zojila",
        "JCB snow"
-      ]
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Video_of_manual_snow_removal.webm",
+      "desde": 1,
+      "dur": 6
      }
     },
     {
@@ -229,12 +241,15 @@
     {
      "texto": "Entonces los propios choferes que estaban varados en la ruta se pusieron a cavar junto a la policía.",
      "escena": {
-      "tipo": "foto",
+      "tipo": "video",
       "buscar": [
        "rescue snow digging",
        "people digging snow",
        "avalanche rescue"
-      ]
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Video_of_manual_snow_removal.webm",
+      "desde": 8,
+      "dur": 6
      }
     },
     {
@@ -290,7 +305,10 @@
        "Sonamarg snow",
        "Kargil snow",
        "avalanche Kashmir"
-      ]
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Video_of_manual_snow_removal.webm",
+      "desde": 15,
+      "dur": 5
      }
     },
     {
@@ -411,7 +429,10 @@
        "Sonamarg snow",
        "Kargil snow",
        "avalanche Kashmir"
-      ]
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Snowfall-240fps.webm",
+      "desde": 1,
+      "dur": 5
      }
     },
     {
@@ -500,7 +521,10 @@
        "Upolu Samoa",
        "Samoa beach",
        "Samoa village"
-      ]
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/New_Year%27s_Eve_London_fireworks_20-21_02.webm",
+      "desde": 3,
+      "dur": 6
      }
     },
     {
@@ -657,12 +681,15 @@
     {
      "texto": "Y a la medianoche del jueves veintinueve de diciembre, el calendario saltó directo al sábado.",
      "escena": {
-      "tipo": "foto",
+      "tipo": "video",
       "buscar": [
        "Apia night",
        "Samoa night",
        "fireworks Apia"
-      ]
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/New_Year%27s_Eve_London_fireworks_20-21_01.webm",
+      "desde": 5,
+      "dur": 6
      }
     },
     {
@@ -800,7 +827,10 @@
       ],
       "buscar": [
        "fireworks New Year"
-      ]
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Madeira_New_Year%27s_Eve_Fireworks_2015-2016.webm",
+      "desde": 10,
+      "dur": 6
      }
     },
     {
@@ -826,7 +856,10 @@
       ],
       "buscar": [
        "fireworks"
-      ]
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/New_year_2023_fire_crackers_and_fireworks.webm",
+      "desde": 2,
+      "dur": 6
      }
     }
    ]
@@ -889,7 +922,10 @@
        "Ecuador coast",
        "Montañita beach",
        "Salinas Ecuador"
-      ]
+      ],
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a005200/a005213/ENSO_99_final_1080p30_no_audio.mp4",
+      "desde": 75,
+      "dur": 6
      }
     },
     {
@@ -969,7 +1005,10 @@
       "buscar": [
        "El Niño sea surface temperature",
        "NOAA El Niño"
-      ]
+      ],
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a005200/a005213/ENSO_99_final_1080p30_no_audio.mp4",
+      "desde": 30,
+      "dur": 7
      }
     },
     {
@@ -999,13 +1038,16 @@
        "flood Ecuador",
        "Guayaquil lluvia",
        "Ecuador flood"
-      ]
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Coyote_Creek_During_a_Heavy_Rain_Storm.webm",
+      "desde": 2,
+      "dur": 6
      }
     },
     {
      "texto": "Además, este Niño coincidió con la temporada de lluvias de la Costa. Según los expertos, eso casi duplica el riesgo de inundaciones.",
      "escena": {
-      "tipo": "foto",
+      "tipo": "video",
       "buscar": [
        "El Niño Ecuador",
        "Esmeraldas inundación",
@@ -1013,7 +1055,10 @@
        "flood Ecuador",
        "Guayaquil lluvia",
        "Ecuador flood"
-      ]
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/During_the_rainstorm_in_Lianjiang%2C_Zhanjiang%2C_Guangdong%28Video_version%29.webm",
+      "desde": 2,
+      "dur": 6
      }
     },
     {
@@ -1070,7 +1115,10 @@
        "Esmeraldas Ecuador",
        "Atacames",
        "Esmeraldas inundación"
-      ]
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Flooding_in_Vero_Lake_Estates_2023.webm",
+      "desde": 2,
+      "dur": 6
      }
     },
     {
@@ -1165,7 +1213,10 @@
        "flood Ecuador",
        "Guayaquil lluvia",
        "Ecuador flood"
-      ]
+      ],
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Drava_flood_2012.webm",
+      "desde": 2,
+      "dur": 6
      }
     },
     {
@@ -1177,17 +1228,6 @@
       "buscar": [
        "Guayaquil",
        "Guayaquil malecón"
-      ]
-     }
-    },
-    {
-     "texto": "En la Amazonía será al revés: en enero se espera menos lluvia, sobre todo en Orellana y Pastaza.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Orellana Ecuador",
-       "Amazon river Ecuador",
-       "Yasuni"
       ]
      }
     },
@@ -1206,17 +1246,6 @@
      }
     },
     {
-     "texto": "En Perú calculan que el Niño de la costa podría terminar recién entre julio y agosto.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Lima coast",
-       "Peru coast",
-       "Piura"
-      ]
-     }
-    },
-    {
      "texto": "Y los científicos creen que, por este Niño, dos mil veintisiete podría ser el año más caluroso jamás registrado.",
      "escena": {
       "tipo": "video",
@@ -1228,7 +1257,10 @@
       "buscar": [
        "sun",
        "heat"
-      ]
+      ],
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a005200/a005213/ENSO_99_final_1080p30_no_audio.mp4",
+      "desde": 110,
+      "dur": 6
      }
     },
     {
