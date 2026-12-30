@@ -1304,6 +1304,309 @@
    "hora_foto": "19:00",
    "titulo_youtube": "El Niño más fuerte desde 1950 llega a su pico en enero",
    "texto_foto": "El mar frente a Ecuador llegó a estar 9 °C más caliente de lo normal… y lo peor todavía no llega.\n\nLa Organización Meteorológica Mundial dice que este Niño es el más fuerte desde que hay registros (1950) y que llegará a su máxima fuerza alrededor de enero de 2027. Seguirá muy intenso hasta marzo, y hay 80 % de probabilidad de que dure hasta mayo.\n\nEl INAMHI prevé más lluvia de lo normal en la Costa hasta febrero, sobre todo en Los Ríos, Guayas, Manabí, Esmeraldas, El Oro y Santo Domingo. En algunos sectores podrían caer más de 400 litros por metro cuadrado en un mes.\n\nYa se ha sentido: la Secretaría de Gestión de Riesgos cuenta 108 fallecidos y más de 380.000 personas afectadas desde el 29 de agosto. Y además hará más calor: de 2,5 a 4 °C por encima de lo normal entre enero y marzo.\n\n¿Cómo está el clima en tu ciudad? 👇\n#FenómenoDelNiño #Ecuador #Lluvias"
+  },
+  {
+   "eid": "vid1",
+   "tipo": "fb",
+   "encargo": "fb3",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Snowfall.webm",
+      "desde": 1,
+      "dur": 7,
+      "buscar_video": [
+       "snowfall"
+      ],
+      "buscar": [
+       "snowfall"
+      ]
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Snowing_video_samye_ling_1.ogv",
+      "desde": 1,
+      "dur": 7,
+      "buscar_video": [
+       "snowing"
+      ],
+      "buscar": [
+       "snowing"
+      ]
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Video_of_manual_snow_removal.webm",
+      "desde": 1,
+      "dur": 7,
+      "buscar_video": [
+       "snow shovel"
+      ],
+      "buscar": [
+       "snow shovel"
+      ]
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Video_of_manual_snow_removal.webm",
+      "desde": 9,
+      "dur": 7,
+      "buscar_video": [
+       "snow removal"
+      ],
+      "buscar": [
+       "snow removal"
+      ]
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Video_of_manual_snow_removal.webm",
+      "desde": 17,
+      "dur": 7,
+      "buscar_video": [
+       "digging snow"
+      ],
+      "buscar": [
+       "digging snow"
+      ]
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Aerial_views_of_a_car_driving_in_snow_through_a_forest.webm",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "snow road"
+      ],
+      "buscar": [
+       "snow road"
+      ]
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Snowfall-240fps.webm",
+      "desde": 1,
+      "dur": 7,
+      "buscar_video": [
+       "snow falling"
+      ],
+      "buscar": [
+       "snow falling"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vid2",
+   "tipo": "fb",
+   "encargo": "fb3",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/New_Year%27s_Eve_London_fireworks_20-21_02.webm",
+      "desde": 3,
+      "dur": 7,
+      "buscar_video": [
+       "fireworks"
+      ],
+      "buscar": [
+       "fireworks"
+      ]
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/New_Year%27s_Eve_London_fireworks_20-21_01.webm",
+      "desde": 5,
+      "dur": 7,
+      "buscar_video": [
+       "fireworks night"
+      ],
+      "buscar": [
+       "fireworks night"
+      ]
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Madeira_New_Year%27s_Eve_Fireworks_2015-2016.webm",
+      "desde": 10,
+      "dur": 7,
+      "buscar_video": [
+       "New Year fireworks"
+      ],
+      "buscar": [
+       "New Year fireworks"
+      ]
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/New_year_2023_fire_crackers_and_fireworks.webm",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "fireworks"
+      ],
+      "buscar": [
+       "fireworks"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vid3",
+   "tipo": "fb",
+   "encargo": "fb3",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a005200/a005213/ENSO_99_final_1080p30_no_audio.mp4",
+      "desde": 75,
+      "dur": 7,
+      "buscar_video": [
+       "El Niño"
+      ],
+      "buscar": [
+       "El Niño"
+      ]
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a005200/a005213/ENSO_99_final_1080p30_no_audio.mp4",
+      "desde": 30,
+      "dur": 7,
+      "buscar_video": [
+       "ocean temperature"
+      ],
+      "buscar": [
+       "ocean temperature"
+      ]
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a000000/a005200/a005213/ENSO_99_final_1080p30_no_audio.mp4",
+      "desde": 110,
+      "dur": 7,
+      "buscar_video": [
+       "rain"
+      ],
+      "buscar": [
+       "rain"
+      ]
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Coyote_Creek_During_a_Heavy_Rain_Storm.webm",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "heavy rain"
+      ],
+      "buscar": [
+       "heavy rain"
+      ]
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/During_the_rainstorm_in_Lianjiang%2C_Zhanjiang%2C_Guangdong%28Video_version%29.webm",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "rainstorm"
+      ],
+      "buscar": [
+       "rainstorm"
+      ]
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Flooding_in_Vero_Lake_Estates_2023.webm",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "flood"
+      ],
+      "buscar": [
+       "flood"
+      ]
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Drava_flood_2012.webm",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "river flood"
+      ],
+      "buscar": [
+       "river flood"
+      ]
+     }
+    }
+   ]
   }
  ],
  "radar": [
