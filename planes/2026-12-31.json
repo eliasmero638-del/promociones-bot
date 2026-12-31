@@ -2360,6 +2360,95 @@
      }
     }
    ]
+  },
+  {
+   "eid": "vid5",
+   "tipo": "fb",
+   "encargo": "clima1",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Coyote_Creek_During_a_Heavy_Rain_Storm.webm",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "heavy rain"
+      ],
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/During_the_rainstorm_in_Lianjiang%2C_Zhanjiang%2C_Guangdong%28Video_version%29.webm",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "rainstorm"
+      ],
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Flooding_in_Vero_Lake_Estates_2023.webm",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "flooded street"
+      ],
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Drava_flood_2012.webm",
+      "desde": 2,
+      "dur": 7,
+      "buscar_video": [
+       "river flood"
+      ],
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Coyote_Creek_During_a_Heavy_Rain_Storm.webm",
+      "desde": 12,
+      "dur": 7,
+      "buscar_video": [
+       "rain creek"
+      ],
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/During_the_rainstorm_in_Lianjiang%2C_Zhanjiang%2C_Guangdong%28Video_version%29.webm",
+      "desde": 14,
+      "dur": 7,
+      "buscar_video": [
+       "rain street"
+      ],
+      "buscar": []
+     }
+    }
+   ]
   }
  ],
  "modo": "claude",
