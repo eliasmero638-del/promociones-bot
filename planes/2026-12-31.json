@@ -1,0 +1,2206 @@
+{
+ "fecha": "2026-12-31",
+ "videos": [
+  {
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "tipo": "fb",
+   "eid": "fb1",
+   "encargo": "res1",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "musica": "suspenso",
+   "articulo": "Brote de hantavirus (virus Andes) en el crucero MV Hondius (abril–mayo 2026) y alerta epidemiológica de la OPS del 11-dic-2026",
+   "fuente": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7543a1.htm",
+   "fuentes": [
+    "https://www.cdc.gov/mmwr/volumes/75/wr/mm7543a1.htm",
+    "https://www.opb.org/article/2026/05/06/how-a-deadly-hantavirus-outbreak-unfolded-on-a-cruise-ship-for-weeks-before-it-was-identified/",
+    "https://www.paho.org/sites/default/files/2026/12/2026-12-11-phe-epidemiological-alert-hantavirus.pdf",
+    "https://www.iflscience.com/google-has-released-what-people-were-searching-for-in-2026-and-its-more-good-news-for-jensen-huang-85438"
+   ],
+   "titulo_youtube": "El VIRUS que más buscó el MUNDO en 2026 nació en SUDAMÉRICA 😱",
+   "titulos_opciones": [
+    "El VIRUS que más buscó el MUNDO en 2026 nació en SUDAMÉRICA 😱",
+    "HANTAVIRUS en un crucero: salió de Argentina y 3 pasajeros murieron",
+    "Hantavirus: el único que pasa de PERSONA a PERSONA viene de los Andes",
+    "Tardaron 21 DÍAS en saber qué los estaba matando en este crucero",
+    "Alerta de la OPS por HANTAVIRUS: 265 casos y 76 muertes en América",
+    "Hantavirus síntomas y contagio: lo que de verdad tienes que saber",
+    "Crucero MV Hondius: la historia completa del hantavirus paso a paso"
+   ],
+   "descripcion_youtube": "Un crucero de expedición salió del sur de Argentina rumbo a la Antártida en abril de 2026… y tardaron 21 días en descubrir qué estaba enfermando a sus pasajeros: el virus Andes, el único hantavirus que pasa de persona a persona. Este mes la OPS lanzó una alerta para toda América.\nFuentes: CDC (MMWR), AP, OPS/OMS, Google Year in Search.\n#hantavirus #virusandes #salud #historiasreales #ridmer",
+   "etiquetas": [
+    "hantavirus",
+    "virus Andes",
+    "crucero",
+    "MV Hondius",
+    "OPS",
+    "Argentina",
+    "Chile",
+    "salud",
+    "historias reales"
+   ],
+   "texto_facebook": "Salió de Argentina rumbo a la Antártida… y volvió con un virus que nadie esperaba 😱 Tardaron 21 días en descubrir que era hantavirus, y este mes la OPS lanzó una alerta para toda América. ¿Tú sabías que este virus venía de Sudamérica? 👇 #Hantavirus #Salud #HistoriasReales #Argentina",
+   "texto_tiktok": "El VIRUS que más buscó el MUNDO en 2026 nació en SUDAMÉRICA 😱 Un crucero salió de Argentina y tardaron 21 días en saber qué estaba matando a sus pasajeros. #hantavirus #virusandes #historiasreales #salud #argentina #crucero",
+   "miniatura": {
+    "texto": "VIRUS DEL CRUCERO"
+   },
+   "segmentos": [
+    {
+     "texto": "Un crucero salió de Argentina rumbo a la Antártida… y volvió con un virus que nadie esperaba.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=AUTwMOsq_hM",
+      "desde": 8,
+      "dur": 5,
+      "buscar_video": [
+       "cruise ship sea",
+       "expedition ship Antarctica"
+      ],
+      "buscar": [
+       "MV Hondius",
+       "Hondius ship",
+       "Ushuaia port",
+       "Tenerife Granadilla port",
+       "Oligoryzomys longicaudatus",
+       "hantavirus"
+      ]
+     }
+    },
+    {
+     "texto": "Ese virus fue una de las palabras más buscadas en Google en todo el mundo este año: hantavirus.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hantavirus",
+       "Hantavirus electron micrograph",
+       "Sin Nombre virus"
+      ]
+     }
+    },
+    {
+     "texto": "Y este mes, la Organización Panamericana de la Salud lanzó una alerta para toda América.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=zpK9GgIyBsI",
+      "desde": 10,
+      "dur": 5,
+      "buscar_video": [
+       "cruise ship port"
+      ],
+      "buscar": [
+       "MV Hondius",
+       "Hondius ship",
+       "Ushuaia port",
+       "Tenerife Granadilla port",
+       "Oligoryzomys longicaudatus",
+       "hantavirus"
+      ]
+     }
+    },
+    {
+     "texto": "El uno de abril, el crucero de expedición Hondius zarpó del sur de Argentina con ciento cuarenta y siete personas de veintitrés países.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -54.8,
+      "lon": -68.3,
+      "lugar": "USHUAIA · ARGENTINA",
+      "km": 30,
+      "buscar": [
+       "Ushuaia port",
+       "MV Hondius",
+       "Ushuaia"
+      ]
+     }
+    },
+    {
+     "texto": "Eran ochenta y ocho pasajeros y cincuenta y nueve tripulantes, listos para ver hielo, pingüinos y ballenas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=XBVJrCbrziE",
+      "desde": 15,
+      "dur": 5,
+      "buscar_video": [
+       "Antarctica ship ice",
+       "Antarctic penguins",
+       "Antarctica iceberg"
+      ],
+      "buscar": [
+       "Antarctica cruise",
+       "Antarctic Peninsula ship"
+      ]
+     }
+    },
+    {
+     "texto": "Cinco días después, un pasajero holandés de setenta años empezó con fiebre, dolor de cabeza y diarrea.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "MV Hondius",
+       "ship cabin",
+       "South Atlantic Ocean"
+      ]
+     }
+    },
+    {
+     "texto": "El once de abril le faltó el aire… y murió a bordo, en medio del Atlántico Sur. Nadie sabía de qué.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "11 DE ABRIL DE 2026",
+      "sub": "Atlántico Sur",
+      "buscar": [
+       "South Atlantic Ocean",
+       "Atlantic ocean waves"
+      ]
+     }
+    },
+    {
+     "texto": "El barco siguió su ruta hacia islas remotas, como Tristán de Acuña y Santa Elena.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -15.96,
+      "lon": -5.7,
+      "lugar": "ISLA SANTA ELENA",
+      "km": 30,
+      "buscar": [
+       "Saint Helena island",
+       "Jamestown Saint Helena"
+      ]
+     }
+    },
+    {
+     "texto": "En Santa Elena bajaron su cuerpo, y su esposa, de sesenta y nueve años, dejó el barco.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Jamestown Saint Helena",
+       "Saint Helena island"
+      ]
+     }
+    },
+    {
+     "texto": "Ella ya se sentía mal. Se desplomó en un aeropuerto de Sudáfrica y murió al día siguiente.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "O. R. Tambo International Airport",
+       "Johannesburg airport"
+      ]
+     }
+    },
+    {
+     "texto": "Luego enfermó un pasajero británico. Lo evacuaron a Sudáfrica y entró a cuidados intensivos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ascension Island",
+       "intensive care unit"
+      ]
+     }
+    },
+    {
+     "texto": "Allí, los médicos probaron algo distinto… y el resultado fue positivo: hantavirus.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hantavirus",
+       "laboratory PCR test",
+       "virology laboratory"
+      ]
+     }
+    },
+    {
+     "texto": "Habían pasado veintiún días desde la primera muerte.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "MV Hondius",
+       "South Atlantic Ocean"
+      ]
+     }
+    },
+    {
+     "texto": "Pero no era cualquier hantavirus. Era el virus Andes, que vive en ratones silvestres del sur de Argentina y Chile.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Oligoryzomys longicaudatus",
+       "Oligoryzomys",
+       "long-tailed pygmy rice rat"
+      ]
+     }
+    },
+    {
+     "texto": "Y tiene algo que lo hace único: es el único hantavirus conocido que puede pasar de una persona a otra, por contacto cercano y prolongado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Andes virus",
+       "hantavirus",
+       "Oligoryzomys longicaudatus"
+      ]
+     }
+    },
+    {
+     "texto": "El barco ya estaba frente a Cabo Verde. España aceptó recibirlo en Tenerife, en las islas Canarias.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 28.09,
+      "lon": -16.49,
+      "lugar": "TENERIFE · ISLAS CANARIAS",
+      "km": 30,
+      "buscar": [
+       "Granadilla port Tenerife",
+       "Tenerife"
+      ]
+     }
+    },
+    {
+     "texto": "El diez de mayo atracó, y los pasajeros bajaron con trajes de protección, uno por uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=5UCupcAo7P4",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "protective suit",
+       "hazmat suit"
+      ],
+      "buscar": [
+       "MV Hondius",
+       "Hondius ship",
+       "Ushuaia port",
+       "Tenerife Granadilla port",
+       "Oligoryzomys longicaudatus",
+       "hantavirus"
+      ]
+     }
+    },
+    {
+     "texto": "Treinta y tres países vigilaron a unas seiscientas cincuenta personas durante cuarenta y dos días.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "quarantine unit Nebraska",
+       "National Quarantine Unit",
+       "MV Hondius"
+      ]
+     }
+    },
+    {
+     "texto": "Al final hubo trece casos y tres muertes, todos entre quienes iban a bordo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "MV Hondius",
+       "Hondius ship"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el virus Andes no se quedó en el barco. En tierra firme, sigue apareciendo.",
+     "escena": {
+      "tipo": "video",
+      "buscar_video": [
+       "mouse forest",
+       "field mouse",
+       "rodent"
+      ],
+      "buscar": [
+       "Bariloche",
+       "Patagonia forest"
+      ]
+     }
+    },
+    {
+     "texto": "Según la alerta del once de diciembre, en dos mil veintiséis hubo doscientos sesenta y cinco casos y setenta y seis muertes en América.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pan American Health Organization",
+       "hantavirus"
+      ]
+     }
+    },
+    {
+     "texto": "Argentina y Chile suman veintitrés muertes cada uno, y hubo casos en Bolivia, Brasil, Paraguay, Uruguay, Panamá y Venezuela.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -30.0,
+      "lon": -64.0,
+      "lugar": "SUDAMÉRICA",
+      "km": 2500,
+      "buscar": [
+       "South America satellite",
+       "Patagonia"
+      ]
+     }
+    },
+    {
+     "texto": "La mayoría se contagia al respirar polvo con orina o excremento de ratones silvestres, en casas cerradas, galpones o al acampar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "abandoned shed",
+       "barn interior dust",
+       "camping Patagonia"
+      ]
+     }
+    },
+    {
+     "texto": "Por eso los médicos piden ventilar los lugares cerrados y no barrer en seco: primero se moja todo con cloro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "open window ventilation",
+       "cleaning bleach spray"
+      ]
+     }
+    },
+    {
+     "texto": "Si después tienes fiebre y dolor muscular, ve al médico y cuéntale dónde estuviste.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "doctor patient consultation",
+       "hospital emergency"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú sabías que este virus venía de Sudamérica? Suscríbete a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Andes mountains Patagonia",
+       "MV Hondius"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "tipo": "fb",
+   "eid": "fb2",
+   "encargo": "res1",
+   "hora_fb": "17:00",
+   "hora_short": "17:00",
+   "musica": "misterio",
+   "articulo": "Marozi, el \"león manchado\" de Kenia: estudio de ADN en iScience (Liu, Sinding y col., 2026)",
+   "fuente": "https://www.sciencealert.com/dna-finally-reveals-the-identity-of-an-african-cryptid-with-a-lions-mane-and-a-leopards-spots",
+   "fuentes": [
+    "https://www.sciencealert.com/dna-finally-reveals-the-identity-of-an-african-cryptid-with-a-lions-mane-and-a-leopards-spots",
+    "https://www.iflscience.com/dna-analysis-finally-identifies-mystery-lion-with-strange-spots-and-mane-after-100-years-of-speculation-85550"
+   ],
+   "titulo_youtube": "Un LEÓN con manchas de LEOPARDO… el ADN reveló la verdad 100 años después",
+   "titulos_opciones": [
+    "Un LEÓN con manchas de LEOPARDO… el ADN reveló la verdad 100 años después",
+    "MAROZI: la criatura misteriosa de Kenia que nadie pudo explicar… hasta ahora",
+    "¿Existe el LEÓN MANCHADO? La ciencia por fin tiene la respuesta",
+    "Solo quedaba UNA piel… y su ADN resolvió un misterio de 100 años",
+    "Lo buscaron en las montañas en 1930… y nunca lo encontraron vivo",
+    "¿Híbrido de león y leopardo? Lo que el ADN dice del marozi",
+    "La criatura con melena de león y manchas de leopardo era REAL"
+   ],
+   "descripcion_youtube": "Durante un siglo, en Kenia se habló del marozi: un león con manchas de leopardo. Solo quedaba una piel, de 1931, en el Museo de Historia Natural de Londres. Ahora su ADN reveló qué era… y dejó un misterio abierto.\nFuentes: iScience (2026), ScienceAlert, IFLScience.\n#marozi #misterio #animales #historiasreales #ridmer",
+   "etiquetas": [
+    "marozi",
+    "león con manchas",
+    "león manchado",
+    "Kenia",
+    "criptozoología",
+    "misterio",
+    "animales",
+    "ADN",
+    "historias reales"
+   ],
+   "texto_facebook": "Durante 100 años hablaron de un león con manchas de leopardo… y ahora el ADN reveló la verdad 😱 Solo quedaba una piel en un museo de Londres. ¿Tú crees que todavía existen? 👇 #Marozi #Misterio #Animales #HistoriasReales",
+   "texto_tiktok": "Un LEÓN con manchas de LEOPARDO… el ADN reveló la verdad 100 años después 😱 Solo quedaba una piel en un museo. #misterio #marozi #animales #historiasreales #leon #curiosidades",
+   "miniatura": {
+    "texto": "LEÓN MANCHADO"
+   },
+   "segmentos": [
+    {
+     "texto": "Durante cien años, en Kenia se habló de un león… con manchas de leopardo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=pSZndhila2I",
+      "desde": 0,
+      "dur": 6,
+      "buscar_video": [
+       "lion cub",
+       "lion Kenya",
+       "lion walking"
+      ],
+      "buscar": [
+       "Aberdare Range",
+       "Aberdare National Park",
+       "lion Kenya",
+       "lion cub spots"
+      ]
+     }
+    },
+    {
+     "texto": "Los cazadores lo juraban. Los kikuyu lo llamaban marozi. Y la ciencia nunca pudo explicarlo.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://www.sciencealert.com/images/2026/12/marozi-pelt-583x675.png",
+      "buscar": [
+       "Aberdare Range",
+       "Aberdare National Park",
+       "lion Kenya",
+       "lion cub spots"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta ahora. Un estudio de ADN por fin reveló qué era esta criatura.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://www.sciencealert.com/images/2026/12/pelt-comparison-1200x520.png",
+      "buscar": [
+       "DNA double helix",
+       "ancient DNA laboratory"
+      ]
+     }
+    },
+    {
+     "texto": "Todo empezó en mil novecientos ocho. El naturalista británico Arthur Blayney Percival cazó en África Oriental una leona llena de manchas.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1908",
+      "sub": "África Oriental",
+      "buscar": [
+       "Arthur Blayney Percival",
+       "East Africa savanna 1900s",
+       "lioness Kenya"
+      ]
+     }
+    },
+    {
+     "texto": "Y lo raro no era solo ella: sus cachorros tenían manchas todavía más marcadas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=76THkQskzeM",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "lion cubs",
+       "lion cub"
+      ],
+      "buscar": [
+       "lion cubs Masai Mara",
+       "lion cub spots"
+      ]
+     }
+    },
+    {
+     "texto": "Él lo contó en un libro de mil novecientos veinticuatro, y la leyenda empezó a crecer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "A Game Ranger's Note Book",
+       "old book pages",
+       "Arthur Blayney Percival"
+      ]
+     }
+    },
+    {
+     "texto": "En mil novecientos treinta y uno, un granjero llamado Michael Trent consiguió algo que nadie más tendría jamás: la piel de un marozi.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1931",
+      "sub": "Kenia",
+      "url": "https://www.sciencealert.com/images/2026/12/marozi-pelt-583x675.png",
+      "buscar": [
+       "Aberdare Range",
+       "Aberdare National Park",
+       "lion Kenya",
+       "lion cub spots"
+      ]
+     }
+    },
+    {
+     "texto": "Venía de los montes Aberdare, en el centro de Kenia.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -0.4,
+      "lon": 36.7,
+      "lugar": "MONTES ABERDARE · KENIA",
+      "km": 40,
+      "buscar": [
+       "Aberdare Range",
+       "Aberdare National Park"
+      ]
+     }
+    },
+    {
+     "texto": "Era un macho de varios años, con una melena corta y despeinada… y el cuerpo y las patas cubiertos de manchas.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://www.sciencealert.com/images/2026/12/marozi-pelt-583x675.png",
+      "buscar": [
+       "Aberdare Range",
+       "Aberdare National Park",
+       "lion Kenya",
+       "lion cub spots"
+      ]
+     }
+    },
+    {
+     "texto": "Esa piel terminó en el Museo de Historia Natural de Londres, como la única prueba física del marozi.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Natural History Museum London",
+       "Natural History Museum London Hintze Hall"
+      ]
+     }
+    },
+    {
+     "texto": "Pocos años después, el explorador Kenneth Gandar Dower organizó una expedición para encontrar uno vivo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Aberdare Range forest",
+       "Aberdare moorland",
+       "Kenneth Gandar-Dower"
+      ]
+     }
+    },
+    {
+     "texto": "Recorrió las montañas buscando huellas y testigos… y volvió sin nada. Publicó su historia en mil novecientos treinta y siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=3_FWCR8kVY8",
+      "desde": 30,
+      "dur": 5,
+      "buscar_video": [
+       "Kenya mountains forest",
+       "Aberdare"
+      ],
+      "buscar": [
+       "Aberdare Range",
+       "Aberdare moorland"
+      ]
+     }
+    },
+    {
+     "texto": "Después vinieron las teorías.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://www.sciencealert.com/images/2026/12/pelt-comparison-1200x520.png",
+      "buscar": [
+       "Aberdare Range",
+       "Aberdare National Park",
+       "lion Kenya",
+       "lion cub spots"
+      ]
+     }
+    },
+    {
+     "texto": "¿Era una especie nueva? En mil novecientos cincuenta y cinco, el zoólogo Bernard Heuvelmans hasta le puso nombre: Panthera maculatus.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Bernard Heuvelmans",
+       "lion Kenya"
+      ]
+     }
+    },
+    {
+     "texto": "¿Era un híbrido, mitad león y mitad leopardo? ¿O un león que nunca perdió las manchas de cachorro?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "leopard Kenya",
+       "leopard Masai Mara",
+       "lion Masai Mara"
+      ]
+     }
+    },
+    {
+     "texto": "Porque sí: todos los leones nacen con manchas, y casi siempre se les borran al crecer.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=waXYvcVQx8Q",
+      "desde": 2,
+      "dur": 5,
+      "buscar_video": [
+       "lion cub",
+       "lion cubs playing"
+      ],
+      "buscar": [
+       "lion cub spots"
+      ]
+     }
+    },
+    {
+     "texto": "Noventa y cinco años después, científicos de la Universidad de Copenhague sacaron ADN de esa misma piel.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "University of Copenhagen",
+       "ancient DNA laboratory",
+       "DNA sequencing"
+      ]
+     }
+    },
+    {
+     "texto": "Lo compararon con los genomas de diecinueve leones, veintidós leopardos y un leopardo nebuloso.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://www.sciencealert.com/images/2026/12/pelt-comparison-1200x520.png",
+      "buscar": [
+       "clouded leopard",
+       "leopard"
+      ]
+     }
+    },
+    {
+     "texto": "Y el resultado fue claro: el marozi es un león. Sin ninguna señal de leopardo en su ADN.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=pSZndhila2I",
+      "desde": 6,
+      "dur": 5,
+      "buscar_video": [
+       "lion",
+       "lion Kenya"
+      ],
+      "buscar": [
+       "Aberdare Range",
+       "Aberdare National Park",
+       "lion Kenya",
+       "lion cub spots"
+      ]
+     }
+    },
+    {
+     "texto": "No era una especie nueva ni un híbrido. Sus parientes más cercanos eran los leones del Serengueti y de Tsavo.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -2.3,
+      "lon": 37.5,
+      "lugar": "SERENGUETI · TSAVO",
+      "km": 300,
+      "buscar": [
+       "Serengeti lion",
+       "Tsavo lion"
+      ]
+     }
+    },
+    {
+     "texto": "Los científicos lo describen como una variante de color del león.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "lion Serengeti",
+       "lion portrait Kenya"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el misterio no está cerrado.",
+     "escena": {
+      "tipo": "foto",
+      "url": "https://www.sciencealert.com/images/2026/12/marozi-pelt-583x675.png",
+      "buscar": [
+       "Aberdare Range",
+       "Aberdare National Park",
+       "lion Kenya",
+       "lion cub spots"
+      ]
+     }
+    },
+    {
+     "texto": "El ADN estaba demasiado dañado para saber por qué tenía esas manchas. Y descartaron que fuera por cruzarse entre parientes.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "DNA double helix",
+       "ancient DNA laboratory"
+      ]
+     }
+    },
+    {
+     "texto": "Los investigadores también hablaron con kikuyu y masái. El nombre marozi parece venir de la palabra kikuyu para león.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Kikuyu people",
+       "Maasai people Kenya"
+      ]
+     }
+    },
+    {
+     "texto": "Y un antiguo guardaparques de los Aberdare, John Muhanga, recordó haber visto leones con manchas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Aberdare National Park",
+       "Kenya Wildlife Service ranger"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces… ¿siguen existiendo? Nadie lo ha podido demostrar.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=76THkQskzeM",
+      "desde": 40,
+      "dur": 5,
+      "buscar_video": [
+       "lion night",
+       "lion Kenya"
+      ],
+      "buscar": [
+       "Aberdare Range",
+       "Aberdare National Park",
+       "lion Kenya",
+       "lion cub spots"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú crees que todavía hay leones con manchas en esas montañas? Suscríbete a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Aberdare Range",
+       "lion Kenya"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "tipo": "fb",
+   "eid": "fb3",
+   "encargo": "fb2",
+   "hora_fb": "20:00",
+   "hora_short": "20:00",
+   "musica": "tension",
+   "articulo": "Accidente de Chernóbil (26-abr-1986)",
+   "fuente": "https://es.wikipedia.org/wiki/Accidente_de_Chern%C3%B3bil",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Accidente_de_Chern%C3%B3bil"
+   ],
+   "titulo_youtube": "Apretaron el BOTÓN de emergencia… y eso hizo EXPLOTAR Chernóbil 😱",
+   "titulos_opciones": [
+    "Apretaron el BOTÓN de emergencia… y eso hizo EXPLOTAR Chernóbil 😱",
+    "CHERNÓBIL paso a paso: la prueba que salió mal a la 1:23 de la madrugada",
+    "El botón AZ-5: el error de diseño que nadie les contó a los operadores",
+    "Qué pasó REALMENTE en Chernóbil: explicado en 3 minutos",
+    "Una prueba de seguridad causó el PEOR accidente nuclear de la historia",
+    "116.000 personas dejaron sus casas… por una prueba aplazada 3 veces",
+    "Chernóbil: el accidente que costó 700 MIL MILLONES de euros"
+   ],
+   "descripcion_youtube": "26 de abril de 1986, 1:23:45 de la madrugada. Una prueba de seguridad en el reactor 4 de Chernóbil terminó en el peor accidente nuclear de la historia… y el botón de emergencia lo empeoró todo. Te lo explicamos paso a paso.\nFuente: Wikipedia (Accidente de Chernóbil).\n#chernobil #historia #misterio #historiasreales #ridmer",
+   "etiquetas": [
+    "Chernóbil",
+    "Chernobyl",
+    "AZ-5",
+    "accidente nuclear",
+    "Prípiat",
+    "historia",
+    "historias reales"
+   ],
+   "texto_facebook": "Apretaron el botón para apagar el reactor… y eso lo hizo explotar 😱 Así pasó Chernóbil, paso a paso. ¿Tú sabías que fue el botón de emergencia? 👇 #Chernobil #Historia #HistoriasReales #Curiosidades",
+   "texto_tiktok": "Apretaron el BOTÓN de emergencia… y eso hizo EXPLOTAR Chernóbil 😱 La prueba ya se había aplazado 3 veces. #chernobil #historia #historiasreales #curiosidades #misterio",
+   "miniatura": {
+    "texto": "EL BOTÓN AZ-5"
+   },
+   "segmentos": [
+    {
+     "texto": "Apretaron el botón para apagar el reactor… y eso lo hizo explotar.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=8rP1EVC6T6U",
+      "desde": 40,
+      "dur": 5,
+      "buscar_video": [
+       "Chernobyl",
+       "Pripyat"
+      ],
+      "buscar": [
+       "Chernobyl",
+       "Pripyat",
+       "Chernobyl Nuclear Power Plant",
+       "Chernobyl reactor 4"
+      ]
+     }
+    },
+    {
+     "texto": "Fue a la una, veintitrés minutos y cuarenta y cinco segundos de la madrugada. Y cambió la historia.",
+     "escena": {
+      "tipo": "foto",
+      "img": 6
+     }
+    },
+    {
+     "texto": "Esto es lo que pasó, paso a paso, en Chernóbil, el peor accidente nuclear de la historia.",
+     "escena": {
+      "tipo": "foto",
+      "img": 11
+     }
+    },
+    {
+     "texto": "Abril de mil novecientos ochenta y seis. Ucrania, que entonces era parte de la Unión Soviética.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 51.39,
+      "lon": 30.1,
+      "lugar": "CHERNÓBIL · UCRANIA",
+      "km": 30
+     }
+    },
+    {
+     "texto": "La central tenía cuatro reactores. Junto a ella vivía una ciudad entera, construida para sus trabajadores: Prípiat.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Esa noche, en el reactor número cuatro, iban a hacer una prueba de seguridad.",
+     "escena": {
+      "tipo": "foto",
+      "img": 8
+     }
+    },
+    {
+     "texto": "La idea era simular un apagón y ver si la turbina, girando por inercia, daba energía unos segundos, hasta que arrancaran los generadores de emergencia.",
+     "escena": {
+      "tipo": "foto",
+      "img": 7
+     }
+    },
+    {
+     "texto": "Esa prueba ya se había aplazado tres veces.",
+     "escena": {
+      "tipo": "foto",
+      "img": 8
+     }
+    },
+    {
+     "texto": "Y esa noche se retrasó otras diez horas, por un problema en la red eléctrica.",
+     "escena": {
+      "tipo": "foto",
+      "img": 7
+     }
+    },
+    {
+     "texto": "Durante ese tiempo, el reactor quedó trabajando a baja potencia. Y por dentro empezó a acumular un gas que lo frenaba: el xenón.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "RBMK reactor hall",
+       "Ignalina RBMK",
+       "RBMK"
+      ]
+     }
+    },
+    {
+     "texto": "El personal no conocía ese efecto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chernobyl control room",
+       "RBMK control room"
+      ]
+     }
+    },
+    {
+     "texto": "La potencia cayó demasiado. Para recuperarla, sacaron muchas más barras de control de las debidas… y desactivaron sistemas de seguridad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "RBMK reactor hall",
+       "Chernobyl control room"
+      ]
+     }
+    },
+    {
+     "texto": "El reactor quedó funcionando fuera de sus márgenes, inestable y difícil de controlar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chernobyl control room",
+       "RBMK"
+      ]
+     }
+    },
+    {
+     "texto": "Y aun así, empezaron la prueba.",
+     "escena": {
+      "tipo": "foto",
+      "img": 8
+     }
+    },
+    {
+     "texto": "Cortaron el vapor a la turbina. El agua del núcleo empezó a hervir más… y en ese tipo de reactor, más vapor significa más potencia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chernobyl turbine hall",
+       "RBMK reactor hall"
+      ]
+     }
+    },
+    {
+     "texto": "En segundos, la potencia se disparó.",
+     "escena": {
+      "tipo": "foto",
+      "img": 11
+     }
+    },
+    {
+     "texto": "Entonces alguien apretó el botón de emergencia, el AZ-5, para meter todas las barras y apagarlo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chernobyl control room",
+       "AZ-5"
+      ]
+     }
+    },
+    {
+     "texto": "Pero por un defecto de diseño, las puntas de esas barras hicieron lo contrario: al entrar, aumentaron la reacción en la parte de abajo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "RBMK reactor hall",
+       "Chernobyl reactor 4"
+      ]
+     }
+    },
+    {
+     "texto": "El núcleo estalló con explosiones de vapor, y el grafito empezó a arder.",
+     "escena": {
+      "tipo": "foto",
+      "img": 6
+     }
+    },
+    {
+     "texto": "Durante diez días salió material radiactivo al aire. La nube cruzó Europa.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=79rqyxcfjf4",
+      "desde": 30,
+      "dur": 5,
+      "buscar_video": [
+       "Chernobyl",
+       "Pripyat"
+      ],
+      "buscar": [
+       "Chernobyl",
+       "Pripyat",
+       "Chernobyl Nuclear Power Plant",
+       "Chernobyl reactor 4"
+      ]
+     }
+    },
+    {
+     "texto": "Se calcula que fue como liberar unas cuatrocientas bombas de Hiroshima.",
+     "escena": {
+      "tipo": "foto",
+      "img": 11
+     }
+    },
+    {
+     "texto": "Ciento treinta y cuatro personas de la emergencia llegaron al hospital con síndrome de radiación. Veintiocho murieron en los meses siguientes.",
+     "escena": {
+      "tipo": "foto",
+      "img": 5
+     }
+    },
+    {
+     "texto": "Ciento dieciséis mil personas tuvieron que dejar sus casas. Prípiat sigue vacía hasta hoy.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=dleTpe4WQnI",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Pripyat",
+       "Chernobyl"
+      ],
+      "buscar": [
+       "Chernobyl",
+       "Pripyat",
+       "Chernobyl Nuclear Power Plant",
+       "Chernobyl reactor 4"
+      ]
+     }
+    },
+    {
+     "texto": "Lo más impactante: varios operadores, como Leonid Toptunov, dijeron que habían seguido el procedimiento… y no entendían qué había pasado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Chernobyl control room",
+       "Leonid Toptunov"
+      ]
+     }
+    },
+    {
+     "texto": "El manual estaba incompleto, y nadie les había contado que en reactores del mismo tipo ya habían pasado accidentes antes.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    },
+    {
+     "texto": "Encima del reactor construyeron un sarcófago de acero y hormigón. Y en dos mil dieciséis terminaron uno nuevo, gigante, para limpiarlo durante cien años.",
+     "escena": {
+      "tipo": "foto",
+      "img": 3
+     }
+    },
+    {
+     "texto": "Es el accidente más caro de la historia: unos setecientos mil millones de euros.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=6PCAq1Y6l_Q",
+      "desde": 40,
+      "dur": 5,
+      "buscar_video": [
+       "Chernobyl New Safe Confinement",
+       "Chernobyl"
+      ],
+      "buscar": [
+       "Chernobyl",
+       "Pripyat",
+       "Chernobyl Nuclear Power Plant",
+       "Chernobyl reactor 4"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú sabías que fue el botón de emergencia el que lo empeoró todo? Suscríbete a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1r",
+   "tipo": "fb",
+   "encargo": "res1",
+   "hora_fb": "15:00",
+   "titulo_video": " ",
+   "intro": false,
+   "titulos_opciones": [
+    "El VIRUS que más buscó el MUNDO en 2026 nació en SUDAMÉRICA 😱",
+    "HANTAVIRUS en un crucero: salió de Argentina y 3 pasajeros murieron",
+    "Hantavirus: el único que pasa de PERSONA a PERSONA viene de los Andes",
+    "Tardaron 21 DÍAS en saber qué los estaba matando en este crucero",
+    "Alerta de la OPS por HANTAVIRUS: 265 casos y 76 muertes en América",
+    "Hantavirus síntomas y contagio: lo que de verdad tienes que saber",
+    "Crucero MV Hondius: la historia completa del hantavirus paso a paso"
+   ],
+   "titulo_youtube": "El VIRUS que más buscó el MUNDO en 2026 nació en SUDAMÉRICA 😱",
+   "texto_facebook": "Un crucero salió de Argentina… y empezaron a enfermar sin que nadie supiera por qué 😱 ¿Tú qué crees que era? 👇\n👉 La historia completa está en nuestra página #Hantavirus #Crucero #HistoriasReales #Salud",
+   "guion": "Un crucero salió de Argentina rumbo a la Antártida… y volvió con un virus que nadie esperaba. Ese virus fue una de las palabras más buscadas en Google en todo el mundo este año: hantavirus. Y este mes, la Organización Panamericana de la Salud lanzó una alerta para toda América. El uno de abril, el crucero de expedición Hondius zarpó del sur de Argentina con ciento cuarenta y siete personas de veintitrés países. Eran ochenta y ocho pasajeros y cincuenta y nueve tripulantes, listos para ver hielo, pingüinos y ballenas. Cinco días después, un pasajero holandés de setenta años empezó con fiebre, dolor de cabeza y diarrea. El once de abril le faltó el aire… y murió a bordo, en medio del Atlántico Sur. Nadie sabía de qué. El barco siguió su ruta hacia islas remotas, como Tristán de Acuña y Santa Elena. En Santa Elena bajaron su cuerpo, y su esposa, de sesenta y nueve años, dejó el barco. Ella ya se sentía mal. Se desplomó en un aeropuerto de Sudáfrica y murió al día siguiente. Luego enfermó un pasajero británico. Lo evacuaron a Sudáfrica y entró a cuidados intensivos. Allí, los médicos probaron algo distinto… y el resultado fue positivo: hantavirus. Habían pasado veintiún días desde la primera muerte."
+  },
+  {
+   "eid": "fb2r",
+   "tipo": "fb",
+   "encargo": "res1",
+   "hora_fb": "16:00",
+   "titulo_video": " ",
+   "intro": false,
+   "titulos_opciones": [
+    "Un LEÓN con manchas de LEOPARDO… el ADN reveló la verdad 100 años después",
+    "MAROZI: la criatura misteriosa de Kenia que nadie pudo explicar… hasta ahora",
+    "¿Existe el LEÓN MANCHADO? La ciencia por fin tiene la respuesta",
+    "Solo quedaba UNA piel… y su ADN resolvió un misterio de 100 años",
+    "Lo buscaron en las montañas en 1930… y nunca lo encontraron vivo",
+    "¿Híbrido de león y leopardo? Lo que el ADN dice del marozi",
+    "La criatura con melena de león y manchas de leopardo era REAL"
+   ],
+   "titulo_youtube": "Un LEÓN con manchas de LEOPARDO… el ADN reveló la verdad 100 años después",
+   "texto_facebook": "Un león con manchas de leopardo… y solo quedó una piel para probarlo 😱 ¿Tú crees que existió? 👇\n👉 La historia completa está en nuestra página #Marozi #Misterio #Animales #HistoriasReales",
+   "guion": "Durante cien años, en Kenia se habló de un león… con manchas de leopardo. Los cazadores lo juraban. Los kikuyu lo llamaban marozi. Y la ciencia nunca pudo explicarlo. Hasta ahora. Un estudio de ADN por fin reveló qué era esta criatura. Todo empezó en mil novecientos ocho. El naturalista británico Arthur Blayney Percival cazó en África Oriental una leona llena de manchas. Y lo raro no era solo ella: sus cachorros tenían manchas todavía más marcadas. Él lo contó en un libro de mil novecientos veinticuatro, y la leyenda empezó a crecer. En mil novecientos treinta y uno, un granjero llamado Michael Trent consiguió algo que nadie más tendría jamás: la piel de un marozi. Venía de los montes Aberdare, en el centro de Kenia. Era un macho de varios años, con una melena corta y despeinada… y el cuerpo y las patas cubiertos de manchas. Esa piel terminó en el Museo de Historia Natural de Londres, como la única prueba física del marozi. Pocos años después, el explorador Kenneth Gandar Dower organizó una expedición para encontrar uno vivo. Recorrió las montañas buscando huellas y testigos… y volvió sin nada. Publicó su historia en mil novecientos treinta y siete. Después vinieron las teorías."
+  },
+  {
+   "eid": "fb3r",
+   "tipo": "fb",
+   "encargo": "fb2",
+   "hora_fb": "18:00",
+   "titulo_video": " ",
+   "intro": false,
+   "titulos_opciones": [
+    "Apretaron el BOTÓN de emergencia… y eso hizo EXPLOTAR Chernóbil 😱",
+    "CHERNÓBIL paso a paso: la prueba que salió mal a la 1:23 de la madrugada",
+    "El botón AZ-5: el error de diseño que nadie les contó a los operadores",
+    "Qué pasó REALMENTE en Chernóbil: explicado en 3 minutos",
+    "Una prueba de seguridad causó el PEOR accidente nuclear de la historia",
+    "116.000 personas dejaron sus casas… por una prueba aplazada 3 veces",
+    "Chernóbil: el accidente que costó 700 MIL MILLONES de euros"
+   ],
+   "titulo_youtube": "Apretaron el BOTÓN de emergencia… y eso hizo EXPLOTAR Chernóbil 😱",
+   "texto_facebook": "Apretaron el botón para apagar el reactor… y pasó lo contrario 😱 ¿Tú sabías esto de Chernóbil? 👇\n👉 La historia completa está en nuestra página #Chernobil #Historia #HistoriasReales #Curiosidades",
+   "guion": "Apretaron el botón para apagar el reactor… y eso lo hizo explotar. Fue a la una, veintitrés minutos y cuarenta y cinco segundos de la madrugada. Y cambió la historia. Esto es lo que pasó, paso a paso, en Chernóbil, el peor accidente nuclear de la historia. Abril de mil novecientos ochenta y seis. Ucrania, que entonces era parte de la Unión Soviética. La central tenía cuatro reactores. Junto a ella vivía una ciudad entera, construida para sus trabajadores: Prípiat. Esa noche, en el reactor número cuatro, iban a hacer una prueba de seguridad. La idea era simular un apagón y ver si la turbina, girando por inercia, daba energía unos segundos, hasta que arrancaran los generadores de emergencia. Esa prueba ya se había aplazado tres veces. Y esa noche se retrasó otras diez horas, por un problema en la red eléctrica. Durante ese tiempo, el reactor quedó trabajando a baja potencia. Y por dentro empezó a acumular un gas que lo frenaba: el xenón. El personal no conocía ese efecto. La potencia cayó demasiado. Para recuperarla, sacaron muchas más barras de control de las debidas… y desactivaron sistemas de seguridad. El reactor quedó funcionando fuera de sus márgenes, inestable y difícil de controlar. Y aun así, empezaron la prueba. Cortaron el vapor a la turbina. El agua del núcleo empezó a hervir más… y en ese tipo de reactor, más vapor significa más potencia. En segundos, la potencia se disparó."
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "encargo": "res1",
+   "hora_foto": "15:30",
+   "titulo_youtube": "Salió de Argentina rumbo a la Antártida… y volvió con un virus que nadie esperaba",
+   "texto_foto": "Un crucero salió de Argentina rumbo a la Antártida… y tardaron 21 días en saber qué estaba enfermando a sus pasajeros.\n\nEl 1 de abril de 2026, el barco de expedición MV Hondius zarpó del sur de Argentina con 147 personas de 23 países. Cinco días después, un pasajero holandés de 70 años tuvo fiebre; el 11 de abril murió a bordo, en medio del Atlántico Sur. Su esposa bajó en la isla Santa Elena y murió poco después en Sudáfrica. Cuando un pasajero británico llegó a cuidados intensivos, los médicos hicieron la prueba: hantavirus. Era el virus Andes, de los ratones silvestres del sur de Argentina y Chile, el único hantavirus que puede pasar de persona a persona.\n\nEl barco atracó en Tenerife el 10 de mayo; 33 países vigilaron a unas 650 personas durante 42 días. Hubo 13 casos y 3 muertes. Y este mes la OPS alertó: en 2026 hubo 265 casos y 76 muertes en América.\n\n¿Tú sabías que este virus venía de Sudamérica? 👇\n#Hantavirus #Salud #HistoriasReales"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "encargo": "fb2",
+   "hora_foto": "19:00",
+   "titulo_youtube": "Apretaron el botón de emergencia… y eso hizo explotar Chernóbil",
+   "texto_foto": "Apretaron el botón para apagar el reactor… y eso lo hizo explotar.\n\n26 de abril de 1986. En el reactor 4 de Chernóbil iban a hacer una prueba de seguridad que ya se había aplazado tres veces. Esa noche se retrasó otras diez horas, y el reactor, trabajando a baja potencia, se llenó de xenón, un gas que lo frenaba. Para recuperar la potencia, sacaron demasiadas barras de control y desactivaron sistemas de seguridad. A la 1:23:45 empezaron la prueba y la potencia se disparó. Apretaron el botón de emergencia AZ-5… pero por un defecto de diseño, las puntas de las barras aumentaron la reacción. El núcleo estalló y el grafito ardió durante días.\n\n116.000 personas tuvieron que dejar sus casas y Prípiat sigue vacía hasta hoy. Varios operadores dijeron que habían seguido el procedimiento y no entendían qué había pasado.\n\n¿Tú sabías que fue el botón de emergencia? 👇\n#Chernobil #Historia #HistoriasReales"
+  },
+  {
+   "eid": "largo1",
+   "tipo": "largo",
+   "encargo": "largo1",
+   "hora_youtube": "18:00",
+   "intro": true,
+   "gancho": 2,
+   "titulo_video": " ",
+   "musica": "suspenso",
+   "articulo": "Accidente del Costa Concordia",
+   "fuente": "https://es.wikipedia.org/wiki/Accidente_del_Costa_Concordia",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Accidente_del_Costa_Concordia"
+   ],
+   "titulo_youtube": "Pasó tan cerca de la isla que CHOCÓ: la noche del COSTA CONCORDIA",
+   "titulos_opciones": [
+    "Pasó tan cerca de la isla que CHOCÓ: la noche del COSTA CONCORDIA",
+    "COSTA CONCORDIA: \"todo está bajo control\"… y el barco ya se hundía",
+    "El capitán abandonó el barco con gente a bordo: la historia del Costa Concordia",
+    "4.229 personas, una roca y UNA HORA de silencio: el naufragio del Costa Concordia",
+    "Lo que NADIE te contó del Costa Concordia: el desvío que lo cambió todo",
+    "\"¡Vuelva a bordo!\": la llamada que dio la vuelta al mundo",
+    "Cómo levantaron un crucero de 114.000 TONELADAS tumbado junto a una isla"
+   ],
+   "descripcion_youtube": "Viernes 13 de enero de 2012. El Costa Concordia, con 4.229 personas a bordo, se acercó a la isla del Giglio fuera de su ruta y chocó contra una roca. Por los altavoces dijeron que era una falla eléctrica… y pasó casi una hora antes de la emergencia general. La historia completa, paso a paso: el choque, la evacuación, la llamada de la guardia costera, el juicio y el rescate del barco.\nFuente: Wikipedia (Accidente del Costa Concordia).\n#costaconcordia #naufragio #historiasreales #misterio #ridmer",
+   "etiquetas": [
+    "Costa Concordia",
+    "naufragio",
+    "crucero",
+    "Schettino",
+    "isla del Giglio",
+    "Italia",
+    "historias reales",
+    "documental"
+   ],
+   "miniatura": {
+    "texto": "CHOCÓ CONTRA LA ROCA"
+   },
+   "segmentos": [
+    {
+     "texto": "Un crucero con más de cuatro mil personas pasó tan cerca de una isla… que chocó contra una roca.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=4vcYOHtuR08",
+      "desde": 5,
+      "dur": 5,
+      "buscar_video": [
+       "Costa Concordia",
+       "Giglio"
+      ],
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Y lo peor no fue el choque, sino lo que pasó en la hora siguiente.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Viernes trece de enero de dos mil doce. Isla del Giglio, Italia.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "VIERNES 13 DE ENERO DE 2012",
+      "sub": "Isla del Giglio · Italia",
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Esta es la historia del Costa Concordia, el naufragio de mayor tonelaje de la historia.",
+     "escena": {
+      "tipo": "foto",
+      "img": 7
+     }
+    },
+    {
+     "texto": "El Costa Concordia había entrado en servicio en julio de dos mil seis.",
+     "escena": {
+      "tipo": "foto",
+      "img": 9
+     }
+    },
+    {
+     "texto": "Era el barco más grande construido en Italia hasta ese momento. Pesaba ciento catorce mil quinientas toneladas y costó cuatrocientos cincuenta millones de euros.",
+     "escena": {
+      "tipo": "foto",
+      "img": 7
+     }
+    },
+    {
+     "texto": "Tenía restaurantes, piscinas, teatro, casino… era una ciudad flotante.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Costa Concordia interior",
+       "Costa Concordia atrium",
+       "Costa Concordia pool"
+      ]
+     }
+    },
+    {
+     "texto": "Ese mes hacía un viaje de una semana por el Mediterráneo.",
+     "escena": {
+      "tipo": "foto",
+      "img": 9
+     }
+    },
+    {
+     "texto": "Las escalas eran Savona, Marsella, Barcelona, Palma de Mallorca, Cagliari y Palermo.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 41.0,
+      "lon": 8.0,
+      "lugar": "MAR MEDITERRÁNEO",
+      "km": 600,
+      "buscar": [
+       "Mediterranean Sea satellite"
+      ]
+     }
+    },
+    {
+     "texto": "Había salido esa misma tarde del puerto de Civitavecchia, cerca de Roma. Para los que subieron allí, era la primera noche del viaje.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Civitavecchia port",
+       "Civitavecchia"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche llevaba a bordo tres mil doscientos seis pasajeros y mil veintitrés tripulantes.",
+     "escena": {
+      "tipo": "foto",
+      "img": 7
+     }
+    },
+    {
+     "texto": "En total, cuatro mil doscientas veintinueve personas.",
+     "escena": {
+      "tipo": "foto",
+      "img": 9
+     }
+    },
+    {
+     "texto": "Muchos estaban cenando en el comedor. Era una noche tranquila de invierno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Costa Concordia restaurant",
+       "Costa Concordia interior",
+       "cruise ship dining room"
+      ]
+     }
+    },
+    {
+     "texto": "El capitán era Francesco Schettino, un marino con años de experiencia en la compañía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Francesco Schettino",
+       "Costa Concordia captain"
+      ]
+     }
+    },
+    {
+     "texto": "Y esa noche, el barco tomó un camino que no estaba en la ruta programada por computadora.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "Se acercó a la isla del Giglio, una isla pequeña de la Toscana, de poco más de mil quinientos habitantes.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 42.36,
+      "lon": 10.92,
+      "lugar": "ISLA DEL GIGLIO · TOSCANA",
+      "km": 8,
+      "buscar": [
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Según un funcionario local, posiblemente para que los pasajeros vieran de noche el puerto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Giglio Porto",
+       "Giglio Porto night"
+      ]
+     }
+    },
+    {
+     "texto": "Después se dijo que el capitán se acercó a pedido del jefe de cocina, que era de la isla.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Giglio Porto",
+       "Isola del Giglio"
+      ]
+     }
+    },
+    {
+     "texto": "El propio Schettino admitió que navegaba a la vista, sin el sistema computarizado. Dijo que conocía muy bien ese fondo marino.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "El director de Costa Cruceros, Pier Luigi Foschi, explicó que todos sus barcos tienen una ruta programada y alarmas que suenan si el barco se desvía. Pero esas alarmas se podían apagar a mano.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "A las nueve y cuarenta y cinco de la noche, el lado izquierdo del barco golpeó un arrecife.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=QXs2eWNf_n8",
+      "desde": 5,
+      "dur": 5,
+      "buscar_video": [
+       "Costa Concordia",
+       "Giglio"
+      ],
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Se llama Le Scole, \"las rocas\", a unos ochocientos metros del puerto del Giglio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Le Scole Giglio",
+       "Isola del Giglio rocks",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "La roca estaba a ocho metros bajo el agua.",
+     "escena": {
+      "tipo": "foto",
+      "img": 8
+     }
+    },
+    {
+     "texto": "Abrió un corte de treinta y cinco metros en el casco, debajo de la línea de flotación.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    },
+    {
+     "texto": "Dos tiras largas de acero del barco quedaron en el fondo del mar.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Pocos minutos después, el jefe de máquinas avisó al capitán: el agua estaba entrando por un desgarro enorme.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    },
+    {
+     "texto": "El agua inundó los generadores y los motores. El gigante se quedó sin propulsión y sin luz.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ZNGGSYE9qoc",
+      "desde": 5,
+      "dur": 5,
+      "buscar_video": [
+       "Costa Concordia",
+       "Giglio"
+      ],
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Las cabinas se quedaron a oscuras poco después del choque, porque se inundó la sala de los generadores diésel. Schettino dijo que varios instrumentos no funcionaban.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    },
+    {
+     "texto": "En el comedor, se escuchó un golpe fuerte y repentino.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Costa Concordia restaurant",
+       "Costa Concordia interior"
+      ]
+     }
+    },
+    {
+     "texto": "Un sobreviviente lo contó así: platos estrellándose contra el suelo, gente corriendo, gente rodando por las escaleras.",
+     "escena": {
+      "tipo": "cita",
+      "texto": "Hubo pánico, como en una película",
+      "autor": "Un sobreviviente",
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Pero por los altavoces, un tripulante habló de una simple falla eléctrica.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=q3rW8DPa1RA",
+      "desde": 10,
+      "dur": 5,
+      "buscar_video": [
+       "Costa Concordia",
+       "Giglio"
+      ],
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Un auxiliar de cabina, Deodato Ordona, recordó que les dijeron a los huéspedes que todo estaba bien y bajo control.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Pasó casi una hora antes de que se anunciara la emergencia general. Más tarde, se pidió a los pasajeros que se pusieran sus chalecos salvavidas.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Los pasajeros grabaron todo con sus celulares: pasillos a oscuras, gente con chalecos, filas frente a los botes.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=4vcYOHtuR08",
+      "desde": 25,
+      "dur": 5,
+      "buscar_video": [
+       "Costa Concordia",
+       "Giglio"
+      ],
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Mientras tanto, el barco seguía moviéndose sin motor, por la inercia y por sus timones, hacia el norte.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "A las diez y diez de la noche, giró hacia el sur… y empezó a inclinarse hacia el otro lado.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "El presidente de Costa Cruceros, Gianni Onorato, dijo después que la evacuación normal en los botes se volvió casi imposible, porque el barco se escoró muy rápido.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=b99S--7TVSY",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "Costa Concordia",
+       "Giglio"
+      ],
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Por un lado, los botes quedaban colgando sobre el casco. Por el otro, apuntaban al agua sin poder bajar recto.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "A las diez y cuarenta y cuatro, el Concordia se detuvo en Punta Gabbianara, en unos veinte metros de agua.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 42.37,
+      "lon": 10.92,
+      "lugar": "PUNTA GABBIANARA",
+      "km": 2,
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Quedó tumbado con una inclinación de unos setenta grados.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Schettino aseguró que él lo llevó hasta ahí con sus maniobras. Pero el jefe de la guardia costera declaró que el barco pudo haber llegado simplemente a la deriva, empujado por el viento.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "Se veía una brecha de casi cincuenta metros en el casco… y una gran roca incrustada en el metal.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    },
+    {
+     "texto": "Esa noche, cientos de personas saltaron, nadaron o bajaron por escaleras de cuerda.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=eE3QGlAf_7M",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Costa Concordia",
+       "Giglio"
+      ],
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Esa misma noche, la noticia ya estaba en los noticieros de todo el mundo.",
+     "escena": {
+      "tipo": "foto",
+      "img": 8
+     }
+    },
+    {
+     "texto": "La isla entera se despertó. No había lugar para tanta gente.",
+     "escena": {
+      "tipo": "foto",
+      "img": 10
+     }
+    },
+    {
+     "texto": "Las autoridades abrieron colegios, guarderías, hoteles e iglesias para recibir a los rescatados.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Giglio Porto church",
+       "Giglio Porto",
+       "Isola del Giglio"
+      ]
+     }
+    },
+    {
+     "texto": "Y entonces llegó la pregunta que dio la vuelta al mundo: ¿dónde estaba el capitán?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Francesco Schettino",
+       "Costa Concordia captain"
+      ]
+     }
+    },
+    {
+     "texto": "El capitán Schettino ya estaba fuera del barco, en tierra, mientras todavía había gente a bordo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Francesco Schettino"
+      ]
+     }
+    },
+    {
+     "texto": "Desde la guardia costera, el oficial Gregorio De Falco lo llamó por teléfono y le ordenó volver a bordo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gregorio De Falco",
+       "Guardia Costiera Livorno"
+      ]
+     }
+    },
+    {
+     "texto": "Esa grabación se escuchó en todo el planeta. Schettino no regresó al barco.",
+     "escena": {
+      "tipo": "foto",
+      "img": 11
+     }
+    },
+    {
+     "texto": "El rescate siguió por horas. Helicópteros y lanchas sacaron a los últimos pasajeros.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=cQ4auYZ0GC8",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Costa Concordia",
+       "Giglio"
+      ],
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Durante semanas, buzos y bomberos buscaron a los desaparecidos dentro del barco tumbado.",
+     "escena": {
+      "tipo": "foto",
+      "img": 11
+     }
+    },
+    {
+     "texto": "Al final, treinta y dos personas murieron, entre pasajeros y tripulantes. Y sesenta y cuatro quedaron heridas.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Schettino y el primer oficial fueron arrestados, sospechosos de homicidio involuntario.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Francesco Schettino",
+       "Grosseto court"
+      ]
+     }
+    },
+    {
+     "texto": "Schettino quedó libre en julio de ese año, mientras seguía el proceso. Pero años después, el Tribunal Supremo de Italia lo condenó a dieciséis años de cárcel.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "16 AÑOS DE CÁRCEL",
+      "sub": "Tribunal Supremo de Italia",
+      "buscar": [
+       "Corte Suprema di Cassazione",
+       "Palace of Justice Rome"
+      ]
+     }
+    },
+    {
+     "texto": "Pero quedaba otro problema gigante: ¿cómo se saca un barco de ciento catorce mil toneladas que está tumbado junto a una isla?",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Nadie lo había hecho antes con un barco así.",
+     "escena": {
+      "tipo": "foto",
+      "img": 11
+     }
+    },
+    {
+     "texto": "Quinientos técnicos y treinta barcos trabajaron en un plan sin precedentes en la historia naval.",
+     "escena": {
+      "tipo": "foto",
+      "img": 11
+     }
+    },
+    {
+     "texto": "Soldaron enormes cajones de acero a sus costados y usaron cables y plataformas para girarlo poco a poco.",
+     "escena": {
+      "tipo": "foto",
+      "img": 5
+     }
+    },
+    {
+     "texto": "En septiembre de dos mil trece, lograron enderezarlo. El casco salió del agua lleno de lodo y óxido.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=cdbGCMacP8Y",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "Costa Concordia parbuckling",
+       "Costa Concordia"
+      ],
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "En dos mil catorce lo hicieron flotar otra vez y lo remolcaron hasta el puerto de Génova.",
+     "escena": {
+      "tipo": "foto",
+      "img": 6
+     }
+    },
+    {
+     "texto": "Allí lo desarmaron pieza por pieza. En dos mil diecisiete, el Costa Concordia dejó de existir.",
+     "escena": {
+      "tipo": "foto",
+      "img": 3
+     }
+    },
+    {
+     "texto": "Todo el rescate costó unos seiscientos millones de euros, más de lo que había costado construir el barco.",
+     "escena": {
+      "tipo": "foto",
+      "img": 5
+     }
+    },
+    {
+     "texto": "Hoy, el Concordia es un hito en la historia de los cruceros.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    },
+    {
+     "texto": "Un barco gigante, un desvío para pasar cerca de una isla, y una hora de silencio que cambió el destino de miles.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "¿Tú qué habrías hecho esa noche a bordo? Cuéntamelo en los comentarios, y suscríbete a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "img": 10
+     }
+    }
+   ]
+  },
+  {
+   "eid": "largo1t",
+   "tipo": "tiktok",
+   "encargo": "largo1",
+   "gancho": 1,
+   "titulo_video": " ",
+   "musica": "suspenso",
+   "hora_youtube": "18:00",
+   "intro": false,
+   "articulo": "Accidente del Costa Concordia",
+   "fuente": "https://es.wikipedia.org/wiki/Accidente_del_Costa_Concordia",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Accidente_del_Costa_Concordia"
+   ],
+   "titulos_opciones": [
+    "Pasó tan cerca de la isla que CHOCÓ: la noche del COSTA CONCORDIA",
+    "COSTA CONCORDIA: \"todo está bajo control\"… y el barco ya se hundía",
+    "El capitán abandonó el barco con gente a bordo: la historia del Costa Concordia",
+    "4.229 personas, una roca y UNA HORA de silencio: el naufragio del Costa Concordia",
+    "Lo que NADIE te contó del Costa Concordia: el desvío que lo cambió todo",
+    "\"¡Vuelva a bordo!\": la llamada que dio la vuelta al mundo",
+    "Cómo levantaron un crucero de 114.000 TONELADAS tumbado junto a una isla"
+   ],
+   "titulo_youtube": "Pasó tan cerca de la isla que CHOCÓ: la noche del COSTA CONCORDIA",
+   "descripcion_youtube": "Viernes 13 de enero de 2012. El Costa Concordia, con 4.229 personas a bordo, se acercó a la isla del Giglio fuera de su ruta y chocó contra una roca. Por los altavoces dijeron que era una falla eléctrica… y pasó casi una hora antes de la emergencia general. La historia completa, paso a paso: el choque, la evacuación, la llamada de la guardia costera, el juicio y el rescate del barco.\nVideo completo en YouTube: Ridmer.\nFuente: Wikipedia (Accidente del Costa Concordia).\n#costaconcordia #naufragio #historiasreales #misterio #ridmer",
+   "etiquetas": [
+    "Costa Concordia",
+    "naufragio",
+    "crucero",
+    "Schettino",
+    "isla del Giglio",
+    "Italia",
+    "historias reales",
+    "documental"
+   ],
+   "segmentos": [
+    {
+     "texto": "Un crucero con más de cuatro mil personas pasó tan cerca de una isla… que chocó contra una roca.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=4vcYOHtuR08",
+      "desde": 5,
+      "dur": 5,
+      "buscar_video": [
+       "Costa Concordia",
+       "Giglio"
+      ],
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Viernes trece de enero de dos mil doce. Isla del Giglio, Italia.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "VIERNES 13 DE ENERO DE 2012",
+      "sub": "Isla del Giglio · Italia",
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "El Costa Concordia llevaba a bordo cuatro mil doscientas veintinueve personas. Muchas estaban cenando.",
+     "escena": {
+      "tipo": "foto",
+      "img": 7
+     }
+    },
+    {
+     "texto": "Esa noche, el barco se salió de la ruta programada y se acercó a la isla. El capitán navegaba a la vista.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 42.36,
+      "lon": 10.92,
+      "lugar": "ISLA DEL GIGLIO · TOSCANA",
+      "km": 8,
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "A las nueve y cuarenta y cinco, golpeó un arrecife a ocho metros bajo el agua.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=QXs2eWNf_n8",
+      "desde": 5,
+      "dur": 5,
+      "buscar_video": [
+       "Costa Concordia",
+       "Giglio"
+      ],
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "La roca abrió un corte de treinta y cinco metros en el casco.",
+     "escena": {
+      "tipo": "foto",
+      "img": 4
+     }
+    },
+    {
+     "texto": "El agua inundó los motores y los generadores. El gigante se quedó sin propulsión y sin luz.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ZNGGSYE9qoc",
+      "desde": 5,
+      "dur": 5,
+      "buscar_video": [
+       "Costa Concordia",
+       "Giglio"
+      ],
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "En el comedor, los platos se estrellaban contra el suelo y la gente rodaba por las escaleras.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    },
+    {
+     "texto": "Pero por los altavoces dijeron que era una simple falla eléctrica. Que todo estaba bajo control.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=q3rW8DPa1RA",
+      "desde": 10,
+      "dur": 5,
+      "buscar_video": [
+       "Costa Concordia",
+       "Giglio"
+      ],
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó casi una hora antes de que se anunciara la emergencia.",
+     "escena": {
+      "tipo": "foto",
+      "img": 2
+     }
+    },
+    {
+     "texto": "Y cuando por fin llegó, el barco ya estaba tan inclinado que bajar los botes salvavidas era casi imposible.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=b99S--7TVSY",
+      "desde": 10,
+      "dur": 6,
+      "buscar_video": [
+       "Costa Concordia",
+       "Giglio"
+      ],
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Cientos de personas saltaron al agua o bajaron por escaleras de cuerda en plena noche.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=eE3QGlAf_7M",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Costa Concordia",
+       "Giglio"
+      ],
+      "buscar": [
+       "Costa Concordia",
+       "Costa Concordia disaster",
+       "Isola del Giglio",
+       "Giglio Porto"
+      ]
+     }
+    },
+    {
+     "texto": "Y entonces, la guardia costera hizo una llamada que dio la vuelta al mundo.",
+     "escena": {
+      "tipo": "foto",
+      "img": 11
+     }
+    },
+    {
+     "texto": "Porque el capitán… ya no estaba en el barco.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Francesco Schettino"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué pasó después? Lo que viene te va a dejar sin palabras. Mira el video completo en YouTube, en el canal Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "img": 1
+     }
+    }
+   ]
+  }
+ ],
+ "modo": "claude",
+ "radar": [
+  {
+   "tema": "Hantavirus (virus Andes): 3.º término en tendencia de Google en el mundo en 2026; crucero MV Hondius y alerta de la OPS del 11-dic (265 casos, 76 muertes en América)",
+   "por_que": "Google Year in Search 2026 lo pone en el top 3 mundial; alerta epidemiológica de la OPS este mes; origen sudamericano",
+   "paises": "EE. UU., Argentina, Chile, Bolivia, Brasil, España, Países Bajos, Sudáfrica",
+   "palabras": [
+    "hantavirus",
+    "hantavirus crucero",
+    "virus Andes",
+    "hantavirus síntomas",
+    "hantavirus Argentina"
+   ]
+  },
+  {
+   "tema": "Marozi: el ADN revela qué era el 'león con manchas de leopardo' de Kenia (iScience, 27-dic en ScienceAlert)",
+   "por_que": "Criptozoología + misterio de 100 años resuelto esta semana; ScienceAlert, IFLScience, medios en varios idiomas",
+   "paises": "EE. UU., Reino Unido, Dinamarca, Kenia, Irán, Ucrania",
+   "palabras": [
+    "león con manchas",
+    "marozi",
+    "león manchado",
+    "criatura misteriosa Kenia"
+   ]
+  },
+  {
+   "tema": "Ataque de EE. UU. a Cuba y búsqueda de la hija de Fidel Castro (lo más buscado en Telemundo 30-dic)",
+   "por_que": "Tendencia n.º 1 en hispanos",
+   "paises": "EE. UU., Cuba, México, Latam",
+   "palabras": [
+    "ataque a Cuba",
+    "Cuba Estados Unidos"
+   ],
+   "descartado": "guerra/violencia: prohibido"
+  },
+  {
+   "tema": "Muerte de Ana Gabriela Esparza, esposa del futbolista Julián Quiñones",
+   "por_que": "Lo más buscado en plataformas 30-dic (Telemundo)",
+   "paises": "México, EE. UU.",
+   "palabras": [
+    "Ana Gabriela Esparza",
+    "Julián Quiñones esposa"
+   ],
+   "descartado": "caso en investigación, posible violencia"
+  },
+  {
+   "tema": "Año Nuevo 2027: Kiribati/Kiritimati es el primero en recibirlo",
+   "por_que": "Búsqueda estacional enorme 31-dic",
+   "paises": "todo el mundo",
+   "palabras": [
+    "primer país en recibir el año nuevo 2027",
+    "Kiribati"
+   ],
+   "descartado": "ya se hizo el 30-dic (Samoa se saltó un día)"
+  },
+  {
+   "tema": "Especies nuevas de 2026: el gato Tilcayo de Bolivia, pulpo de Galápagos, pingüino de Kerguelen, musaraña de Colorado (KETV/Hearst 30-dic)",
+   "por_que": "Resúmenes de fin de año en medios de EE. UU.; lazos con Latam (Bolivia, Galápagos)",
+   "paises": "EE. UU., Bolivia, Ecuador",
+   "palabras": [
+    "nueva especie 2026",
+    "gato Tilcayo",
+    "nuevo felino Bolivia"
+   ],
+   "nota": "reserva para mañana"
+  },
+  {
+   "tema": "Agujero negro dormido más cercano y 'estrella agujero negro' MoM-BH*-1 (Gaia DR4, JWST, dic-2026)",
+   "por_que": "Resúmenes de descubrimientos del año",
+   "paises": "EE. UU., Europa",
+   "palabras": [
+    "agujero negro más cercano",
+    "James Webb 2026"
+   ]
+  },
+  {
+   "tema": "Los videos más impresionantes de 2026: catástrofe de Nepal, doble terremoto de Venezuela (Meteored)",
+   "por_que": "Resúmenes del año en medios hispanos",
+   "paises": "México, España, Venezuela",
+   "palabras": [
+    "videos más impresionantes 2026",
+    "terremoto Venezuela"
+   ],
+   "nota": "catástrofes ya cubiertas en días anteriores"
+  },
+  {
+   "tema": "Chernóbil: el botón AZ-5 (encargo del sistema)",
+   "por_que": "Tema eterno con búsquedas altas en YouTube; material listo",
+   "paises": "mundial",
+   "palabras": [
+    "Chernóbil",
+    "qué pasó en Chernóbil",
+    "botón AZ-5"
+   ]
+  },
+  {
+   "tema": "Costa Concordia (encargo de largo, 15 años el 13-ene-2027)",
+   "por_que": "Aniversario redondo en dos semanas; amplias búsquedas de 'naufragio' y 'capitán Schettino'",
+   "paises": "Italia, España, Latam",
+   "palabras": [
+    "Costa Concordia",
+    "naufragio Costa Concordia",
+    "capitán Schettino"
+   ]
+  }
+ ]
+}
