@@ -2422,7 +2422,8 @@
       "buscar": []
      }
     }
-   ]
+   ],
+   "omitir": true
   }
  ],
  "modo": "claude",
