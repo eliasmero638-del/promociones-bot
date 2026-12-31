@@ -2255,38 +2255,12 @@
      }
     },
     {
-     "texto": "La advertencia del INAMHI también prevé lluvias puntualmente intensas, con tormentas ocasionales, en Guayas, Los Ríos y El Oro.",
-     "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=PNvtxNfYFpI",
-      "desde": 40,
-      "dur": 5,
-      "buscar_video": [
-       "lightning storm night",
-       "thunderstorm lightning"
-      ],
-      "buscar": [
-       "tormenta eléctrica"
-      ]
-     }
-    },
-    {
      "texto": "En la Sierra, lluvia fuerte en sectores de Loja, Pichincha, Cotopaxi, Bolívar, Chimborazo, Cañar y Azuay. En Quito y Cuenca, moderada.",
      "escena": {
       "tipo": "foto",
       "buscar": [
        "lluvia Andes Ecuador",
        "rain storm Andes mountains"
-      ]
-     }
-    },
-    {
-     "texto": "En la Amazonía, lluvias de leves a moderadas. Y en Galápagos, moderadas, entre las seis de la tarde y las seis de la mañana.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Amazon rainforest rain",
-       "lluvia Amazonía Ecuador"
       ]
      }
     },
