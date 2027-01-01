@@ -1,0 +1,2204 @@
+{
+ "fecha": "2027-01-01",
+ "videos": [
+  {
+   "eid": "fb1",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "musica": "epico",
+   "articulo": "Eclipses de 2027: Cuadrántidas (3-ene), eclipse anular 6-feb (Chile/Argentina/Uruguay) y eclipse total 2-ago (el más largo del siglo)",
+   "fuente": "https://en.wikipedia.org/wiki/Solar_eclipse_of_February_6,_2027",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Solar_eclipse_of_February_6,_2027",
+    "https://www.primerahora.com/noticias/ciencia-tecnologia/notas/todo-sobre-el-eclipse-solar-mas-largo-del-siglo-6-minutos-de-oscuridad-total/",
+    "https://www.prensalibre.com/vida/ciencia/fenomenos-astronomicos-de-enero-del-2027-lluvia-de-cuadrantidas-cometa-y-luna-llena-cerca-del-perigeo/"
+   ],
+   "titulo_youtube": "El DÍA se volverá NOCHE por 6 minutos… y 2027 apenas empieza 😱",
+   "titulos_opciones": [
+    "El DÍA se volverá NOCHE por 6 minutos… y 2027 apenas empieza 😱",
+    "ECLIPSE 2027: el más LARGO del siglo y el ANILLO DE FUEGO sobre Sudamérica",
+    "Eclipse 2 de agosto 2027: 6 minutos y 22 segundos de OSCURIDAD",
+    "Anillo de fuego 6 de febrero 2027: dónde se verá en Argentina, Chile y Uruguay",
+    "Cuadrántidas 2027: la PRIMERA lluvia de estrellas del año es este domingo",
+    "Las 3 cosas que vas a ver en el CIELO en 2027 (una no se repite en 100 años)",
+    "Eclipse del siglo 2027: por qué durará TANTO y desde dónde verlo"
+   ],
+   "descripcion_youtube": "2027 trae tres espectáculos en el cielo: la lluvia de estrellas Cuadrántidas este domingo 3 de enero, un anillo de fuego sobre la Patagonia y Uruguay el 6 de febrero… y el 2 de agosto, el eclipse total más largo del siglo: 6 minutos y 22 segundos de noche en pleno día.\nFuentes: NASA, Wikipedia, Prensa Libre.\n#eclipse2027 #eclipse #astronomia #cuadrantidas #ridmer",
+   "etiquetas": [
+    "eclipse 2027",
+    "eclipse más largo del siglo",
+    "anillo de fuego",
+    "eclipse anular 2027",
+    "cuadrántidas 2027",
+    "lluvia de estrellas",
+    "eclipse 2 de agosto",
+    "astronomía"
+   ],
+   "texto_facebook": "El 2 de agosto el día se volverá NOCHE durante 6 minutos y 22 segundos 😱 Y antes, un anillo de fuego sobre Sudamérica. ¿Tú viajarías para ver el eclipse del siglo? 👇 #Eclipse2027 #Astronomia #AnilloDeFuego #Curiosidades",
+   "texto_tiktok": "El DÍA se volverá NOCHE por 6 minutos… y 2027 apenas empieza 😱 Anillo de fuego sobre Sudamérica el 6 de febrero y el eclipse más largo del siglo el 2 de agosto. #eclipse2027 #eclipse #astronomia #anillodefuego #curiosidades",
+   "miniatura": {
+    "texto": "6 MINUTOS DE NOCHE"
+   },
+   "segmentos": [
+    {
+     "texto": "En dos mil veintisiete, el día se va a convertir en noche… durante más de seis minutos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=zD9ryv_QhpY",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ],
+      "buscar": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ]
+     }
+    },
+    {
+     "texto": "Y no será la única sorpresa: este año el cielo nos tiene preparadas tres.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "total solar eclipse 2024",
+       "solar eclipse totality"
+      ]
+     }
+    },
+    {
+     "texto": "La primera llega este mismo fin de semana.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Quadrantids meteor",
+       "meteor shower night sky"
+      ]
+     }
+    },
+    {
+     "texto": "La noche del domingo tres de enero llega la primera lluvia de estrellas del año: las Cuadrántidas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=9ZJSZWbLu5Q",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "meteor shower",
+       "Quadrantids"
+      ],
+      "buscar": [
+       "Quadrantids",
+       "meteor shower"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche es su punto más fuerte, y la luna menguante casi no va a molestar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "waning crescent moon",
+       "night sky stars"
+      ]
+     }
+    },
+    {
+     "texto": "Se ven mejor desde el hemisferio norte, en un lugar oscuro, lejos de las luces de la ciudad.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=BsDZJrRYWxk",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "meteor night sky"
+      ],
+      "buscar": [
+       "meteor shower",
+       "Milky Way night"
+      ]
+     }
+    },
+    {
+     "texto": "La segunda sorpresa es para Sudamérica.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "annular solar eclipse",
+       "ring of fire eclipse"
+      ]
+     }
+    },
+    {
+     "texto": "El sábado seis de febrero, la Luna va a tapar el centro del Sol y dejará solo un aro brillante: un anillo de fuego.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=DqriExCsQB0",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "annular solar eclipse",
+       "ring of fire eclipse 2023"
+      ],
+      "buscar": [
+       "annular solar eclipse",
+       "ring of fire eclipse 2023"
+      ]
+     }
+    },
+    {
+     "texto": "La sombra entra por el sur de Chile, cruza la Patagonia argentina y sale por Uruguay, antes de perderse en el océano Atlántico.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -42.9,
+      "lon": -71.3,
+      "lugar": "ESQUEL · PATAGONIA ARGENTINA",
+      "km": 300,
+      "buscar": [
+       "Esquel",
+       "Patagonia Argentina"
+      ]
+     }
+    },
+    {
+     "texto": "En Esquel, en la Patagonia, el anillo durará siete minutos y medio, justo antes del mediodía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Esquel Chubut",
+       "Esquel"
+      ]
+     }
+    },
+    {
+     "texto": "En Mar del Plata, más de siete minutos. Y en Punta del Este, más de cinco.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mar del Plata",
+       "Punta del Este"
+      ]
+     }
+    },
+    {
+     "texto": "En Buenos Aires, Montevideo, Santiago, Asunción o Río de Janeiro se verá como un gran mordisco en el Sol.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "partial solar eclipse",
+       "Buenos Aires Obelisco"
+      ]
+     }
+    },
+    {
+     "texto": "Pero la tercera sorpresa es la que tiene a medio mundo buscando pasajes.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "total solar eclipse",
+       "eclipse chasers"
+      ]
+     }
+    },
+    {
+     "texto": "El lunes dos de agosto llega el eclipse total de Sol más largo del siglo que se podrá ver desde tierra firme.",
+     "escena": {
+      "tipo": "video",
+      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014500/a014562/14562_WB-57EclipseActionCam_1080_YouTube.mp4",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ],
+      "buscar": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ]
+     }
+    },
+    {
+     "texto": "Cuando la Luna tape el Sol por completo, el día se volverá noche durante seis minutos y veintidós segundos, según la NASA.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=2oZ1yqwkUZU",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ],
+      "buscar": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ]
+     }
+    },
+    {
+     "texto": "Se verán las estrellas en pleno día, bajará la temperatura, y muchos animales se comportarán como si fuera de noche.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=xq0ZKohihOc",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ],
+      "buscar": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ]
+     }
+    },
+    {
+     "texto": "¿Por qué durará tanto? Porque la Luna estará muy cerca de la Tierra y se verá más grande, y la Tierra estará lejos del Sol, así que el Sol se verá un poco más pequeño.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Moon perigee",
+       "solar eclipse diagram"
+      ]
+     }
+    },
+    {
+     "texto": "La sombra pasará por el sur de España, Marruecos, Argelia, Túnez, Libia, Egipto, Sudán, Arabia Saudita, Yemen y Somalia.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 25.7,
+      "lon": 32.65,
+      "lugar": "LUXOR · EGIPTO",
+      "km": 400,
+      "buscar": [
+       "Luxor",
+       "Karnak temple"
+      ]
+     }
+    },
+    {
+     "texto": "El punto donde durará más estará cerca de Luxor, en Egipto, junto a los templos de los faraones.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Luxor Temple",
+       "Karnak"
+      ]
+     }
+    },
+    {
+     "texto": "Y en lo que queda del siglo no se verá otro eclipse así de largo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=lFSKVDmGv6w",
+      "desde": 40,
+      "dur": 5,
+      "buscar_video": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ],
+      "buscar": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ]
+     }
+    },
+    {
+     "texto": "Pero ojo: nunca mires el Sol directamente, ni siquiera cuando está tapado a medias.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "solar eclipse glasses",
+       "eclipse viewing glasses"
+      ]
+     }
+    },
+    {
+     "texto": "Necesitas lentes especiales certificados para eclipses. Los lentes de sol normales no sirven.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "eclipse glasses",
+       "solar viewer"
+      ]
+     }
+    },
+    {
+     "texto": "Solo durante los minutos de totalidad, cuando el Sol está tapado por completo, se puede mirar sin filtro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "diamond ring eclipse",
+       "solar corona"
+      ]
+     }
+    },
+    {
+     "texto": "Así que ya lo sabes: tres de enero, estrellas fugaces. Seis de febrero, anillo de fuego. Y dos de agosto, el día que se hizo de noche.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=UvuTEFNsQO0",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ],
+      "buscar": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú viajarías para ver el eclipse del siglo? Cuéntamelo en los comentarios y suscríbete a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "total solar eclipse",
+       "solar corona"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2",
+   "tipo": "fb",
+   "encargo": "fb2",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "hora_fb": "17:00",
+   "hora_short": "17:00",
+   "musica": "misterio",
+   "articulo": "Voyager 1: un día luz de la Tierra (18-nov-2026) y la falla de datos (14-nov a 8-dic-2026)",
+   "fuente": "https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
+   "fuentes": [
+    "https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
+    "https://weather.com/2026/12/10/science/space/voyager-1-nasa-data-glitch-light-day",
+    "https://www.cnn.com/2026/12/23/science/voyager-1-resumes-science-data"
+   ],
+   "titulo_youtube": "La nave más LEJANA dejó de hablar… justo al llegar a un DÍA LUZ 😱",
+   "titulos_opciones": [
+    "La nave más LEJANA dejó de hablar… justo al llegar a un DÍA LUZ 😱",
+    "VOYAGER 1 quedó en SILENCIO 24 días… y la salvaron con papeles de 1981",
+    "Voyager 1 a UN DÍA LUZ de la Tierra: la luz tarda 24 horas en llegar",
+    "La NASA reinició una computadora a 25.900 MILLONES de km 😱",
+    "Voyager 1 volvió a enviar datos: lo que pasó en el espacio interestelar",
+    "Lleva un DISCO DE ORO para extraterrestres… y casi la perdemos",
+    "Voyager 1 2026: la nave de 1977 que sigue viva en el espacio interestelar"
+   ],
+   "descripcion_youtube": "La Voyager 1, lanzada en 1977, llegó a un día luz de la Tierra el 18 de noviembre de 2026… pero desde el 14 de noviembre no enviaba datos. Para salvarla, la NASA usó los registros de una falla de 1981.\nFuentes: NASA/JPL, The Weather Channel, CNN.\n#voyager1 #nasa #espacio #misterio #ridmer",
+   "etiquetas": [
+    "Voyager 1",
+    "NASA",
+    "un día luz",
+    "espacio interestelar",
+    "disco de oro",
+    "Voyager 1 falla",
+    "espacio",
+    "ciencia"
+   ],
+   "texto_facebook": "Llegó a un día luz de la Tierra… y se quedó en silencio 😱 Así salvaron a la Voyager 1 con papeles de 1981. ¿Tú crees que alguien encontrará algún día su disco de oro? 👇 #Voyager1 #NASA #Espacio #Curiosidades",
+   "texto_tiktok": "La nave más LEJANA dejó de hablar… justo al llegar a un DÍA LUZ 😱 24 días de silencio y la salvaron con registros de 1981. #voyager1 #nasa #espacio #ciencia #curiosidades",
+   "miniatura": {
+    "texto": "24 DÍAS DE SILENCIO"
+   },
+   "segmentos": [
+    {
+     "texto": "La nave más lejana de la humanidad dejó de hablar… justo cuando llegó a un día luz de la Tierra.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/15120_VoyagerBeauty_S01_1080.mp4",
+      "desde": 1,
+      "dur": 6,
+      "buscar_video": [
+       "Voyager spacecraft",
+       "Voyager 1"
+      ],
+      "buscar": [
+       "Voyager spacecraft",
+       "Voyager 1"
+      ]
+     }
+    },
+    {
+     "texto": "Y para salvarla, los ingenieros tuvieron que buscar papeles de hace cuarenta y cinco años.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Voyager 1 engineers JPL",
+       "Jet Propulsion Laboratory"
+      ]
+     }
+    },
+    {
+     "texto": "Esta es la historia de la Voyager uno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Voyager spacecraft",
+       "Voyager 1"
+      ]
+     }
+    },
+    {
+     "texto": "Despegó de Florida en mil novecientos setenta y siete, con la tecnología de esa época. Tiene menos memoria que cualquier celular de hoy.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/15120_VoyagerLightDay_01_Launch_from_Earth_clean_1080.mp4",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "Titan Centaur launch Voyager"
+      ],
+      "buscar": [
+       "Voyager 1 launch",
+       "Titan IIIE Centaur"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó junto a Júpiter y Saturno, y en dos mil doce se convirtió en la primera nave en salir al espacio interestelar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Voyager 1 Jupiter",
+       "Saturn Voyager"
+      ]
+     }
+    },
+    {
+     "texto": "Lleva un disco de oro con sonidos e imágenes de la Tierra, por si algún día alguien lo encuentra.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Voyager Golden Record",
+       "Golden Record cover"
+      ]
+     }
+    },
+    {
+     "texto": "El dieciocho de noviembre de dos mil veintiséis, la Voyager uno llegó a un día luz de la Tierra.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "18 DE NOVIEMBRE DE 2026",
+      "sub": "Espacio interestelar",
+      "buscar": [
+       "Voyager spacecraft"
+      ]
+     }
+    },
+    {
+     "texto": "Eso significa que la luz, lo más rápido que existe, tarda veinticuatro horas en llegar desde allá.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/15120_VoyagerLightDay_03_Earth_to_Moon_to_Neptune_clean_1080.mp4",
+      "desde": 3,
+      "dur": 6,
+      "buscar_video": [
+       "Voyager spacecraft",
+       "Voyager 1"
+      ],
+      "buscar": [
+       "Voyager spacecraft",
+       "Voyager 1"
+      ]
+     }
+    },
+    {
+     "texto": "Son unos veinticinco mil novecientos millones de kilómetros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pale Blue Dot",
+       "solar system"
+      ]
+     }
+    },
+    {
+     "texto": "Y la nave se sigue alejando, a más de sesenta y un mil kilómetros por hora.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/15120_VoyagerBeauty_S03_1080.mp4",
+      "desde": 1,
+      "dur": 6,
+      "buscar_video": [
+       "Voyager spacecraft",
+       "Voyager 1"
+      ],
+      "buscar": [
+       "Voyager spacecraft",
+       "Voyager 1"
+      ]
+     }
+    },
+    {
+     "texto": "Pero había un problema.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Deep Space Network antenna",
+       "Goldstone antenna"
+      ]
+     }
+    },
+    {
+     "texto": "Desde el catorce de noviembre, cuatro días antes del récord, la Voyager ya no enviaba datos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Deep Space Network",
+       "Canberra Deep Space Communication Complex"
+      ]
+     }
+    },
+    {
+     "texto": "Seguía mandando una señal, como un latido, pero vacía: ni datos de ciencia, ni noticias de cómo estaba la nave.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/15120_VoyagerBeauty_S02_1080.mp4",
+      "desde": 1,
+      "dur": 6,
+      "buscar_video": [
+       "Voyager spacecraft",
+       "Voyager 1"
+      ],
+      "buscar": [
+       "Voyager spacecraft",
+       "Voyager 1"
+      ]
+     }
+    },
+    {
+     "texto": "Con ese latido, la NASA pudo confirmar el récord… pero no sabía qué le pasaba por dentro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "JPL mission control",
+       "Voyager mission control"
+      ]
+     }
+    },
+    {
+     "texto": "Y cada orden que le mandaban tardaba un día entero en llegar. La respuesta, otro día en volver.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Goldstone Deep Space Communications Complex",
+       "radio telescope night"
+      ]
+     }
+    },
+    {
+     "texto": "Entonces, los ingenieros buscaron en el pasado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Voyager engineers 1977",
+       "JPL Voyager 1977"
+      ]
+     }
+    },
+    {
+     "texto": "En mil novecientos ochenta y uno, la Voyager había tenido una falla muy parecida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Voyager Saturn 1981",
+       "Voyager 2 Saturn"
+      ]
+     }
+    },
+    {
+     "texto": "Con los registros de aquella vez encontraron al sospechoso: unos ajustes mal configurados en la computadora que prepara los datos antes de enviarlos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Voyager flight data subsystem",
+       "Voyager spacecraft diagram"
+      ]
+     }
+    },
+    {
+     "texto": "La NASA reinició esa computadora desde veinticinco mil millones de kilómetros y corrigió esos ajustes.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/15120_VoyagerBeauty_S04_1080.mp4",
+      "desde": 1,
+      "dur": 6,
+      "buscar_video": [
+       "Voyager spacecraft",
+       "Voyager 1"
+      ],
+      "buscar": [
+       "Voyager spacecraft",
+       "Voyager 1"
+      ]
+     }
+    },
+    {
+     "texto": "El ocho de diciembre, después de veinticuatro días de silencio, volvieron a llegar los datos de salud de la nave.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Deep Space Network dish",
+       "DSS-43"
+      ]
+     }
+    },
+    {
+     "texto": "Y días después, la Voyager volvió a enviar datos científicos desde el espacio interestelar.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/15120_VoyagerBeauty_S05_1080.mp4",
+      "desde": 1,
+      "dur": 6,
+      "buscar_video": [
+       "Voyager spacecraft",
+       "Voyager 1"
+      ],
+      "buscar": [
+       "Voyager spacecraft",
+       "Voyager 1"
+      ]
+     }
+    },
+    {
+     "texto": "Todavía no saben qué provocó la falla, y para enero preparan más pruebas, como revisar si hay que ajustar su reloj.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Voyager 1",
+       "JPL"
+      ]
+     }
+    },
+    {
+     "texto": "Su energía viene del plutonio, y cada año pierde unos cuatro vatios.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "radioisotope thermoelectric generator",
+       "RTG Voyager"
+      ]
+     }
+    },
+    {
+     "texto": "Por eso han ido apagando aparatos, para que sus instrumentos sigan vivos al menos hasta sus cincuenta años de viaje, este verano.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Voyager spacecraft",
+       "Voyager 2"
+      ]
+     }
+    },
+    {
+     "texto": "Algún día dejará de responder para siempre. Y seguirá viajando en silencio, con su disco de oro, hacia las estrellas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://svs.gsfc.nasa.gov/vis/a010000/a015100/a015120/15120_VoyagerLightDay_02_Orbit_Exit_1080.mp4",
+      "desde": 2,
+      "dur": 6,
+      "buscar_video": [
+       "Voyager spacecraft",
+       "Voyager 1"
+      ],
+      "buscar": [
+       "Voyager spacecraft",
+       "Voyager 1"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú crees que alguien encontrará algún día el disco de oro? Cuéntamelo en los comentarios y suscríbete a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Voyager Golden Record",
+       "Golden Record"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb3",
+   "tipo": "fb",
+   "encargo": "fb3",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "hora_fb": "20:00",
+   "hora_short": "20:00",
+   "musica": "triste",
+   "articulo": "Incendio del bar Le Constellation, Crans-Montana (Suiza), 1-ene-2026: un año después",
+   "fuente": "https://www.pbs.org/newshour/world/swiss-investigators-believe-sparkling-flares-atop-champagne-bottles-ignited-fatal-bar-fire",
+   "fuentes": [
+    "https://www.pbs.org/newshour/world/swiss-investigators-believe-sparkling-flares-atop-champagne-bottles-ignited-fatal-bar-fire",
+    "https://thelocal.ch/20261221/emotions-still-raw-one-year-on-from-swiss-fire-disaster",
+    "https://www.aljazeera.com/news/2026/1/6/swiss-bar-hit-by-deadly-new-years-fire-had-no-safety-checks-in-five-years"
+   ],
+   "titulo_youtube": "Una BENGALA en una botella de champán… y el techo se prendió en SEGUNDOS 😱",
+   "titulos_opciones": [
+    "Una BENGALA en una botella de champán… y el techo se prendió en SEGUNDOS 😱",
+    "Crans-Montana: un año de la NOCHE de Año Nuevo que terminó en tragedia",
+    "Así empezó el incendio del bar Le Constellation, paso a paso",
+    "41 jóvenes murieron por una BENGALA: lo que nadie revisó en 7 años",
+    "Incendio en Suiza en Año Nuevo: la chispa que cambió todo",
+    "Crans-Montana incendio: qué se sabe un año después",
+    "Bengalas en las fiestas: la TRAGEDIA que debes conocer antes de encender una"
+   ],
+   "descripcion_youtube": "Hace exactamente un año, en la primera madrugada de 2026, una bengala sobre una botella de champán encendió el techo del bar Le Constellation, en Crans-Montana (Suiza). Así pasó, paso a paso, y lo que se sabe hoy.\nFuentes: AP/PBS, The Local, Al Jazeera.\n#cransmontana #suiza #añonuevo #historiasreales #ridmer",
+   "etiquetas": [
+    "Crans-Montana",
+    "Le Constellation",
+    "incendio Suiza",
+    "bengalas",
+    "Año Nuevo",
+    "tragedia",
+    "seguridad"
+   ],
+   "texto_facebook": "Una bengala sobre una botella de champán… y en segundos el techo estaba en llamas 😢 Hace un año, en Año Nuevo. ¿Tú has visto bengalas así en las fiestas de tu país? 👇 #CransMontana #AñoNuevo #HistoriasReales #Seguridad",
+   "texto_tiktok": "Una BENGALA en una botella de champán… y el techo se prendió en SEGUNDOS 😱 Pasó hace un año en Año Nuevo, en Suiza. #cransmontana #añonuevo #historiasreales #suiza #bengalas",
+   "miniatura": {
+    "texto": "UNA SOLA CHISPA"
+   },
+   "segmentos": [
+    {
+     "texto": "Una bengala encima de una botella de champán… y en segundos, el techo del bar estaba en llamas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "sparkler candle champagne bottle",
+       "sparkling candle"
+      ]
+     }
+    },
+    {
+     "texto": "Pasó hace exactamente un año, en la primera madrugada de dos mil veintiséis.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1 DE ENERO DE 2026",
+      "sub": "Crans-Montana · Suiza",
+      "buscar": [
+       "Crans-Montana"
+      ]
+     }
+    },
+    {
+     "texto": "Crans-Montana es una estación de esquí en los Alpes de Suiza, famosa por sus pistas y sus fiestas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=LbvuRe_MMjA",
+      "desde": 120,
+      "dur": 6,
+      "buscar_video": [
+       "Crans-Montana",
+       "Crans-Montana winter"
+      ],
+      "buscar": [
+       "Crans-Montana",
+       "Crans-Montana winter"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche de Año Nuevo, un bar en un sótano, llamado Le Constellation, estaba lleno de gente celebrando.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Le Constellation Crans-Montana",
+       "Crans-Montana night"
+      ]
+     }
+    },
+    {
+     "texto": "Muchos eran adolescentes y jóvenes de Suiza, Francia e Italia, de vacaciones en la montaña.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=yOHMAbjg0ew",
+      "desde": 60,
+      "dur": 5,
+      "buscar_video": [
+       "Crans-Montana",
+       "Crans-Montana winter"
+      ],
+      "buscar": [
+       "Crans-Montana",
+       "Crans-Montana winter"
+      ]
+     }
+    },
+    {
+     "texto": "Según los testigos, las meseras llegaron con botellas de champán que tenían encima velas chispeantes, esas bengalas que lanzan chispas hacia arriba.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "sparkler bottle nightclub",
+       "sparkling candle bottle"
+      ]
+     }
+    },
+    {
+     "texto": "Dos mujeres contaron que un bartender levantó sobre sus hombros a una compañera que sostenía una botella con la bengala encendida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "sparkler candle",
+       "bengal light"
+      ]
+     }
+    },
+    {
+     "texto": "Las chispas quedaron demasiado cerca del techo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "sparkler sparks",
+       "sparks close up"
+      ]
+     }
+    },
+    {
+     "texto": "Y ese techo estaba cubierto con una espuma para aislar el sonido. La espuma se encendió.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "acoustic foam ceiling",
+       "soundproofing foam"
+      ]
+     }
+    },
+    {
+     "texto": "Un video que dio la vuelta al mundo muestra las llamas corriendo por el techo, mientras algunos seguían bailando y grabando, sin darse cuenta del peligro.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Crans-Montana",
+       "Le Constellation bar"
+      ]
+     }
+    },
+    {
+     "texto": "En segundos, el fuego se extendió y el techo de madera empezó a caer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Crans-Montana fire",
+       "Le Constellation Crans-Montana"
+      ]
+     }
+    },
+    {
+     "texto": "Los testigos contaron que la gente intentó salir por una escalera y una puerta angosta, y que hubo una avalancha de personas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Crans-Montana rescue",
+       "Valais police"
+      ]
+     }
+    },
+    {
+     "texto": "Axel Clavier, un chico francés de dieciséis años, abrió una ventana a la fuerza usando una mesa. Así logró salir.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Crans-Montana night",
+       "Crans-Montana"
+      ]
+     }
+    },
+    {
+     "texto": "Gianni Campolo, un suizo de diecinueve años, se quedó afuera ayudando a los rescatistas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Swiss ambulance",
+       "rescue helicopter Switzerland"
+      ]
+     }
+    },
+    {
+     "texto": "Mathias Reynard, jefe del gobierno del Valais, habló de actos heroicos, y dijo que fueron jóvenes los que salvaron vidas en los primeros minutos.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "MATHIAS REYNARD",
+      "sub": "Presidente del gobierno del Valais",
+      "buscar": [
+       "Mathias Reynard"
+      ]
+     }
+    },
+    {
+     "texto": "Al final, murieron cuarenta y una personas, y ciento quince resultaron heridas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Crans-Montana memorial",
+       "candles memorial"
+      ]
+     }
+    },
+    {
+     "texto": "Las quemaduras eran tan graves que las familias tuvieron que dar muestras de ADN para identificar a sus hijos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "candles flowers memorial",
+       "Crans-Montana hommage"
+      ]
+     }
+    },
+    {
+     "texto": "Después se supo algo más: el bar no había tenido ninguna inspección de seguridad contra incendios desde dos mil diecinueve.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=6FQUwyHWMsE",
+      "desde": 15,
+      "dur": 4,
+      "buscar_video": [
+       "Crans-Montana",
+       "Crans-Montana winter"
+      ],
+      "buscar": [
+       "Crans-Montana",
+       "Crans-Montana winter"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy, diecisiete personas están bajo investigación, entre ellas los dueños del bar y el alcalde del pueblo. El proceso todavía no termina.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Crans-Montana town hall",
+       "Sion Valais"
+      ]
+     }
+    },
+    {
+     "texto": "Anoche, un año después, hubo una vigilia cerca del bar, y hoy se hace una ceremonia oficial en el pueblo de Grône.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=vi78Djj0MGQ",
+      "desde": 20,
+      "dur": 4,
+      "buscar_video": [
+       "candle vigil"
+      ],
+      "buscar": [
+       "Crans-Montana memorial",
+       "candle vigil"
+      ]
+     }
+    },
+    {
+     "texto": "Las fotos de los jóvenes siguen en la fachada del bar, ahora cerrado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Crans-Montana memorial",
+       "memorial candles"
+      ]
+     }
+    },
+    {
+     "texto": "Por eso, si en tu fiesta hay bengalas, velas o pirotecnia bajo techo, mantenlas lejos del techo, de las cortinas y de la decoración.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "sparkler",
+       "New Year sparklers"
+      ]
+     }
+    },
+    {
+     "texto": "Y fíjate siempre dónde están las salidas. Una chispa pequeña, en el lugar equivocado, puede cambiarlo todo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "emergency exit sign",
+       "exit sign"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú has visto bengalas así en las fiestas de tu país? Cuéntamelo en los comentarios y suscríbete a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Crans-Montana",
+       "Swiss Alps Crans-Montana"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1r",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "hora_fb": "15:00",
+   "titulo_video": " ",
+   "intro": false,
+   "titulos_opciones": [
+    "El DÍA se volverá NOCHE por 6 minutos… y 2027 apenas empieza 😱",
+    "ECLIPSE 2027: el más LARGO del siglo y el ANILLO DE FUEGO sobre Sudamérica",
+    "Eclipse 2 de agosto 2027: 6 minutos y 22 segundos de OSCURIDAD",
+    "Anillo de fuego 6 de febrero 2027: dónde se verá en Argentina, Chile y Uruguay",
+    "Cuadrántidas 2027: la PRIMERA lluvia de estrellas del año es este domingo",
+    "Las 3 cosas que vas a ver en el CIELO en 2027 (una no se repite en 100 años)",
+    "Eclipse del siglo 2027: por qué durará TANTO y desde dónde verlo"
+   ],
+   "titulo_youtube": "El DÍA se volverá NOCHE por 6 minutos… y 2027 apenas empieza 😱",
+   "texto_facebook": "El 2 de agosto el día se va a volver NOCHE… y no es lo único que viene en 2027 😱 ¿Tú qué crees que pasará ese día? 👇\n👉 La historia completa está en nuestra página #Eclipse2027 #Astronomia #Curiosidades",
+   "guion": "(se completa al cortar)",
+   "musica": "epico"
+  },
+  {
+   "eid": "fb2r",
+   "tipo": "fb",
+   "encargo": "fb2",
+   "hora_fb": "16:00",
+   "titulo_video": " ",
+   "intro": false,
+   "titulos_opciones": [
+    "La nave más LEJANA dejó de hablar… justo al llegar a un DÍA LUZ 😱",
+    "VOYAGER 1 quedó en SILENCIO 24 días… y la salvaron con papeles de 1981",
+    "Voyager 1 a UN DÍA LUZ de la Tierra: la luz tarda 24 horas en llegar",
+    "La NASA reinició una computadora a 25.900 MILLONES de km 😱",
+    "Voyager 1 volvió a enviar datos: lo que pasó en el espacio interestelar",
+    "Lleva un DISCO DE ORO para extraterrestres… y casi la perdemos",
+    "Voyager 1 2026: la nave de 1977 que sigue viva en el espacio interestelar"
+   ],
+   "titulo_youtube": "La nave más LEJANA dejó de hablar… justo al llegar a un DÍA LUZ 😱",
+   "texto_facebook": "La nave más lejana de la humanidad se quedó en silencio… 😱 ¿Tú qué crees que le pasó? 👇\n👉 La historia completa está en nuestra página #Voyager1 #NASA #Espacio",
+   "guion": "(se completa al cortar)",
+   "musica": "misterio"
+  },
+  {
+   "eid": "fb3r",
+   "tipo": "fb",
+   "encargo": "fb3",
+   "hora_fb": "18:00",
+   "titulo_video": " ",
+   "intro": false,
+   "titulos_opciones": [
+    "Una BENGALA en una botella de champán… y el techo se prendió en SEGUNDOS 😱",
+    "Crans-Montana: un año de la NOCHE de Año Nuevo que terminó en tragedia",
+    "Así empezó el incendio del bar Le Constellation, paso a paso",
+    "41 jóvenes murieron por una BENGALA: lo que nadie revisó en 7 años",
+    "Incendio en Suiza en Año Nuevo: la chispa que cambió todo",
+    "Crans-Montana incendio: qué se sabe un año después",
+    "Bengalas en las fiestas: la TRAGEDIA que debes conocer antes de encender una"
+   ],
+   "titulo_youtube": "Una BENGALA en una botella de champán… y el techo se prendió en SEGUNDOS 😱",
+   "texto_facebook": "Una bengala, un techo de espuma… y segundos para salir 😢 ¿Tú sabías que esto pasó en Año Nuevo? 👇\n👉 La historia completa está en nuestra página #CransMontana #AñoNuevo #HistoriasReales",
+   "guion": "(se completa al cortar)",
+   "musica": "triste"
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "encargo": "fb1",
+   "hora_foto": "15:30",
+   "titulo_youtube": "El 2 de agosto de 2027 el día se volverá noche durante 6 minutos",
+   "texto_foto": "El 2 de agosto de 2027, el día se volverá noche durante 6 minutos y 22 segundos.\n\nSerá el eclipse total de Sol más largo del siglo que se podrá ver desde tierra firme, según la NASA. La sombra de la Luna, de unos 258 km de ancho, cruzará el sur de España, Marruecos, Argelia, Túnez, Libia, Egipto, Sudán, Arabia Saudita, Yemen y Somalia. Durará tanto porque la Luna estará muy cerca de la Tierra.\n\nPero Sudamérica no se queda sin su espectáculo: el sábado 6 de febrero, un eclipse anular dejará un \"anillo de fuego\" sobre la Patagonia argentina y Uruguay: 7 minutos y medio en Esquel, más de 7 en Mar del Plata y más de 5 en Punta del Este. Y este domingo 3 de enero llega la primera lluvia de estrellas del año, las Cuadrántidas.\n\nNunca mires el Sol sin lentes certificados para eclipses.\n\n¿Tú viajarías para ver el eclipse del siglo? 👇\n#Eclipse2027 #Astronomia #Curiosidades"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "encargo": "fb3",
+   "hora_foto": "19:00",
+   "titulo_youtube": "Una bengala sobre una botella de champán… y el techo se prendió en segundos",
+   "texto_foto": "Una bengala sobre una botella de champán… y en segundos el techo del bar estaba en llamas.\n\nPasó hace exactamente un año, en la primera madrugada de 2026, en el bar Le Constellation de Crans-Montana, una estación de esquí en los Alpes suizos. Según los testigos, llevaron botellas con velas chispeantes encendidas, y una bartender fue levantada en hombros con una de ellas. Las chispas alcanzaron la espuma aislante del techo, que se encendió. La gente intentó salir por una escalera y una puerta angosta; otros rompieron ventanas. Murieron 41 personas, en su mayoría jóvenes, y 115 resultaron heridas. El bar no tenía inspecciones de seguridad desde 2019, y 17 personas siguen bajo investigación.\n\nSi en tu fiesta hay bengalas o velas bajo techo, mantenlas lejos del techo y de la decoración, y fíjate dónde están las salidas.\n\n¿Tú has visto bengalas así en las fiestas de tu país? 👇\n#CransMontana #AñoNuevo #HistoriasReales"
+  },
+  {
+   "eid": "largo1",
+   "tipo": "largo",
+   "encargo": "fb3",
+   "hora_youtube": "18:00",
+   "intro": true,
+   "gancho": 2,
+   "titulo_video": " ",
+   "musica": "suspenso",
+   "articulo": "Vuelo 447 de Air France",
+   "fuente": "https://es.wikipedia.org/wiki/Vuelo_447_de_Air_France",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Vuelo_447_de_Air_France",
+    "https://en.wikipedia.org/wiki/Air_France_Flight_447",
+    "https://bea.aero/en/investigation-reports/notified-events/detail/accident-to-the-airbus-a330-203-registered-f-gzcp-and-operated-by-air-france-occured-on-06-01-2009-in-the-atlantic-ocean/"
+   ],
+   "titulo_youtube": "Desapareció en el océano SIN pedir auxilio: lo que revelaron las CAJAS NEGRAS del vuelo 447",
+   "titulos_opciones": [
+    "Desapareció en el océano SIN pedir auxilio: lo que revelaron las CAJAS NEGRAS del vuelo 447",
+    "AIR FRANCE 447: 4 minutos y 23 segundos de caída… y nadie entendió por qué",
+    "El avión que cayó del cielo con los motores a TODA POTENCIA 😱",
+    "Vuelo 447 Río-París: la historia completa, paso a paso",
+    "Tardaron 2 AÑOS en encontrarlo a 4.000 metros: el misterio del vuelo 447",
+    "Un sensor CONGELADO y una palanca hacia atrás: así cayó el Air France 447",
+    "Air France 447: las últimas palabras en la cabina y lo que cambió después",
+    "17 años después, la justicia dijo CULPABLES: el caso del vuelo 447"
+   ],
+   "descripcion_youtube": "1 de junio de 2009. El vuelo 447 de Air France, de Río de Janeiro a París, desapareció sobre el Atlántico con 228 personas, sin una sola llamada de auxilio. Tardaron casi dos años en hallar las cajas negras a casi 4.000 metros de profundidad. La historia completa, paso a paso: los tubos Pitot congelados, los 4 minutos y 23 segundos de caída, la búsqueda y el juicio.\nFuentes: Wikipedia, BEA.\n#airfrance447 #vuelo447 #aviacion #historiasreales #ridmer",
+   "etiquetas": [
+    "Air France 447",
+    "vuelo 447",
+    "AF447",
+    "cajas negras",
+    "Airbus A330",
+    "Río París",
+    "accidente aéreo",
+    "historias reales"
+   ],
+   "miniatura": {
+    "texto": "4 MINUTOS DE CAÍDA"
+   },
+   "segmentos": [
+    {
+     "texto": "Un avión con doscientas veintiocho personas desapareció en medio del océano… sin enviar ni una sola llamada de auxilio.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ncuZnTaYP-U",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Air France A330",
+       "Airbus A330 Air France",
+       "F-GZCP"
+      ],
+      "buscar": [
+       "Air France A330",
+       "Airbus A330 Air France",
+       "F-GZCP"
+      ]
+     }
+    },
+    {
+     "texto": "Tardaron casi dos años en encontrarlo, a casi cuatro kilómetros de profundidad. Y lo que revelaron las cajas negras cambió la aviación para siempre.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=-54R0H28IPw",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "Atlantic ocean",
+       "ocean waves"
+      ],
+      "buscar": [
+       "Air France Flight 447",
+       "AF447 wreckage"
+      ]
+     }
+    },
+    {
+     "texto": "Domingo treinta y uno de mayo de dos mil nueve. Río de Janeiro, Brasil.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "31 DE MAYO DE 2009",
+      "sub": "Río de Janeiro · Brasil",
+      "buscar": [
+       "Rio de Janeiro night",
+       "Galeão airport"
+      ]
+     }
+    },
+    {
+     "texto": "A las siete y veintinueve de la noche, el vuelo cuatrocientos cuarenta y siete de Air France despegó del aeropuerto de Galeão, rumbo a París.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ncuZnTaYP-U",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Air France A330",
+       "Airbus A330 Air France",
+       "F-GZCP"
+      ],
+      "buscar": [
+       "Air France A330",
+       "Airbus A330 Air France",
+       "F-GZCP"
+      ]
+     }
+    },
+    {
+     "texto": "Era un Airbus A330 casi nuevo: tenía apenas cuatro años y tres meses.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "F-GZCP",
+       "Air France A330-200"
+      ]
+     }
+    },
+    {
+     "texto": "A bordo iban doscientos dieciséis pasajeros y doce tripulantes.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Airbus A330 cabin",
+       "Air France A330 cabin"
+      ]
+     }
+    },
+    {
+     "texto": "Había franceses, brasileños, alemanes, chinos, italianos… gente de decenas de países.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Galeão airport",
+       "Rio de Janeiro airport"
+      ]
+     }
+    },
+    {
+     "texto": "El viaje duraría unas diez horas y media. Por eso llevaba tres pilotos, para poder turnarse y descansar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Airbus A330 cockpit",
+       "A330 flight deck"
+      ]
+     }
+    },
+    {
+     "texto": "El capitán era Marc Dubois, de cincuenta y ocho años, con casi once mil horas de vuelo.",
+     "escena": {
+      "tipo": "ficha",
+      "nombre": "MARC DUBOIS",
+      "sub": "Capitán · 58 años",
+      "buscar": [
+       "Airbus A330 cockpit"
+      ]
+     }
+    },
+    {
+     "texto": "Los copilotos eran David Robert, de treinta y siete años, y Pierre-Cédric Bonin, de treinta y dos, el menos experimentado de los tres.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Air France pilots",
+       "A330 cockpit night"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche, Bonin iba a los mandos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=h_cOA87G-BU",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "cockpit night flight"
+      ],
+      "buscar": [
+       "A330 cockpit night"
+      ]
+     }
+    },
+    {
+     "texto": "El avión subió a más de diez kilómetros de altura y se alejó de la costa de Brasil, sobre el océano Atlántico.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airliner contrail night",
+       "Atlantic ocean from plane"
+      ]
+     }
+    },
+    {
+     "texto": "A la una y treinta y cinco de la madrugada, hora universal, los pilotos reportaron por radio que pasaban un punto llamado INTOL, a quinientos sesenta y cinco kilómetros de la costa de Natal.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": -1.36,
+      "lon": -32.83,
+      "lugar": "PUNTO INTOL · OCÉANO ATLÁNTICO",
+      "km": 300,
+      "buscar": [
+       "Fernando de Noronha",
+       "Natal Brazil"
+      ]
+     }
+    },
+    {
+     "texto": "Fue el último contacto por radio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "air traffic control radar",
+       "radar screen"
+      ]
+     }
+    },
+    {
+     "texto": "Poco después, el avión salió de la cobertura del radar de Brasil. Desde ese momento, nadie en tierra podía verlo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "radar screen",
+       "Atlantic Ocean night"
+      ]
+     }
+    },
+    {
+     "texto": "Delante tenían una zona temida por los pilotos: la zona de convergencia intertropical, donde se forman enormes tormentas sobre el océano.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=nh68RdGDGM0",
+      "desde": 30,
+      "dur": 5,
+      "buscar_video": [
+       "thunderstorm clouds from airplane",
+       "cumulonimbus"
+      ],
+      "buscar": [
+       "cumulonimbus ocean",
+       "Intertropical Convergence Zone"
+      ]
+     }
+    },
+    {
+     "texto": "Pasadas las dos de la madrugada, el capitán despertó a David Robert para que ocupara su asiento, y se fue a descansar a una pequeña cabina de reposo, justo detrás.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "A330 crew rest",
+       "cockpit door"
+      ]
+     }
+    },
+    {
+     "texto": "En la cabina quedaron los dos copilotos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Airbus A330 cockpit",
+       "cockpit night"
+      ]
+     }
+    },
+    {
+     "texto": "A las dos y seis minutos, Bonin avisó a los auxiliares que iban a entrar en turbulencia. Bajaron un poco la velocidad y desviaron levemente el rumbo a la izquierda.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=AtLXTeOmAG0",
+      "desde": 40,
+      "dur": 5,
+      "buscar_video": [
+       "airplane turbulence"
+      ],
+      "buscar": [
+       "A330 cockpit rain"
+      ]
+     }
+    },
+    {
+     "texto": "Y entonces, a las dos horas, diez minutos y cinco segundos, todo cambió.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "02:10:05 UTC",
+      "sub": "1 de junio de 2009",
+      "buscar": [
+       "cockpit night"
+      ]
+     }
+    },
+    {
+     "texto": "Los tubos Pitot, unos sensores pequeños que miden la velocidad del avión desde afuera, se congelaron con los cristales de hielo de la tormenta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pitot tube Airbus",
+       "pitot tube aircraft"
+      ]
+     }
+    },
+    {
+     "texto": "De pronto, las computadoras recibieron velocidades que no tenían sentido.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Airbus primary flight display",
+       "airspeed indicator"
+      ]
+     }
+    },
+    {
+     "texto": "El piloto automático se desconectó solo. Y el sistema de control pasó a un modo en el que el avión ya no se protege a sí mismo de entrar en pérdida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Airbus sidestick",
+       "A330 cockpit"
+      ]
+     }
+    },
+    {
+     "texto": "Bonin tomó los mandos. La turbulencia inclinó el avión a la derecha, y él lo corrigió a la izquierda, una y otra vez.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Airbus sidestick",
+       "cockpit turbulence"
+      ]
+     }
+    },
+    {
+     "texto": "Pero al mismo tiempo hizo algo que los investigadores consideraron innecesario y excesivo: tiró de la palanca hacia atrás y levantó la nariz del avión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Airbus side-stick",
+       "sidestick controller"
+      ]
+     }
+    },
+    {
+     "texto": "El avión empezó a subir, a más de dos mil metros por minuto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airliner climbing",
+       "A330 climb"
+      ]
+     }
+    },
+    {
+     "texto": "Sonó una alarma dos veces: pérdida, pérdida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "stall warning",
+       "cockpit warning light"
+      ]
+     }
+    },
+    {
+     "texto": "Para entenderlo: un avión vuela porque el aire pasa rápido por sus alas. Si la nariz sube demasiado, el aire deja de sostenerlo, y el avión cae, aunque los motores vayan a toda potencia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airfoil wind tunnel",
+       "wing airflow"
+      ]
+     }
+    },
+    {
+     "texto": "Medio minuto después, los sensores se descongelaron y las velocidades volvieron a ser correctas. El problema del hielo había durado poco más de un minuto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "pitot tube",
+       "aircraft sensor ice"
+      ]
+     }
+    },
+    {
+     "texto": "Pero Bonin siguió tirando de la palanca hacia atrás.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Airbus sidestick",
+       "cockpit"
+      ]
+     }
+    },
+    {
+     "texto": "El avión llegó a su altura máxima, unos once mil quinientos metros. Y ahí, casi sin velocidad, dejó de volar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airliner at night high altitude",
+       "clouds night from airplane"
+      ]
+     }
+    },
+    {
+     "texto": "La nariz apuntaba hacia arriba, pero el ángulo entre las alas y el aire llegó a treinta grados. Las alas ya no sostenían nada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "wing stall",
+       "airfoil stall"
+      ]
+     }
+    },
+    {
+     "texto": "La alarma de pérdida sonó sin parar durante cincuenta y cuatro segundos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "cockpit warning",
+       "master warning"
+      ]
+     }
+    },
+    {
+     "texto": "Los motores estaban a máxima potencia, la nariz miraba al cielo… y el avión caía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "General Electric CF6 engine",
+       "A330 engine"
+      ]
+     }
+    },
+    {
+     "texto": "David Robert llamó desesperado al capitán, que volvió a la cabina en poco más de un minuto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "cockpit door",
+       "A330 cockpit"
+      ]
+     }
+    },
+    {
+     "texto": "Era de noche, estaban dentro de las nubes y no veían nada afuera. Y los instrumentos parecían contradecirse.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "night clouds storm",
+       "cockpit instruments night"
+      ]
+     }
+    },
+    {
+     "texto": "Robert dijo: perdimos totalmente el control del avión… probamos todo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "A330 cockpit night",
+       "cockpit dark"
+      ]
+     }
+    },
+    {
+     "texto": "El avión caía a más de cincuenta y cinco metros por segundo. Más de tres kilómetros por minuto.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Atlantic ocean storm",
+       "stormy ocean night"
+      ]
+     }
+    },
+    {
+     "texto": "Y casi nadie en la cabina se dio cuenta de que Bonin seguía con la palanca hacia atrás.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "sidestick",
+       "Airbus sidestick"
+      ]
+     }
+    },
+    {
+     "texto": "En los últimos segundos, Bonin dijo: ¡Vamos a estrellarnos! ¡No puede ser verdad! Pero, ¿qué está pasando?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "ocean night",
+       "dark ocean"
+      ]
+     }
+    },
+    {
+     "texto": "A las dos horas, catorce minutos y veintiocho segundos, las grabaciones se detuvieron.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "02:14:28 UTC",
+      "sub": "Fin de las grabaciones",
+      "buscar": [
+       "Atlantic ocean"
+      ]
+     }
+    },
+    {
+     "texto": "Desde que se desconectó el piloto automático habían pasado cuatro minutos y veintitrés segundos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Atlantic ocean",
+       "ocean horizon"
+      ]
+     }
+    },
+    {
+     "texto": "El avión golpeó el océano casi en posición horizontal, con la nariz levantada, a unos doscientos ochenta kilómetros por hora. Nadie sobrevivió.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Atlantic Ocean waves",
+       "ocean night"
+      ]
+     }
+    },
+    {
+     "texto": "En París, el vuelo cuatrocientos cuarenta y siete nunca aterrizó.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Charles de Gaulle airport",
+       "Paris CDG terminal"
+      ]
+     }
+    },
+    {
+     "texto": "Brasil envió aviones militares y barcos a buscar en el océano, al noreste del archipiélago de Fernando de Noronha.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=TUF1e5Yjszk",
+      "desde": 10,
+      "dur": 5,
+      "buscar_video": [
+       "Brazilian Navy ship",
+       "search and rescue ocean"
+      ],
+      "buscar": [
+       "Brazilian Navy frigate",
+       "Fernando de Noronha"
+      ]
+     }
+    },
+    {
+     "texto": "El seis de junio aparecieron los primeros cuerpos y restos flotando. Al día siguiente rescataron una pieza enorme: el estabilizador vertical, la cola del avión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Air France 447 vertical stabilizer",
+       "AF447 tail recovered"
+      ]
+     }
+    },
+    {
+     "texto": "Los restos no tenían quemaduras. Eso confirmó que el avión no había explotado en el aire.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "AF447 debris",
+       "Air France 447 debris"
+      ]
+     }
+    },
+    {
+     "texto": "Pero el cuerpo principal y las cajas negras estaban en el fondo del mar, en una zona de montañas submarinas, y nadie sabía dónde.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Mid-Atlantic Ridge",
+       "ocean floor bathymetry"
+      ]
+     }
+    },
+    {
+     "texto": "Hubo una segunda y una tercera búsqueda, con sonares y robots submarinos. Pasó casi un año más… y nada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "autonomous underwater vehicle",
+       "REMUS AUV"
+      ]
+     }
+    },
+    {
+     "texto": "En marzo de dos mil once empezó la cuarta búsqueda, dirigida por el instituto oceanográfico Woods Hole, de Estados Unidos, con robots submarinos autónomos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "REMUS 6000",
+       "Woods Hole Oceanographic Institution"
+      ]
+     }
+    },
+    {
+     "texto": "Y en apenas una semana, el tres de abril, el sonar encontró un campo de restos de unos doscientos por seiscientos metros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "side scan sonar image",
+       "AF447 wreckage sonar"
+      ]
+     }
+    },
+    {
+     "texto": "Estaba a casi cuatro mil metros de profundidad.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "deep sea",
+       "ocean depth"
+      ]
+     }
+    },
+    {
+     "texto": "El uno de mayo subieron la memoria de la grabadora de datos de vuelo. Y el dos de mayo encontraron la grabadora de voces de la cabina.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "AF447 flight recorder",
+       "flight data recorder"
+      ]
+     }
+    },
+    {
+     "texto": "Después de casi dos años bajo el mar, la información de las dos se pudo recuperar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "cockpit voice recorder",
+       "black box"
+      ]
+     }
+    },
+    {
+     "texto": "En total se recuperaron ciento cincuenta y cuatro cuerpos: cincuenta flotando en el mar y ciento cuatro del fondo del océano.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Air France 447 memorial",
+       "AF447 memorial Rio"
+      ]
+     }
+    },
+    {
+     "texto": "El cinco de julio de dos mil doce, la oficina francesa de investigación de accidentes aéreos, la BEA, publicó su informe final.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "BEA Le Bourget",
+       "Bureau d'Enquêtes et d'Analyses"
+      ]
+     }
+    },
+    {
+     "texto": "La conclusión: los tubos Pitot se congelaron, y los pilotos, que no estaban entrenados para esa situación, no reconocieron que el avión había entrado en pérdida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pitot tube",
+       "A330 cockpit"
+      ]
+     }
+    },
+    {
+     "texto": "Air France ya había empezado a cambiar esos sensores días antes del accidente, y para el diecisiete de junio de dos mil nueve los había reemplazado en todos sus A330.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Thales pitot probe",
+       "pitot tube"
+      ]
+     }
+    },
+    {
+     "texto": "Después de este caso, la aviación cambió el entrenamiento de los pilotos, para que aprendan a reconocer y a salir de una pérdida a gran altura.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "flight simulator",
+       "full flight simulator"
+      ]
+     }
+    },
+    {
+     "texto": "La justicia tardó aún más. En dos mil veintitrés, un tribunal de París absolvió a Air France y a Airbus.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Palais de Justice Paris",
+       "Paris courthouse"
+      ]
+     }
+    },
+    {
+     "texto": "Pero en mayo de dos mil veintiséis, en la apelación, las dos empresas fueron declaradas culpables de homicidio involuntario, con la multa máxima: doscientos veinticinco mil euros cada una.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Paris court of appeal",
+       "Palais de Justice de Paris"
+      ]
+     }
+    },
+    {
+     "texto": "Para las familias de las doscientas veintiocho víctimas, fueron diecisiete años esperando respuestas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "AF447 memorial",
+       "Air France 447 memorial Paris"
+      ]
+     }
+    },
+    {
+     "texto": "El vuelo cuatrocientos cuarenta y siete sigue siendo el peor accidente de la historia de Air France.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Air France A330",
+       "Air France"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú qué crees: fue culpa de los sensores, del entrenamiento o de los pilotos? Cuéntamelo en los comentarios, y suscríbete a Ridmer para más historias reales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Air France A330",
+       "Airbus A330"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "largo1t",
+   "tipo": "tiktok",
+   "encargo": "fb3",
+   "gancho": 1,
+   "titulo_video": " ",
+   "musica": "suspenso",
+   "hora_youtube": "18:00",
+   "intro": false,
+   "articulo": "Vuelo 447 de Air France",
+   "fuente": "https://es.wikipedia.org/wiki/Vuelo_447_de_Air_France",
+   "titulo_youtube": "Desapareció en el océano SIN pedir auxilio: lo que revelaron las CAJAS NEGRAS del vuelo 447",
+   "titulos_opciones": [
+    "Desapareció en el océano SIN pedir auxilio: lo que revelaron las CAJAS NEGRAS del vuelo 447",
+    "AIR FRANCE 447: 4 minutos y 23 segundos de caída… y nadie entendió por qué",
+    "El avión que cayó del cielo con los motores a TODA POTENCIA 😱",
+    "Vuelo 447 Río-París: la historia completa, paso a paso",
+    "Tardaron 2 AÑOS en encontrarlo a 4.000 metros: el misterio del vuelo 447",
+    "Un sensor CONGELADO y una palanca hacia atrás: así cayó el Air France 447",
+    "Air France 447: las últimas palabras en la cabina y lo que cambió después",
+    "17 años después, la justicia dijo CULPABLES: el caso del vuelo 447"
+   ],
+   "descripcion_youtube": "1 de junio de 2009. El vuelo 447 de Air France, de Río de Janeiro a París, desapareció sobre el Atlántico con 228 personas, sin una sola llamada de auxilio. Tardaron casi dos años en hallar las cajas negras a casi 4.000 metros de profundidad. La historia completa, paso a paso: los tubos Pitot congelados, los 4 minutos y 23 segundos de caída, la búsqueda y el juicio.\nVideo completo en YouTube: Ridmer.\nFuentes: Wikipedia, BEA.\n#airfrance447 #vuelo447 #aviacion #historiasreales #ridmer",
+   "segmentos": [
+    {
+     "texto": "Un avión con doscientas veintiocho personas desapareció en medio del océano… sin enviar ni una sola llamada de auxilio.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ncuZnTaYP-U",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Air France A330",
+       "Airbus A330 Air France",
+       "F-GZCP"
+      ],
+      "buscar": [
+       "Air France A330",
+       "Airbus A330 Air France",
+       "F-GZCP"
+      ]
+     }
+    },
+    {
+     "texto": "Tardaron casi dos años en encontrarlo, a casi cuatro kilómetros de profundidad. Y lo que revelaron las cajas negras cambió la aviación para siempre.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=-54R0H28IPw",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "Atlantic ocean",
+       "ocean waves"
+      ],
+      "buscar": [
+       "Air France Flight 447",
+       "AF447 wreckage"
+      ]
+     }
+    },
+    {
+     "texto": "Domingo treinta y uno de mayo de dos mil nueve. Río de Janeiro, Brasil.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "31 DE MAYO DE 2009",
+      "sub": "Río de Janeiro · Brasil",
+      "buscar": [
+       "Rio de Janeiro night",
+       "Galeão airport"
+      ]
+     }
+    },
+    {
+     "texto": "A las siete y veintinueve de la noche, el vuelo cuatrocientos cuarenta y siete de Air France despegó del aeropuerto de Galeão, rumbo a París.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ncuZnTaYP-U",
+      "desde": 60,
+      "dur": 6,
+      "buscar_video": [
+       "Air France A330",
+       "Airbus A330 Air France",
+       "F-GZCP"
+      ],
+      "buscar": [
+       "Air France A330",
+       "Airbus A330 Air France",
+       "F-GZCP"
+      ]
+     }
+    },
+    {
+     "texto": "El viaje duraría unas diez horas y media. Por eso llevaba tres pilotos, para poder turnarse y descansar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Airbus A330 cockpit",
+       "A330 flight deck"
+      ]
+     }
+    },
+    {
+     "texto": "Esa noche, Bonin iba a los mandos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=h_cOA87G-BU",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "cockpit night flight"
+      ],
+      "buscar": [
+       "A330 cockpit night"
+      ]
+     }
+    },
+    {
+     "texto": "Fue el último contacto por radio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "air traffic control radar",
+       "radar screen"
+      ]
+     }
+    },
+    {
+     "texto": "Delante tenían una zona temida por los pilotos: la zona de convergencia intertropical, donde se forman enormes tormentas sobre el océano.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=nh68RdGDGM0",
+      "desde": 30,
+      "dur": 5,
+      "buscar_video": [
+       "thunderstorm clouds from airplane",
+       "cumulonimbus"
+      ],
+      "buscar": [
+       "cumulonimbus ocean",
+       "Intertropical Convergence Zone"
+      ]
+     }
+    },
+    {
+     "texto": "Y entonces, a las dos horas, diez minutos y cinco segundos, todo cambió.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "02:10:05 UTC",
+      "sub": "1 de junio de 2009",
+      "buscar": [
+       "cockpit night"
+      ]
+     }
+    },
+    {
+     "texto": "Los tubos Pitot, unos sensores pequeños que miden la velocidad del avión desde afuera, se congelaron con los cristales de hielo de la tormenta.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pitot tube Airbus",
+       "pitot tube aircraft"
+      ]
+     }
+    },
+    {
+     "texto": "El piloto automático se desconectó solo. Y el sistema de control pasó a un modo en el que el avión ya no se protege a sí mismo de entrar en pérdida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Airbus sidestick",
+       "A330 cockpit"
+      ]
+     }
+    },
+    {
+     "texto": "Pero al mismo tiempo hizo algo que los investigadores consideraron innecesario y excesivo: tiró de la palanca hacia atrás y levantó la nariz del avión.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Airbus side-stick",
+       "sidestick controller"
+      ]
+     }
+    },
+    {
+     "texto": "Sonó una alarma dos veces: pérdida, pérdida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "stall warning",
+       "cockpit warning light"
+      ]
+     }
+    },
+    {
+     "texto": "El avión llegó a su altura máxima, unos once mil quinientos metros. Y ahí, casi sin velocidad, dejó de volar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "airliner at night high altitude",
+       "clouds night from airplane"
+      ]
+     }
+    },
+    {
+     "texto": "Los motores estaban a máxima potencia, la nariz miraba al cielo… y el avión caía.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "General Electric CF6 engine",
+       "A330 engine"
+      ]
+     }
+    },
+    {
+     "texto": "¿Qué pasó después? Lo que viene te va a dejar sin palabras. Mira el video completo en YouTube, en el canal Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Atlantic ocean night",
+       "Air France A330"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "modo": "claude",
+ "radar": [
+  {
+   "tema": "Eclipse total del 2-ago-2027, el más largo del siglo (6 min 22 s)",
+   "por_que": "Empieza el año del eclipse: medios de EE. UU., España, México, Argentina y Costa Rica publican guías; España y Egipto en la franja",
+   "paises": "España, México, Argentina, EE. UU., Egipto, Marruecos, Costa Rica",
+   "palabras": [
+    "eclipse 2027",
+    "eclipse más largo del siglo",
+    "eclipse 2 de agosto",
+    "el día se volverá noche"
+   ]
+  },
+  {
+   "tema": "Anillo de fuego 6-feb-2027 sobre Chile, Argentina y Uruguay",
+   "por_que": "Guías de fenómenos de 2027 en Chile, Argentina, Venezuela y EE. UU. (dic-2026)",
+   "paises": "Chile, Argentina, Uruguay, Brasil, Ghana, Nigeria",
+   "palabras": [
+    "eclipse anular 2027",
+    "anillo de fuego Argentina",
+    "eclipse 6 de febrero"
+   ]
+  },
+  {
+   "tema": "Cuadrántidas 3-4 enero: primera lluvia de estrellas de 2027",
+   "por_que": "Calendarios astronómicos de enero en México, España, Guatemala, Colombia",
+   "paises": "México, España, Guatemala, Colombia",
+   "palabras": [
+    "cuadrántidas 2027",
+    "lluvia de estrellas enero"
+   ]
+  },
+  {
+   "tema": "Voyager 1: un día luz y 24 días de silencio (arreglado con registros de 1981)",
+   "por_que": "NASA/JPL, CNN (23-dic), Weather.com; ciencia/espacio funciona en FB",
+   "paises": "EE. UU., Reino Unido, España, México, India",
+   "palabras": [
+    "Voyager 1",
+    "un día luz",
+    "Voyager 1 falla",
+    "disco de oro"
+   ]
+  },
+  {
+   "tema": "Un año del incendio del bar Le Constellation (Crans-Montana)",
+   "por_que": "Aniversario hoy 1-ene; homenajes y vigilia; investigación a 17 personas",
+   "paises": "Suiza, Francia, Italia, Reino Unido, EE. UU.",
+   "palabras": [
+    "Crans-Montana",
+    "incendio bar Suiza",
+    "bengala champán"
+   ]
+  },
+  {
+   "tema": "Tormenta invernal en California en Año Nuevo (río atmosférico)",
+   "por_que": "Alertas, evacuaciones y celebraciones suspendidas; AP/NPR/CBS",
+   "paises": "EE. UU., México",
+   "palabras": [
+    "tormenta California",
+    "río atmosférico",
+    "inundaciones Los Ángeles"
+   ]
+  },
+  {
+   "tema": "Avalanchas en Gurez (Cachemira): decenas de muertos",
+   "por_que": "EFE/medios indios 30-31 dic; poco eco en Latam",
+   "paises": "India, Pakistán",
+   "palabras": [
+    "avalancha Cachemira",
+    "Gurez"
+   ]
+  },
+  {
+   "tema": "Tregua de Año Nuevo Rusia-Ucrania",
+   "por_que": "Titular EFE del día (política/guerra: no va)",
+   "paises": "mundial",
+   "palabras": [
+    "tregua Ucrania"
+   ]
+  },
+  {
+   "tema": "El Niño en Ecuador: 113 fallecidos y plan para el turismo",
+   "por_que": "EFE 1-ene; ya cubierto muchas veces esta semana",
+   "paises": "Ecuador, Perú",
+   "palabras": [
+    "El Niño Ecuador"
+   ]
+  },
+  {
+   "tema": "JWST: 'estrella agujero negro' MoM-BH*-1 y galaxia MoM-z14",
+   "por_que": "Resúmenes de ciencia 2026; menos búsquedas populares",
+   "paises": "EE. UU., España",
+   "palabras": [
+    "James Webb 2026",
+    "agujero negro"
+   ]
+  }
+ ]
+}
