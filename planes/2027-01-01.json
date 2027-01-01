@@ -49,14 +49,9 @@
      "texto": "En dos mil veintisiete, el día se va a convertir en noche… durante más de seis minutos.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=zD9ryv_QhpY",
-      "desde": 20,
+      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014500/a014572/DallasTotality_VanessaThomas_WhiteLight_YouTube.mp4",
+      "desde": 3,
       "dur": 6,
-      "buscar_video": [
-       "solar eclipse totality",
-       "total solar eclipse 2024",
-       "solar corona eclipse"
-      ],
       "buscar": [
        "solar eclipse totality",
        "total solar eclipse 2024",
@@ -65,7 +60,7 @@
      }
     },
     {
-     "texto": "Y no será la única sorpresa: este año el cielo nos tiene preparadas tres.",
+     "texto": "Y no será la única sorpresa: este año el cielo nos tiene preparadas tres. La primera llega este fin de semana.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -75,26 +70,12 @@
      }
     },
     {
-     "texto": "La primera llega este mismo fin de semana.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "Quadrantids meteor",
-       "meteor shower night sky"
-      ]
-     }
-    },
-    {
      "texto": "La noche del domingo tres de enero llega la primera lluvia de estrellas del año: las Cuadrántidas.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=9ZJSZWbLu5Q",
-      "desde": 15,
+      "url": "https://assets.mixkit.co/videos/100827/100827-720.mp4",
+      "desde": 0,
       "dur": 6,
-      "buscar_video": [
-       "meteor shower",
-       "Quadrantids"
-      ],
       "buscar": [
        "Quadrantids",
        "meteor shower"
@@ -114,16 +95,10 @@
     {
      "texto": "Se ven mejor desde el hemisferio norte, en un lugar oscuro, lejos de las luces de la ciudad.",
      "escena": {
-      "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=BsDZJrRYWxk",
-      "desde": 20,
-      "dur": 5,
-      "buscar_video": [
-       "meteor night sky"
-      ],
+      "tipo": "foto",
       "buscar": [
-       "meteor shower",
-       "Milky Way night"
+       "Quadrantids meteor",
+       "meteor shower"
       ]
      }
     },
@@ -141,13 +116,9 @@
      "texto": "El sábado seis de febrero, la Luna va a tapar el centro del Sol y dejará solo un aro brillante: un anillo de fuego.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=DqriExCsQB0",
-      "desde": 30,
+      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014400/a014446/eclipse_wrap_10-2.mp4",
+      "desde": 20,
       "dur": 6,
-      "buscar_video": [
-       "annular solar eclipse",
-       "ring of fire eclipse 2023"
-      ],
       "buscar": [
        "annular solar eclipse",
        "ring of fire eclipse 2023"
@@ -231,14 +202,9 @@
      "texto": "Cuando la Luna tape el Sol por completo, el día se volverá noche durante seis minutos y veintidós segundos, según la NASA.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=2oZ1yqwkUZU",
-      "desde": 60,
+      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014500/a014572/DallasTotality_VanessaThomas_WhiteLight_YouTube.mp4",
+      "desde": 30,
       "dur": 6,
-      "buscar_video": [
-       "solar eclipse totality",
-       "total solar eclipse 2024",
-       "solar corona eclipse"
-      ],
       "buscar": [
        "solar eclipse totality",
        "total solar eclipse 2024",
@@ -250,14 +216,9 @@
      "texto": "Se verán las estrellas en pleno día, bajará la temperatura, y muchos animales se comportarán como si fuera de noche.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=xq0ZKohihOc",
-      "desde": 20,
+      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014500/a014572/Indy_BallStateUni_VisibleLight.mp4",
+      "desde": 10,
       "dur": 6,
-      "buscar_video": [
-       "solar eclipse totality",
-       "total solar eclipse 2024",
-       "solar corona eclipse"
-      ],
       "buscar": [
        "solar eclipse totality",
        "total solar eclipse 2024",
@@ -266,7 +227,7 @@
      }
     },
     {
-     "texto": "¿Por qué durará tanto? Porque la Luna estará muy cerca de la Tierra y se verá más grande, y la Tierra estará lejos del Sol, así que el Sol se verá un poco más pequeño.",
+     "texto": "¿Por qué durará tanto? Porque la Luna estará muy cerca de la Tierra, y se verá más grande.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -303,14 +264,9 @@
      "texto": "Y en lo que queda del siglo no se verá otro eclipse así de largo.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=lFSKVDmGv6w",
-      "desde": 40,
-      "dur": 5,
-      "buscar_video": [
-       "solar eclipse totality",
-       "total solar eclipse 2024",
-       "solar corona eclipse"
-      ],
+      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014500/a014572/DallasPartial_VanessaThomas_WhiteLight_Speedx1000_YouTube.mp4",
+      "desde": 5,
+      "dur": 6,
       "buscar": [
        "solar eclipse totality",
        "total solar eclipse 2024",
@@ -352,14 +308,9 @@
      "texto": "Así que ya lo sabes: tres de enero, estrellas fugaces. Seis de febrero, anillo de fuego. Y dos de agosto, el día que se hizo de noche.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=UvuTEFNsQO0",
-      "desde": 20,
+      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014400/a014446/eclipse_wrap_10-2.mp4",
+      "desde": 60,
       "dur": 6,
-      "buscar_video": [
-       "solar eclipse totality",
-       "total solar eclipse 2024",
-       "solar corona eclipse"
-      ],
       "buscar": [
        "solar eclipse totality",
        "total solar eclipse 2024",
@@ -787,7 +738,10 @@
     {
      "texto": "Una bengala encima de una botella de champán… y en segundos, el techo del bar estaba en llamas.",
      "escena": {
-      "tipo": "foto",
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/17437/17437-720.mp4",
+      "desde": 0,
+      "dur": 5,
       "buscar": [
        "sparkler candle champagne bottle",
        "sparkling candle"
@@ -809,13 +763,9 @@
      "texto": "Crans-Montana es una estación de esquí en los Alpes de Suiza, famosa por sus pistas y sus fiestas.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=LbvuRe_MMjA",
-      "desde": 120,
+      "url": "https://assets.mixkit.co/videos/4283/4283-720.mp4",
+      "desde": 0,
       "dur": 6,
-      "buscar_video": [
-       "Crans-Montana",
-       "Crans-Montana winter"
-      ],
       "buscar": [
        "Crans-Montana",
        "Crans-Montana winter"
@@ -836,13 +786,9 @@
      "texto": "Muchos eran adolescentes y jóvenes de Suiza, Francia e Italia, de vacaciones en la montaña.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=yOHMAbjg0ew",
-      "desde": 60,
+      "url": "https://assets.mixkit.co/videos/3371/3371-720.mp4",
+      "desde": 0,
       "dur": 5,
-      "buscar_video": [
-       "Crans-Montana",
-       "Crans-Montana winter"
-      ],
       "buscar": [
        "Crans-Montana",
        "Crans-Montana winter"
@@ -852,7 +798,10 @@
     {
      "texto": "Según los testigos, las meseras llegaron con botellas de champán que tenían encima velas chispeantes, esas bengalas que lanzan chispas hacia arriba.",
      "escena": {
-      "tipo": "foto",
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/51540/51540-720.mp4",
+      "desde": 0,
+      "dur": 6,
       "buscar": [
        "sparkler bottle nightclub",
        "sparkling candle bottle"
@@ -872,7 +821,10 @@
     {
      "texto": "Las chispas quedaron demasiado cerca del techo.",
      "escena": {
-      "tipo": "foto",
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/20743/20743-720.mp4",
+      "desde": 0,
+      "dur": 5,
       "buscar": [
        "sparkler sparks",
        "sparks close up"
@@ -974,13 +926,9 @@
      "texto": "Después se supo algo más: el bar no había tenido ninguna inspección de seguridad contra incendios desde dos mil diecinueve.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=6FQUwyHWMsE",
-      "desde": 15,
-      "dur": 4,
-      "buscar_video": [
-       "Crans-Montana",
-       "Crans-Montana winter"
-      ],
+      "url": "https://assets.mixkit.co/videos/48540/48540-720.mp4",
+      "desde": 0,
+      "dur": 5,
       "buscar": [
        "Crans-Montana",
        "Crans-Montana winter"
@@ -1001,12 +949,9 @@
      "texto": "Anoche, un año después, hubo una vigilia cerca del bar, y hoy se hace una ceremonia oficial en el pueblo de Grône.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=vi78Djj0MGQ",
-      "desde": 20,
-      "dur": 4,
-      "buscar_video": [
-       "candle vigil"
-      ],
+      "url": "https://assets.mixkit.co/videos/29425/29425-720.mp4",
+      "desde": 0,
+      "dur": 6,
       "buscar": [
        "Crans-Montana memorial",
        "candle vigil"
@@ -1026,7 +971,10 @@
     {
      "texto": "Por eso, si en tu fiesta hay bengalas, velas o pirotecnia bajo techo, mantenlas lejos del techo, de las cortinas y de la decoración.",
      "escena": {
-      "tipo": "foto",
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/21047/21047-720.mp4",
+      "desde": 0,
+      "dur": 6,
       "buscar": [
        "sparkler",
        "New Year sparklers"
@@ -1180,14 +1128,9 @@
      "texto": "Un avión con doscientas veintiocho personas desapareció en medio del océano… sin enviar ni una sola llamada de auxilio.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=ncuZnTaYP-U",
-      "desde": 30,
+      "url": "https://assets.mixkit.co/videos/17999/17999-720.mp4",
+      "desde": 0,
       "dur": 6,
-      "buscar_video": [
-       "Air France A330",
-       "Airbus A330 Air France",
-       "F-GZCP"
-      ],
       "buscar": [
        "Air France A330",
        "Airbus A330 Air France",
@@ -1199,13 +1142,9 @@
      "texto": "Tardaron casi dos años en encontrarlo, a casi cuatro kilómetros de profundidad. Y lo que revelaron las cajas negras cambió la aviación para siempre.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=-54R0H28IPw",
-      "desde": 20,
-      "dur": 5,
-      "buscar_video": [
-       "Atlantic ocean",
-       "ocean waves"
-      ],
+      "url": "https://assets.mixkit.co/videos/45239/45239-720.mp4",
+      "desde": 0,
+      "dur": 6,
       "buscar": [
        "Air France Flight 447",
        "AF447 wreckage"
@@ -1228,14 +1167,9 @@
      "texto": "A las siete y veintinueve de la noche, el vuelo cuatrocientos cuarenta y siete de Air France despegó del aeropuerto de Galeão, rumbo a París.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=ncuZnTaYP-U",
-      "desde": 60,
+      "url": "https://assets.mixkit.co/videos/28000/28000-720.mp4",
+      "desde": 0,
       "dur": 6,
-      "buscar_video": [
-       "Air France A330",
-       "Airbus A330 Air France",
-       "F-GZCP"
-      ],
       "buscar": [
        "Air France A330",
        "Airbus A330 Air France",
@@ -1308,12 +1242,9 @@
      "texto": "Esa noche, Bonin iba a los mandos.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=h_cOA87G-BU",
-      "desde": 30,
+      "url": "https://assets.mixkit.co/videos/3361/3361-720.mp4",
+      "desde": 0,
       "dur": 6,
-      "buscar_video": [
-       "cockpit night flight"
-      ],
       "buscar": [
        "A330 cockpit night"
       ]
@@ -1322,7 +1253,10 @@
     {
      "texto": "El avión subió a más de diez kilómetros de altura y se alejó de la costa de Brasil, sobre el océano Atlántico.",
      "escena": {
-      "tipo": "foto",
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/2684/2684-720.mp4",
+      "desde": 0,
+      "dur": 6,
       "buscar": [
        "airliner contrail night",
        "Atlantic ocean from plane"
@@ -1367,13 +1301,9 @@
      "texto": "Delante tenían una zona temida por los pilotos: la zona de convergencia intertropical, donde se forman enormes tormentas sobre el océano.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=nh68RdGDGM0",
-      "desde": 30,
-      "dur": 5,
-      "buscar_video": [
-       "thunderstorm clouds from airplane",
-       "cumulonimbus"
-      ],
+      "url": "https://assets.mixkit.co/videos/25081/25081-720.mp4",
+      "desde": 0,
+      "dur": 6,
       "buscar": [
        "cumulonimbus ocean",
        "Intertropical Convergence Zone"
@@ -1404,12 +1334,9 @@
      "texto": "A las dos y seis minutos, Bonin avisó a los auxiliares que iban a entrar en turbulencia. Bajaron un poco la velocidad y desviaron levemente el rumbo a la izquierda.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=AtLXTeOmAG0",
-      "desde": 40,
-      "dur": 5,
-      "buscar_video": [
-       "airplane turbulence"
-      ],
+      "url": "https://assets.mixkit.co/videos/4422/4422-720.mp4",
+      "desde": 0,
+      "dur": 6,
       "buscar": [
        "A330 cockpit rain"
       ]
@@ -1599,7 +1526,10 @@
     {
      "texto": "El avión caía a más de cincuenta y cinco metros por segundo. Más de tres kilómetros por minuto.",
      "escena": {
-      "tipo": "foto",
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/4059/4059-720.mp4",
+      "desde": 0,
+      "dur": 6,
       "buscar": [
        "Atlantic ocean storm",
        "stormy ocean night"
@@ -1671,13 +1601,9 @@
      "texto": "Brasil envió aviones militares y barcos a buscar en el océano, al noreste del archipiélago de Fernando de Noronha.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=TUF1e5Yjszk",
-      "desde": 10,
-      "dur": 5,
-      "buscar_video": [
-       "Brazilian Navy ship",
-       "search and rescue ocean"
-      ],
+      "url": "https://assets.mixkit.co/videos/48524/48524-720.mp4",
+      "desde": 0,
+      "dur": 6,
       "buscar": [
        "Brazilian Navy frigate",
        "Fernando de Noronha"
@@ -1904,14 +1830,9 @@
      "texto": "Un avión con doscientas veintiocho personas desapareció en medio del océano… sin enviar ni una sola llamada de auxilio.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=ncuZnTaYP-U",
-      "desde": 30,
+      "url": "https://assets.mixkit.co/videos/17999/17999-720.mp4",
+      "desde": 0,
       "dur": 6,
-      "buscar_video": [
-       "Air France A330",
-       "Airbus A330 Air France",
-       "F-GZCP"
-      ],
       "buscar": [
        "Air France A330",
        "Airbus A330 Air France",
@@ -1923,13 +1844,9 @@
      "texto": "Tardaron casi dos años en encontrarlo, a casi cuatro kilómetros de profundidad. Y lo que revelaron las cajas negras cambió la aviación para siempre.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=-54R0H28IPw",
-      "desde": 20,
-      "dur": 5,
-      "buscar_video": [
-       "Atlantic ocean",
-       "ocean waves"
-      ],
+      "url": "https://assets.mixkit.co/videos/45239/45239-720.mp4",
+      "desde": 0,
+      "dur": 6,
       "buscar": [
        "Air France Flight 447",
        "AF447 wreckage"
@@ -1952,14 +1869,9 @@
      "texto": "A las siete y veintinueve de la noche, el vuelo cuatrocientos cuarenta y siete de Air France despegó del aeropuerto de Galeão, rumbo a París.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=ncuZnTaYP-U",
-      "desde": 60,
+      "url": "https://assets.mixkit.co/videos/28000/28000-720.mp4",
+      "desde": 0,
       "dur": 6,
-      "buscar_video": [
-       "Air France A330",
-       "Airbus A330 Air France",
-       "F-GZCP"
-      ],
       "buscar": [
        "Air France A330",
        "Airbus A330 Air France",
@@ -1981,12 +1893,9 @@
      "texto": "Esa noche, Bonin iba a los mandos.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=h_cOA87G-BU",
-      "desde": 30,
+      "url": "https://assets.mixkit.co/videos/3361/3361-720.mp4",
+      "desde": 0,
       "dur": 6,
-      "buscar_video": [
-       "cockpit night flight"
-      ],
       "buscar": [
        "A330 cockpit night"
       ]
@@ -2006,13 +1915,9 @@
      "texto": "Delante tenían una zona temida por los pilotos: la zona de convergencia intertropical, donde se forman enormes tormentas sobre el océano.",
      "escena": {
       "tipo": "video",
-      "url": "https://www.youtube.com/watch?v=nh68RdGDGM0",
-      "desde": 30,
-      "dur": 5,
-      "buscar_video": [
-       "thunderstorm clouds from airplane",
-       "cumulonimbus"
-      ],
+      "url": "https://assets.mixkit.co/videos/25081/25081-720.mp4",
+      "desde": 0,
+      "dur": 6,
       "buscar": [
        "cumulonimbus ocean",
        "Intertropical Convergence Zone"
