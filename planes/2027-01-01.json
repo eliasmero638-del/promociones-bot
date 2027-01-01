@@ -49,9 +49,14 @@
      "texto": "En dos mil veintisiete, el día se va a convertir en noche… durante más de seis minutos.",
      "escena": {
       "tipo": "video",
-      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014500/a014572/DallasTotality_VanessaThomas_WhiteLight_YouTube.mp4",
-      "desde": 3,
+      "url": "https://www.youtube.com/watch?v=zD9ryv_QhpY",
+      "desde": 20,
       "dur": 6,
+      "buscar_video": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ],
       "buscar": [
        "solar eclipse totality",
        "total solar eclipse 2024",
@@ -60,7 +65,7 @@
      }
     },
     {
-     "texto": "Y no será la única sorpresa: este año el cielo nos tiene preparadas tres. La primera llega este fin de semana.",
+     "texto": "Y no será la única sorpresa: este año el cielo nos tiene preparadas tres.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -70,12 +75,26 @@
      }
     },
     {
+     "texto": "La primera llega este mismo fin de semana.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Quadrantids meteor",
+       "meteor shower night sky"
+      ]
+     }
+    },
+    {
      "texto": "La noche del domingo tres de enero llega la primera lluvia de estrellas del año: las Cuadrántidas.",
      "escena": {
       "tipo": "video",
-      "url": "https://assets.mixkit.co/videos/100827/100827-720.mp4",
-      "desde": 0,
+      "url": "https://www.youtube.com/watch?v=9ZJSZWbLu5Q",
+      "desde": 15,
       "dur": 6,
+      "buscar_video": [
+       "meteor shower",
+       "Quadrantids"
+      ],
       "buscar": [
        "Quadrantids",
        "meteor shower"
@@ -95,10 +114,16 @@
     {
      "texto": "Se ven mejor desde el hemisferio norte, en un lugar oscuro, lejos de las luces de la ciudad.",
      "escena": {
-      "tipo": "foto",
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=BsDZJrRYWxk",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "meteor night sky"
+      ],
       "buscar": [
-       "Quadrantids meteor",
-       "meteor shower"
+       "meteor shower",
+       "Milky Way night"
       ]
      }
     },
@@ -116,9 +141,13 @@
      "texto": "El sábado seis de febrero, la Luna va a tapar el centro del Sol y dejará solo un aro brillante: un anillo de fuego.",
      "escena": {
       "tipo": "video",
-      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014400/a014446/eclipse_wrap_10-2.mp4",
-      "desde": 20,
+      "url": "https://www.youtube.com/watch?v=DqriExCsQB0",
+      "desde": 30,
       "dur": 6,
+      "buscar_video": [
+       "annular solar eclipse",
+       "ring of fire eclipse 2023"
+      ],
       "buscar": [
        "annular solar eclipse",
        "ring of fire eclipse 2023"
@@ -202,9 +231,14 @@
      "texto": "Cuando la Luna tape el Sol por completo, el día se volverá noche durante seis minutos y veintidós segundos, según la NASA.",
      "escena": {
       "tipo": "video",
-      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014500/a014572/DallasTotality_VanessaThomas_WhiteLight_YouTube.mp4",
-      "desde": 30,
+      "url": "https://www.youtube.com/watch?v=2oZ1yqwkUZU",
+      "desde": 60,
       "dur": 6,
+      "buscar_video": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ],
       "buscar": [
        "solar eclipse totality",
        "total solar eclipse 2024",
@@ -216,9 +250,14 @@
      "texto": "Se verán las estrellas en pleno día, bajará la temperatura, y muchos animales se comportarán como si fuera de noche.",
      "escena": {
       "tipo": "video",
-      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014500/a014572/Indy_BallStateUni_VisibleLight.mp4",
-      "desde": 10,
+      "url": "https://www.youtube.com/watch?v=xq0ZKohihOc",
+      "desde": 20,
       "dur": 6,
+      "buscar_video": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ],
       "buscar": [
        "solar eclipse totality",
        "total solar eclipse 2024",
@@ -227,7 +266,7 @@
      }
     },
     {
-     "texto": "¿Por qué durará tanto? Porque la Luna estará muy cerca de la Tierra, y se verá más grande.",
+     "texto": "¿Por qué durará tanto? Porque la Luna estará muy cerca de la Tierra y se verá más grande, y la Tierra estará lejos del Sol, así que el Sol se verá un poco más pequeño.",
      "escena": {
       "tipo": "foto",
       "buscar": [
@@ -264,9 +303,14 @@
      "texto": "Y en lo que queda del siglo no se verá otro eclipse así de largo.",
      "escena": {
       "tipo": "video",
-      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014500/a014572/DallasPartial_VanessaThomas_WhiteLight_Speedx1000_YouTube.mp4",
-      "desde": 5,
-      "dur": 6,
+      "url": "https://www.youtube.com/watch?v=lFSKVDmGv6w",
+      "desde": 40,
+      "dur": 5,
+      "buscar_video": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ],
       "buscar": [
        "solar eclipse totality",
        "total solar eclipse 2024",
@@ -308,9 +352,14 @@
      "texto": "Así que ya lo sabes: tres de enero, estrellas fugaces. Seis de febrero, anillo de fuego. Y dos de agosto, el día que se hizo de noche.",
      "escena": {
       "tipo": "video",
-      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014400/a014446/eclipse_wrap_10-2.mp4",
-      "desde": 60,
+      "url": "https://www.youtube.com/watch?v=UvuTEFNsQO0",
+      "desde": 20,
       "dur": 6,
+      "buscar_video": [
+       "solar eclipse totality",
+       "total solar eclipse 2024",
+       "solar corona eclipse"
+      ],
       "buscar": [
        "solar eclipse totality",
        "total solar eclipse 2024",
@@ -2003,6 +2052,299 @@
        "Atlantic ocean night",
        "Air France A330"
       ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vid1",
+   "tipo": "fb",
+   "encargo": "fb3",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/17437/17437-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/4283/4283-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/3371/3371-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/51540/51540-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/20743/20743-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/48540/48540-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/29425/29425-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/21047/21047-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/51541/51541-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vid2",
+   "tipo": "fb",
+   "encargo": "fb3",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/17999/17999-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/45239/45239-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/28000/28000-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/3361/3361-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/2684/2684-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/25081/25081-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/4422/4422-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Ocho.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/4059/4059-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Nueve.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/48524/48524-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Diez.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/11303/11303-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    }
+   ]
+  },
+  {
+   "eid": "vid3",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "titulo_youtube": "material de apoyo (no publicar)",
+   "segmentos": [
+    {
+     "texto": "Uno.",
+     "escena": {
+      "tipo": "video",
+      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014500/a014572/DallasTotality_VanessaThomas_WhiteLight_YouTube.mp4",
+      "desde": 3,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Dos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://assets.mixkit.co/videos/100827/100827-720.mp4",
+      "desde": 0,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Tres.",
+     "escena": {
+      "tipo": "video",
+      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014400/a014446/eclipse_wrap_10-2.mp4",
+      "desde": 20,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Cuatro.",
+     "escena": {
+      "tipo": "video",
+      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014500/a014572/Indy_BallStateUni_VisibleLight.mp4",
+      "desde": 10,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Cinco.",
+     "escena": {
+      "tipo": "video",
+      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014500/a014572/DallasPartial_VanessaThomas_WhiteLight_Speedx1000_YouTube.mp4",
+      "desde": 5,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Seis.",
+     "escena": {
+      "tipo": "video",
+      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014400/a014446/eclipse_wrap_10-2.mp4",
+      "desde": 60,
+      "dur": 7,
+      "buscar": []
+     }
+    },
+    {
+     "texto": "Siete.",
+     "escena": {
+      "tipo": "video",
+      "url": "http://svs.gsfc.nasa.gov/vis/a010000/a014500/a014572/DallasTotality_VanessaThomas_WhiteLight_YouTube.mp4",
+      "desde": 30,
+      "dur": 7,
+      "buscar": []
      }
     }
    ]
