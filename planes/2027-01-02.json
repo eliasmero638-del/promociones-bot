@@ -479,16 +479,6 @@
      }
     },
     {
-     "texto": "Es la tarjeta con la que miles de familias compran su comida.",
-     "escena": {
-      "tipo": "foto",
-      "buscar": [
-       "EBT card",
-       "SNAP EBT card"
-      ]
-     }
-    },
-    {
      "texto": "La gobernadora firmó una orden de emergencia por cuarenta y cinco días.",
      "escena": {
       "tipo": "foto",
