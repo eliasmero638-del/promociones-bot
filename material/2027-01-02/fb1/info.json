@@ -1,0 +1,2639 @@
+{
+ "eid": "fb1",
+ "hook_fin": 9.29,
+ "duracion_voz": 177.35,
+ "segmentos": [
+  {
+   "texto": "Un mes antes, los vecinos grabaron un video pidiendo ayuda. Y la nieve se tragó su aldea.",
+   "t0": 0.0,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=pOGg1DDwPO8",
+    "desde": 20,
+    "dur": 6,
+    "buscar_video": [
+     "Gurez avalanche",
+     "Kashmir avalanche village"
+    ],
+    "buscar": [
+     "Gurez avalanche",
+     "Kashmir avalanche village"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Esto pasó en Gund Gul Sheikh, una aldea de unos cientos de habitantes en el valle de Gurez, en la Cachemira de la India.",
+   "t0": 9.29,
+   "img": "esc_01.jpg",
+   "escena": {
+    "tipo": "mapa",
+    "lat": 34.63,
+    "lon": 74.85,
+    "lugar": "GUREZ · CACHEMIRA, INDIA",
+    "km": 60,
+    "buscar": [
+     "Gurez valley",
+     "Gurez Kashmir winter"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Está en lo alto del Himalaya, muy cerca de la frontera con Pakistán.",
+   "t0": 17.5,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Gurez valley snow",
+     "Kishanganga river Gurez"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Cada invierno, la única carretera del valle se cierra por la nieve, de noviembre a mayo.",
+   "t0": 22.08,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Razdan pass snow",
+     "Gurez road snow"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "En invierno, las familias quedan prácticamente aisladas del resto del país.",
+   "t0": 27.74,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Gurez valley winter",
+     "Kashmir village winter"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El veintiséis de noviembre, los vecinos grabaron un video.",
+   "t0": 32.65,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Gurez village houses",
+     "Kashmir village snow houses"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Pedían a las autoridades que pusieran barreras contra avalanchas en la ladera que está justo encima de sus casas.",
+   "t0": 37.1,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=LTbLHDeSZJ4",
+    "desde": 25,
+    "dur": 6,
+    "buscar_video": [
+     "Kashmir avalanche",
+     "snow slope village"
+    ],
+    "buscar": [
+     "Kashmir avalanche",
+     "snow slope village"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Según ellos, ya había dinero aprobado para esa obra. Pero nunca empezó: faltaba un permiso.",
+   "t0": 43.86,
+   "img": "esc_07.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "avalanche barriers snow fence",
+     "snow nets mountain"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Dicen que hasta se abrió una licitación en agosto. Pero pasaron los meses y en la ladera no se puso nada.",
+   "t0": 50.84,
+   "img": "esc_08.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "snow covered mountain slope",
+     "Himalaya slope snow"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Luego llegó la nevada. Diciembre dejó en la zona las mayores precipitaciones en medio siglo.",
+   "t0": 57.14,
+   "img": "esc_09.jpg",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=349Btxwj550",
+    "desde": 30,
+    "dur": 6,
+    "buscar_video": [
+     "heavy snowfall Kashmir",
+     "snowfall village"
+    ],
+    "buscar": [
+     "heavy snowfall Kashmir",
+     "snowfall village"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "La nieve se acumuló durante días sobre la montaña.",
+   "t0": 64.2,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "heavy snow Kashmir",
+     "snow mountain Himalaya"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y el veintisiete de diciembre, toda esa masa se soltó y cayó sobre la aldea.",
+   "t0": 67.38,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=n9JTO0Qnc0c",
+    "desde": 5,
+    "dur": 6,
+    "buscar_video": [
+     "avalanche",
+     "avalanche caught on camera"
+    ],
+    "buscar": [
+     "avalanche",
+     "avalanche caught on camera"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Las casas quedaron enterradas. Se cortó la luz, y durante setenta y una horas no hubo señal de teléfono.",
+   "t0": 72.9,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "avalanche buried houses",
+     "Gurez avalanche"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Nadie afuera sabía lo grave que era.",
+   "t0": 79.46,
+   "img": "esc_13.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Gurez avalanche rescue",
+     "snow buried village"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El jefe del gobierno de la región, Omar Abdullah, escribió: terribles noticias llegan desde Gurez.",
+   "t0": 81.91,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Omar Abdullah",
+     "Srinagar"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Los helicópteros no podían volar por el mal tiempo, así que los soldados fueron a pie.",
+   "t0": 89.64,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=i-guoGo1O2c",
+    "desde": 30,
+    "dur": 6,
+    "buscar_video": [
+     "Indian Army snow rescue",
+     "soldiers walking snow"
+    ],
+    "buscar": [
+     "Indian Army snow rescue",
+     "soldiers walking snow"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Ocho equipos del ejército caminaron unas diez horas sobre la nieve para llegar.",
+   "t0": 94.72,
+   "img": "esc_16.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Indian Army rescue snow",
+     "army soldiers snow march"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Al llegar, montaron un campamento médico y una pista improvisada para helicópteros.",
+   "t0": 99.32,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "army medical camp snow",
+     "helipad snow"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Cuando llegaron, empezaron a cavar sin maquinaria pesada, con palas y con las manos.",
+   "t0": 104.4,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=wqNZ0q_GfCY",
+    "desde": 40,
+    "dur": 6,
+    "buscar_video": [
+     "rescuers digging snow",
+     "avalanche rescue digging"
+    ],
+    "buscar": [
+     "rescuers digging snow",
+     "avalanche rescue digging"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y entonces, el milagro: sacaron con vida a un niño llamado Suhail.",
+   "t0": 108.44,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "avalanche rescue survivor",
+     "Gurez rescue"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Un día después, encontraron a Umar, de diecisiete años, vivo… después de casi cinco días bajo la nieve.",
+   "t0": 113.0,
+   "img": "esc_20.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "avalanche survivor rescued",
+     "rescue snow alive"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Vecinos de otras aldeas también caminaron por la nieve para ayudar a buscar.",
+   "t0": 120.94,
+   "img": "esc_21.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "villagers snow rescue",
+     "Kashmir villagers snow"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Pero para muchos no hubo tiempo.",
+   "t0": 126.23,
+   "img": "esc_22.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Gurez avalanche",
+     "Kashmir snow village"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Hasta ahora se han recuperado setenta y dos cuerpos en la zona, y todavía buscan a diez personas.",
+   "t0": 127.68,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=bwHTdg2edZI",
+    "desde": 15,
+    "dur": 5,
+    "buscar_video": [
+     "Gurez avalanche",
+     "avalanche rescue operation"
+    ],
+    "buscar": [
+     "Gurez avalanche",
+     "avalanche rescue operation"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Solo en Gund Gul Sheikh, cuarenta y siete.",
+   "t0": 135.31,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Gurez avalanche village",
+     "Tulail valley"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Ahora los helicópteros Chinook sacan a las familias de las zonas de peligro. Ya llevaron a setenta y siete personas hasta Srinagar.",
+   "t0": 141.55,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=ZYfLHnxpnMc",
+    "desde": 5,
+    "dur": 6,
+    "buscar_video": [
+     "Chinook helicopter snow",
+     "helicopter evacuation snow"
+    ],
+    "buscar": [
+     "Chinook helicopter snow",
+     "helicopter evacuation snow"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y hay unas mil cuatrocientas cincuenta más en la lista para evacuar.",
+   "t0": 149.95,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Srinagar snow",
+     "Chinook helicopter"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "En Cachemira, la gente salió a protestar para exigir una ayuda más rápida. Las zonas remotas como la nuestra son olvidadas, dijo uno de ellos.",
+   "t0": 154.59,
+   "img": "esc_27.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Srinagar protest",
+     "Kashmir protest"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Los vecinos lo habían advertido en un video. Ahora ese video da la vuelta al mundo.",
+   "t0": 165.33,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Gurez valley",
+     "Kashmir mountains snow"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "¿Tú crees que esta tragedia se pudo evitar? Cuéntamelo en los comentarios y suscríbete a Ridmer.",
+   "t0": 171.13,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Gurez valley snow",
+     "Himalaya snow sunset"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  }
+ ],
+ "palabras": [
+  [
+   0.08,
+   0.92,
+   "Un"
+  ],
+  [
+   0.92,
+   1.16,
+   "mes"
+  ],
+  [
+   1.16,
+   1.66,
+   "antes,"
+  ],
+  [
+   2.2,
+   2.44,
+   "los"
+  ],
+  [
+   2.44,
+   2.92,
+   "vecinos"
+  ],
+  [
+   2.92,
+   3.56,
+   "grabaron"
+  ],
+  [
+   3.56,
+   3.78,
+   "un"
+  ],
+  [
+   3.78,
+   4.3,
+   "vídeo"
+  ],
+  [
+   4.3,
+   5.1,
+   "pidiendo"
+  ],
+  [
+   5.1,
+   5.54,
+   "ayuda,"
+  ],
+  [
+   6.5,
+   7.16,
+   "y"
+  ],
+  [
+   7.16,
+   7.3,
+   "la"
+  ],
+  [
+   7.3,
+   7.7,
+   "nieve"
+  ],
+  [
+   7.7,
+   8.72,
+   "se"
+  ],
+  [
+   8.72,
+   9.14,
+   "tragó"
+  ],
+  [
+   9.14,
+   9.29,
+   "su"
+  ],
+  [
+   9.37,
+   9.85,
+   "Esto"
+  ],
+  [
+   9.85,
+   10.17,
+   "pasó"
+  ],
+  [
+   10.17,
+   10.43,
+   "en"
+  ],
+  [
+   10.43,
+   11.41,
+   "Gondhulshak,"
+  ],
+  [
+   12.09,
+   12.33,
+   "una"
+  ],
+  [
+   12.33,
+   12.57,
+   "aldea"
+  ],
+  [
+   12.57,
+   12.71,
+   "de"
+  ],
+  [
+   12.71,
+   12.89,
+   "unos"
+  ],
+  [
+   12.89,
+   13.35,
+   "cientos"
+  ],
+  [
+   13.35,
+   13.55,
+   "de"
+  ],
+  [
+   13.55,
+   13.97,
+   "habitantes"
+  ],
+  [
+   13.97,
+   14.23,
+   "en"
+  ],
+  [
+   14.23,
+   14.35,
+   "el"
+  ],
+  [
+   14.35,
+   14.57,
+   "Valle"
+  ],
+  [
+   14.57,
+   14.71,
+   "de"
+  ],
+  [
+   14.71,
+   14.95,
+   "Guresh,"
+  ],
+  [
+   15.67,
+   15.85,
+   "en"
+  ],
+  [
+   15.85,
+   15.97,
+   "la"
+  ],
+  [
+   15.97,
+   16.49,
+   "Cachemira"
+  ],
+  [
+   16.49,
+   16.63,
+   "de"
+  ],
+  [
+   16.63,
+   16.75,
+   "la"
+  ],
+  [
+   16.75,
+   16.99,
+   "India."
+  ],
+  [
+   17.75,
+   18.03,
+   "Está"
+  ],
+  [
+   18.03,
+   18.17,
+   "en"
+  ],
+  [
+   18.17,
+   18.27,
+   "lo"
+  ],
+  [
+   18.27,
+   18.49,
+   "alto"
+  ],
+  [
+   18.49,
+   18.69,
+   "del"
+  ],
+  [
+   18.69,
+   19.11,
+   "Himalaya,"
+  ],
+  [
+   19.73,
+   19.97,
+   "muy"
+  ],
+  [
+   19.97,
+   20.25,
+   "cerca"
+  ],
+  [
+   20.25,
+   20.41,
+   "de"
+  ],
+  [
+   20.41,
+   20.51,
+   "la"
+  ],
+  [
+   20.51,
+   20.89,
+   "frontera"
+  ],
+  [
+   20.89,
+   21.11,
+   "con"
+  ],
+  [
+   21.11,
+   21.57,
+   "Pakistán."
+  ],
+  [
+   22.33,
+   22.49,
+   "Cada"
+  ],
+  [
+   22.49,
+   22.85,
+   "indierno,"
+  ],
+  [
+   23.43,
+   23.47,
+   "la"
+  ],
+  [
+   23.47,
+   23.71,
+   "única"
+  ],
+  [
+   23.71,
+   24.25,
+   "carretera"
+  ],
+  [
+   24.25,
+   24.41,
+   "del"
+  ],
+  [
+   24.41,
+   24.69,
+   "valle"
+  ],
+  [
+   24.69,
+   24.91,
+   "se"
+  ],
+  [
+   24.91,
+   25.21,
+   "cierra"
+  ],
+  [
+   25.21,
+   25.45,
+   "por"
+  ],
+  [
+   25.45,
+   25.59,
+   "la"
+  ],
+  [
+   25.59,
+   25.83,
+   "nieve,"
+  ],
+  [
+   26.37,
+   26.49,
+   "de"
+  ],
+  [
+   26.49,
+   26.91,
+   "noviembre"
+  ],
+  [
+   26.91,
+   27.05,
+   "a"
+  ],
+  [
+   27.05,
+   27.23,
+   "mayo."
+  ],
+  [
+   27.99,
+   28.13,
+   "En"
+  ],
+  [
+   28.13,
+   28.53,
+   "invierno,"
+  ],
+  [
+   29.13,
+   29.23,
+   "las"
+  ],
+  [
+   29.23,
+   29.63,
+   "familias"
+  ],
+  [
+   29.63,
+   29.89,
+   "quedan"
+  ],
+  [
+   29.89,
+   30.73,
+   "prácticamente"
+  ],
+  [
+   30.73,
+   31.29,
+   "aisladas"
+  ],
+  [
+   31.29,
+   31.85,
+   "del"
+  ],
+  [
+   31.85,
+   32.17,
+   "resto"
+  ],
+  [
+   32.17,
+   32.39,
+   "del"
+  ],
+  [
+   32.39,
+   32.63,
+   "país."
+  ],
+  [
+   32.63,
+   33.73,
+   "El"
+  ],
+  [
+   33.73,
+   34.17,
+   "26"
+  ],
+  [
+   34.17,
+   34.35,
+   "de"
+  ],
+  [
+   34.35,
+   34.77,
+   "noviembre,"
+  ],
+  [
+   35.13,
+   35.31,
+   "los"
+  ],
+  [
+   35.31,
+   35.63,
+   "vecinos"
+  ],
+  [
+   35.63,
+   36.09,
+   "grabaron"
+  ],
+  [
+   36.09,
+   36.27,
+   "un"
+  ],
+  [
+   36.27,
+   36.61,
+   "vídeo."
+  ],
+  [
+   37.35,
+   37.77,
+   "Pedían"
+  ],
+  [
+   37.77,
+   37.91,
+   "a"
+  ],
+  [
+   37.91,
+   38.01,
+   "las"
+  ],
+  [
+   38.01,
+   38.51,
+   "autoridades"
+  ],
+  [
+   38.51,
+   38.75,
+   "que"
+  ],
+  [
+   38.75,
+   39.09,
+   "pusieran"
+  ],
+  [
+   39.09,
+   39.61,
+   "barreras"
+  ],
+  [
+   39.61,
+   39.97,
+   "contra"
+  ],
+  [
+   39.97,
+   40.51,
+   "avalanchas,"
+  ],
+  [
+   40.99,
+   41.13,
+   "en"
+  ],
+  [
+   41.13,
+   41.21,
+   "la"
+  ],
+  [
+   41.21,
+   41.51,
+   "ladera"
+  ],
+  [
+   41.51,
+   41.69,
+   "que"
+  ],
+  [
+   41.69,
+   41.89,
+   "está"
+  ],
+  [
+   41.89,
+   42.21,
+   "justo"
+  ],
+  [
+   42.21,
+   42.75,
+   "encima"
+  ],
+  [
+   42.75,
+   42.91,
+   "de"
+  ],
+  [
+   42.91,
+   43.11,
+   "sus"
+  ],
+  [
+   43.11,
+   43.53,
+   "casas."
+  ],
+  [
+   44.11,
+   44.45,
+   "Según"
+  ],
+  [
+   44.45,
+   44.69,
+   "ellos,"
+  ],
+  [
+   45.25,
+   45.49,
+   "ya"
+  ],
+  [
+   45.49,
+   45.69,
+   "había"
+  ],
+  [
+   45.69,
+   45.97,
+   "dinero"
+  ],
+  [
+   45.97,
+   46.51,
+   "aprobado"
+  ],
+  [
+   46.51,
+   46.77,
+   "para"
+  ],
+  [
+   46.77,
+   46.95,
+   "esa"
+  ],
+  [
+   46.95,
+   47.21,
+   "obra."
+  ],
+  [
+   47.79,
+   48.17,
+   "Pero"
+  ],
+  [
+   48.17,
+   48.41,
+   "nunca"
+  ],
+  [
+   48.41,
+   48.81,
+   "empezó,"
+  ],
+  [
+   49.37,
+   49.83,
+   "faltaba"
+  ],
+  [
+   49.83,
+   49.93,
+   "un"
+  ],
+  [
+   49.93,
+   50.33,
+   "permiso."
+  ],
+  [
+   51.09,
+   51.37,
+   "Dicen"
+  ],
+  [
+   51.37,
+   51.49,
+   "que"
+  ],
+  [
+   51.49,
+   51.63,
+   "hasta"
+  ],
+  [
+   51.63,
+   51.81,
+   "se"
+  ],
+  [
+   51.81,
+   52.05,
+   "abrió"
+  ],
+  [
+   52.05,
+   52.23,
+   "una"
+  ],
+  [
+   52.23,
+   52.79,
+   "licitación"
+  ],
+  [
+   52.79,
+   52.95,
+   "en"
+  ],
+  [
+   52.95,
+   53.31,
+   "agosto."
+  ],
+  [
+   53.83,
+   54.25,
+   "Pero"
+  ],
+  [
+   54.25,
+   54.59,
+   "pasaron"
+  ],
+  [
+   54.59,
+   54.75,
+   "los"
+  ],
+  [
+   54.75,
+   55.01,
+   "meses"
+  ],
+  [
+   55.01,
+   55.37,
+   "y"
+  ],
+  [
+   55.37,
+   55.45,
+   "en"
+  ],
+  [
+   55.45,
+   55.53,
+   "la"
+  ],
+  [
+   55.53,
+   55.83,
+   "ladera"
+  ],
+  [
+   55.83,
+   56.05,
+   "no"
+  ],
+  [
+   56.05,
+   56.21,
+   "se"
+  ],
+  [
+   56.21,
+   56.43,
+   "puso"
+  ],
+  [
+   56.43,
+   56.69,
+   "nada."
+  ],
+  [
+   57.39,
+   57.77,
+   "Luego"
+  ],
+  [
+   57.77,
+   58.09,
+   "llegó"
+  ],
+  [
+   58.09,
+   58.31,
+   "la"
+  ],
+  [
+   58.31,
+   58.67,
+   "nevada."
+  ],
+  [
+   58.67,
+   59.93,
+   "Diciembre"
+  ],
+  [
+   59.93,
+   60.57,
+   "dejó"
+  ],
+  [
+   60.57,
+   60.63,
+   "en"
+  ],
+  [
+   60.63,
+   60.73,
+   "la"
+  ],
+  [
+   60.73,
+   60.99,
+   "zona"
+  ],
+  [
+   60.99,
+   61.25,
+   "las"
+  ],
+  [
+   61.25,
+   61.73,
+   "mayores"
+  ],
+  [
+   61.73,
+   62.57,
+   "precipitaciones"
+  ],
+  [
+   62.57,
+   62.93,
+   "en"
+  ],
+  [
+   62.93,
+   63.23,
+   "medio"
+  ],
+  [
+   63.23,
+   63.57,
+   "siglo."
+  ],
+  [
+   64.45,
+   64.63,
+   "La"
+  ],
+  [
+   64.63,
+   64.87,
+   "nieve"
+  ],
+  [
+   64.87,
+   65.01,
+   "se"
+  ],
+  [
+   65.01,
+   65.41,
+   "acumuló"
+  ],
+  [
+   65.41,
+   65.73,
+   "durante"
+  ],
+  [
+   65.73,
+   66.11,
+   "días"
+  ],
+  [
+   66.11,
+   66.47,
+   "sobre"
+  ],
+  [
+   66.47,
+   66.63,
+   "la"
+  ],
+  [
+   66.63,
+   67.17,
+   "montaña."
+  ],
+  [
+   67.63,
+   67.85,
+   "Y"
+  ],
+  [
+   67.85,
+   67.97,
+   "el"
+  ],
+  [
+   67.97,
+   68.31,
+   "27"
+  ],
+  [
+   68.31,
+   68.59,
+   "de"
+  ],
+  [
+   68.59,
+   69.03,
+   "diciembre,"
+  ],
+  [
+   69.53,
+   69.79,
+   "toda"
+  ],
+  [
+   69.79,
+   70.01,
+   "esa"
+  ],
+  [
+   70.01,
+   70.35,
+   "masa"
+  ],
+  [
+   70.35,
+   70.79,
+   "se"
+  ],
+  [
+   70.79,
+   71.15,
+   "soltó"
+  ],
+  [
+   71.15,
+   71.37,
+   "y"
+  ],
+  [
+   71.37,
+   71.73,
+   "cayó"
+  ],
+  [
+   71.73,
+   71.95,
+   "sobre"
+  ],
+  [
+   71.95,
+   72.13,
+   "la"
+  ],
+  [
+   72.13,
+   72.37,
+   "aldea."
+  ],
+  [
+   73.15,
+   73.27,
+   "Las"
+  ],
+  [
+   73.27,
+   73.53,
+   "casas"
+  ],
+  [
+   73.53,
+   73.85,
+   "quedaron"
+  ],
+  [
+   73.85,
+   74.39,
+   "enterradas,"
+  ],
+  [
+   75.09,
+   75.23,
+   "se"
+  ],
+  [
+   75.23,
+   75.47,
+   "cortó"
+  ],
+  [
+   75.47,
+   75.59,
+   "la"
+  ],
+  [
+   75.59,
+   75.79,
+   "luz"
+  ],
+  [
+   75.79,
+   76.55,
+   "y"
+  ],
+  [
+   76.55,
+   76.77,
+   "durante"
+  ],
+  [
+   76.77,
+   77.25,
+   "71"
+  ],
+  [
+   77.25,
+   77.69,
+   "horas"
+  ],
+  [
+   77.69,
+   77.97,
+   "no"
+  ],
+  [
+   77.97,
+   78.15,
+   "hubo"
+  ],
+  [
+   78.15,
+   78.57,
+   "señal"
+  ],
+  [
+   78.57,
+   78.69,
+   "de"
+  ],
+  [
+   78.69,
+   79.13,
+   "teléfono."
+  ],
+  [
+   79.71,
+   80.23,
+   "Nadie"
+  ],
+  [
+   80.23,
+   80.61,
+   "afuera"
+  ],
+  [
+   80.61,
+   81.01,
+   "sabía"
+  ],
+  [
+   81.01,
+   81.19,
+   "lo"
+  ],
+  [
+   81.19,
+   81.43,
+   "grave"
+  ],
+  [
+   81.43,
+   81.67,
+   "que"
+  ],
+  [
+   81.67,
+   81.89,
+   "era."
+  ],
+  [
+   81.89,
+   82.83,
+   "El"
+  ],
+  [
+   82.83,
+   83.05,
+   "jefe"
+  ],
+  [
+   83.05,
+   83.19,
+   "del"
+  ],
+  [
+   83.19,
+   83.51,
+   "gobierno"
+  ],
+  [
+   83.51,
+   83.65,
+   "de"
+  ],
+  [
+   83.65,
+   83.75,
+   "la"
+  ],
+  [
+   83.75,
+   84.07,
+   "región,"
+  ],
+  [
+   84.53,
+   84.83,
+   "Omar"
+  ],
+  [
+   84.83,
+   85.25,
+   "Abdullah,"
+  ],
+  [
+   85.75,
+   86.21,
+   "escribió"
+  ],
+  [
+   86.21,
+   87.33,
+   "terribles"
+  ],
+  [
+   87.33,
+   87.89,
+   "noticias"
+  ],
+  [
+   87.89,
+   88.55,
+   "llegan"
+  ],
+  [
+   88.55,
+   88.69,
+   "desde"
+  ],
+  [
+   88.69,
+   88.97,
+   "Gures."
+  ],
+  [
+   89.89,
+   90.07,
+   "Los"
+  ],
+  [
+   90.07,
+   90.57,
+   "helicópteros"
+  ],
+  [
+   90.57,
+   90.73,
+   "no"
+  ],
+  [
+   90.73,
+   91.03,
+   "podían"
+  ],
+  [
+   91.03,
+   91.35,
+   "volar"
+  ],
+  [
+   91.35,
+   91.49,
+   "por"
+  ],
+  [
+   91.49,
+   91.61,
+   "el"
+  ],
+  [
+   91.61,
+   91.71,
+   "mal"
+  ],
+  [
+   91.71,
+   91.99,
+   "tiempo,"
+  ],
+  [
+   92.61,
+   92.87,
+   "así"
+  ],
+  [
+   92.87,
+   93.01,
+   "que"
+  ],
+  [
+   93.01,
+   93.15,
+   "los"
+  ],
+  [
+   93.15,
+   93.53,
+   "soldados"
+  ],
+  [
+   93.53,
+   93.89,
+   "fueron"
+  ],
+  [
+   93.89,
+   94.07,
+   "a"
+  ],
+  [
+   94.07,
+   94.25,
+   "pie."
+  ],
+  [
+   94.97,
+   95.17,
+   "Ocho"
+  ],
+  [
+   95.17,
+   95.55,
+   "equipos"
+  ],
+  [
+   95.55,
+   95.69,
+   "del"
+  ],
+  [
+   95.69,
+   96.09,
+   "ejército"
+  ],
+  [
+   96.09,
+   96.53,
+   "caminaron"
+  ],
+  [
+   96.53,
+   96.79,
+   "unas"
+  ],
+  [
+   96.79,
+   97.11,
+   "diez"
+  ],
+  [
+   97.11,
+   97.51,
+   "horas"
+  ],
+  [
+   97.51,
+   97.75,
+   "sobre"
+  ],
+  [
+   97.75,
+   97.93,
+   "la"
+  ],
+  [
+   97.93,
+   98.17,
+   "nieve"
+  ],
+  [
+   98.17,
+   98.39,
+   "para"
+  ],
+  [
+   98.39,
+   98.65,
+   "llegar."
+  ],
+  [
+   99.57,
+   99.71,
+   "Al"
+  ],
+  [
+   99.71,
+   99.93,
+   "llegar,"
+  ],
+  [
+   100.35,
+   100.79,
+   "montaron"
+  ],
+  [
+   100.79,
+   100.95,
+   "un"
+  ],
+  [
+   100.95,
+   101.33,
+   "campamento"
+  ],
+  [
+   101.33,
+   101.75,
+   "médico"
+  ],
+  [
+   101.75,
+   102.27,
+   "y"
+  ],
+  [
+   102.27,
+   102.41,
+   "una"
+  ],
+  [
+   102.41,
+   102.65,
+   "pista"
+  ],
+  [
+   102.65,
+   103.19,
+   "improvisada"
+  ],
+  [
+   103.19,
+   103.37,
+   "para"
+  ],
+  [
+   103.37,
+   103.99,
+   "helicópteros."
+  ],
+  [
+   104.65,
+   104.93,
+   "Cuando"
+  ],
+  [
+   104.93,
+   105.39,
+   "llegaron,"
+  ],
+  [
+   105.71,
+   106.03,
+   "empezaron"
+  ],
+  [
+   106.03,
+   106.17,
+   "a"
+  ],
+  [
+   106.17,
+   106.45,
+   "acabar"
+  ],
+  [
+   106.45,
+   107.33,
+   "sin"
+  ],
+  [
+   107.33,
+   107.77,
+   "maquinaria"
+  ],
+  [
+   107.77,
+   108.17,
+   "pesada,"
+  ],
+  [
+   108.69,
+   108.95,
+   "con"
+  ],
+  [
+   108.95,
+   109.33,
+   "palas"
+  ],
+  [
+   109.33,
+   109.87,
+   "y"
+  ],
+  [
+   109.87,
+   110.01,
+   "con"
+  ],
+  [
+   110.01,
+   110.13,
+   "las"
+  ],
+  [
+   110.13,
+   110.37,
+   "manos."
+  ],
+  [
+   110.37,
+   111.25,
+   "Y"
+  ],
+  [
+   111.25,
+   111.59,
+   "entonces,"
+  ],
+  [
+   112.03,
+   112.27,
+   "el"
+  ],
+  [
+   112.27,
+   112.67,
+   "milagro."
+  ],
+  [
+   113.25,
+   113.65,
+   "Sacaron"
+  ],
+  [
+   113.65,
+   113.83,
+   "con"
+  ],
+  [
+   113.83,
+   114.07,
+   "vida"
+  ],
+  [
+   114.07,
+   114.21,
+   "a"
+  ],
+  [
+   114.21,
+   114.31,
+   "un"
+  ],
+  [
+   114.31,
+   114.55,
+   "niño"
+  ],
+  [
+   114.55,
+   114.91,
+   "llamado"
+  ],
+  [
+   114.91,
+   115.41,
+   "Suheil."
+  ],
+  [
+   116.17,
+   116.31,
+   "Un"
+  ],
+  [
+   116.31,
+   116.43,
+   "día"
+  ],
+  [
+   116.43,
+   116.73,
+   "después,"
+  ],
+  [
+   117.25,
+   117.81,
+   "encontraron"
+  ],
+  [
+   117.81,
+   117.93,
+   "a"
+  ],
+  [
+   117.93,
+   118.11,
+   "Omar,"
+  ],
+  [
+   118.67,
+   118.85,
+   "de"
+  ],
+  [
+   118.85,
+   119.27,
+   "17"
+  ],
+  [
+   119.27,
+   119.65,
+   "años,"
+  ],
+  [
+   120.19,
+   120.47,
+   "vivo,"
+  ],
+  [
+   121.19,
+   121.49,
+   "después"
+  ],
+  [
+   121.49,
+   121.65,
+   "de"
+  ],
+  [
+   121.65,
+   121.79,
+   "casi"
+  ],
+  [
+   121.79,
+   122.29,
+   "cinco"
+  ],
+  [
+   122.29,
+   122.65,
+   "días"
+  ],
+  [
+   122.65,
+   123.05,
+   "bajo"
+  ],
+  [
+   123.05,
+   123.23,
+   "la"
+  ],
+  [
+   123.23,
+   123.49,
+   "nieve."
+  ],
+  [
+   124.41,
+   124.69,
+   "Vecinos"
+  ],
+  [
+   124.69,
+   124.83,
+   "de"
+  ],
+  [
+   124.83,
+   124.99,
+   "otras"
+  ],
+  [
+   124.99,
+   125.41,
+   "aldeas"
+  ],
+  [
+   125.41,
+   125.71,
+   "también"
+  ],
+  [
+   125.71,
+   126.21,
+   "caminaron"
+  ],
+  [
+   126.21,
+   126.39,
+   "por"
+  ],
+  [
+   126.39,
+   126.53,
+   "la"
+  ],
+  [
+   126.53,
+   126.79,
+   "nieve"
+  ],
+  [
+   126.79,
+   127.29,
+   "para"
+  ],
+  [
+   127.29,
+   127.57,
+   "ayudar"
+  ],
+  [
+   127.57,
+   127.66,
+   "a"
+  ],
+  [
+   127.74,
+   128.46,
+   "Pero"
+  ],
+  [
+   128.46,
+   128.72,
+   "para"
+  ],
+  [
+   128.72,
+   129.04,
+   "muchos"
+  ],
+  [
+   129.04,
+   129.72,
+   "no"
+  ],
+  [
+   129.72,
+   130.0,
+   "hubo"
+  ],
+  [
+   130.0,
+   130.26,
+   "tiempo."
+  ],
+  [
+   131.24,
+   131.74,
+   "Hasta"
+  ],
+  [
+   131.74,
+   132.04,
+   "ahora,"
+  ],
+  [
+   132.24,
+   132.46,
+   "se"
+  ],
+  [
+   132.46,
+   132.56,
+   "han"
+  ],
+  [
+   132.56,
+   133.1,
+   "recuperado"
+  ],
+  [
+   133.1,
+   133.64,
+   "72"
+  ],
+  [
+   133.64,
+   134.3,
+   "cuerpos"
+  ],
+  [
+   134.3,
+   134.5,
+   "en"
+  ],
+  [
+   134.5,
+   134.58,
+   "la"
+  ],
+  [
+   134.58,
+   134.82,
+   "zona."
+  ],
+  [
+   135.56,
+   135.82,
+   "Y"
+  ],
+  [
+   135.82,
+   136.18,
+   "todavía"
+  ],
+  [
+   136.18,
+   136.64,
+   "buscan"
+  ],
+  [
+   136.64,
+   136.76,
+   "a"
+  ],
+  [
+   136.76,
+   136.9,
+   "diez"
+  ],
+  [
+   136.9,
+   137.44,
+   "personas."
+  ],
+  [
+   138.28,
+   138.72,
+   "Solo"
+  ],
+  [
+   138.72,
+   138.9,
+   "en"
+  ],
+  [
+   138.9,
+   139.84,
+   "Goundgulshake,"
+  ],
+  [
+   140.24,
+   140.74,
+   "47."
+  ],
+  [
+   141.8,
+   142.32,
+   "Ahora"
+  ],
+  [
+   142.32,
+   142.52,
+   "los"
+  ],
+  [
+   142.52,
+   143.16,
+   "helicópteros"
+  ],
+  [
+   143.16,
+   143.56,
+   "Chinook"
+  ],
+  [
+   143.56,
+   144.16,
+   "sacan"
+  ],
+  [
+   144.16,
+   144.24,
+   "a"
+  ],
+  [
+   144.24,
+   144.36,
+   "las"
+  ],
+  [
+   144.36,
+   144.84,
+   "familias"
+  ],
+  [
+   144.84,
+   144.98,
+   "de"
+  ],
+  [
+   144.98,
+   145.06,
+   "las"
+  ],
+  [
+   145.06,
+   145.26,
+   "zonas"
+  ],
+  [
+   145.26,
+   145.42,
+   "de"
+  ],
+  [
+   145.42,
+   145.8,
+   "peligro."
+  ],
+  [
+   146.6,
+   146.78,
+   "Ya"
+  ],
+  [
+   146.78,
+   147.16,
+   "llevaron"
+  ],
+  [
+   147.16,
+   147.28,
+   "a"
+  ],
+  [
+   147.28,
+   147.88,
+   "77"
+  ],
+  [
+   147.88,
+   148.54,
+   "personas"
+  ],
+  [
+   148.54,
+   148.9,
+   "hasta"
+  ],
+  [
+   148.9,
+   149.46,
+   "Srinagar."
+  ],
+  [
+   150.2,
+   150.54,
+   "Y"
+  ],
+  [
+   150.54,
+   150.62,
+   "hay"
+  ],
+  [
+   150.62,
+   150.86,
+   "unas"
+  ],
+  [
+   150.86,
+   151.74,
+   "1450"
+  ],
+  [
+   151.74,
+   152.52,
+   "más"
+  ],
+  [
+   152.52,
+   152.88,
+   "en"
+  ],
+  [
+   152.88,
+   153.0,
+   "la"
+  ],
+  [
+   153.0,
+   153.26,
+   "lista"
+  ],
+  [
+   153.26,
+   153.48,
+   "para"
+  ],
+  [
+   153.48,
+   153.86,
+   "evacuar."
+  ],
+  [
+   154.84,
+   155.32,
+   "En"
+  ],
+  [
+   155.32,
+   155.8,
+   "Cachemira,"
+  ],
+  [
+   156.38,
+   156.44,
+   "la"
+  ],
+  [
+   156.44,
+   156.62,
+   "gente"
+  ],
+  [
+   156.62,
+   157.04,
+   "salió"
+  ],
+  [
+   157.04,
+   157.12,
+   "a"
+  ],
+  [
+   157.12,
+   157.62,
+   "protestar"
+  ],
+  [
+   157.62,
+   157.76,
+   "para"
+  ],
+  [
+   157.76,
+   158.12,
+   "exigir"
+  ],
+  [
+   158.12,
+   158.28,
+   "una"
+  ],
+  [
+   158.28,
+   158.5,
+   "ayuda"
+  ],
+  [
+   158.5,
+   158.92,
+   "más"
+  ],
+  [
+   158.92,
+   159.42,
+   "rápida."
+  ],
+  [
+   160.2,
+   160.4,
+   "Las"
+  ],
+  [
+   160.4,
+   160.64,
+   "zonas"
+  ],
+  [
+   160.64,
+   161.14,
+   "remotas"
+  ],
+  [
+   161.14,
+   161.32,
+   "como"
+  ],
+  [
+   161.32,
+   161.46,
+   "la"
+  ],
+  [
+   161.46,
+   161.7,
+   "nuestra"
+  ],
+  [
+   161.7,
+   162.0,
+   "son"
+  ],
+  [
+   162.0,
+   162.52,
+   "olvidadas,"
+  ],
+  [
+   163.04,
+   163.34,
+   "dijo"
+  ],
+  [
+   163.34,
+   163.56,
+   "uno"
+  ],
+  [
+   163.56,
+   163.7,
+   "de"
+  ],
+  [
+   163.7,
+   163.96,
+   "ellos."
+  ],
+  [
+   165.58,
+   165.78,
+   "Los"
+  ],
+  [
+   165.78,
+   166.18,
+   "vecinos"
+  ],
+  [
+   166.18,
+   166.4,
+   "lo"
+  ],
+  [
+   166.4,
+   166.56,
+   "habían"
+  ],
+  [
+   166.56,
+   167.1,
+   "advertido"
+  ],
+  [
+   167.1,
+   167.2,
+   "en"
+  ],
+  [
+   167.2,
+   167.32,
+   "un"
+  ],
+  [
+   167.32,
+   167.56,
+   "video."
+  ],
+  [
+   168.42,
+   168.66,
+   "Ahora"
+  ],
+  [
+   168.66,
+   168.9,
+   "ese"
+  ],
+  [
+   168.9,
+   169.28,
+   "video"
+  ],
+  [
+   169.28,
+   169.62,
+   "da"
+  ],
+  [
+   169.62,
+   169.74,
+   "la"
+  ],
+  [
+   169.74,
+   169.96,
+   "vuelta"
+  ],
+  [
+   169.96,
+   170.12,
+   "al"
+  ],
+  [
+   170.12,
+   170.34,
+   "mundo."
+  ],
+  [
+   171.38,
+   171.54,
+   "¿Tú"
+  ],
+  [
+   171.54,
+   171.74,
+   "crees"
+  ],
+  [
+   171.74,
+   171.84,
+   "que"
+  ],
+  [
+   171.84,
+   172.0,
+   "esta"
+  ],
+  [
+   172.0,
+   172.44,
+   "tragedia"
+  ],
+  [
+   172.44,
+   172.62,
+   "se"
+  ],
+  [
+   172.62,
+   172.9,
+   "pudo"
+  ],
+  [
+   172.9,
+   173.18,
+   "evitar?"
+  ],
+  [
+   174.16,
+   174.64,
+   "Cuéntamelo"
+  ],
+  [
+   174.64,
+   174.7,
+   "en"
+  ],
+  [
+   174.7,
+   174.8,
+   "los"
+  ],
+  [
+   174.8,
+   175.22,
+   "comentarios"
+  ],
+  [
+   175.22,
+   175.62,
+   "y"
+  ],
+  [
+   175.62,
+   176.18,
+   "suscríbete"
+  ],
+  [
+   176.18,
+   176.4,
+   "a"
+  ],
+  [
+   176.4,
+   176.68,
+   "Ritmer."
+  ]
+ ]
+}

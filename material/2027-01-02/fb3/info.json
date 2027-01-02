@@ -1,0 +1,2524 @@
+{
+ "eid": "fb3",
+ "hook_fin": 5.6,
+ "duracion_voz": 155.77,
+ "segmentos": [
+  {
+   "texto": "Por primera vez en su historia, la lluvia detuvo el desfile más famoso de Estados Unidos.",
+   "t0": 0.0,
+   "img": "v_00.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=Q-aUdcnqcSs",
+    "desde": 15,
+    "dur": 6,
+    "buscar_video": [
+     "Rose Parade",
+     "Pasadena storm"
+    ],
+    "buscar": [
+     "Rose Parade",
+     "Pasadena storm"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Es el Desfile de las Rosas de Pasadena, en California.",
+   "t0": 5.6,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Rose Parade float",
+     "Tournament of Roses Parade"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Se hace cada primero de enero desde mil ochocientos noventa.",
+   "t0": 9.23,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Rose Parade 1890",
+     "Tournament of Roses history"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Nació de un club de Pasadena que adornaba carruajes con flores para presumir el buen clima de California en pleno invierno.",
+   "t0": 12.69,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Tournament of Roses 1900 floats",
+     "Rose Parade history carriage"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Hoy sus carrozas deben ir cubiertas por completo de flores, semillas, hojas o cortezas.",
+   "t0": 19.57,
+   "img": "esc_04.jpg",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=fi1r2ZGdlqA",
+    "desde": 20,
+    "dur": 6,
+    "buscar_video": [
+     "Rose Parade floats",
+     "Rose Parade float flowers"
+    ],
+    "buscar": [
+     "Rose Parade floats",
+     "Rose Parade float flowers"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Una sola puede llevar unas diecisiete mil rosas, cada una en su propio tubito con agua.",
+   "t0": 26.15,
+   "img": "esc_05.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Rose Parade float roses",
+     "float decorating roses"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y la ven en persona unas setecientas mil personas.",
+   "t0": 31.81,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Rose Parade crowd",
+     "Colorado Boulevard Pasadena"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y gente de todo el mundo la sigue por televisión. Tiene una regla curiosa: nunca se hace en domingo.",
+   "t0": 35.23,
+   "img": "esc_07.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Rose Parade television",
+     "Rose Parade marching band"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Solo se había cancelado en la Segunda Guerra Mundial y en la pandemia. Nunca por el clima.",
+   "t0": 42.03,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Rose Parade",
+     "Rose Bowl stadium"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Hasta ahora.",
+   "t0": 49.43,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "storm clouds Los Angeles",
+     "atmospheric river"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El año pasado ya había desfilado bajo la lluvia, por primera vez en veinte años. Pero esta vez era diferente.",
+   "t0": 50.23,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Rose Parade rain 2026",
+     "Rose Parade umbrella"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Un río atmosférico, una franja enorme de humedad que venía desde el golfo de Alaska, se lanzó sobre el sur de California.",
+   "t0": 56.35,
+   "img": "esc_11.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "atmospheric river satellite",
+     "atmospheric river California"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Muchas zonas ya tenían el doble de la lluvia normal para esta época.",
+   "t0": 63.65,
+   "img": "esc_12.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "rain Los Angeles street",
+     "heavy rain California"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Para el día de Año Nuevo se anunciaban hasta veinte centímetros de lluvia en Los Ángeles, ráfagas de hasta noventa y cinco kilómetros por hora y el nivel máximo de peligro por inundaciones.",
+   "t0": 67.19,
+   "img": "v_13.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=29pr_455qUo",
+    "desde": 20,
+    "dur": 6,
+    "buscar_video": [
+     "Los Angeles flooding",
+     "flooded street California"
+    ],
+    "buscar": [
+     "Los Angeles flooding",
+     "flooded street California"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Los organizadores dijeron que hacer el desfile así no era seguro.",
+   "t0": 78.09,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=WGCMUZVMnAA",
+    "desde": 20,
+    "dur": 5,
+    "buscar_video": [
+     "Pasadena rain",
+     "Rose Parade rain"
+    ],
+    "buscar": [
+     "Pasadena rain",
+     "Rose Parade rain"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Lo decidieron después de consultar al Servicio Meteorológico, a los bomberos y a la policía de Pasadena.",
+   "t0": 81.87,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "National Weather Service",
+     "Pasadena police"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y lo movieron al sábado dos de enero.",
+   "t0": 87.05,
+   "img": "esc_16.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Pasadena City Hall",
+     "Colorado Boulevard"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y su presidente prometió que todas las carrozas, bandas y caballos estarían ahí.",
+   "t0": 89.79,
+   "img": "esc_17.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Rose Parade equestrian",
+     "Rose Parade band"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Tenían razón.",
+   "t0": 94.95,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "storm Los Angeles rain",
+     "flooded freeway Los Angeles"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El viernes, durante media hora, hasta la ciudad de Los Ángeles estuvo bajo alerta de tornado.",
+   "t0": 96.25,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "tornado warning Los Angeles",
+     "storm clouds Los Angeles"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El jueves, un tornado tocó tierra en Altadena, muy cerca de Pasadena, con vientos de al menos ciento veinte kilómetros por hora.",
+   "t0": 101.17,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=MHzBUfjDmf8",
+    "desde": 20,
+    "dur": 6,
+    "buscar_video": [
+     "tornado damage California",
+     "Altadena storm"
+    ],
+    "buscar": [
+     "tornado damage California",
+     "Altadena storm"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Derribó árboles y le arrancó parte del techo a una casa.",
+   "t0": 108.95,
+   "img": "esc_21.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "tornado damage roof",
+     "Altadena"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "En las montañas cayeron más de treinta centímetros de agua en solo tres días.",
+   "t0": 111.93,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=Cv2d0QVTu0M",
+    "desde": 20,
+    "dur": 6,
+    "buscar_video": [
+     "mudslide California",
+     "flood water rescue"
+    ],
+    "buscar": [
+     "mudslide California",
+     "flood water rescue"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Hubo rescates en el agua, deslaves y órdenes de evacuación en Malibú, Topanga y Pacific Palisades.",
+   "t0": 118.62,
+   "img": null,
+   "escena": {
+    "tipo": "video",
+    "url": "https://www.youtube.com/watch?v=k8RkZlp8i0Y",
+    "desde": 20,
+    "dur": 6,
+    "buscar_video": [
+     "water rescue flood",
+     "Malibu mudslide"
+    ],
+    "buscar": [
+     "water rescue flood",
+     "Malibu mudslide"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "El gobernador desplegó a más de doce mil rescatistas.",
+   "t0": 127.08,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "California firefighters rescue",
+     "swift water rescue California"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Y Los Ángeles canceló su cuenta regresiva de Año Nuevo.",
+   "t0": 131.14,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Los Angeles New Year",
+     "Los Angeles skyline rain"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Los expertos lo relacionan con un océano Pacífico mucho más caliente de lo normal.",
+   "t0": 135.88,
+   "img": null,
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Pacific Ocean storm",
+     "ocean waves storm"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Así, la tradición que nació para presumir el sol de California terminó vencida por la lluvia.",
+   "t0": 141.96,
+   "img": "esc_27.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Rose Parade float",
+     "Pasadena rain"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "¿Tú habrías ido al desfile bajo la tormenta? Cuéntamelo en los comentarios y suscríbete a Ridmer.",
+   "t0": 149.12,
+   "img": "esc_28.jpg",
+   "escena": {
+    "tipo": "foto",
+    "buscar": [
+     "Rose Parade float flowers",
+     "Rose Parade"
+    ]
+   },
+   "short": false,
+   "rotulo": ""
+  }
+ ],
+ "palabras": [
+  [
+   0.08,
+   0.41,
+   "Por"
+  ],
+  [
+   0.41,
+   0.77,
+   "primera"
+  ],
+  [
+   0.77,
+   1.07,
+   "vez"
+  ],
+  [
+   1.07,
+   1.31,
+   "en"
+  ],
+  [
+   1.31,
+   1.45,
+   "su"
+  ],
+  [
+   1.45,
+   1.87,
+   "historia,"
+  ],
+  [
+   2.65,
+   2.87,
+   "la"
+  ],
+  [
+   2.87,
+   3.19,
+   "lluvia"
+  ],
+  [
+   3.19,
+   3.55,
+   "detuvo"
+  ],
+  [
+   3.55,
+   3.69,
+   "el"
+  ],
+  [
+   3.69,
+   4.13,
+   "desfile"
+  ],
+  [
+   4.13,
+   4.49,
+   "más"
+  ],
+  [
+   4.49,
+   4.97,
+   "famoso"
+  ],
+  [
+   4.97,
+   5.29,
+   "de"
+  ],
+  [
+   5.29,
+   5.6,
+   "Estados"
+  ],
+  [
+   5.68,
+   5.86,
+   "Es"
+  ],
+  [
+   5.86,
+   6.02,
+   "el"
+  ],
+  [
+   6.02,
+   6.54,
+   "desfile"
+  ],
+  [
+   6.54,
+   6.7,
+   "de"
+  ],
+  [
+   6.7,
+   6.86,
+   "las"
+  ],
+  [
+   6.86,
+   7.24,
+   "rosas"
+  ],
+  [
+   7.24,
+   7.36,
+   "de"
+  ],
+  [
+   7.36,
+   7.86,
+   "pasadena"
+  ],
+  [
+   7.86,
+   8.16,
+   "en"
+  ],
+  [
+   8.16,
+   8.62,
+   "California."
+  ],
+  [
+   9.48,
+   9.76,
+   "Se"
+  ],
+  [
+   9.76,
+   9.9,
+   "hace"
+  ],
+  [
+   9.9,
+   10.3,
+   "cada"
+  ],
+  [
+   10.3,
+   10.58,
+   "1"
+  ],
+  [
+   10.58,
+   10.84,
+   "de"
+  ],
+  [
+   10.84,
+   11.14,
+   "enero"
+  ],
+  [
+   11.14,
+   11.36,
+   "desde"
+  ],
+  [
+   11.36,
+   12.06,
+   "1890."
+  ],
+  [
+   12.94,
+   13.5,
+   "Nació"
+  ],
+  [
+   13.5,
+   13.66,
+   "de"
+  ],
+  [
+   13.66,
+   13.74,
+   "un"
+  ],
+  [
+   13.74,
+   13.94,
+   "club"
+  ],
+  [
+   13.94,
+   14.06,
+   "de"
+  ],
+  [
+   14.06,
+   14.5,
+   "pasadena"
+  ],
+  [
+   14.5,
+   14.74,
+   "que"
+  ],
+  [
+   14.74,
+   15.2,
+   "adornaba"
+  ],
+  [
+   15.2,
+   15.76,
+   "carrajes"
+  ],
+  [
+   15.76,
+   16.0,
+   "con"
+  ],
+  [
+   16.0,
+   16.3,
+   "flores"
+  ],
+  [
+   16.3,
+   16.62,
+   "para"
+  ],
+  [
+   16.62,
+   17.14,
+   "presumir"
+  ],
+  [
+   17.14,
+   17.3,
+   "el"
+  ],
+  [
+   17.3,
+   17.48,
+   "buen"
+  ],
+  [
+   17.48,
+   17.86,
+   "clima"
+  ],
+  [
+   17.86,
+   17.98,
+   "de"
+  ],
+  [
+   17.98,
+   18.48,
+   "California"
+  ],
+  [
+   18.48,
+   18.68,
+   "en"
+  ],
+  [
+   18.68,
+   18.88,
+   "pleno"
+  ],
+  [
+   18.88,
+   19.26,
+   "invierno."
+  ],
+  [
+   19.82,
+   20.22,
+   "Hoy"
+  ],
+  [
+   20.22,
+   20.38,
+   "sus"
+  ],
+  [
+   20.38,
+   20.96,
+   "carrosas"
+  ],
+  [
+   20.96,
+   21.2,
+   "deben"
+  ],
+  [
+   21.2,
+   21.42,
+   "ir"
+  ],
+  [
+   21.42,
+   21.9,
+   "cubiertas"
+  ],
+  [
+   21.9,
+   22.1,
+   "por"
+  ],
+  [
+   22.1,
+   22.62,
+   "completo"
+  ],
+  [
+   22.62,
+   22.86,
+   "de"
+  ],
+  [
+   22.86,
+   23.22,
+   "flores,"
+  ],
+  [
+   23.58,
+   24.02,
+   "semillas,"
+  ],
+  [
+   24.42,
+   24.76,
+   "hojas"
+  ],
+  [
+   24.76,
+   25.08,
+   "o"
+  ],
+  [
+   25.08,
+   25.64,
+   "cortezas."
+  ],
+  [
+   26.4,
+   26.58,
+   "Una"
+  ],
+  [
+   26.58,
+   26.84,
+   "sola"
+  ],
+  [
+   26.84,
+   27.08,
+   "puede"
+  ],
+  [
+   27.08,
+   27.34,
+   "llevar"
+  ],
+  [
+   27.34,
+   27.58,
+   "unas"
+  ],
+  [
+   27.58,
+   28.14,
+   "17"
+  ],
+  [
+   28.14,
+   28.48,
+   "mil"
+  ],
+  [
+   28.48,
+   28.98,
+   "rosas,"
+  ],
+  [
+   29.3,
+   29.58,
+   "cada"
+  ],
+  [
+   29.58,
+   29.86,
+   "una"
+  ],
+  [
+   29.86,
+   29.98,
+   "en"
+  ],
+  [
+   29.98,
+   30.12,
+   "su"
+  ],
+  [
+   30.12,
+   30.46,
+   "propio"
+  ],
+  [
+   30.46,
+   30.9,
+   "tubito"
+  ],
+  [
+   30.9,
+   31.1,
+   "con"
+  ],
+  [
+   31.1,
+   31.3,
+   "agua."
+  ],
+  [
+   32.06,
+   32.22,
+   "Y"
+  ],
+  [
+   32.22,
+   32.32,
+   "la"
+  ],
+  [
+   32.32,
+   32.42,
+   "ven"
+  ],
+  [
+   32.42,
+   32.52,
+   "en"
+  ],
+  [
+   32.52,
+   32.8,
+   "persona"
+  ],
+  [
+   32.8,
+   33.02,
+   "a"
+  ],
+  [
+   33.02,
+   33.12,
+   "unas"
+  ],
+  [
+   33.12,
+   33.48,
+   "700"
+  ],
+  [
+   33.48,
+   34.24,
+   "mil"
+  ],
+  [
+   34.24,
+   34.84,
+   "personas."
+  ],
+  [
+   35.48,
+   35.64,
+   "Y"
+  ],
+  [
+   35.64,
+   35.82,
+   "gente"
+  ],
+  [
+   35.82,
+   36.0,
+   "de"
+  ],
+  [
+   36.0,
+   36.16,
+   "todo"
+  ],
+  [
+   36.16,
+   36.3,
+   "el"
+  ],
+  [
+   36.3,
+   36.52,
+   "mundo"
+  ],
+  [
+   36.52,
+   36.72,
+   "la"
+  ],
+  [
+   36.72,
+   36.96,
+   "sigue"
+  ],
+  [
+   36.96,
+   37.14,
+   "por"
+  ],
+  [
+   37.14,
+   37.7,
+   "televisión."
+  ],
+  [
+   38.32,
+   38.66,
+   "Tiene"
+  ],
+  [
+   38.66,
+   38.94,
+   "una"
+  ],
+  [
+   38.94,
+   39.36,
+   "arregla"
+  ],
+  [
+   39.36,
+   39.94,
+   "curiosa."
+  ],
+  [
+   40.44,
+   40.8,
+   "Nunca"
+  ],
+  [
+   40.8,
+   41.02,
+   "se"
+  ],
+  [
+   41.02,
+   41.22,
+   "hace"
+  ],
+  [
+   41.22,
+   41.38,
+   "en"
+  ],
+  [
+   41.38,
+   41.7,
+   "domingo."
+  ],
+  [
+   42.28,
+   42.7,
+   "Solo"
+  ],
+  [
+   42.7,
+   42.9,
+   "se"
+  ],
+  [
+   42.9,
+   43.06,
+   "había"
+  ],
+  [
+   43.06,
+   43.54,
+   "cancelado"
+  ],
+  [
+   43.54,
+   43.64,
+   "en"
+  ],
+  [
+   43.64,
+   43.72,
+   "la"
+  ],
+  [
+   43.72,
+   44.1,
+   "Segunda"
+  ],
+  [
+   44.1,
+   44.32,
+   "Guerra"
+  ],
+  [
+   44.32,
+   44.78,
+   "Mundial"
+  ],
+  [
+   44.78,
+   45.0,
+   "y"
+  ],
+  [
+   45.0,
+   45.08,
+   "en"
+  ],
+  [
+   45.08,
+   45.16,
+   "la"
+  ],
+  [
+   45.16,
+   45.5,
+   "pandemia."
+  ],
+  [
+   46.16,
+   46.64,
+   "Nunca"
+  ],
+  [
+   46.64,
+   46.84,
+   "por"
+  ],
+  [
+   46.84,
+   46.94,
+   "el"
+  ],
+  [
+   46.94,
+   47.26,
+   "clima."
+  ],
+  [
+   48.08,
+   48.4,
+   "Hasta"
+  ],
+  [
+   48.4,
+   48.68,
+   "ahora."
+  ],
+  [
+   49.68,
+   49.9,
+   "El"
+  ],
+  [
+   49.9,
+   50.04,
+   "año"
+  ],
+  [
+   50.04,
+   50.32,
+   "pasado"
+  ],
+  [
+   50.32,
+   50.58,
+   "ya"
+  ],
+  [
+   50.58,
+   50.72,
+   "había"
+  ],
+  [
+   50.72,
+   51.22,
+   "desfilado"
+  ],
+  [
+   51.22,
+   51.36,
+   "bajo"
+  ],
+  [
+   51.36,
+   51.52,
+   "la"
+  ],
+  [
+   51.52,
+   51.86,
+   "lluvia."
+  ],
+  [
+   52.24,
+   52.32,
+   "Por"
+  ],
+  [
+   52.32,
+   52.74,
+   "primera"
+  ],
+  [
+   52.74,
+   53.02,
+   "vez"
+  ],
+  [
+   53.02,
+   53.18,
+   "en"
+  ],
+  [
+   53.18,
+   53.4,
+   "20"
+  ],
+  [
+   53.4,
+   53.7,
+   "años."
+  ],
+  [
+   54.42,
+   54.64,
+   "Pero"
+  ],
+  [
+   54.64,
+   55.0,
+   "esta"
+  ],
+  [
+   55.0,
+   55.18,
+   "vez"
+  ],
+  [
+   55.18,
+   55.38,
+   "era"
+  ],
+  [
+   55.38,
+   55.7,
+   "diferente."
+  ],
+  [
+   56.6,
+   56.78,
+   "Un"
+  ],
+  [
+   56.78,
+   57.04,
+   "río"
+  ],
+  [
+   57.04,
+   57.74,
+   "atmosférico,"
+  ],
+  [
+   58.12,
+   58.26,
+   "una"
+  ],
+  [
+   58.26,
+   58.6,
+   "franja"
+  ],
+  [
+   58.6,
+   59.14,
+   "enorme"
+  ],
+  [
+   59.14,
+   59.36,
+   "de"
+  ],
+  [
+   59.36,
+   59.68,
+   "humedad"
+  ],
+  [
+   59.68,
+   59.82,
+   "que"
+  ],
+  [
+   59.82,
+   60.1,
+   "venía"
+  ],
+  [
+   60.1,
+   60.26,
+   "desde"
+  ],
+  [
+   60.26,
+   60.44,
+   "el"
+  ],
+  [
+   60.44,
+   60.7,
+   "Golfo"
+  ],
+  [
+   60.7,
+   60.78,
+   "de"
+  ],
+  [
+   60.78,
+   61.08,
+   "Alaska,"
+  ],
+  [
+   61.5,
+   61.62,
+   "se"
+  ],
+  [
+   61.62,
+   62.02,
+   "lanzó"
+  ],
+  [
+   62.02,
+   62.24,
+   "sobre"
+  ],
+  [
+   62.24,
+   62.42,
+   "el"
+  ],
+  [
+   62.42,
+   62.58,
+   "sur"
+  ],
+  [
+   62.58,
+   62.72,
+   "de"
+  ],
+  [
+   62.72,
+   63.16,
+   "California."
+  ],
+  [
+   63.9,
+   64.16,
+   "Muchas"
+  ],
+  [
+   64.16,
+   64.42,
+   "zonas"
+  ],
+  [
+   64.42,
+   64.6,
+   "ya"
+  ],
+  [
+   64.6,
+   64.84,
+   "tenían"
+  ],
+  [
+   64.84,
+   65.04,
+   "el"
+  ],
+  [
+   65.04,
+   65.34,
+   "doble"
+  ],
+  [
+   65.34,
+   65.46,
+   "de"
+  ],
+  [
+   65.46,
+   65.58,
+   "la"
+  ],
+  [
+   65.58,
+   65.82,
+   "lluvia"
+  ],
+  [
+   65.82,
+   66.1,
+   "normal"
+  ],
+  [
+   66.1,
+   66.36,
+   "para"
+  ],
+  [
+   66.36,
+   66.56,
+   "esta"
+  ],
+  [
+   66.56,
+   66.82,
+   "época."
+  ],
+  [
+   67.44,
+   67.72,
+   "Para"
+  ],
+  [
+   67.72,
+   67.84,
+   "el"
+  ],
+  [
+   67.84,
+   67.98,
+   "día"
+  ],
+  [
+   67.98,
+   68.12,
+   "de"
+  ],
+  [
+   68.12,
+   68.28,
+   "año"
+  ],
+  [
+   68.28,
+   68.58,
+   "nuevo,"
+  ],
+  [
+   68.82,
+   68.92,
+   "se"
+  ],
+  [
+   68.92,
+   69.28,
+   "anunciaban"
+  ],
+  [
+   69.28,
+   69.52,
+   "hasta"
+  ],
+  [
+   69.52,
+   69.86,
+   "20"
+  ],
+  [
+   69.86,
+   70.58,
+   "centímetros"
+  ],
+  [
+   70.58,
+   70.78,
+   "de"
+  ],
+  [
+   70.78,
+   71.14,
+   "lluvia"
+  ],
+  [
+   71.14,
+   71.24,
+   "en"
+  ],
+  [
+   71.24,
+   71.38,
+   "Los"
+  ],
+  [
+   71.38,
+   71.78,
+   "Ángeles,"
+  ],
+  [
+   72.26,
+   72.84,
+   "ráfagas"
+  ],
+  [
+   72.84,
+   72.94,
+   "de"
+  ],
+  [
+   72.94,
+   73.08,
+   "hasta"
+  ],
+  [
+   73.08,
+   73.9,
+   "95"
+  ],
+  [
+   73.9,
+   74.48,
+   "kilómetros"
+  ],
+  [
+   74.48,
+   74.76,
+   "por"
+  ],
+  [
+   74.76,
+   74.94,
+   "hora"
+  ],
+  [
+   74.94,
+   75.5,
+   "y"
+  ],
+  [
+   75.5,
+   75.58,
+   "el"
+  ],
+  [
+   75.58,
+   75.74,
+   "nivel"
+  ],
+  [
+   75.74,
+   76.12,
+   "máximo"
+  ],
+  [
+   76.12,
+   76.36,
+   "de"
+  ],
+  [
+   76.36,
+   76.72,
+   "peligro"
+  ],
+  [
+   76.72,
+   76.88,
+   "por"
+  ],
+  [
+   76.88,
+   77.42,
+   "inundaciones."
+  ],
+  [
+   78.34,
+   78.52,
+   "Los"
+  ],
+  [
+   78.52,
+   79.08,
+   "organizadores"
+  ],
+  [
+   79.08,
+   79.46,
+   "dijeron"
+  ],
+  [
+   79.46,
+   79.56,
+   "que"
+  ],
+  [
+   79.56,
+   79.94,
+   "hacer"
+  ],
+  [
+   79.94,
+   80.06,
+   "el"
+  ],
+  [
+   80.06,
+   80.46,
+   "desfile"
+  ],
+  [
+   80.46,
+   80.72,
+   "así"
+  ],
+  [
+   80.72,
+   80.96,
+   "no"
+  ],
+  [
+   80.96,
+   81.1,
+   "era"
+  ],
+  [
+   81.1,
+   81.44,
+   "seguro."
+  ],
+  [
+   82.12,
+   82.26,
+   "Lo"
+  ],
+  [
+   82.26,
+   82.7,
+   "decidieron"
+  ],
+  [
+   82.7,
+   82.92,
+   "después"
+  ],
+  [
+   82.92,
+   83.12,
+   "de"
+  ],
+  [
+   83.12,
+   83.52,
+   "consultar"
+  ],
+  [
+   83.52,
+   83.66,
+   "al"
+  ],
+  [
+   83.66,
+   83.94,
+   "servicio"
+  ],
+  [
+   83.94,
+   84.74,
+   "meteorológico,"
+  ],
+  [
+   84.96,
+   84.98,
+   "a"
+  ],
+  [
+   84.98,
+   85.08,
+   "los"
+  ],
+  [
+   85.08,
+   85.58,
+   "bomberos"
+  ],
+  [
+   85.58,
+   85.7,
+   "y"
+  ],
+  [
+   85.7,
+   85.78,
+   "a"
+  ],
+  [
+   85.78,
+   85.84,
+   "la"
+  ],
+  [
+   85.84,
+   86.2,
+   "policía"
+  ],
+  [
+   86.2,
+   86.3,
+   "de"
+  ],
+  [
+   86.3,
+   86.74,
+   "Pasadena."
+  ],
+  [
+   87.3,
+   87.46,
+   "Y"
+  ],
+  [
+   87.46,
+   87.56,
+   "lo"
+  ],
+  [
+   87.56,
+   87.92,
+   "movieron"
+  ],
+  [
+   87.92,
+   88.12,
+   "al"
+  ],
+  [
+   88.12,
+   88.52,
+   "sábado"
+  ],
+  [
+   88.52,
+   88.94,
+   "2"
+  ],
+  [
+   88.94,
+   89.1,
+   "de"
+  ],
+  [
+   89.1,
+   89.4,
+   "enero."
+  ],
+  [
+   90.04,
+   90.24,
+   "Y"
+  ],
+  [
+   90.24,
+   90.34,
+   "su"
+  ],
+  [
+   90.34,
+   90.68,
+   "presidente"
+  ],
+  [
+   90.68,
+   91.18,
+   "prometió"
+  ],
+  [
+   91.18,
+   91.32,
+   "que"
+  ],
+  [
+   91.32,
+   91.6,
+   "todas"
+  ],
+  [
+   91.6,
+   91.84,
+   "las"
+  ],
+  [
+   91.84,
+   92.4,
+   "carrosas,"
+  ],
+  [
+   92.64,
+   92.96,
+   "bandas"
+  ],
+  [
+   92.96,
+   93.14,
+   "y"
+  ],
+  [
+   93.14,
+   93.64,
+   "caballos"
+  ],
+  [
+   93.64,
+   94.22,
+   "estarían"
+  ],
+  [
+   94.22,
+   94.42,
+   "ahí."
+  ],
+  [
+   95.2,
+   95.6,
+   "Tenían"
+  ],
+  [
+   95.6,
+   95.86,
+   "razón."
+  ],
+  [
+   96.5,
+   96.62,
+   "El"
+  ],
+  [
+   96.62,
+   97.0,
+   "viernes,"
+  ],
+  [
+   97.1,
+   97.26,
+   "durante"
+  ],
+  [
+   97.26,
+   97.68,
+   "media"
+  ],
+  [
+   97.68,
+   97.98,
+   "hora,"
+  ],
+  [
+   97.98,
+   98.34,
+   "hasta"
+  ],
+  [
+   98.34,
+   98.48,
+   "la"
+  ],
+  [
+   98.48,
+   98.68,
+   "ciudad"
+  ],
+  [
+   98.68,
+   98.84,
+   "de"
+  ],
+  [
+   98.84,
+   98.94,
+   "Los"
+  ],
+  [
+   98.94,
+   99.34,
+   "Ángeles"
+  ],
+  [
+   99.34,
+   99.68,
+   "estuvo"
+  ],
+  [
+   99.68,
+   99.88,
+   "bajo"
+  ],
+  [
+   99.88,
+   100.32,
+   "alerta"
+  ],
+  [
+   100.32,
+   100.46,
+   "de"
+  ],
+  [
+   100.46,
+   100.78,
+   "tornado."
+  ],
+  [
+   101.42,
+   101.88,
+   "El"
+  ],
+  [
+   101.88,
+   102.18,
+   "jueves,"
+  ],
+  [
+   102.64,
+   102.76,
+   "un"
+  ],
+  [
+   102.76,
+   103.12,
+   "tornado"
+  ],
+  [
+   103.12,
+   103.44,
+   "tocó"
+  ],
+  [
+   103.44,
+   103.72,
+   "tierra"
+  ],
+  [
+   103.72,
+   103.88,
+   "en"
+  ],
+  [
+   103.88,
+   104.06,
+   "alta"
+  ],
+  [
+   104.06,
+   104.42,
+   "dena,"
+  ],
+  [
+   104.7,
+   104.76,
+   "muy"
+  ],
+  [
+   104.76,
+   105.0,
+   "cerca"
+  ],
+  [
+   105.0,
+   105.16,
+   "de"
+  ],
+  [
+   105.16,
+   105.56,
+   "Pasadena,"
+  ],
+  [
+   105.98,
+   106.14,
+   "con"
+  ],
+  [
+   106.14,
+   106.46,
+   "vientos"
+  ],
+  [
+   106.46,
+   106.62,
+   "de"
+  ],
+  [
+   106.62,
+   106.7,
+   "al"
+  ],
+  [
+   106.7,
+   106.86,
+   "menos"
+  ],
+  [
+   106.86,
+   107.64,
+   "120"
+  ],
+  [
+   107.64,
+   108.14,
+   "kilómetros"
+  ],
+  [
+   108.14,
+   108.44,
+   "por"
+  ],
+  [
+   108.44,
+   108.62,
+   "hora."
+  ],
+  [
+   109.2,
+   109.56,
+   "Derribó"
+  ],
+  [
+   109.56,
+   109.88,
+   "árboles"
+  ],
+  [
+   109.88,
+   110.46,
+   "y"
+  ],
+  [
+   110.46,
+   110.56,
+   "le"
+  ],
+  [
+   110.56,
+   110.86,
+   "arrancó"
+  ],
+  [
+   110.86,
+   111.16,
+   "parte"
+  ],
+  [
+   111.16,
+   111.4,
+   "del"
+  ],
+  [
+   111.4,
+   111.7,
+   "techo"
+  ],
+  [
+   111.7,
+   111.84,
+   "a"
+  ],
+  [
+   111.84,
+   111.91,
+   "una"
+  ],
+  [
+   111.99,
+   112.39,
+   "En"
+  ],
+  [
+   112.39,
+   112.55,
+   "las"
+  ],
+  [
+   112.55,
+   113.27,
+   "montañas"
+  ],
+  [
+   113.27,
+   113.85,
+   "cayeron"
+  ],
+  [
+   113.85,
+   114.05,
+   "más"
+  ],
+  [
+   114.05,
+   114.23,
+   "de"
+  ],
+  [
+   114.23,
+   114.71,
+   "30"
+  ],
+  [
+   114.71,
+   115.47,
+   "centímetros"
+  ],
+  [
+   115.47,
+   115.75,
+   "de"
+  ],
+  [
+   115.75,
+   116.05,
+   "agua"
+  ],
+  [
+   116.05,
+   116.53,
+   "en"
+  ],
+  [
+   116.53,
+   116.91,
+   "solo"
+  ],
+  [
+   116.91,
+   117.39,
+   "tres"
+  ],
+  [
+   117.39,
+   117.75,
+   "días."
+  ],
+  [
+   118.87,
+   119.63,
+   "Hubo"
+  ],
+  [
+   119.63,
+   120.15,
+   "rescates"
+  ],
+  [
+   120.15,
+   120.39,
+   "en"
+  ],
+  [
+   120.39,
+   120.53,
+   "el"
+  ],
+  [
+   120.53,
+   120.79,
+   "agua,"
+  ],
+  [
+   121.31,
+   121.91,
+   "deslaves"
+  ],
+  [
+   121.91,
+   122.53,
+   "y"
+  ],
+  [
+   122.53,
+   122.97,
+   "órdenes"
+  ],
+  [
+   122.97,
+   123.07,
+   "de"
+  ],
+  [
+   123.07,
+   123.61,
+   "evacuación"
+  ],
+  [
+   123.61,
+   123.79,
+   "en"
+  ],
+  [
+   123.79,
+   124.27,
+   "Malibu,"
+  ],
+  [
+   124.75,
+   125.13,
+   "Topanga"
+  ],
+  [
+   125.13,
+   125.55,
+   "y"
+  ],
+  [
+   125.55,
+   125.93,
+   "Pacific"
+  ],
+  [
+   125.93,
+   126.57,
+   "Palisades."
+  ],
+  [
+   127.33,
+   127.51,
+   "El"
+  ],
+  [
+   127.51,
+   128.01,
+   "gobernador"
+  ],
+  [
+   128.01,
+   128.55,
+   "desplegó"
+  ],
+  [
+   128.55,
+   128.65,
+   "a"
+  ],
+  [
+   128.65,
+   128.83,
+   "más"
+  ],
+  [
+   128.83,
+   128.97,
+   "de"
+  ],
+  [
+   128.97,
+   129.23,
+   "12"
+  ],
+  [
+   129.23,
+   129.59,
+   ".000"
+  ],
+  [
+   129.59,
+   130.31,
+   "rescatistas."
+  ],
+  [
+   131.39,
+   131.71,
+   "Y"
+  ],
+  [
+   131.71,
+   131.87,
+   "Los"
+  ],
+  [
+   131.87,
+   132.25,
+   "Ángeles"
+  ],
+  [
+   132.25,
+   132.91,
+   "canceló"
+  ],
+  [
+   132.91,
+   133.13,
+   "su"
+  ],
+  [
+   133.13,
+   133.47,
+   "cuenta"
+  ],
+  [
+   133.47,
+   134.11,
+   "regresiva"
+  ],
+  [
+   134.11,
+   134.27,
+   "de"
+  ],
+  [
+   134.27,
+   134.49,
+   "año"
+  ],
+  [
+   134.49,
+   134.81,
+   "nuevo."
+  ],
+  [
+   136.13,
+   136.41,
+   "Los"
+  ],
+  [
+   136.41,
+   137.09,
+   "expertos"
+  ],
+  [
+   137.09,
+   137.25,
+   "lo"
+  ],
+  [
+   137.25,
+   137.75,
+   "relacionan"
+  ],
+  [
+   137.75,
+   137.93,
+   "con"
+  ],
+  [
+   137.93,
+   138.07,
+   "un"
+  ],
+  [
+   138.07,
+   138.47,
+   "océano"
+  ],
+  [
+   138.47,
+   139.15,
+   "pacífico"
+  ],
+  [
+   139.15,
+   139.75,
+   "mucho"
+  ],
+  [
+   139.75,
+   140.03,
+   "más"
+  ],
+  [
+   140.03,
+   140.51,
+   "caliente"
+  ],
+  [
+   140.51,
+   140.71,
+   "de"
+  ],
+  [
+   140.71,
+   140.83,
+   "lo"
+  ],
+  [
+   140.83,
+   141.13,
+   "normal."
+  ],
+  [
+   142.21,
+   142.55,
+   "Así,"
+  ],
+  [
+   143.23,
+   143.43,
+   "la"
+  ],
+  [
+   143.43,
+   143.89,
+   "tradición"
+  ],
+  [
+   143.89,
+   144.07,
+   "que"
+  ],
+  [
+   144.07,
+   144.35,
+   "nació"
+  ],
+  [
+   144.35,
+   144.57,
+   "para"
+  ],
+  [
+   144.57,
+   145.05,
+   "presumir"
+  ],
+  [
+   145.05,
+   145.17,
+   "el"
+  ],
+  [
+   145.17,
+   145.41,
+   "sol"
+  ],
+  [
+   145.41,
+   145.57,
+   "de"
+  ],
+  [
+   145.57,
+   146.17,
+   "California"
+  ],
+  [
+   146.17,
+   147.15,
+   "terminó"
+  ],
+  [
+   147.15,
+   147.63,
+   "vencida"
+  ],
+  [
+   147.63,
+   147.87,
+   "por"
+  ],
+  [
+   147.87,
+   148.01,
+   "la"
+  ],
+  [
+   148.01,
+   148.43,
+   "lluvia."
+  ],
+  [
+   149.37,
+   149.49,
+   "¿Tú"
+  ],
+  [
+   149.49,
+   149.83,
+   "habrías"
+  ],
+  [
+   149.83,
+   150.11,
+   "sido"
+  ],
+  [
+   150.11,
+   150.29,
+   "al"
+  ],
+  [
+   150.29,
+   150.73,
+   "desfile"
+  ],
+  [
+   150.73,
+   150.91,
+   "bajo"
+  ],
+  [
+   150.91,
+   151.09,
+   "la"
+  ],
+  [
+   151.09,
+   151.55,
+   "tormenta?"
+  ],
+  [
+   152.29,
+   152.83,
+   "Cuéntame"
+  ],
+  [
+   152.83,
+   152.93,
+   "en"
+  ],
+  [
+   152.93,
+   152.99,
+   "los"
+  ],
+  [
+   152.99,
+   153.47,
+   "comentarios"
+  ],
+  [
+   153.47,
+   153.99,
+   "y"
+  ],
+  [
+   153.99,
+   154.55,
+   "suscríbete"
+  ],
+  [
+   154.55,
+   154.79,
+   "a"
+  ],
+  [
+   154.79,
+   155.17,
+   "Riedner."
+  ]
+ ]
+}

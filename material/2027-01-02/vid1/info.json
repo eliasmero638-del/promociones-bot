@@ -1,0 +1,350 @@
+{
+ "eid": "vid1",
+ "hook_fin": 0.699,
+ "duracion_voz": 29.111,
+ "segmentos": [
+  {
+   "texto": "Uno.",
+   "t0": 0.0,
+   "img": "esc_00.jpg",
+   "escena": {
+    "tipo": "foto",
+    "url": "https://i.ytimg.com/vi/pOGg1DDwPO8/maxresdefault.jpg",
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Dos.",
+   "t0": 0.8,
+   "img": "v_01.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/20929/20929-720.mp4",
+    "desde": 0,
+    "dur": 7,
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Tres.",
+   "t0": 4.83,
+   "img": "esc_02.jpg",
+   "escena": {
+    "tipo": "foto",
+    "url": "https://i.ytimg.com/vi/LTbLHDeSZJ4/maxresdefault.jpg",
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Cuatro.",
+   "t0": 6.51,
+   "img": "v_03.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/19436/19436-720.mp4",
+    "desde": 0,
+    "dur": 7,
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Cinco.",
+   "t0": 9.77,
+   "img": "v_04.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14563/14563-720.mp4",
+    "desde": 0,
+    "dur": 7,
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Seis.",
+   "t0": 14.23,
+   "img": "v_05.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/15548/15548-720.mp4",
+    "desde": 0,
+    "dur": 7,
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Siete.",
+   "t0": 17.35,
+   "img": "v_06.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/29502/29502-720.mp4",
+    "desde": 0,
+    "dur": 7,
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Ocho.",
+   "t0": 18.99,
+   "img": "esc_07.jpg",
+   "escena": {
+    "tipo": "foto",
+    "url": "https://i.ytimg.com/vi/n9JTO0Qnc0c/maxresdefault.jpg",
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Nueve.",
+   "t0": 20.41,
+   "img": "esc_08.jpg",
+   "escena": {
+    "tipo": "foto",
+    "url": "https://i.ytimg.com/vi/349Btxwj550/maxresdefault.jpg",
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Diez.",
+   "t0": 21.97,
+   "img": "esc_09.jpg",
+   "escena": {
+    "tipo": "foto",
+    "url": "https://i.ytimg.com/vi/i-guoGo1O2c/maxresdefault.jpg",
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Once.",
+   "t0": 22.77,
+   "img": "v_10.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/14720/14720-720.mp4",
+    "desde": 0,
+    "dur": 7,
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Doce.",
+   "t0": 23.91,
+   "img": "esc_11.jpg",
+   "escena": {
+    "tipo": "foto",
+    "url": "https://i.ytimg.com/vi/wqNZ0q_GfCY/maxresdefault.jpg",
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Trece.",
+   "t0": 25.79,
+   "img": "esc_12.jpg",
+   "escena": {
+    "tipo": "foto",
+    "url": "https://i.ytimg.com/vi/bwHTdg2edZI/maxresdefault.jpg",
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Catorce.",
+   "t0": 27.89,
+   "img": "esc_13.jpg",
+   "escena": {
+    "tipo": "foto",
+    "url": "https://i.ytimg.com/vi/y1Kes_qR0CE/maxresdefault.jpg",
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Quince.",
+   "t0": 28.69,
+   "img": "esc_14.jpg",
+   "escena": {
+    "tipo": "foto",
+    "url": "https://i.ytimg.com/vi/reTARM7GCL4/maxresdefault.jpg",
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Dieciséis.",
+   "t0": 29.49,
+   "img": "v_15.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/8434/8434-720.mp4",
+    "desde": 0,
+    "dur": 7,
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Diecisiete.",
+   "t0": 30.29,
+   "img": "esc_16.jpg",
+   "escena": {
+    "tipo": "foto",
+    "url": "https://i.ytimg.com/vi/ZYfLHnxpnMc/maxresdefault.jpg",
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Dieciocho.",
+   "t0": 31.09,
+   "img": "v_17.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/24596/24596-720.mp4",
+    "desde": 0,
+    "dur": 7,
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  },
+  {
+   "texto": "Diecinueve.",
+   "t0": 31.89,
+   "img": "v_18.mp4",
+   "escena": {
+    "tipo": "video",
+    "url": "https://assets.mixkit.co/videos/35064/35064-720.mp4",
+    "desde": 0,
+    "dur": 7,
+    "buscar": []
+   },
+   "short": false,
+   "rotulo": ""
+  }
+ ],
+ "palabras": [
+  [
+   0.0,
+   0.24,
+   "1,"
+  ],
+  [
+   0.62,
+   1.0,
+   "2,"
+  ],
+  [
+   1.36,
+   2.5,
+   "3,"
+  ],
+  [
+   3.32,
+   4.14,
+   "4,"
+  ],
+  [
+   5.08,
+   5.8,
+   "5,"
+  ],
+  [
+   6.76,
+   7.32,
+   "6,"
+  ],
+  [
+   8.2,
+   9.04,
+   "7,"
+  ],
+  [
+   10.02,
+   10.54,
+   "8,"
+  ],
+  [
+   11.3,
+   11.94,
+   "9,"
+  ],
+  [
+   12.86,
+   13.5,
+   "10,"
+  ],
+  [
+   14.48,
+   15.12,
+   "11,"
+  ],
+  [
+   16.1,
+   16.58,
+   "12,"
+  ],
+  [
+   17.6,
+   18.14,
+   "13,"
+  ],
+  [
+   19.24,
+   19.66,
+   "14,"
+  ],
+  [
+   20.66,
+   21.3,
+   "15,"
+  ],
+  [
+   22.22,
+   23.12,
+   "16,"
+  ],
+  [
+   24.16,
+   25.08,
+   "17,"
+  ],
+  [
+   26.04,
+   26.86,
+   "18,"
+  ],
+  [
+   28.14,
+   28.56,
+   "19,"
+  ]
+ ]
+}
