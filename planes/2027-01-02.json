@@ -1,0 +1,1312 @@
+{
+ "fecha": "2027-01-02",
+ "videos": [
+  {
+   "eid": "fb1",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "hora_fb": "14:00",
+   "hora_short": "14:00",
+   "musica": "triste",
+   "articulo": "Avalancha de Gund Gul Sheikh, valle de Gurez (Cachemira, India), 27-dic-2026",
+   "fuente": "https://risingkashmir.com/top-stories/gurez-avalanche-toll-mounts-to-72-10-missing-12977601",
+   "fuentes": [
+    "https://risingkashmir.com/top-stories/gurez-avalanche-toll-mounts-to-72-10-missing-12977601",
+    "https://www.elimparcial.com/mundo/2026/12/31/avalancha-sepulto-la-aldea-de-gund-gul-sheikh-en-la-cachemira-india-tras-la-mayor-nevada-en-una-decada-y-dejo-al-menos-65-muertos-mientras-los-rescatistas-intentan-llegar-sin-maquinaria-pesada/",
+    "https://sundayguardianlive.com/india/gurez-avalanche-live-update-7-year-old-boy-found-alive-after-days-under-snow-but-what-villagers-warned-about-weeks-earlier-old-video-resurfaces-watch-viral-video-jammu-kashmir-avalanche-343772/"
+   ],
+   "titulo_youtube": "Pidieron AYUDA en un video un mes antes… y la NIEVE se tragó su aldea 😱",
+   "titulos_opciones": [
+    "Pidieron AYUDA en un video un mes antes… y la NIEVE se tragó su aldea 😱",
+    "AVALANCHA en Cachemira: la aldea que QUEDÓ ENTERRADA bajo la nieve",
+    "Pasó casi 5 DÍAS bajo la nieve… y lo sacaron VIVO: la avalancha de Gurez",
+    "Avalancha en India: 72 muertos y el VIDEO que lo advirtió todo",
+    "Una aldea del HIMALAYA desapareció bajo la nieve en una noche",
+    "Gurez: la avalancha que nadie quiso escuchar 😢",
+    "¿Se pudo evitar? La avalancha que sepultó una aldea en Cachemira"
+   ],
+   "descripcion_youtube": "Un mes antes, los vecinos de Gund Gul Sheikh grabaron un video pidiendo barreras contra avalanchas. El 27 de diciembre la nieve cayó sobre su aldea en el valle de Gurez, en el Himalaya.\nFuentes: Rising Kashmir, EFE, PTI.\n#avalancha #cachemira #himalaya #noticias #ridmer",
+   "etiquetas": [
+    "avalancha",
+    "avalancha Cachemira",
+    "Gurez",
+    "avalancha India",
+    "aldea enterrada nieve",
+    "Himalaya",
+    "rescate nieve"
+   ],
+   "texto_facebook": "Un mes antes grabaron un VIDEO pidiendo ayuda… y la nieve se tragó su aldea 😢 Un muchacho de 17 años aguantó casi 5 días bajo la nieve. ¿Tú crees que esta tragedia se pudo evitar? 👇 #Avalancha #Cachemira #Himalaya #Noticias",
+   "texto_tiktok": "Pidieron AYUDA en un video un mes antes… y la NIEVE se tragó su aldea 😱 72 muertos en el Himalaya y un muchacho que sobrevivió casi 5 días bajo la nieve. #avalancha #cachemira #himalaya #noticias #historiasreales",
+   "miniatura": {
+    "texto": "LO ADVIRTIERON"
+   },
+   "segmentos": [
+    {
+     "texto": "Un mes antes, los vecinos grabaron un video pidiendo ayuda. Y la nieve se tragó su aldea.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=pOGg1DDwPO8",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Gurez avalanche",
+       "Kashmir avalanche village"
+      ],
+      "buscar": [
+       "Gurez avalanche",
+       "Kashmir avalanche village"
+      ]
+     }
+    },
+    {
+     "texto": "Esto pasó en Gund Gul Sheikh, una aldea de unos cientos de habitantes en el valle de Gurez, en la Cachemira de la India.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 34.63,
+      "lon": 74.85,
+      "lugar": "GUREZ · CACHEMIRA, INDIA",
+      "km": 60,
+      "buscar": [
+       "Gurez valley",
+       "Gurez Kashmir winter"
+      ]
+     }
+    },
+    {
+     "texto": "Está en lo alto del Himalaya, muy cerca de la frontera con Pakistán.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gurez valley snow",
+       "Kishanganga river Gurez"
+      ]
+     }
+    },
+    {
+     "texto": "Cada invierno, la única carretera del valle se cierra por la nieve, de noviembre a mayo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Razdan pass snow",
+       "Gurez road snow"
+      ]
+     }
+    },
+    {
+     "texto": "En invierno, las familias quedan prácticamente aisladas del resto del país.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gurez valley winter",
+       "Kashmir village winter"
+      ]
+     }
+    },
+    {
+     "texto": "El veintiséis de noviembre, los vecinos grabaron un video.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gurez village houses",
+       "Kashmir village snow houses"
+      ]
+     }
+    },
+    {
+     "texto": "Pedían a las autoridades que pusieran barreras contra avalanchas en la ladera que está justo encima de sus casas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=LTbLHDeSZJ4",
+      "desde": 25,
+      "dur": 6,
+      "buscar_video": [
+       "Kashmir avalanche",
+       "snow slope village"
+      ],
+      "buscar": [
+       "Kashmir avalanche",
+       "snow slope village"
+      ]
+     }
+    },
+    {
+     "texto": "Según ellos, ya había dinero aprobado para esa obra. Pero nunca empezó: faltaba un permiso.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "avalanche barriers snow fence",
+       "snow nets mountain"
+      ]
+     }
+    },
+    {
+     "texto": "Dicen que hasta se abrió una licitación en agosto. Pero pasaron los meses y en la ladera no se puso nada.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "snow covered mountain slope",
+       "Himalaya slope snow"
+      ]
+     }
+    },
+    {
+     "texto": "Luego llegó la nevada. Diciembre dejó en la zona las mayores precipitaciones en medio siglo.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=349Btxwj550",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "heavy snowfall Kashmir",
+       "snowfall village"
+      ],
+      "buscar": [
+       "heavy snowfall Kashmir",
+       "snowfall village"
+      ]
+     }
+    },
+    {
+     "texto": "La nieve se acumuló durante días sobre la montaña.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "heavy snow Kashmir",
+       "snow mountain Himalaya"
+      ]
+     }
+    },
+    {
+     "texto": "Y el veintisiete de diciembre, toda esa masa se soltó y cayó sobre la aldea.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=n9JTO0Qnc0c",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "avalanche",
+       "avalanche caught on camera"
+      ],
+      "buscar": [
+       "avalanche",
+       "avalanche caught on camera"
+      ]
+     }
+    },
+    {
+     "texto": "Las casas quedaron enterradas. Se cortó la luz, y durante setenta y una horas no hubo señal de teléfono.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "avalanche buried houses",
+       "Gurez avalanche"
+      ]
+     }
+    },
+    {
+     "texto": "Nadie afuera sabía lo grave que era.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gurez avalanche rescue",
+       "snow buried village"
+      ]
+     }
+    },
+    {
+     "texto": "El jefe del gobierno de la región, Omar Abdullah, escribió: terribles noticias llegan desde Gurez.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Omar Abdullah",
+       "Srinagar"
+      ]
+     }
+    },
+    {
+     "texto": "Los helicópteros no podían volar por el mal tiempo, así que los soldados fueron a pie.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=i-guoGo1O2c",
+      "desde": 30,
+      "dur": 6,
+      "buscar_video": [
+       "Indian Army snow rescue",
+       "soldiers walking snow"
+      ],
+      "buscar": [
+       "Indian Army snow rescue",
+       "soldiers walking snow"
+      ]
+     }
+    },
+    {
+     "texto": "Ocho equipos del ejército caminaron unas diez horas sobre la nieve para llegar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Indian Army rescue snow",
+       "army soldiers snow march"
+      ]
+     }
+    },
+    {
+     "texto": "Al llegar, montaron un campamento médico y una pista improvisada para helicópteros.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "army medical camp snow",
+       "helipad snow"
+      ]
+     }
+    },
+    {
+     "texto": "Cuando llegaron, empezaron a cavar sin maquinaria pesada, con palas y con las manos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=wqNZ0q_GfCY",
+      "desde": 40,
+      "dur": 6,
+      "buscar_video": [
+       "rescuers digging snow",
+       "avalanche rescue digging"
+      ],
+      "buscar": [
+       "rescuers digging snow",
+       "avalanche rescue digging"
+      ]
+     }
+    },
+    {
+     "texto": "Y entonces, el milagro: sacaron con vida a un niño llamado Suhail.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "avalanche rescue survivor",
+       "Gurez rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Un día después, encontraron a Umar, de diecisiete años, vivo… después de casi cinco días bajo la nieve.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "avalanche survivor rescued",
+       "rescue snow alive"
+      ]
+     }
+    },
+    {
+     "texto": "Vecinos de otras aldeas también caminaron por la nieve para ayudar a buscar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "villagers snow rescue",
+       "Kashmir villagers snow"
+      ]
+     }
+    },
+    {
+     "texto": "Pero para muchos no hubo tiempo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gurez avalanche",
+       "Kashmir snow village"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta ahora se han recuperado setenta y dos cuerpos en la zona, y todavía buscan a diez personas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=bwHTdg2edZI",
+      "desde": 15,
+      "dur": 5,
+      "buscar_video": [
+       "Gurez avalanche",
+       "avalanche rescue operation"
+      ],
+      "buscar": [
+       "Gurez avalanche",
+       "avalanche rescue operation"
+      ]
+     }
+    },
+    {
+     "texto": "Solo en Gund Gul Sheikh, cuarenta y siete.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gurez avalanche village",
+       "Tulail valley"
+      ]
+     }
+    },
+    {
+     "texto": "Ahora los helicópteros Chinook sacan a las familias de las zonas de peligro. Ya llevaron a setenta y siete personas hasta Srinagar.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ZYfLHnxpnMc",
+      "desde": 5,
+      "dur": 6,
+      "buscar_video": [
+       "Chinook helicopter snow",
+       "helicopter evacuation snow"
+      ],
+      "buscar": [
+       "Chinook helicopter snow",
+       "helicopter evacuation snow"
+      ]
+     }
+    },
+    {
+     "texto": "Y hay unas mil cuatrocientas cincuenta más en la lista para evacuar.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Srinagar snow",
+       "Chinook helicopter"
+      ]
+     }
+    },
+    {
+     "texto": "En Cachemira, la gente salió a protestar para exigir una ayuda más rápida. Las zonas remotas como la nuestra son olvidadas, dijo uno de ellos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Srinagar protest",
+       "Kashmir protest"
+      ]
+     }
+    },
+    {
+     "texto": "Los vecinos lo habían advertido en un video. Ahora ese video da la vuelta al mundo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gurez valley",
+       "Kashmir mountains snow"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú crees que esta tragedia se pudo evitar? Cuéntamelo en los comentarios y suscríbete a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Gurez valley snow",
+       "Himalaya snow sunset"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb2",
+   "tipo": "fb",
+   "encargo": "fb2",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "hora_fb": "17:00",
+   "hora_short": "17:00",
+   "musica": "tension",
+   "articulo": "Emergencias por ciberataques con IA en Maryland, Missouri, Kansas, Wyoming y Virginia (dic-2026)",
+   "fuente": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+   "fuentes": [
+    "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+    "https://hothardware.com/news/five-us-states-declare-state-of-emergency-over-escalating-ai-cyberattacks"
+   ],
+   "titulo_youtube": "5 estados de EE. UU. en EMERGENCIA… y el enemigo es una INTELIGENCIA ARTIFICIAL 😱",
+   "titulos_opciones": [
+    "5 estados de EE. UU. en EMERGENCIA… y el enemigo es una INTELIGENCIA ARTIFICIAL 😱",
+    "Ciberataques con IA: por qué 5 estados de Estados Unidos declararon EMERGENCIA",
+    "Hackers con INTELIGENCIA ARTIFICIAL atacaron 17 estados en diciembre",
+    "Los ataques informáticos subieron 3.000% en un mes: esto está pasando",
+    "La IA ya hace el trabajo de un equipo de HACKERS: el caso de Virginia",
+    "Entraron en Navidad y se llevaron datos: la emergencia de Virginia",
+    "¿La inteligencia artificial se salió de control? 5 estados en emergencia"
+   ],
+   "descripcion_youtube": "Maryland, Missouri, Kansas, Wyoming y Virginia declararon emergencia en diciembre por ataques informáticos que, según sus gobiernos, usan inteligencia artificial. Al menos 17 estados sufrieron ataques en sus sistemas de desempleo.\nFuentes: CBS News, AP, HotHardware.\n#inteligenciaartificial #hackers #ciberseguridad #ridmer",
+   "etiquetas": [
+    "ciberataque",
+    "inteligencia artificial",
+    "hackers IA",
+    "estado de emergencia",
+    "Virginia",
+    "ciberseguridad",
+    "hackeo"
+   ],
+   "texto_facebook": "Cinco estados de Estados Unidos declararon EMERGENCIA… y no es por un huracán 😱 Son ataques informáticos hechos con inteligencia artificial. ¿Tú crees que la IA se está saliendo de control? 👇 #InteligenciaArtificial #Hackers #Ciberseguridad #Tecnologia",
+   "texto_tiktok": "5 estados de EE. UU. en EMERGENCIA… y el enemigo es una INTELIGENCIA ARTIFICIAL 😱 Los ciberataques subieron 3.000% en un mes. #inteligenciaartificial #hackers #ciberseguridad #tecnologia #noticias",
+   "miniatura": {
+    "texto": "EMERGENCIA POR IA"
+   },
+   "segmentos": [
+    {
+     "texto": "Cinco estados de Estados Unidos declararon emergencia. Y esta vez no es por un huracán.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=HjdwKG5cm6o",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "cyber attack",
+       "server room"
+      ],
+      "buscar": [
+       "cyber attack",
+       "server room"
+      ]
+     }
+    },
+    {
+     "texto": "Es por una ola de ataques informáticos que, según sus gobiernos, se hacen con ayuda de inteligencia artificial.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hacker computer screen",
+       "cybersecurity"
+      ]
+     }
+    },
+    {
+     "texto": "Todo empezó a principios de diciembre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "server room data center",
+       "data center"
+      ]
+     }
+    },
+    {
+     "texto": "El once de diciembre, Maryland declaró emergencia: atacaron el sistema que paga a los desempleados.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=FfRSueND-Go",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "Maryland State House",
+       "unemployment office"
+      ],
+      "buscar": [
+       "Maryland State House",
+       "unemployment office"
+      ]
+     }
+    },
+    {
+     "texto": "Casi cuatro semanas después, ese sistema seguía caído.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Maryland State House",
+       "Annapolis Maryland"
+      ]
+     }
+    },
+    {
+     "texto": "El quince, Missouri detectó movimientos sospechosos en su seguro de desempleo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Missouri State Capitol",
+       "Jefferson City Missouri"
+      ]
+     }
+    },
+    {
+     "texto": "El veintiuno cayó el Departamento de Trabajo de Kansas. Luego Wyoming, atacado del ocho al veinticinco de diciembre.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Kansas State Capitol",
+       "Wyoming State Capitol"
+      ]
+     }
+    },
+    {
+     "texto": "Y la víspera de Año Nuevo, el quinto: Virginia.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=JhaRnBWHCjk",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Virginia State Capitol",
+       "Richmond Virginia"
+      ],
+      "buscar": [
+       "Virginia State Capitol",
+       "Richmond Virginia"
+      ]
+     }
+    },
+    {
+     "texto": "En plena Nochebuena y Navidad, alguien entró a los sistemas de su Departamento de Servicios Sociales.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Virginia Department of Social Services",
+       "Richmond Virginia capitol"
+      ]
+     }
+    },
+    {
+     "texto": "El estado confirmó que accedieron a datos de las tarjetas de ayuda para comida y a información personal de la gente.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "SNAP EBT card",
+       "EBT card"
+      ]
+     }
+    },
+    {
+     "texto": "Es la tarjeta con la que miles de familias compran su comida cada mes. También atacaron a la empresa que maneja la página de licencias de caza y pesca del estado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "grocery store checkout card",
+       "Virginia hunting fishing license"
+      ]
+     }
+    },
+    {
+     "texto": "La gobernadora firmó una orden de emergencia por cuarenta y cinco días.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=dRF9dR-KqAk",
+      "desde": 25,
+      "dur": 6,
+      "buscar_video": [
+       "Abigail Spanberger",
+       "Virginia governor"
+      ],
+      "buscar": [
+       "Abigail Spanberger",
+       "Virginia governor"
+      ]
+     }
+    },
+    {
+     "texto": "Aprobó hasta doce millones de dólares y mandó a la Guardia Nacional a defender las computadoras del estado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "National Guard cyber",
+       "National Guard cyber protection team"
+      ]
+     }
+    },
+    {
+     "texto": "Y ordenó que todos los ataques se reporten a un solo centro, para que los defensores compartan información al instante.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "cyber operations center screens",
+       "security operations center"
+      ]
+     }
+    },
+    {
+     "texto": "Pero lo más inquietante es la cifra: desde el primero de diciembre, los llamados de emergencia por ciberataques en el mundo subieron tres mil por ciento.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "cyber attack map",
+       "cybersecurity operations center"
+      ]
+     }
+    },
+    {
+     "texto": "Esa cifra es de la empresa de ciberseguridad Cloudflare. La gobernadora lo resumió así: las amenazas crecen en frecuencia y en sofisticación.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Cloudflare",
+       "cyber attack map"
+      ]
+     }
+    },
+    {
+     "texto": "Según la agencia Associated Press, al menos diecisiete estados sufrieron ataques en sus sistemas de desempleo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "cybersecurity operations center",
+       "computer code screen"
+      ]
+     }
+    },
+    {
+     "texto": "Miles de personas sin trabajo se quedaron sin cobrar su ayuda.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=ncDqqGvp-hs",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "unemployment office line",
+       "cyber attack news"
+      ],
+      "buscar": [
+       "unemployment office line",
+       "cyber attack news"
+      ]
+     }
+    },
+    {
+     "texto": "¿Y qué tiene que ver la inteligencia artificial?",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "artificial intelligence",
+       "AI robot computer"
+      ]
+     }
+    },
+    {
+     "texto": "Los expertos dicen que ahora hay programas de inteligencia artificial que hacen casi solos el trabajo de un equipo entero de hackers.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "artificial intelligence computer",
+       "hacker dark room"
+      ]
+     }
+    },
+    {
+     "texto": "Buscan una puerta abierta, entran y se llevan los datos, casi sin que una persona los guíe.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "server room lights",
+       "network cables"
+      ]
+     }
+    },
+    {
+     "texto": "Un experto de la Universidad de San Diego explicó que la inteligencia artificial hace que estos ataques sean más difíciles de detectar y de detener.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "University of San Diego",
+       "cybersecurity expert computer"
+      ]
+     }
+    },
+    {
+     "texto": "El FBI ya había avisado en noviembre: en algunos casos, los atacantes tomaron el control en menos de tres horas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "FBI headquarters",
+       "J. Edgar Hoover Building"
+      ]
+     }
+    },
+    {
+     "texto": "Hay una investigación criminal abierta. Y todavía no se sabe quién está detrás.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "FBI",
+       "cyber investigation"
+      ]
+     }
+    },
+    {
+     "texto": "Mientras tanto, los expertos repiten tres consejos: cambia tus contraseñas, activa la verificación en dos pasos y desconfía de cualquier mensaje que te pida tus datos.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "password security phone",
+       "two factor authentication"
+      ]
+     }
+    },
+    {
+     "texto": "Porque si esto le pasa a un gobierno, le puede pasar a cualquiera.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "hacker computer",
+       "smartphone security"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú crees que la inteligencia artificial se está saliendo de control? Cuéntamelo en los comentarios y suscríbete a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "artificial intelligence",
+       "server room"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb3",
+   "tipo": "fb",
+   "encargo": "fb3",
+   "intro": false,
+   "gancho": 1,
+   "titulo_video": " ",
+   "hora_fb": "20:00",
+   "hora_short": "20:00",
+   "musica": "suspenso",
+   "articulo": "Desfile de las Rosas 2027 aplazado por primera vez por el clima; tormenta de Año Nuevo en el sur de California",
+   "fuente": "https://www.foxweather.com/weather-news/rose-parade-postponed-dangeorus-atmopsheric-river-targets-iconic-college-football-game",
+   "fuentes": [
+    "https://www.foxweather.com/weather-news/rose-parade-postponed-dangeorus-atmopsheric-river-targets-iconic-college-football-game",
+    "https://aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551",
+    "https://laopinion.com/2026/12/30/se-temen-lluvias-catastroficas-por-tormenta-de-ano-nuevo-en-los-angeles-se-pospone-el-desfile-de-las-rosas/",
+    "https://www.yahoo.com/news/weather-news/articles/tornado-hits-la-powerful-storm-025216253.html",
+    "https://openthemagazine.com/world/explained-rose-parade-2027-postponed-for-the-first-time-why-is-americas-137-year-old-new-year-tradition-so-special"
+   ],
+   "titulo_youtube": "Por PRIMERA VEZ en su historia, la LLUVIA detuvo el Desfile de las Rosas 😱",
+   "titulos_opciones": [
+    "Por PRIMERA VEZ en su historia, la LLUVIA detuvo el Desfile de las Rosas 😱",
+    "Desfile de las Rosas APLAZADO: la tormenta que paralizó California en Año Nuevo",
+    "Tornado en Altadena y tormenta en Los Ángeles: lo que pasó en Año Nuevo",
+    "Río atmosférico en California: 30 cm de lluvia en 3 días",
+    "El desfile que nació para presumir el SOL… terminó vencido por la LLUVIA",
+    "Rose Parade 2027 postergado: por qué es HISTÓRICO",
+    "Tormenta en California: tornado, deslaves y evacuaciones en Año Nuevo"
+   ],
+   "descripcion_youtube": "El Desfile de las Rosas de Pasadena se hace desde 1890 y nunca se había aplazado por el clima. Un río atmosférico, un tornado en Altadena y evacuaciones cambiaron eso en Año Nuevo.\nFuentes: FOX Weather, La Opinión, Anadolu.\n#desfiledelasrosas #california #tormenta #ridmer",
+   "etiquetas": [
+    "Desfile de las Rosas",
+    "Rose Parade 2027",
+    "tormenta California",
+    "tornado Altadena",
+    "río atmosférico",
+    "Los Ángeles lluvia"
+   ],
+   "texto_facebook": "Por PRIMERA VEZ desde 1890, la lluvia detuvo el Desfile de las Rosas 😱 Tornado, deslaves y evacuaciones en California. ¿Tú habrías ido al desfile bajo la tormenta? 👇 #DesfileDeLasRosas #California #Tormenta #Noticias",
+   "texto_tiktok": "Por PRIMERA VEZ en su historia, la LLUVIA detuvo el Desfile de las Rosas 😱 Un tornado y 30 cm de lluvia en 3 días en California. #desfiledelasrosas #california #tormenta #tornado #noticias",
+   "miniatura": {
+    "texto": "POR PRIMERA VEZ"
+   },
+   "segmentos": [
+    {
+     "texto": "Por primera vez en su historia, la lluvia detuvo el desfile más famoso de Estados Unidos.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Q-aUdcnqcSs",
+      "desde": 15,
+      "dur": 6,
+      "buscar_video": [
+       "Rose Parade",
+       "Pasadena storm"
+      ],
+      "buscar": [
+       "Rose Parade",
+       "Pasadena storm"
+      ]
+     }
+    },
+    {
+     "texto": "Es el Desfile de las Rosas de Pasadena, en California.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rose Parade float",
+       "Tournament of Roses Parade"
+      ]
+     }
+    },
+    {
+     "texto": "Se hace cada primero de enero desde mil ochocientos noventa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rose Parade 1890",
+       "Tournament of Roses history"
+      ]
+     }
+    },
+    {
+     "texto": "Nació de un club de Pasadena que adornaba carruajes con flores para presumir el buen clima de California en pleno invierno.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tournament of Roses 1900 floats",
+       "Rose Parade history carriage"
+      ]
+     }
+    },
+    {
+     "texto": "Hoy sus carrozas deben ir cubiertas por completo de flores, semillas, hojas o cortezas.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=fi1r2ZGdlqA",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Rose Parade floats",
+       "Rose Parade float flowers"
+      ],
+      "buscar": [
+       "Rose Parade floats",
+       "Rose Parade float flowers"
+      ]
+     }
+    },
+    {
+     "texto": "Una sola puede llevar unas diecisiete mil rosas, cada una en su propio tubito con agua.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rose Parade float roses",
+       "float decorating roses"
+      ]
+     }
+    },
+    {
+     "texto": "Y la ven en persona unas setecientas mil personas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rose Parade crowd",
+       "Colorado Boulevard Pasadena"
+      ]
+     }
+    },
+    {
+     "texto": "Y gente de todo el mundo la sigue por televisión. Tiene una regla curiosa: nunca se hace en domingo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rose Parade television",
+       "Rose Parade marching band"
+      ]
+     }
+    },
+    {
+     "texto": "Solo se había cancelado en la Segunda Guerra Mundial y en la pandemia. Nunca por el clima.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rose Parade",
+       "Rose Bowl stadium"
+      ]
+     }
+    },
+    {
+     "texto": "Hasta ahora.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "storm clouds Los Angeles",
+       "atmospheric river"
+      ]
+     }
+    },
+    {
+     "texto": "El año pasado ya había desfilado bajo la lluvia, por primera vez en veinte años. Pero esta vez era diferente.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rose Parade rain 2026",
+       "Rose Parade umbrella"
+      ]
+     }
+    },
+    {
+     "texto": "Un río atmosférico, una franja enorme de humedad que venía desde el golfo de Alaska, se lanzó sobre el sur de California.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "atmospheric river satellite",
+       "atmospheric river California"
+      ]
+     }
+    },
+    {
+     "texto": "Muchas zonas ya tenían el doble de la lluvia normal para esta época.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "rain Los Angeles street",
+       "heavy rain California"
+      ]
+     }
+    },
+    {
+     "texto": "Para el día de Año Nuevo se anunciaban hasta veinte centímetros de lluvia en Los Ángeles, ráfagas de hasta noventa y cinco kilómetros por hora y el nivel máximo de peligro por inundaciones.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=29pr_455qUo",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "Los Angeles flooding",
+       "flooded street California"
+      ],
+      "buscar": [
+       "Los Angeles flooding",
+       "flooded street California"
+      ]
+     }
+    },
+    {
+     "texto": "Los organizadores dijeron que hacer el desfile así no era seguro.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=WGCMUZVMnAA",
+      "desde": 20,
+      "dur": 5,
+      "buscar_video": [
+       "Pasadena rain",
+       "Rose Parade rain"
+      ],
+      "buscar": [
+       "Pasadena rain",
+       "Rose Parade rain"
+      ]
+     }
+    },
+    {
+     "texto": "Lo decidieron después de consultar al Servicio Meteorológico, a los bomberos y a la policía de Pasadena.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "National Weather Service",
+       "Pasadena police"
+      ]
+     }
+    },
+    {
+     "texto": "Y lo movieron al sábado dos de enero.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pasadena City Hall",
+       "Colorado Boulevard"
+      ]
+     }
+    },
+    {
+     "texto": "Y su presidente prometió que todas las carrozas, bandas y caballos estarían ahí.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rose Parade equestrian",
+       "Rose Parade band"
+      ]
+     }
+    },
+    {
+     "texto": "Tenían razón.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "storm Los Angeles rain",
+       "flooded freeway Los Angeles"
+      ]
+     }
+    },
+    {
+     "texto": "El viernes, durante media hora, hasta la ciudad de Los Ángeles estuvo bajo alerta de tornado.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tornado warning Los Angeles",
+       "storm clouds Los Angeles"
+      ]
+     }
+    },
+    {
+     "texto": "El jueves, un tornado tocó tierra en Altadena, muy cerca de Pasadena, con vientos de al menos ciento veinte kilómetros por hora.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=MHzBUfjDmf8",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "tornado damage California",
+       "Altadena storm"
+      ],
+      "buscar": [
+       "tornado damage California",
+       "Altadena storm"
+      ]
+     }
+    },
+    {
+     "texto": "Derribó árboles y le arrancó parte del techo a una casa.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "tornado damage roof",
+       "Altadena"
+      ]
+     }
+    },
+    {
+     "texto": "En las montañas cayeron más de treinta centímetros de agua en solo tres días.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=Cv2d0QVTu0M",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "mudslide California",
+       "flood water rescue"
+      ],
+      "buscar": [
+       "mudslide California",
+       "flood water rescue"
+      ]
+     }
+    },
+    {
+     "texto": "Hubo rescates en el agua, deslaves y órdenes de evacuación en Malibú, Topanga y Pacific Palisades.",
+     "escena": {
+      "tipo": "video",
+      "url": "https://www.youtube.com/watch?v=k8RkZlp8i0Y",
+      "desde": 20,
+      "dur": 6,
+      "buscar_video": [
+       "water rescue flood",
+       "Malibu mudslide"
+      ],
+      "buscar": [
+       "water rescue flood",
+       "Malibu mudslide"
+      ]
+     }
+    },
+    {
+     "texto": "El gobernador desplegó a más de doce mil rescatistas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "California firefighters rescue",
+       "swift water rescue California"
+      ]
+     }
+    },
+    {
+     "texto": "Y Los Ángeles canceló su cuenta regresiva de Año Nuevo.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Los Angeles New Year",
+       "Los Angeles skyline rain"
+      ]
+     }
+    },
+    {
+     "texto": "Los expertos lo relacionan con un océano Pacífico mucho más caliente de lo normal.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Pacific Ocean storm",
+       "ocean waves storm"
+      ]
+     }
+    },
+    {
+     "texto": "Así, la tradición que nació para presumir el sol de California terminó vencida por la lluvia.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rose Parade float",
+       "Pasadena rain"
+      ]
+     }
+    },
+    {
+     "texto": "¿Tú habrías ido al desfile bajo la tormenta? Cuéntamelo en los comentarios y suscríbete a Ridmer.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Rose Parade float flowers",
+       "Rose Parade"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "eid": "fb1r",
+   "tipo": "fb",
+   "encargo": "fb1",
+   "hora_fb": "15:00",
+   "titulo_video": " ",
+   "intro": false,
+   "titulos_opciones": [
+    "Pidieron AYUDA en un video un mes antes… y la NIEVE se tragó su aldea 😱",
+    "AVALANCHA en Cachemira: la aldea que QUEDÓ ENTERRADA bajo la nieve",
+    "Pasó casi 5 DÍAS bajo la nieve… y lo sacaron VIVO: la avalancha de Gurez",
+    "Avalancha en India: 72 muertos y el VIDEO que lo advirtió todo",
+    "Una aldea del HIMALAYA desapareció bajo la nieve en una noche",
+    "Gurez: la avalancha que nadie quiso escuchar 😢",
+    "¿Se pudo evitar? La avalancha que sepultó una aldea en Cachemira"
+   ],
+   "titulo_youtube": "Pidieron AYUDA en un video un mes antes… y la NIEVE se tragó su aldea 😱",
+   "texto_facebook": "Un mes antes grabaron un video pidiendo ayuda… y nadie los escuchó 😢 ¿Tú crees que se pudo evitar? 👇\n👉 La historia completa está en nuestra página #Avalancha #Cachemira #Himalaya",
+   "guion": "(se completa al cortar)"
+  },
+  {
+   "eid": "fb2r",
+   "tipo": "fb",
+   "encargo": "fb2",
+   "hora_fb": "16:00",
+   "titulo_video": " ",
+   "intro": false,
+   "titulos_opciones": [
+    "5 estados de EE. UU. en EMERGENCIA… y el enemigo es una INTELIGENCIA ARTIFICIAL 😱",
+    "Ciberataques con IA: por qué 5 estados de Estados Unidos declararon EMERGENCIA",
+    "Hackers con INTELIGENCIA ARTIFICIAL atacaron 17 estados en diciembre",
+    "Los ataques informáticos subieron 3.000% en un mes: esto está pasando",
+    "La IA ya hace el trabajo de un equipo de HACKERS: el caso de Virginia",
+    "Entraron en Navidad y se llevaron datos: la emergencia de Virginia",
+    "¿La inteligencia artificial se salió de control? 5 estados en emergencia"
+   ],
+   "titulo_youtube": "5 estados de EE. UU. en EMERGENCIA… y el enemigo es una INTELIGENCIA ARTIFICIAL 😱",
+   "texto_facebook": "Cinco estados en EMERGENCIA por ataques hechos con inteligencia artificial 😱 ¿Tú crees que la IA se está saliendo de control? 👇\n👉 La historia completa está en nuestra página #InteligenciaArtificial #Hackers #Ciberseguridad",
+   "guion": "(se completa al cortar)"
+  },
+  {
+   "eid": "fb3r",
+   "tipo": "fb",
+   "encargo": "fb3",
+   "hora_fb": "18:00",
+   "titulo_video": " ",
+   "intro": false,
+   "titulos_opciones": [
+    "Por PRIMERA VEZ en su historia, la LLUVIA detuvo el Desfile de las Rosas 😱",
+    "Desfile de las Rosas APLAZADO: la tormenta que paralizó California en Año Nuevo",
+    "Tornado en Altadena y tormenta en Los Ángeles: lo que pasó en Año Nuevo",
+    "Río atmosférico en California: 30 cm de lluvia en 3 días",
+    "El desfile que nació para presumir el SOL… terminó vencido por la LLUVIA",
+    "Rose Parade 2027 postergado: por qué es HISTÓRICO",
+    "Tormenta en California: tornado, deslaves y evacuaciones en Año Nuevo"
+   ],
+   "titulo_youtube": "Por PRIMERA VEZ en su historia, la LLUVIA detuvo el Desfile de las Rosas 😱",
+   "texto_facebook": "Nunca, desde 1890, la lluvia había detenido el Desfile de las Rosas 😱 ¿Tú habrías ido bajo la tormenta? 👇\n👉 La historia completa está en nuestra página #DesfileDeLasRosas #California #Tormenta",
+   "guion": "(se completa al cortar)"
+  },
+  {
+   "eid": "fb1f",
+   "tipo": "foto",
+   "encargo": "fb1",
+   "hora_foto": "15:30",
+   "titulo_youtube": "Un mes antes pidieron ayuda en un video… y la nieve sepultó su aldea",
+   "texto_foto": "Un mes antes, pidieron ayuda en un video. Nadie llegó a tiempo.\n\nEl 26 de noviembre, los vecinos de Gund Gul Sheikh, una aldea del valle de Gurez en el Himalaya (Cachemira, India), grabaron un video pidiendo barreras contra avalanchas en la ladera que está sobre sus casas. Según ellos, el dinero estaba aprobado, pero la obra nunca empezó porque faltaba un permiso.\n\nDiciembre trajo las mayores precipitaciones en medio siglo. El 27 de diciembre, la nieve se soltó y cayó sobre la aldea. Sin señal de teléfono durante 71 horas y con los helicópteros en tierra por el mal tiempo, ocho equipos del ejército caminaron unas 10 horas para llegar y cavaron sin maquinaria.\n\nSacaron con vida a un niño, Suhail, y a Umar, de 17 años, después de casi cinco días bajo la nieve. Ya se han recuperado 72 cuerpos en la zona y buscan a 10 personas.\n\n¿Tú crees que esta tragedia se pudo evitar? 👇\n#Avalancha #Cachemira #Himalaya"
+  },
+  {
+   "eid": "fb2f",
+   "tipo": "foto",
+   "encargo": "fb3",
+   "hora_foto": "19:00",
+   "titulo_youtube": "Por primera vez desde 1890, la lluvia detuvo el Desfile de las Rosas",
+   "texto_foto": "Por primera vez desde 1890, la lluvia detuvo el Desfile de las Rosas.\n\nEl famoso desfile de Pasadena (California) nació de un club que adornaba carruajes con flores para presumir el buen clima de California en pleno invierno. Hoy sus carrozas van cubiertas por completo de flores y semillas, y una sola puede llevar unas 17.000 rosas. Solo se había cancelado en la Segunda Guerra Mundial y en la pandemia, nunca por el clima.\n\nPero un río atmosférico llegado desde el golfo de Alaska amenazaba con hasta 20 cm de lluvia en Los Ángeles el día de Año Nuevo, y los organizadores lo movieron al sábado 2 de enero. Un tornado tocó tierra en Altadena, en las montañas cayeron más de 30 cm de agua en tres días y hubo evacuaciones en Malibú, Topanga y Pacific Palisades.\n\n¿Tú habrías ido al desfile bajo la tormenta? 👇\n#DesfileDeLasRosas #California #Tormenta"
+  }
+ ],
+ "modo": "claude",
+ "radar": [
+  {
+   "tema": "Avalancha sepulta la aldea Gund Gul Sheikh (Gurez, Cachemira): 72 cuerpos, 10 desaparecidos, sobrevivientes tras casi 5 días; video de aviso de noviembre",
+   "por_que": "EFE, AP, PTI; portada en medios de toda Latam (Colombia, Honduras, Chile, Ecuador, Venezuela, México) del 31-dic al 2-ene",
+   "paises": "India, Pakistán, España, México, Colombia, Chile, Ecuador, EE. UU.",
+   "palabras": [
+    "avalancha Cachemira",
+    "avalancha India",
+    "aldea enterrada nieve",
+    "Gurez"
+   ]
+  },
+  {
+   "tema": "5 estados de EE. UU. en emergencia por ciberataques con IA (Virginia el 31-dic)",
+   "por_que": "CBS, NBC, The Hill, AP; noticiero coreano SBS lo cita; 17 estados afectados; IA es tema global",
+   "paises": "EE. UU., Corea del Sur, Canadá, mundo tech",
+   "palabras": [
+    "ciberataque inteligencia artificial",
+    "estado de emergencia hackers",
+    "hackers IA"
+   ]
+  },
+  {
+   "tema": "Desfile de las Rosas aplazado por primera vez por el clima + tornado en Altadena y río atmosférico en Año Nuevo",
+   "por_que": "FOX Weather, CBS, Anadolu, La Opinión, IBTimes UK; 'primera vez en la historia'",
+   "paises": "EE. UU., México, Reino Unido, India, Turquía",
+   "palabras": [
+    "Desfile de las Rosas",
+    "Rose Parade postponed",
+    "tormenta California",
+    "tornado Los Ángeles"
+   ]
+  },
+  {
+   "tema": "Cuadrántidas 3-4 enero (primera lluvia de estrellas)",
+   "por_que": "Guías en México, España, Colombia; ya se contó ayer en fb1",
+   "paises": "México, España, Colombia",
+   "palabras": [
+    "cuadrántidas 2027",
+    "lluvia de estrellas enero"
+   ]
+  },
+  {
+   "tema": "Cuba/EE. UU.: ataque a fábrica de drones y mensaje de Raúl Castro",
+   "por_que": "EFE, tema del día (guerra/política: no va)",
+   "paises": "mundial",
+   "palabras": [
+    "Cuba drones ataque"
+   ]
+  },
+  {
+   "tema": "Tregua de Año Nuevo Rusia-Ucrania con 4.000 violaciones",
+   "por_que": "EFE (guerra: no va)",
+   "paises": "mundial",
+   "palabras": [
+    "tregua Ucrania"
+   ]
+  },
+  {
+   "tema": "Aniversario del incendio de Crans-Montana",
+   "por_que": "Ya hecho ayer (fb3)",
+   "paises": "Suiza, Europa",
+   "palabras": [
+    "Crans-Montana"
+   ]
+  },
+  {
+   "tema": "Primeros bebés de 2027 en el mundo",
+   "por_que": "Notas locales en EE. UU., México, Irlanda, Australia; poco gancho",
+   "paises": "varios",
+   "palabras": [
+    "primer bebé 2027"
+   ]
+  },
+  {
+   "tema": "Hallazgos de denisovanos en China (proteínas antiguas, dic-2026)",
+   "por_que": "Revistas científicas; poco viral en español",
+   "paises": "China, mundo científico",
+   "palabras": [
+    "denisovanos"
+   ]
+  },
+  {
+   "tema": "Video de 'criatura extraña' corriendo (México, redes)",
+   "por_que": "Viral en TikTok, sin fuente ni experto: no verificable",
+   "paises": "México",
+   "palabras": [
+    "criatura extraña video"
+   ]
+  }
+ ]
+}
