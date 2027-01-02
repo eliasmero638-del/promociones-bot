@@ -2351,6 +2351,207 @@
      }
     }
    ]
+  },
+  {
+   "eid": "urg1",
+   "tipo": "fb",
+   "encargo": "urg1",
+   "hora_fb": "ya",
+   "hora_short": "ya",
+   "gancho": 1,
+   "intro": false,
+   "titulo_video": " ",
+   "musica": "tension",
+   "articulo": "Ataques de EE. UU. e Israel contra Irán (1-ene-2027)",
+   "fuente": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+   "fuentes": [
+    "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+    "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+    "https://www.nwpb.org/npr-top-stories/2027-01-01/the-u-s-and-israel-have-launched-new-strikes-against-iran",
+    "https://lanacion.com.ar/el-mundo/se-registraron-explosiones-en-mashhad-iran-tras-la-amenaza-de-trump-nid01012027",
+    "https://www.militarytimes.com/news/your-military/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/"
+   ],
+   "titulo_cine": [
+    "EE. UU. E ISRAEL",
+    "ATACAN IRÁN"
+   ],
+   "titulo_youtube": "ÚLTIMA HORA: Estados Unidos e Israel ATACAN Irán y Teherán responde con misiles",
+   "titulos_opciones": [
+    "ÚLTIMA HORA: Estados Unidos e Israel ATACAN Irán y Teherán responde con misiles",
+    "EE. UU. e Israel atacan Irán el primer día de 2027: lo que se sabe",
+    "Explosiones en TEHERÁN: EE. UU. e Israel lanzan una ofensiva contra Irán",
+    "Irán responde con MISILES contra Israel tras el ataque de EE. UU.",
+    "Operación «Alianza Verdadera»: qué pasó esta noche en Irán",
+    "Trump confirma ataque a Irán con misiles, aviones y drones ⚠️"
+   ],
+   "descripcion_youtube": "Este viernes 1 de enero de 2027, Estados Unidos e Israel lanzaron ataques contra Irán. Medios iraníes reportaron explosiones en Teherán, Mashhad, Isfahán, Qom y otras ciudades, y en la madrugada del sábado Irán respondió con misiles contra Israel. Noticia en desarrollo.\nFuentes: Al Jazeera, Axios, NPR, La Nación, Military Times.\n#Irán #Israel #noticias #ultimahora #ridmer",
+   "etiquetas": [
+    "Irán",
+    "Israel",
+    "Estados Unidos",
+    "ataque a Irán",
+    "Teherán",
+    "última hora",
+    "noticias",
+    "Ridmer"
+   ],
+   "texto_facebook": "⚠️ ÚLTIMA HORA: Estados Unidos e Israel atacaron Irán este viernes. Hubo explosiones en Teherán y otras ciudades, e Irán respondió con misiles contra Israel. Noticia en desarrollo. #Irán #Israel #UltimaHora",
+   "texto_tiktok": "ÚLTIMA HORA: EE. UU. e Israel atacan Irán y Teherán responde con misiles. #iran #israel #noticias #ultimahora",
+   "miniatura": {
+    "texto": "ATAQUE A IRÁN"
+   },
+   "segmentos": [
+    {
+     "texto": "Estados Unidos e Israel atacan Irán.",
+     "escena": {
+      "tipo": "video",
+      "dur": 5,
+      "buscar_video": [
+       "missile interception night sky",
+       "Iron Dome interception"
+      ],
+      "buscar": [
+       "Iron Dome interception night"
+      ],
+      "url": "https://www.youtube.com/watch?v=sdjGHdZF00E",
+      "desde": 5
+     },
+     "short": true
+    },
+    {
+     "texto": "Pasó hace unas horas, este viernes primero de enero, el primer día del año.",
+     "escena": {
+      "tipo": "fecha",
+      "texto": "1 DE ENERO DE 2027",
+      "sub": "Irán · ataques de EE. UU. e Israel"
+     },
+     "short": true
+    },
+    {
+     "texto": "Medios iraníes reportaron explosiones en Teherán, Mashhad, Isfahán, Qom y otras ciudades.",
+     "escena": {
+      "tipo": "mapa",
+      "lat": 35.69,
+      "lon": 51.39,
+      "lugar": "Teherán, Irán",
+      "km": 30
+     },
+     "short": true
+    },
+    {
+     "texto": "Donald Trump confirmó que Estados Unidos atacó Irán con misiles, aviones y drones.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "White House at night",
+       "White House north facade"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Israel llamó a la operación Alianza Verdadera, y dijo que busca frenar el programa nuclear iraní.",
+     "escena": {
+      "tipo": "video",
+      "dur": 5,
+      "buscar_video": [
+       "fighter jet takeoff night",
+       "F-35 takeoff"
+      ],
+      "buscar": [
+       "Israeli Air Force F-35"
+      ]
+     }
+    },
+    {
+     "texto": "Es la primera gran ofensiva después de meses de pausa en los combates.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tehran skyline night",
+       "Milad Tower Tehran night"
+      ]
+     }
+    },
+    {
+     "texto": "Irán respondió en la madrugada del sábado con una ola de misiles contra Israel.",
+     "escena": {
+      "tipo": "video",
+      "dur": 5,
+      "buscar_video": [
+       "missile launch night",
+       "ballistic missile night sky"
+      ],
+      "buscar": [
+       "missiles over Israel night"
+      ],
+      "url": "https://www.youtube.com/watch?v=zO4XZEZwPsY",
+      "desde": 3
+     },
+     "short": true
+    },
+    {
+     "texto": "Se escucharon explosiones en Tel Aviv y Jerusalén mientras las defensas intentaban interceptarlos.",
+     "escena": {
+      "tipo": "video",
+      "dur": 5,
+      "buscar_video": [
+       "Iron Dome interception",
+       "Tel Aviv night skyline"
+      ],
+      "buscar": [
+       "Tel Aviv skyline night"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "Israel cerró su espacio aéreo, y Jordania dijo haber interceptado misiles sobre su territorio.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Ben Gurion Airport departures board",
+       "Ben Gurion Airport"
+      ]
+     }
+    },
+    {
+     "texto": "Según la agencia iraní Fars, un niño de dos años murió en ataques contra viviendas.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "Tehran street night",
+       "Tehran city"
+      ]
+     }
+    },
+    {
+     "texto": "Trump advirtió que, si Irán ataca instalaciones de energía de la región, su infraestructura será destruida.",
+     "escena": {
+      "tipo": "foto",
+      "buscar": [
+       "oil refinery Persian Gulf",
+       "oil refinery night"
+      ]
+     },
+     "short": true
+    },
+    {
+     "texto": "La situación sigue en desarrollo. Comparte esta noticia y sigue a Ridmer para más.",
+     "escena": {
+      "tipo": "video",
+      "dur": 5,
+      "buscar_video": [
+       "Tehran skyline night",
+       "city night skyline smoke"
+      ],
+      "buscar": [
+       "Tehran skyline"
+      ]
+     },
+     "short": true
+    }
+   ]
   }
  ],
  "modo": "claude",
